@@ -1,13 +1,7 @@
 {
-  "aciklama": "Günlük içerik temposu. Haftanın günlerine göre kaç kayıt hazırlanacağı. 1 = Pazartesi … 7 = Pazar. Değiştirmek için yalnız sayıları düzenleyin.",
-  "plan": {
-    "1": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
-    "2": {"yazi": 0, "tirat": 1, "siir": 1, "kelime": 10},
-    "3": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
-    "4": {"yazi": 0, "tirat": 1, "siir": 1, "kelime": 10},
-    "5": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
-    "6": {"yazi": 0, "tirat": 0, "siir": 0, "kelime": 10},
-    "7": {"yazi": 0, "tirat": 0, "siir": 0, "kelime": 10}
-  },
-  "durum": "acik"
+  "aciklama": "Günlük içerik temposu: her gün kaç kayıt hazırlanacağı. Değiştirmek için sayıları düzenleyin. tirat_durum / siir_durum: 'acik' ya da 'durdu' (eklenebilecek kaynak tükendiğinde görev kendisi 'durdu' yapar ve e-postayla bildirir; yeniden açmak için 'acik' yazın).",
+  "gunluk": {"yazi": 5, "tirat": 10, "siir": 10, "kelime": 50},
+  "durum": "acik",
+  "tirat_durum": "acik",
+  "siir_durum": "acik"
 }

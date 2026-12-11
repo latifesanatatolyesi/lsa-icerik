@@ -867,5 +867,293 @@
   "yangin-yerinde-orkideler-nuri",
   "zincire-vurulmus-prometheus"
  ],
- "not": "tirat_adresleri sitedeki tüm tiratların adresidir (tirat-<adres>.html); tiratlar listesi bunların bir kısmının künyesidir. Telifli eserler (yazarı 70 yıldan kısa süre önce ölmüş) sitede yalnız künye ve bağlam olarak durur; yenilerinde metin girilmez."
+ "not": "tirat_adresleri sitedeki tüm tiratların adresidir (tirat-<adres>.html); tiratlar listesi bunların bir kısmının künyesidir. Telifli eserler (yazarı 70 yıldan kısa süre önce ölmüş) sitede yalnız künye ve bağlam olarak durur; yenilerinde metin girilmez.",
+ "aileler": {
+  "abdal": {
+   "kok": "√bdl (yerine geçmek)",
+   "kelimeler": [
+    "budala",
+    "aptal"
+   ]
+  },
+  "agere": {
+   "kok": "agere (yapmak, eylemek)",
+   "kelimeler": [
+    "aktör"
+   ]
+  },
+  "alka-": {
+   "kok": "alka- (övmek, kutsamak)",
+   "kelimeler": [
+    "alkış"
+   ]
+  },
+  "amare": {
+   "kok": "amare (sevmek)",
+   "kelimeler": [
+    "amatör"
+   ]
+  },
+  "arslan": {
+   "kok": "alp (yiğit) + arslan",
+   "kelimeler": [
+    "Alparslan"
+   ]
+  },
+  "bil-": {
+   "kok": "bil-",
+   "kelimeler": [
+    "bilgi",
+    "bilge",
+    "bilim"
+   ]
+  },
+  "dicere": {
+   "kok": "dicere (söylemek)",
+   "kelimeler": [
+    "diksiyon"
+   ]
+  },
+  "gebe": {
+   "kok": "gebe (iri, şişkin)",
+   "kelimeler": [
+    "gebe",
+    "gebermek"
+   ]
+  },
+  "gıdık": {
+   "kok": "gıdı gıdı (gıdıklama sözü)",
+   "kelimeler": [
+    "gıdı"
+   ]
+  },
+  "hane": {
+   "kok": "may (şarap) + χāna (ev)",
+   "kelimeler": [
+    "meyhane"
+   ]
+  },
+  "kahve": {
+   "kok": "√qhw",
+   "kelimeler": [
+    "kahve",
+    "kahvaltı"
+   ]
+  },
+  "karın": {
+   "kok": "karın",
+   "kelimeler": [
+    "kardeş",
+    "karın"
+   ]
+  },
+  "kon-": {
+   "kok": "kon- (durmak, gecelemek)",
+   "kelimeler": [
+    "konuk",
+    "konak"
+   ]
+  },
+  "köŋül": {
+   "kok": "köŋül (göğüs)",
+   "kelimeler": [
+    "gönül"
+   ]
+  },
+  "manía": {
+   "kok": "manía (delilik)",
+   "kelimeler": [
+    "manyak"
+   ]
+  },
+  "probus": {
+   "kok": "probare (sınamak)",
+   "kelimeler": [
+    "prova"
+   ]
+  },
+  "restaurer": {
+   "kok": "restaurer (onarmak, yenilemek)",
+   "kelimeler": [
+    "restoran"
+   ]
+  },
+  "rota": {
+   "kok": "rota (tekerlek)",
+   "kelimeler": [
+    "rol"
+   ]
+  },
+  "sophós": {
+   "kok": "sophistḗs (sofist)",
+   "kelimeler": [
+    "safsata"
+   ]
+  },
+  "söz": {
+   "kok": "söz",
+   "kelimeler": [
+    "sözcük"
+   ]
+  },
+  "theáomai": {
+   "kok": "theáomai (seyretmek)",
+   "kelimeler": [
+    "tiyatro"
+   ]
+  },
+  "trahere": {
+   "kok": "tirer (çekmek)",
+   "kelimeler": [
+    "tirat"
+   ]
+  },
+  "tuğ": {
+   "kok": "tuğ (sancak, alamet)",
+   "kelimeler": [
+    "tuğra"
+   ]
+  },
+  "tüş": {
+   "kok": "tüş (rüya, hayal)",
+   "kelimeler": [
+    "düşünmek",
+    "düş"
+   ]
+  },
+  "yalıŋ": {
+   "kok": "yalıŋ (tek, çıplak)",
+   "kelimeler": [
+    "yalnız"
+   ]
+  },
+  "yoğur-": {
+   "kok": "yoğur- (yoğunlaştırmak)",
+   "kelimeler": [
+    "yoğurt"
+   ]
+  },
+  "ögre-": {
+   "kok": "ögre- (alışmak)",
+   "kelimeler": [
+    "öğretmen",
+    "öğrenci"
+   ]
+  },
+  "öp-": {
+   "kok": "öp- (yutmak, ani nefes almak)",
+   "kelimeler": [
+    "öfke"
+   ]
+  },
+  "ōidḗ": {
+   "kok": "trágos (keçi) + ōidḗ (şarkı)",
+   "kelimeler": [
+    "trajedi",
+    "komedi"
+   ]
+  },
+  "√fyd": {
+   "kok": "√fyd (fayda)",
+   "kelimeler": [
+    "ifade"
+   ]
+  },
+  "√klm": {
+   "kok": "√klm (söylemek)",
+   "kelimeler": [
+    "kelime"
+   ]
+  },
+  "√ktb": {
+   "kok": "√ktb (yazmak)",
+   "kelimeler": [
+    "kitap",
+    "mektup",
+    "kâtip"
+   ]
+  },
+  "√lṭf": {
+   "kok": "√lṭf (incelik, lütuf)",
+   "kelimeler": [
+    "latife"
+   ]
+  },
+  "√nql": {
+   "kok": "√nql (taşımak, aktarmak)",
+   "kelimeler": [
+    "nâkil"
+   ]
+  },
+  "√qdr": {
+   "kok": "√qdr (ölçmek, güç yetirmek)",
+   "kelimeler": [
+    "takdir",
+    "kader",
+    "kudret"
+   ]
+  },
+  "√rʾy": {
+   "kok": "√rʾy (görmek)",
+   "kelimeler": [
+    "rüya"
+   ]
+  },
+  "√rḥb": {
+   "kok": "√rḥb (ferah, geniş olmak)",
+   "kelimeler": [
+    "merhaba"
+   ]
+  },
+  "√şkr": {
+   "kok": "√şkr (şükretmek)",
+   "kelimeler": [
+    "teşekkür"
+   ]
+  },
+  "√şrb": {
+   "kok": "√şrb (içmek)",
+   "kelimeler": [
+    "şerbet"
+   ]
+  },
+  "√ʿhd": {
+   "kok": "√ʿhd (söz vermek)",
+   "kelimeler": [
+    "uhde"
+   ]
+  },
+  "√ʿqd": {
+   "kok": "√ʿqd (düğümlemek)",
+   "kelimeler": [
+    "ukde"
+   ]
+  },
+  "√χyl": {
+   "kok": "√χyl (sanmak)",
+   "kelimeler": [
+    "hayal"
+   ]
+  },
+  "√χṣm": {
+   "kok": "√χṣm (çekişmek)",
+   "kelimeler": [
+    "hasım",
+    "husumet"
+   ]
+  },
+  "√ḥbb": {
+   "kok": "√ḥbb (sevmek)",
+   "kelimeler": [
+    "ahbap"
+   ]
+  },
+  "√ṣġr": {
+   "kok": "√ṣġr (küçük olmak)",
+   "kelimeler": [
+    "asgari"
+   ]
+  }
+ },
+ "yazi_anahtarlari": []
 }

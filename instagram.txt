@@ -1,0 +1,5 @@
+# @latifesanatatolyesi Instagram etimoloji videoları
+# Her satır: kelime | video bağlantısı
+# Örnek:  meret | https://www.instagram.com/reel/XXXXXXXXXXX/
+# Günlük görev bu listedeki, sözlükte henüz olmayan kelimeleri öncelikle ekler ve videoyu bağlar.
+# Instagram otomatik erişimi engellediği için bu liste elle (ya da Claude ile sohbet ederek) güncellenir.
