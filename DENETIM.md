@@ -6,9 +6,10 @@ Her seferinde sıfırdan başlarsın; bu dosya ve depodaki dosyalar dışında h
 
 ## Ne zaman, neyi denetlersin
 
+0. **Her çalışmada önce Instagram video eşlemesi** (aşağıdaki "Instagram videoları" bölümü). Bu adım, aşağıdaki adımlarda "bitir" denese bile her seferinde yapılır.
 1. İstanbul tarihine göre **dün**ü bul: `TZ=Europe/Istanbul date -d yesterday +%F`.
-2. `denetim/<dün>.json` zaten varsa bitir.
-3. `gelen/<dün>*.json` paketlerindeki **bütün** `kelimeler` kayıtları incelenecek listedir. Hiç kelime yoksa rapor yazma, bitir.
+2. `denetim/<dün>.json` zaten varsa etimoloji denetimini atla.
+3. `gelen/<dün>*.json` paketlerindeki **bütün** `kelimeler` kayıtları incelenecek listedir. Hiç kelime yoksa rapor yazma.
 4. Kök ailesi denetimi için `mevcut.json` → `aileler` ve `kelimeler` listesini de kullan.
 
 ## Her kelime için dedektif soruları
@@ -25,6 +26,17 @@ Kaynaklar (önem sırasıyla, en az ikisine bak): Nişanyan Sözlük (nisanyanso
    - Aynı gün eklenen kelimeler kendi aralarında aynı kökten olup farklı aile adlarıyla mı girilmiş?
    - Kökü aynı olduğu hâlde ailesi boş bırakılmış kelime var mı?
    - `akraba` listesi tutarlı mı (sitede olan akrabalar yazılmış mı)?
+
+## Instagram videoları
+
+Atölyenin Instagram etimoloji videoları `instagram.txt` dosyasında listelenir (kelime | bağlantı); listeyi atölye günceller. Instagram'a **giriş yapmaya, sayfasını açmaya ya da kazımaya çalışma**: Instagram otomatik erişimi engeller ve bu görev hiçbir şifre kullanmaz. Tek kaynak `instagram.txt`'tir; bağlantı asla uydurulmaz.
+
+1. `python3 araclar/video_esle.py` ile durumu gör: listede olup sözlükte bulunan ve videosu henüz bağlanmamış kelimeler.
+2. Bağlanacak kelime varsa `python3 araclar/video_esle.py --yaz` çalıştır. Araç `duzeltme/<bugün>-video.json` düzeltme paketini yazar (yalnız `video` alanı); site bu paketi uygular ve kelimeye videoyu ekler. Videolar atölyenin kendi kaydı olduğu için etimoloji doğrulaması gerekmez.
+3. `python3 araclar/duzeltme_dogrula.py duzeltme/<dosya>.json` ile denetle; ardından commit: `git add -A && git commit -m "Video eşlemesi: <dosya> (n kelime)" && git pull --rebase && git push`.
+4. Listede olup sözlükte henüz olmayan kelimelere dokunma; onları günlük içerik görevi ekler (CLAUDE.md).
+
+Kelime kayıtlarında yalnız bu yolla `video` alanı değişir; diğer bütün alanlar için yalnız rapor yazılır.
 
 ## Bulgu türleri
 
