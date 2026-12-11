@@ -1,0 +1,13 @@
+{
+  "aciklama": "Günlük içerik temposu. Haftanın günlerine göre kaç kayıt hazırlanacağı. 1 = Pazartesi … 7 = Pazar. Değiştirmek için yalnız sayıları düzenleyin.",
+  "plan": {
+    "1": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
+    "2": {"yazi": 0, "tirat": 1, "siir": 1, "kelime": 10},
+    "3": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
+    "4": {"yazi": 0, "tirat": 1, "siir": 1, "kelime": 10},
+    "5": {"yazi": 1, "tirat": 1, "siir": 1, "kelime": 10},
+    "6": {"yazi": 0, "tirat": 0, "siir": 0, "kelime": 10},
+    "7": {"yazi": 0, "tirat": 0, "siir": 0, "kelime": 10}
+  },
+  "durum": "acik"
+}

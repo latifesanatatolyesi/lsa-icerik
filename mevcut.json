@@ -1,0 +1,871 @@
+{
+ "aciklama": "Sitede 11.12.2026 itibarıyla bulunan içerik. Yeni içerik bunlarla çakışmamalı. Her yeni paketten sonra bu dosyaya eklenmeli.",
+ "yazilar": [
+  {
+   "slug": "diksiyon-egitiminin-is-hayatina-katkilari",
+   "baslik": "Diksiyon Eğitiminin İş Hayatına Katkıları"
+  },
+  {
+   "slug": "online-diksiyon-egitimi-2",
+   "baslik": "Online Diksiyon Eğitimi 2"
+  },
+  {
+   "slug": "guzel-konusmanin-otesinde-diksiyon-ile-kendinizi-yeniden-kesfedin",
+   "baslik": "Güzel Konuşmanın Ötesinde: Diksiyon ile Kendinizi Yeniden Keşfedin"
+  },
+  {
+   "slug": "sesiniz-sizi-anlatsin-diksiyon-ile-kendinizi-dogru-ve-etkili-ifade-etmenin-gucu",
+   "baslik": "Sesiniz Sizi Anlatsın: Diksiyon ile Kendinizi Doğru ve Etkili İfade Etmenin Gücü"
+  },
+  {
+   "slug": "etkili-diksiyon-ile-kendinizi-yeniden-kesfedin",
+   "baslik": "Etkili Diksiyon ile Kendinizi Yeniden Keşfedin"
+  },
+  {
+   "slug": "diksiyonun-gucu-guzel-konusmak-kendini-dogru-ifade-etmenin-ilk-adimidir",
+   "baslik": "Diksiyonun Gücü: Güzel Konuşmak, Kendini Doğru İfade Etmenin İlk Adımıdır"
+  },
+  {
+   "slug": "diksiyonun-gucu-dogru-konusmak-kendini-dogru-ifade-etmenin-ilk-adimidir",
+   "baslik": "Diksiyonun Gücü: Doğru Konuşmak, Kendini Doğru İfade Etmenin İlk Adımıdır"
+  },
+  {
+   "slug": "diksiyon-nedir-dogru-ve-etkili-konusmanin-hayatimiza-kattigi-deger",
+   "baslik": "Diksiyon Nedir? Doğru ve Etkili Konuşmanın Hayatımıza Kattığı Değer"
+  },
+  {
+   "slug": "kendinizi-dogru-ifade-etmenin-ve-etkili-konusmanin-incelikleri",
+   "baslik": "Kendinizi Doğru İfade Etmenin ve Etkili Konuşmanın İncelikleri"
+  },
+  {
+   "slug": "etkili-konusmanin-ve-kendini-dogru-ifade-etmenin-gucu",
+   "baslik": "Etkili Konuşmanın ve Kendini Doğru İfade Etmenin Gücü"
+  },
+  {
+   "slug": "kelimelerle-insanlara-dokunmanin-sanati",
+   "baslik": "Kelimelerle İnsanlara Dokunmanın Sanatı"
+  },
+  {
+   "slug": "sozcuklerin-otesinde",
+   "baslik": "Sözcüklerin Ötesinde"
+  },
+  {
+   "slug": "bir-cumleyi-etkili-kilan-nedir",
+   "baslik": "Bir Cümleyi Etkili Kılan Nedir"
+  },
+  {
+   "slug": "diksiyon-sesimizi-degil-kendimizi-anlatma-sanati",
+   "baslik": "Diksiyon: Sesimizi Değil, Kendimizi Anlatma Sanatı"
+  },
+  {
+   "slug": "diksiyon-ve-sesin-gucu-sozcuklere-duygu-katmanin-yolu",
+   "baslik": "Diksiyon ve Sesin Gücü: Sözcüklere Duygu Katmanın Yolu"
+  },
+  {
+   "slug": "soyledikleriniz-kadar-nasil-soylediginiz-de-onemli",
+   "baslik": "Söyledikleriniz Kadar Nasıl Söylediğiniz de Önemli"
+  },
+  {
+   "slug": "soylediklerinizden-cok-daha-fazlasini-anlatin",
+   "baslik": "Söylediklerinizden Çok Daha Fazlasını Anlatın"
+  },
+  {
+   "slug": "diksiyon-neden-onemlidir-etkili-ve-guzel-konusmanin-anahtari",
+   "baslik": "Diksiyon Neden Önemlidir? Etkili ve Güzel Konuşmanın Anahtarı"
+  },
+  {
+   "slug": "guclu-bir-ses-etkili-bir-ifade",
+   "baslik": "Güçlü Bir Ses, Etkili Bir İfade"
+  },
+  {
+   "slug": "diksiyon-egitimi-ile-konusmanin-gucunu-kesfedin",
+   "baslik": "Diksiyon Eğitimi ile Konuşmanın Gücünü Keşfedin"
+  },
+  {
+   "slug": "diksiyon-ile-etkili-konusmanin-gucunu-kesfedin",
+   "baslik": "Diksiyon ile Etkili Konuşmanın Gücünü Keşfedin"
+  },
+  {
+   "slug": "daha-etkili-ve-ozguvenli-konusmanin-yollari",
+   "baslik": "Daha Etkili ve Özgüvenli Konuşmanın Yolları"
+  },
+  {
+   "slug": "diksiyon-aliskanligi-kazanmak",
+   "baslik": "Diksiyon Alışkanlığı Kazanmak"
+  },
+  {
+   "slug": "diksiyon-egitimi-neden-hayatinizin-her-alaninda-fark-yaratir",
+   "baslik": "Diksiyon Eğitimi Neden Hayatınızın Her Alanında Fark Yaratır?"
+  },
+  {
+   "slug": "diksiyon-gelistirmenin-10-etkili-yolu-daha-guzel-ve-etkileyici-konusmanin-sirlari",
+   "baslik": "Diksiyon Geliştirmenin 10 Etkili Yolu: Daha Güzel ve Etkileyici Konuşmanın Sırları"
+  },
+  {
+   "slug": "diksiyon-egitimi-ile-etkileyici-konusmanin-kapilarini-aralayin",
+   "baslik": "Diksiyon Eğitimi ile Etkileyici Konuşmanın Kapılarını Aralayın"
+  },
+  {
+   "slug": "guclu-diksiyonun-hayatiniza-katacagi-buyuk-degisim",
+   "baslik": "Güçlü Diksiyonun Hayatınıza Katacağı Büyük Değişim"
+  },
+  {
+   "slug": "diksiyon-egitimi-neden-gelecege-yapilan-en-degerli-yatirimlardan-biridir",
+   "baslik": "Diksiyon Eğitimi Neden Geleceğe Yapılan En Değerli Yatırımlardan Biridir?"
+  },
+  {
+   "slug": "diksiyon-neden-hayatimizin-her-alaninda-basariyi-etkiler",
+   "baslik": "Diksiyon Neden Hayatımızın Her Alanında Başarıyı Etkiler?"
+  },
+  {
+   "slug": "diksiyon-neden-hayat-boyu-kazandiran-bir-beceridir",
+   "baslik": "Diksiyon Neden Hayat Boyu Kazandıran Bir Beceridir?"
+  },
+  {
+   "slug": "diksiyon-neden-hayatimizin-her-alaninda-basariyi-belirler",
+   "baslik": "Diksiyon Neden Hayatımızın Her Alanında Başarıyı Belirler"
+  },
+  {
+   "slug": "diksiyon-gelistirmenin-10-etkili-yolu",
+   "baslik": "Diksiyon Geliştirmenin 10 Etkili Yolu"
+  },
+  {
+   "slug": "diksiyon-neden-hayatin-her-alaninda-basariyi-belirler",
+   "baslik": "Diksiyon Neden Hayatın Her Alanında Başarıyı Belirler?"
+  },
+  {
+   "slug": "diksiyon-gelistirmenin-gunluk-hayata-ve-kariyere-katkilari",
+   "baslik": "Diksiyon Geliştirmenin Günlük Hayata ve Kariyere Katkıları"
+  },
+  {
+   "slug": "diksiyon-egitimi-hayatinizi-nasil-degistirir",
+   "baslik": "Diksiyon Eğitimi Hayatınızı Nasıl Değiştirir?"
+  },
+  {
+   "slug": "diksiyon-egitimi-ile-kendinizi-daha-etkili-ifade-edin",
+   "baslik": "Diksiyon Eğitimi ile Kendinizi Daha Etkili İfade Edin"
+  },
+  {
+   "slug": "diksiyonun-ozguven-ile-iliskisi",
+   "baslik": "Diksiyonun Özgüven ile İlişkisi"
+  },
+  {
+   "slug": "iyi-bir-diksiyon-nasil-olur",
+   "baslik": "İyi bir diksiyon nasıl olur"
+  },
+  {
+   "slug": "diksiyon-egitimi-neden-onemlidir",
+   "baslik": "Diksiyon Eğitimi Neden Önemlidir?"
+  },
+  {
+   "slug": "dusuncelerini-dogru-ifade-etme-ve-etkili-iliskiler-kurabilme",
+   "baslik": "Düşüncelerini doğru ifade etme ve etkili ilişkiler kurabilme"
+  },
+  {
+   "slug": "diksiyon-egitimi-ile-etkili-konusmanin-gucunu-kesfedin",
+   "baslik": "Diksiyon Eğitimi ile Etkili Konuşmanın Gücünü Keşfedin"
+  },
+  {
+   "slug": "diksiyon-egitimi-neden-hayatimizin-vazgecilmez-bir-parcasidir",
+   "baslik": "Diksiyon Eğitimi Neden Hayatımızın Vazgeçilmez Bir Parçasıdır?"
+  },
+  {
+   "slug": "sozlerinle-iz-birakmanin-yolu",
+   "baslik": "Sözlerinle İz Bırakmanın Yolu"
+  },
+  {
+   "slug": "dogru-konus-etki-birak-fark-yarat",
+   "baslik": "Doğru Konuş, Etki Bırak, Fark Yarat"
+  },
+  {
+   "slug": "sozlerinle-etki-yaratmanin-sanati",
+   "baslik": "Sözlerinle Etki Yaratmanın Sanatı"
+  },
+  {
+   "slug": "guclu-ifade-guclu-etki",
+   "baslik": "Güçlü İfade, Güçlü Etki"
+  },
+  {
+   "slug": "diksiyon-sanati",
+   "baslik": "Diksiyon Sanatı"
+  },
+  {
+   "slug": "diksiyon-etkili-konusmanin-anahtari",
+   "baslik": "Diksiyon: Etkili Konuşmanın Anahtarı"
+  },
+  {
+   "slug": "diksiyon-nedir-ve-hayatimizi-nasil-degistirir",
+   "baslik": "Diksiyon Nedir ve Hayatımızı Nasıl Değiştirir?"
+  },
+  {
+   "slug": "diksiyon-egitimi-ile-neler-degisir",
+   "baslik": "Diksiyon eğitimi ile neler değişir"
+  },
+  {
+   "slug": "diksiyon-kendini-dogru-ve-etkili-ifade-etmenin-anahtari",
+   "baslik": "Diksiyon: Kendini Doğru ve Etkili İfade Etmenin Anahtarı"
+  },
+  {
+   "slug": "diksiyon-nedir-ve-hayatimizdaki-yeri-neden-bu-kadar-onemlidir",
+   "baslik": "Diksiyon Nedir ve Hayatımızdaki Yeri Neden Bu Kadar Önemlidir"
+  },
+  {
+   "slug": "diksiyonun-guzel-konusma-ve-etkili-anlatimdaki-onemi",
+   "baslik": "Diksiyonun Güzel Konuşma ve Etkili Anlatımdaki Önemi"
+  },
+  {
+   "slug": "diksiyonun-onemi-ve-hayatimizdaki-yeri",
+   "baslik": "Diksiyonun Önemi ve Hayatımızdaki Yeri"
+  },
+  {
+   "slug": "sesinizi-sozunuzu-ve-etkinizi-guclendirin",
+   "baslik": "Sesinizi, sözünüzü ve etkinizi güçlendirin"
+  },
+  {
+   "slug": "diksiyonun-hayatimiza-kattigi-guc",
+   "baslik": "Diksiyonun Hayatımıza Kattığı Güç"
+  },
+  {
+   "slug": "guclu-ifade",
+   "baslik": "Güçlü İfade"
+  },
+  {
+   "slug": "diksiyon-neden-hayatimizin-merkezindedir",
+   "baslik": "Diksiyon neden hayatımızın merkezindedir?"
+  },
+  {
+   "slug": "dogru-konusmak-dogru-anlasilmak-neden-onemlidir",
+   "baslik": "Doğru konuşmak, doğru anlaşılmak neden önemlidir?"
+  },
+  {
+   "slug": "diksiyon-neden-bu-kadar-onemli",
+   "baslik": "Diksiyon neden bu kadar önemli?"
+  },
+  {
+   "slug": "kendini-dogru-ifade-etmenin-anahtari",
+   "baslik": "Kendini Doğru İfade Etmenin Anahtarı"
+  },
+  {
+   "slug": "diksiyonun-gunluk-ve-profesyonel-hayata-katkilari",
+   "baslik": "Diksiyonun günlük ve profesyonel hayata katkıları"
+  },
+  {
+   "slug": "diksiyonun-gunluk-hayata-etkisi",
+   "baslik": "Diksiyonun günlük hayata etkisi"
+  },
+  {
+   "slug": "guzel-ve-etkili-konusmanin-temel-tasi",
+   "baslik": "Güzel ve etkili konuşmanın temel taşı"
+  },
+  {
+   "slug": "soyledikleriniz-kadar-soyleyisiniz-de-onemlidir",
+   "baslik": "Söyledikleriniz kadar söyleyişiniz de önemlidir"
+  },
+  {
+   "slug": "sozun-guce-donustugu-sanat",
+   "baslik": "Sözün güce dönüştüğü sanat"
+  },
+  {
+   "slug": "diksiyon-nedir",
+   "baslik": "Diksiyon Nedir?"
+  },
+  {
+   "slug": "kendini-dogru-ve-etkili-ifade-etmenin-sanati",
+   "baslik": "Kendini doğru ve etkili ifade etmenin sanatı"
+  },
+  {
+   "slug": "sozcuklerin-gucunu-dogru-kullanma-sanati",
+   "baslik": "Sözcüklerin gücünü doğru kullanma sanatı"
+  },
+  {
+   "slug": "diksiyon-kendimizi-en-etkili-sekilde-ifade-etmenin-sanati",
+   "baslik": "Diksiyon: Kendimizi En Etkili Şekilde İfade Etmenin Sanatı"
+  },
+  {
+   "slug": "diksiyonun-hayatimiza-katkisi-nelerdir",
+   "baslik": "Diksiyonun hayatımıza katkısı nelerdir?"
+  },
+  {
+   "slug": "diksiyonun-hayatimiza-kattigi-deger",
+   "baslik": "Diksiyonun hayatımıza kattığı değer"
+  },
+  {
+   "slug": "diksiyon-neden-onemli",
+   "baslik": "Diksiyon neden önemli?"
+  },
+  {
+   "slug": "diksiyonun-gucu-etkili-konusmanin-hayatimiza-yansimalari",
+   "baslik": "Diksiyonun Gücü: Etkili Konuşmanın Hayatımıza Yansımaları"
+  },
+  {
+   "slug": "diksiyon-egitiminde-neler-ogrenilir",
+   "baslik": "Diksiyon eğitiminde neler öğrenilir?"
+  },
+  {
+   "slug": "diksiyonun-gucu",
+   "baslik": "Diksiyonun Gücü"
+  },
+  {
+   "slug": "online-diksiyon-egitimi",
+   "baslik": "Online Diksiyon Eğitimi"
+  },
+  {
+   "slug": "dogru-ifade",
+   "baslik": "Doğru İfade"
+  },
+  {
+   "slug": "etkili-konusma-sanati",
+   "baslik": "Etkili konuşma sanatı"
+  },
+  {
+   "slug": "diksiyonun-hayatimizdaki-yeri",
+   "baslik": "Diksiyonun hayatımızdaki yeri"
+  },
+  {
+   "slug": "nefes-ve-ses-uzerine",
+   "baslik": "Nefes ve ses üzerine"
+  },
+  {
+   "slug": "konservatuvar-sinavina-nasil-hazirlanilir",
+   "baslik": "Konservatuvar Sınavına Nasıl Hazırlanılır? Adım Adım Yol Haritası"
+  },
+  {
+   "slug": "konservatuvar-yetenek-sinavi-asamalari",
+   "baslik": "Konservatuvar Yetenek Sınavı Aşamaları: Ön Eleme, Seçme ve Mülakat"
+  },
+  {
+   "slug": "konservatuvar-sinavi-icin-tirat-secimi",
+   "baslik": "Konservatuvar Sınavı İçin Tirat Nasıl Seçilir? 8 Ölçüt"
+  },
+  {
+   "slug": "sinav-icin-siir-secimi",
+   "baslik": "Yetenek Sınavı İçin Şiir Seçerken Dikkat Edilecek 7 Nokta"
+  },
+  {
+   "slug": "tirat-ezberleme-teknikleri",
+   "baslik": "Tirat Ezberleme Teknikleri: Kalıcı ve Canlı Bir Ezber İçin 6 Yöntem"
+  },
+  {
+   "slug": "jurinin-karsisinda-ilk-30-saniye",
+   "baslik": "Jürinin Karşısında İlk 30 Saniye: Sahneye Giriş, Tanıtım ve İlk Cümle"
+  },
+  {
+   "slug": "dogaclama-sinavina-hazirlik",
+   "baslik": "Doğaçlama Sınavına Nasıl Hazırlanılır?"
+  },
+  {
+   "slug": "konservatuvar-sinavinda-sarki-ve-ritim",
+   "baslik": "Konservatuvar Sınavında Şarkı ve Ritim Bölümü: Neye Dikkat Etmeli?"
+  },
+  {
+   "slug": "konservatuvar-sinavinda-beden-ve-hareket",
+   "baslik": "Konservatuvar Sınavında Beden ve Hareket: Sahnede Bedeninizle Konuşmak"
+  },
+  {
+   "slug": "sinav-gunu-kontrol-listesi",
+   "baslik": "Konservatuvar Sınav Günü Kontrol Listesi"
+  },
+  {
+   "slug": "konservatuvar-hazirligina-ne-zaman-baslanmali",
+   "baslik": "Konservatuvar Hazırlığına Ne Zaman Başlanmalı? Lise Öğrencileri ve Aileler İçin Rehber"
+  },
+  {
+   "slug": "konservatuvar-sinavinda-sik-yapilan-hatalar",
+   "baslik": "Konservatuvar Sınavında En Sık Yapılan 10 Hata"
+  },
+  {
+   "slug": "oyunculuga-nereden-baslanir",
+   "baslik": "Oyunculuğa Nereden Başlanır? Yetişkinler İçin İlk Adımlar"
+  },
+  {
+   "slug": "kamera-onu-ve-sahne-oyunculugu-farki",
+   "baslik": "Kamera Önü Oyunculuk ile Sahne Oyunculuğu Arasındaki Farklar"
+  },
+  {
+   "slug": "stanislavski-sistemi-nedir",
+   "baslik": "Stanislavski Sistemi Nedir? Oyuncular İçin Temel Kavramlar"
+  },
+  {
+   "slug": "karakter-analizi-nasil-yapilir",
+   "baslik": "Karakter Analizi Nasıl Yapılır? Oyuncular İçin 7 Soru"
+  },
+  {
+   "slug": "monolog-ve-tirat-arasindaki-fark",
+   "baslik": "Monolog ile Tirat Arasındaki Fark Nedir?"
+  },
+  {
+   "slug": "duygu-hafizasi-ve-hayal-gucu",
+   "baslik": "Oyunculukta Duygu Hafızası ve Hayal Gücü"
+  },
+  {
+   "slug": "secme-videosu-nasil-cekilir",
+   "baslik": "Seçme (Casting) Videosu Nasıl Çekilir? Self-tape Rehberi"
+  },
+  {
+   "slug": "partnerle-calismak-dinlemek",
+   "baslik": "Sahnede Partnerle Çalışmak: Dinlemek Oyunculuğun Yarısıdır"
+  },
+  {
+   "slug": "diyafram-nefesi-nasil-yapilir",
+   "baslik": "Diyafram Nefesi Nasıl Yapılır? Konuşma İçin Nefes Desteği"
+  },
+  {
+   "slug": "gunluk-10-dakikalik-diksiyon-egzersizi",
+   "baslik": "Günlük 10 Dakikalık Diksiyon Egzersizi"
+  },
+  {
+   "slug": "tekerlemelerle-artikulasyon-calismasi",
+   "baslik": "Tekerlemelerle Artikülasyon Çalışması: Nasıl ve Neden?"
+  },
+  {
+   "slug": "vurgu-nedir-kelime-ve-cumle-vurgusu",
+   "baslik": "Vurgu Nedir? Türkçede Kelime Vurgusu ve Cümle Vurgusu"
+  },
+  {
+   "slug": "tonlama-ayni-cumle-bes-anlam",
+   "baslik": "Tonlama: Aynı Cümle, Beş Farklı Anlam"
+  },
+  {
+   "slug": "hizli-konusma-nasil-yavaslatilir",
+   "baslik": "Hızlı Konuşma Nasıl Yavaşlatılır? 6 Pratik Öneri"
+  },
+  {
+   "slug": "sesinizi-korumak-icin-oneriler",
+   "baslik": "Sesinizi Korumak İçin Günlük Öneriler"
+  },
+  {
+   "slug": "turkcede-uzun-unluler",
+   "baslik": "Türkçede Uzun Ünlüler: Yazılmayan Ama Söylenen Uzunluklar"
+  },
+  {
+   "slug": "yumusak-g-nasil-okunur",
+   "baslik": "Yumuşak G (ğ) Nasıl Okunur?"
+  },
+  {
+   "slug": "sik-yapilan-telaffuz-hatalari",
+   "baslik": "Türkçede Sık Yapılan Telaffuz ve Kullanım Hataları"
+  },
+  {
+   "slug": "de-da-ve-ki-baglaclari",
+   "baslik": "\"de/da\" ve \"ki\" Nasıl Yazılır, Nasıl Okunur?"
+  },
+  {
+   "slug": "ses-benzesmesi-ve-okuma",
+   "baslik": "Ses Benzeşmesi: Yazıldığı Gibi mi Okunur?"
+  },
+  {
+   "slug": "durak-ve-es-nerede-nefes-alinir",
+   "baslik": "Durak ve Es: Konuşurken ve Okurken Nerede Nefes Alınır?"
+  },
+  {
+   "slug": "sesli-okuma-pratigi",
+   "baslik": "Sesli Okuma Pratiği: Bir Metni Adım Adım Nasıl Çalışırsınız?"
+  },
+  {
+   "slug": "yoresel-aksan-ve-diksiyon",
+   "baslik": "Yöresel Ağız ve Diksiyon: Aksanı Silmek mi, Yönetmek mi?"
+  },
+  {
+   "slug": "mikrofonla-konusmak",
+   "baslik": "Mikrofonla Konuşmak: Sunum, Podcast ve Sahne İçin İpuçları"
+  },
+  {
+   "slug": "topluluk-onunde-konusma-korkusu",
+   "baslik": "Topluluk Önünde Konuşma Korkusu Nasıl Yönetilir?"
+  },
+  {
+   "slug": "sunumda-beden-dili",
+   "baslik": "Sunum Yaparken Beden Dili: Duruş, Eller ve Göz Teması"
+  },
+  {
+   "slug": "is-gorusmesinde-etkili-konusma",
+   "baslik": "İş Görüşmesinde Etkili Konuşma: Sesiniz de Özgeçmişinizin Parçası"
+  },
+  {
+   "slug": "online-toplantilarda-ses-ve-goruntu",
+   "baslik": "Online Toplantılarda Sesiniz: Kamera ve Mikrofon Karşısında Etkili Konuşma"
+  },
+  {
+   "slug": "hikaye-anlaticiligi-dikkat-ceken-acilis",
+   "baslik": "Hikâye Anlatıcılığı: Dinleyiciyi İlk Cümlede Yakalamak"
+  },
+  {
+   "slug": "ikna-etmenin-uc-ayagi",
+   "baslik": "İkna Etmenin Üç Ayağı: Ethos, Pathos, Logos"
+  },
+  {
+   "slug": "dinlemek-iletisimin-unutulan-yarisi",
+   "baslik": "Dinlemek: İletişimin Unutulan Yarısı"
+  },
+  {
+   "slug": "zor-konusmalarda-kendini-ifade-etmek",
+   "baslik": "Zor Konuşmalarda Kendini İfade Etmek: Aile, İlişki ve İş Hayatı"
+  },
+  {
+   "slug": "ogretmenler-icin-ses-ve-diksiyon",
+   "baslik": "Öğretmenler İçin Ses ve Diksiyon: Sınıfta Sesinizi Korumak ve Duyurmak"
+  },
+  {
+   "slug": "cocuklarda-diksiyon-ebeveynlere-oneriler",
+   "baslik": "Çocuklarda Diksiyon: Ebeveynlere Öneriler"
+  },
+  {
+   "slug": "kelimelerin-hikayesi-etimoloji",
+   "baslik": "Kelimelerin Hikâyesi: Etimoloji Neden Bu Kadar İlgi Çekici?"
+  },
+  {
+   "slug": "tiyatro-terimlerinin-kokenleri",
+   "baslik": "Tiyatro Terimlerinin Kökenleri: Sahne, Perde, Rol, Tirat ve Daha Fazlası"
+  },
+  {
+   "slug": "arapca-farsca-kokenli-kelimelerin-telaffuzu",
+   "baslik": "Arapça ve Farsça Kökenli Kelimelerin Doğru Telaffuzu"
+  },
+  {
+   "slug": "yanlis-bilinen-kelimeler",
+   "baslik": "Yanlış Bilinen ve Karıştırılan Kelimeler: Askerî mi Asgari mi, Hısım mı Hasım mı?"
+  }
+ ],
+ "tiratlar": [
+  "6 Kişi Yazarını Arıyor | L. Pirandello",
+  "Ada | Athol Fugard",
+  "Antigone | Antigone | Sophokles",
+  "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
+  "Arzu Tramvayı | T. Williams",
+  "Bebek Evi | Nora | Henrik İbsen",
+  "Bir Evlenme Teklifi | Anton Çehov",
+  "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
+  "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
+  "Bir Yaz Gecesi Rüyası (Titania) | Titania | William Shakespeare",
+  "Biraz Gelir misiniz? | Aziz Nesin",
+  "Cesaret Ana ve Çocukları | B. Brecht",
+  "Danton’un Ölümü | G. Büchner",
+  "Doktor Faustus | Faustus | Christopher Marlowe",
+  "Don Juan | Don Juan | Molière",
+  "Evlenme | Agafya Tihonovna | Nikolay Gogol",
+  "Faust | Faust | Johann Wolfgang von Goethe",
+  "Fehim Paşa Konağı | Turgut Özakman",
+  "Fizikçiler | F. Dürrenmatt",
+  "Fırtına (Caliban) | Caliban | William Shakespeare",
+  "Fırtına (Prospero) | Prospero | William Shakespeare",
+  "Geyikler Lanetler | Murathan Mungan",
+  "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
+  "Halk Düşmanı | Doktor Stockmann | Henrik İbsen",
+  "Hamlet (Kralın Duası) | Claudius | William Shakespeare",
+  "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
+  "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
+  "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
+  "Hırçın Kız | Katherina | William Shakespeare",
+  "II. Richard | Kral Richard | William Shakespeare",
+  "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
+  "III. Richard | Richard | William Shakespeare",
+  "Julius Caesar (Brutus) | Brutus | William Shakespeare",
+  "Julius Caesar (Cassius) | Cassius | William Shakespeare",
+  "Julius Caesar (Portia) | Portia | William Shakespeare",
+  "Julius Caesar | W. Shakespeare",
+  "Kadınlar | Dario Fo",
+  "Kral John | Constance | William Shakespeare",
+  "Kral Lear (Fırtına) | Lear | William Shakespeare",
+  "Kral Oidipus | Oidipus | Sophokles",
+  "Kurban | Güngör Dilmen",
+  "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
+  "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
+  "Küçük Burjuvalar | Maksim Gorki",
+  "Kış Masalı | Hermione | William Shakespeare",
+  "Lysistrata | Aristophanes",
+  "Macbeth (Lady Macbeth) | W. Shakespeare",
+  "Macbeth | Macbeth | W. Shakespeare",
+  "Martı (Treplev) | Treplev | Anton Çehov",
+  "Medea | Seneca",
+  "Misantrop | Alceste | Molière",
+  "Nemrut | Gülşah Banda",
+  "On İkinci Gece | Viola | William Shakespeare",
+  "Othello (Emilia) | Emilia | William Shakespeare",
+  "Othello | Othello | William Shakespeare",
+  "Phaidra | Phèdre | Jean Racine",
+  "Roberto Zucco | B.-M. Koltès",
+  "Romeo ve Juliet (Balkon) | Juliet | William Shakespeare",
+  "Romeo ve Juliet (Dadı) | Dadı | William Shakespeare",
+  "Romeo ve Juliet (Kraliçe Mab) | Mercutio | William Shakespeare",
+  "Romeo ve Juliet (İksir) | Juliet | William Shakespeare",
+  "Romeo ve Juliet | W. Shakespeare",
+  "Sevgili Doktor | Anton Çehov",
+  "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
+  "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
+  "Tartuffe | Orgon | Molière",
+  "V. Henry | Kral Henry | William Shakespeare",
+  "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
+  "Vanya Dayı | Anton Çehov",
+  "Venedik Taciri (Portia) | Portia | William Shakespeare",
+  "Venedik Taciri (Shylock) | Shylock | William Shakespeare",
+  "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
+  "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
+  "Ölçüye Ölçü | Isabella | William Shakespeare",
+  "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
+  "Üç Kız Kardeş (İrina) | İrina | Anton Çehov"
+ ],
+ "siirler": [
+  "Albatros | Charles Baudelaire",
+  "Bana Seni Gerek Seni | Yunus Emre",
+  "Bayrak | Arif Nihat Asya",
+  "Ben Sana Mecburum | Attila İlhan",
+  "Beni Candan Usandırdı | Fuzûlî",
+  "Ceviz Ağacı | Nâzım Hikmet Ran",
+  "Davet | Nâzım Hikmet Ran",
+  "Ey Kaptan! Kaptanım! | Walt Whitman",
+  "Eğer | Rudyard Kipling",
+  "Gel Gör Beni Aşk Neyledi | Yunus Emre",
+  "Gezginin Gece Şarkısı | Johann Wolfgang von Goethe",
+  "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
+  "Göğe Bakma Durağı | Turgut Uyar",
+  "Güzellik İçinde Yürür | Lord Byron",
+  "Han Duvarları | Faruk Nafiz Çamlıbel",
+  "Hasretinden Prangalar Eskittim | Ahmed Arif",
+  "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
+  "Kaldırımlar | Necip Fazıl Kısakürek",
+  "Kaplan | William Blake",
+  "Kız Çocuğu | Nâzım Hikmet Ran",
+  "Lavinia | Özdemir Asaf",
+  "Masa da Masaymış Ha | Edip Cansever",
+  "Merdiven | Ahmet Haşim",
+  "Nergisler | William Wordsworth",
+  "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
+  "Ozymandias | Percy Bysshe Shelley",
+  "Sakarya Türküsü | Necip Fazıl Kısakürek",
+  "Sessiz Gemi | Yahya Kemal Beyatlı",
+  "Sizi Sevdim | Aleksandr Puşkin",
+  "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
+  "Sonbahar Günü | Rainer Maria Rilke",
+  "Sonbahar Şarkısı | Paul Verlaine",
+  "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
+  "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
+  "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
+  "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
+  "Vadide Uyuyan | Arthur Rimbaud",
+  "Yarın, Şafakta | Victor Hugo",
+  "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
+  "Yelken | Mihail Lermontov",
+  "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
+  "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
+  "Çağırayım Mevlâm Seni | Yunus Emre",
+  "İstanbul'u Dinliyorum | Orhan Veli Kanık",
+  "İstiklâl Marşı | Mehmet Âkif Ersoy"
+ ],
+ "kelimeler": [
+  "Alparslan",
+  "Ayrılık Çeşmesi",
+  "ahbap",
+  "aktör",
+  "alkış",
+  "altmış",
+  "amatör",
+  "aptal",
+  "asgari",
+  "askerî",
+  "ayna",
+  "baldız",
+  "bayram",
+  "bilge",
+  "bilgi",
+  "bilim",
+  "budala",
+  "davar",
+  "defter",
+  "deli",
+  "diksiyon",
+  "drama",
+  "dumur",
+  "dâhi",
+  "düş",
+  "düşünmek",
+  "ekmek",
+  "filinta",
+  "fiyasko",
+  "gebe",
+  "gebermek",
+  "gerzek",
+  "gönül",
+  "gıdı",
+  "hasım",
+  "hayal",
+  "herkes",
+  "husumet",
+  "hısım",
+  "ifade",
+  "kader",
+  "kahvaltı",
+  "kahve",
+  "kalem",
+  "karakter",
+  "kardeş",
+  "karın",
+  "kaygı",
+  "kelime",
+  "kitap",
+  "komedi",
+  "konak",
+  "konuk",
+  "kovboy",
+  "kudret",
+  "kâtip",
+  "köle",
+  "latife",
+  "lavuk",
+  "manyak",
+  "mektup",
+  "merhaba",
+  "meyhane",
+  "meze",
+  "mızıkçı",
+  "nankör",
+  "nâkil",
+  "nüans",
+  "pazartesi",
+  "perde",
+  "prova",
+  "restoran",
+  "rol",
+  "rüya",
+  "safsata",
+  "sahne",
+  "sözcük",
+  "takdir",
+  "teşekkür",
+  "tirat",
+  "tiyatro",
+  "toksik",
+  "trajedi",
+  "tsunami",
+  "tuğra",
+  "uhde",
+  "ukde",
+  "ukulele",
+  "yalnız",
+  "yoğurt",
+  "yurt",
+  "yürek",
+  "ziyaret",
+  "çorba",
+  "öfke",
+  "öğrenci",
+  "öğretmen",
+  "ülke",
+  "şerbet",
+  "şıllık"
+ ],
+ "tirat_adresleri": [
+  "ada-winston",
+  "alti-kisi-yazarini-ariyor-uvey-kiz",
+  "antigone",
+  "antigone-kreon",
+  "antonius-ve-kleopatra",
+  "arzu-tramvayi-blanche",
+  "atinali-timon",
+  "ayi-smirnov",
+  "bebek-evi-nora",
+  "bir-evlenme-teklifi-lomov",
+  "bir-yaz-gecesi-ruyasi-bottom",
+  "bir-yaz-gecesi-ruyasi-helena",
+  "bir-yaz-gecesi-ruyasi-puck",
+  "bir-yaz-gecesi-ruyasi-titania",
+  "biraz-gelir-misiniz-mateh",
+  "cesaret-ana-ve-cocuklari",
+  "cimri-harpagon",
+  "cyrano-de-bergerac",
+  "danton-un-olumu",
+  "doktor-faustus",
+  "don-juan",
+  "dugun-sarkisi-kadin",
+  "eski-fotograflar-kadin",
+  "evlenme-agafya-tihonovna",
+  "faust",
+  "fehim-pasa-konagi-rasim-baba",
+  "ferhat-ile-sirin-mehmene-banu",
+  "firtina-caliban",
+  "firtina-ostrovski-katerina",
+  "firtina-prospero",
+  "firtina-shakespeare-ariel",
+  "fizikciler-mobius",
+  "ful-yapraklari-richard",
+  "geyikler-lanetler-cudana",
+  "godot-yu-beklerken-vladimir",
+  "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
+  "gulduru-ustune-aldatma-ya-da-tam-tersi-dalgaci",
+  "halk-dusmani-doktor-stockmann",
+  "hamlet",
+  "hamlet-kralin-duasi-claudius",
+  "hamlet-ophelia",
+  "hamlet-ophelia-nin-olumu-gertrude",
+  "hamlet-oyuncular",
+  "herkesin-bildigi-sirlar-kadin",
+  "hircin-kiz-katherina",
+  "ii-richard-kral-richard",
+  "iii-richard",
+  "iii-richard-lady-anne",
+  "iv-murat-sultan-murat",
+  "julius-caesar-antonius",
+  "julius-caesar-brutus",
+  "julius-caesar-cassius",
+  "julius-caesar-portia",
+  "kadin-oyunlari-ulrike",
+  "kadinciklar-parlak",
+  "kadinlar-kadin",
+  "kanli-dugun-gelin",
+  "kesanli-ali-destani-zilha",
+  "kis-masali-hermione",
+  "kiz-kurusu-gul-hanim",
+  "kral-john-constance",
+  "kral-lear-edmund",
+  "kral-lear-firtina",
+  "kral-oidipus",
+  "kucuk-burjuvalar-elena",
+  "kurban-zehra",
+  "kuru-gurultu-beatrice",
+  "kuru-gurultu-benedick",
+  "lysistrata",
+  "macbeth",
+  "macbeth-lady-macbeth",
+  "marti-nina",
+  "marti-treplev",
+  "masanin-altinda-drogomir",
+  "matmazel-julie",
+  "medea-euripides",
+  "medea-seneca",
+  "misantrop-alceste",
+  "mufettis-osip",
+  "nemrut",
+  "ofke-jimmy",
+  "olcuye-olcu-isabella",
+  "olum-ve-kiz-paulina",
+  "on-ikinci-gece-viola",
+  "othello",
+  "othello-emilia",
+  "othello-iago",
+  "phaidra-ph-dre",
+  "roberto-zucco",
+  "romeo-ve-juliet",
+  "romeo-ve-juliet-balkon",
+  "romeo-ve-juliet-dadi",
+  "romeo-ve-juliet-iksir",
+  "romeo-ve-juliet-kralice-mab-mercutio",
+  "saticinin-olumu-biff",
+  "sevgili-doktor-anlatici-aksirik",
+  "size-nasil-geliyorsa-jaques",
+  "size-nasil-geliyorsa-rosalind",
+  "tartuffe",
+  "uc-kiz-kardes-irina",
+  "uc-kiz-kardes-olga",
+  "v-henry-kral-henry",
+  "vanya-dayi-astrov",
+  "vanya-dayi-sonya",
+  "venedik-taciri-launcelot-gobbo",
+  "venedik-taciri-portia",
+  "venedik-taciri-shylock",
+  "visne-bahcesi-lopahin",
+  "visne-bahcesi-ranevskaya",
+  "woyzeck",
+  "yangin-yerinde-orkideler-nuri",
+  "zincire-vurulmus-prometheus"
+ ],
+ "not": "tirat_adresleri sitedeki tüm tiratların adresidir (tirat-<adres>.html); tiratlar listesi bunların bir kısmının künyesidir. Telifli eserler (yazarı 70 yıldan kısa süre önce ölmüş) sitede yalnız künye ve bağlam olarak durur; yenilerinde metin girilmez."
+}
