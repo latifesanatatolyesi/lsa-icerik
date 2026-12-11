@@ -524,6 +524,14 @@
   {
    "slug": "yanlis-bilinen-kelimeler",
    "baslik": "Yanlış Bilinen ve Karıştırılan Kelimeler: Askerî mi Asgari mi, Hısım mı Hasım mı?"
+  },
+  {
+   "slug": "ses-isitma-egzersizleri",
+   "baslik": "Ses ısıtma egzersizleri: Konuşmadan önce 10 dakika"
+  },
+  {
+   "slug": "meisner-teknigi-nedir",
+   "baslik": "Meisner Tekniği Nedir? Tekrar Egzersizi Adım Adım"
   }
  ],
  "tiratlar": [
@@ -585,13 +593,17 @@
   "Phaidra | Phèdre | Jean Racine",
   "Roberto Zucco | B.-M. Koltès",
   "Romeo ve Juliet (Balkon) | Juliet | William Shakespeare",
+  "Romeo ve Juliet (Capulet) | Capulet | William Shakespeare",
   "Romeo ve Juliet (Dadı) | Dadı | William Shakespeare",
   "Romeo ve Juliet (Kraliçe Mab) | Mercutio | William Shakespeare",
   "Romeo ve Juliet (İksir) | Juliet | William Shakespeare",
   "Romeo ve Juliet | W. Shakespeare",
+  "Satıcının Ölümü (Linda) | Linda | Arthur Miller",
+  "Sersem Kocanın Kurnaz Karısı | Tomas Fasülyeciyan | Haldun Taner",
   "Sevgili Doktor | Anton Çehov",
   "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
   "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
+  "Sonu İyi Biten İyidir | Helena | William Shakespeare",
   "Tartuffe | Orgon | Molière",
   "V. Henry | Kral Henry | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
@@ -606,10 +618,12 @@
  ],
  "siirler": [
   "Albatros | Charles Baudelaire",
+  "Anlatamıyorum | Orhan Veli Kanık",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Bayrak | Arif Nihat Asya",
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
+  "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Davet | Nâzım Hikmet Ran",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
@@ -631,6 +645,7 @@
   "Nergisler | William Wordsworth",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
   "Ozymandias | Percy Bysshe Shelley",
+  "Panter | Rainer Maria Rilke",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sizi Sevdim | Aleksandr Puşkin",
@@ -644,6 +659,7 @@
   "Vadide Uyuyan | Arthur Rimbaud",
   "Yarın, Şafakta | Victor Hugo",
   "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
+  "Yaşamaya Dair | Nâzım Hikmet Ran",
   "Yelken | Mihail Lermontov",
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
@@ -701,14 +717,19 @@
   "karın",
   "kaygı",
   "kelime",
+  "kilise",
   "kitap",
+  "klarnet",
   "komedi",
   "konak",
+  "kondüktör",
   "konuk",
   "kovboy",
   "kudret",
+  "kulis",
   "kâtip",
   "köle",
+  "kıyafet",
   "latife",
   "lavuk",
   "manyak",
@@ -720,15 +741,24 @@
   "nankör",
   "nâkil",
   "nüans",
+  "orkestra",
+  "palavra",
+  "papyon",
+  "parola",
+  "pavyon",
   "pazartesi",
   "perde",
   "prova",
+  "reklam",
   "restoran",
   "rol",
   "rüya",
   "safsata",
   "sahne",
+  "sufle",
+  "suflör",
   "sözcük",
+  "sıfır",
   "takdir",
   "teşekkür",
   "tirat",
@@ -750,7 +780,10 @@
   "öğrenci",
   "öğretmen",
   "ülke",
+  "ünlem",
+  "ünlü",
   "şerbet",
+  "şifre",
   "şıllık"
  ],
  "tirat_adresleri": [
@@ -845,13 +878,17 @@
   "roberto-zucco",
   "romeo-ve-juliet",
   "romeo-ve-juliet-balkon",
+  "romeo-ve-juliet-capulet",
   "romeo-ve-juliet-dadi",
   "romeo-ve-juliet-iksir",
   "romeo-ve-juliet-kralice-mab-mercutio",
   "saticinin-olumu-biff",
+  "saticinin-olumu-linda",
+  "sersem-kocanin-kurnaz-karisi-tomas-fasulyeciyan",
   "sevgili-doktor-anlatici-aksirik",
   "size-nasil-geliyorsa-jaques",
   "size-nasil-geliyorsa-rosalind",
+  "sonu-iyi-biten-iyidir-helena",
   "tartuffe",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-olga",
@@ -1153,7 +1190,53 @@
    "kelimeler": [
     "asgari"
    ]
+  },
+  "ün": {
+   "kok": "ün (ses, avaz)",
+   "kelimeler": [
+    "ünlü",
+    "ünlem"
+   ]
+  },
+  "sufflare": {
+   "kok": "sufflare (üflemek)",
+   "kelimeler": [
+    "suflör",
+    "sufle"
+   ]
+  },
+  "papilio": {
+   "kok": "papilio (kelebek)",
+   "kelimeler": [
+    "papyon",
+    "pavyon"
+   ]
+  },
+  "√ṣfr": {
+   "kok": "√ṣfr (boş olmak)",
+   "kelimeler": [
+    "sıfır",
+    "şifre"
+   ]
+  },
+  "kel- (çağırmak)": {
+   "kok": "kelh₁- (çağırmak)",
+   "kelimeler": [
+    "kilise",
+    "reklam",
+    "klarnet"
+   ]
+  },
+  "parabola": {
+   "kok": "parabola (mesel, söz)",
+   "kelimeler": [
+    "palavra",
+    "parola"
+   ]
   }
  },
- "yazi_anahtarlari": []
+ "yazi_anahtarlari": [
+  "Meisner tekniği",
+  "ses ısıtma egzersizleri"
+ ]
 }
