@@ -1,0 +1,273 @@
+{
+ "tarih": "2026-12-12",
+ "ozet": "Günün üçüncü parçası (kısmi). Web erişiminde kullanım sınırına takıldığı için bu çalışmada yalnız Nişanyan Sözlük maddeleriyle doğrulanabilen 7 kelime eklendi (tabla, telefon, fonetik, portakal, hindi, dolap, lavabo); yazı, tirat ve şiir hazırlanmadı. tabla, mevcut tabula ailesine bağlandı; yeni aile: phōnḗ (telefon, fonetik). instagram.txt boş olduğundan video bağlantısı yok.",
+ "bildirimler": [],
+ "yazilar": [],
+ "tiratlar": [],
+ "siirler": [],
+ "kelimeler": [
+  {
+   "k": "tabla",
+   "h": "tab·la",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "tabula (levha, oyun tahtası)",
+   "aile": "tabula",
+   "video": "",
+   "a": "1. Büyük, yassı ve yuvarlak tepsi. 2. Bir şeyin düz ve geniş yüzeyi; tezgâhta ya da masada üst kısım.",
+   "o": "Arapça ṭabla(t) \"yassı, yuvarlak tepsi\" kelimesinden alınmıştır; bu kelime Aramice yoluyla Latince tabula \"levha, tahta\"ya dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "tabula “tablet, levha, yazı ya da oyun tahtası”"
+    ],
+    [
+     "Aramice-Süryanice",
+     "ṭablā “tablet, yazı veya oyun tahtası, hesap cetveli”"
+    ],
+    [
+     "Arapça",
+     "ṭabla(t) “yassı ve yuvarlak tepsi”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "tabla"
+    ]
+   ],
+   "hikaye": "<p>Simitçinin başındaki tabla, eski evlerde yer sofrası olarak kullanılan büyük bakır tepsi, marangoz tezgâhının düz yüzü… Hepsine <strong>tabla</strong> deriz. Kelime Türkçeye Arapça <em>ṭabla</em>'dan geldi; ama asıl kökü Arap dünyasında değil, Roma'da.</p><p>Nişanyan Sözlük'e göre Arapça kelime, Aramice-Süryanice <em>ṭablā</em> \"tablet, yazı veya oyun tahtası, hesap cetveli\" kelimesinden alınmıştır; o da Latince <em>tabula</em>'dan gelir. Tabula, düz bir levha demekti: Üzerine yazı yazılan tahta, hesap yapılan tablet, oyun oynanan tahta.</p><p>Böylece aynı Latince kelime, farklı yollardan dolaşarak Türkçeye iki kez girmiş oldu: Bir kez Yunanca ve Farsça üzerinden <em>tavla</em> olarak, bir kez de Aramice ve Arapça üzerinden <em>tabla</em> olarak. Elindeki tepside çay taşırken, aslında kahvehanedeki tavla tahtasının kuzenini taşıyorsun.</p>",
+   "d": "\"Simitçi tablasını başına koydu.\" \"Masanın tablası mermerdendi.\"",
+   "yanlis": "",
+   "akraba": [
+    "tavla",
+    "tablo",
+    "tabela"
+   ],
+   "kaynak": "Nişanyan Sözlük (tabla, tavla); TDK Güncel Türkçe Sözlük (tabla)."
+  },
+  {
+   "k": "telefon",
+   "h": "te·le·fon",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "phōnḗ (ses)",
+   "aile": "phōnḗ",
+   "video": "",
+   "a": "Sesi elektrik sinyalleri ya da radyo dalgalarıyla uzak bir yere ileten araç.",
+   "o": "Fransızca téléphone kelimesinden alınmıştır; Eski Yunanca têle \"uzak\" ile phōnḗ \"ses\" kelimelerinin birleşmesinden yapılmıştır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "têle “uzak” + phōnḗ “ses”"
+    ],
+    [
+     "Fransızca (1834)",
+     "téléphone “sesi uzağa iletme aracı”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "telefon"
+    ]
+   ],
+   "hikaye": "<p>Telefon kelimesi, kendi tanımını içinde taşıyan kelimelerden biri: \"uzaktaki ses\". Eski Yunanca <em>têle</em> \"uzak\" ile <em>phōnḗ</em> \"ses\" birleşince ortaya bu kelime çıkar. Ama kelime, Antik Yunan'da değil, 19. yüzyıl Avrupası'nda uydurulmuş bir bileşiktir.</p><p>Nişanyan Sözlük, Fransızca <em>téléphone</em> kelimesinin ilk kullanımını 1834'e ve Fransız mucit François Sudré'ye bağlar. İşin şaşırtıcı yanı şu: Sudré'nin \"telefon\"u bizim bildiğimiz alet değildi; kelime, Graham Bell'in buluşundan çok önce, sesi uzağa iletmeyi amaçlayan bir sistem için kullanılmıştı. Bell'in icadı gelince hazır bir ad buldu.</p><p>Aynı <em>phōnḗ</em> kökü sahne ve ses dünyasında her yerde karşına çıkar: <em>fonetik</em> (ses bilgisi), <em>mikrofon</em> (küçük sesi büyüten alet), <em>senfoni</em> (seslerin bir aradalığı). Telefonda konuşurken karşındaki seni yalnız sesinden tanır; bu yüzden diksiyon, telefonda yüz yüze konuşmadan bile daha önemlidir.</p>",
+   "d": "\"Telefonu açınca önce kendini tanıt.\" \"Telefonla randevu aldım.\"",
+   "yanlis": "\"Tilifon\" ya da \"telofon\" söyleyişleri yanlıştır.",
+   "akraba": [
+    "fonetik",
+    "mikrofon",
+    "senfoni"
+   ],
+   "kaynak": "Nişanyan Sözlük (telefon, fonetik); TDK Güncel Türkçe Sözlük (telefon)."
+  },
+  {
+   "k": "fonetik",
+   "h": "fo·ne·tik",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "phōnḗ (ses)",
+   "aile": "phōnḗ",
+   "video": "",
+   "a": "1. Dildeki seslerin nasıl çıkarıldığını ve algılandığını inceleyen bilim dalı, ses bilgisi. 2. (sıfat) Sese ilişkin, sesle ilgili.",
+   "o": "Fransızca phonétique \"sese ilişkin\" kelimesinden alınmıştır; Eski Yunanca phōnētikós, phōnḗ \"ses\" köküne dayanır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "phōnḗ “ses” → phōnētós “ses çıkarma, söyleme”"
+    ],
+    [
+     "Eski Yunanca",
+     "phōnētikós “sese ilişkin”"
+    ],
+    [
+     "Fransızca",
+     "phonétique “sese ilişkin”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "fonetik"
+    ]
+   ],
+   "hikaye": "<p>Diksiyon derslerinde sık duyduğun kelimelerden biri <strong>fonetik</strong>. Kökü, telefon ve mikrofonla aynı: Eski Yunanca <em>phōnḗ</em> \"ses\". Bundan türeyen <em>phōnētós</em> \"ses çıkarılan, söylenen\", ondan da <em>phōnētikós</em> \"sese ilişkin\" kelimesi yapılmıştır. Türkçeye Fransızca <em>phonétique</em> yoluyla geçmiştir.</p><p>Fonetik, harflerle değil seslerle ilgilenir. Bu ayrım önemli: Yazıda tek harfle gösterdiğimiz bir ses, söyleyişte farklı biçimlerde çıkabilir. Örneğin \"kâr\" ve \"kar\" kelimelerindeki k sesi aynı değildir; ilkinde dil damağın önüne, ikincisinde arkasına yaklaşır. Fonetik, işte bu ince farkları görünür kılar.</p><p>Türkçede bu bilim dalına <em>ses bilgisi</em> de denir. \"Türkçe fonetik bir dildir, yazıldığı gibi okunur\" sözünü çok duyarsın; bu sözün yarısı doğrudur. Yazım sesleri büyük ölçüde yansıtır ama uzun ünlüler, yumuşak g ve ses benzeşmeleri yazıda her zaman görünmez. İyi bir diksiyon, yazının bıraktığı bu boşlukları kulakla doldurmayı öğrenmektir.</p>",
+   "d": "\"Fonetik alfabe, her sesi ayrı bir işaretle gösterir.\" \"Bu kelimenin fonetik yazımı.\" Türkçe karşılığı: ses bilgisi.",
+   "yanlis": "",
+   "akraba": [
+    "telefon",
+    "fonem",
+    "mikrofon"
+   ],
+   "kaynak": "Nişanyan Sözlük (fonetik, telefon); TDK Güncel Türkçe Sözlük (fonetik)."
+  },
+  {
+   "k": "portakal",
+   "h": "por·ta·kal",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Yeme içme",
+   "kok": "Portogallo (Portekiz)",
+   "aile": "",
+   "video": "",
+   "a": "Turunçgillerden, kalın kabuklu, sulu ve tatlı meyve; bu meyveyi veren ağaç.",
+   "o": "Portekiz ülke adından gelir; İtalyanca Portogallo, Latince portus Cale (Oporto limanı) adına dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "portus Cale “Cale limanı” (bugünkü Porto)"
+    ],
+    [
+     "İtalyanca",
+     "Portogallo “Portekiz”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "Portekiz (portakalı)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "portakal"
+    ]
+   ],
+   "hikaye": "<p>Bir meyveye bir ülkenin adını vermek… Portakal tam olarak bunun örneği. Kelime, <strong>Portekiz</strong> adından gelir. Nişanyan Sözlük'e göre bu ad İtalyanca <em>Portogallo</em> biçiminden, o da Latince <em>portus Cale</em>, yani İber Yarımadası'nın Atlantik kıyısındaki Cale limanından (bugünkü Porto) türemiştir.</p><p>Tatlı portakalın Doğu Akdeniz'e Portekizli tüccarların ticaret yollarıyla geldiği düşünülür; bu yüzden pek çok dilde meyve Portekiz'le anılır. Yunancada <em>portokáli</em>, Arapçada <em>burtuqāl</em>, Farsçada <em>porteğal</em> denmesi tesadüf değildir. Türkçede de \"Portekiz portakalı\" anlamındaki ad zamanla kısalarak <em>portakal</em> oldu.</p><p>Yani her kış sofrana gelen bu turuncu meyve, adında bir liman kentini taşıyor. Bir dahaki sefere portakal soyarken, Atlantik kıyısındaki eski bir Roma limanını da hatırla.</p>",
+   "d": "\"Kahvaltıda taze portakal suyu içtik.\" Renk adı olarak: portakal rengi, turuncu.",
+   "yanlis": "",
+   "akraba": [
+    "Portekiz",
+    "porto"
+   ],
+   "kaynak": "Nişanyan Sözlük (portakal, porto); TDK Güncel Türkçe Sözlük (portakal)."
+  },
+  {
+   "k": "hindi",
+   "h": "hin·di",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "Hind (Hindistan)",
+   "aile": "",
+   "video": "",
+   "a": "Tavukgillerden, Amerika kökenli, iri yapılı kümes hayvanı.",
+   "o": "Arapça ve Farsça hindī \"Hint'e ait, Hintli\" kelimesinden gelir; kuşun adı, onun Hindistan'dan geldiği sanısını yansıtır.",
+   "zincir": [
+    [
+     "Arapça / Farsça",
+     "Hind “Hindistan”"
+    ],
+    [
+     "Arapça / Farsça",
+     "hindī “Hint'e ait, Hintli”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "hindi “Hint kuşu, iri kümes hayvanı”"
+    ]
+   ],
+   "hikaye": "<p>Hindi, kelimenin tam anlamıyla \"Hintli\" demek. Nişanyan Sözlük'e göre kelime Arapça ve Farsça <em>hindī</em> \"Hint'e ait\" sıfatından gelir. Oysa bu kuşun Hindistan'la hiçbir ilgisi yoktur: Hindi, Amerika kıtasının hayvanıdır ve Avrupa'ya 16. yüzyılda, Yeni Dünya keşiflerinden sonra getirilmiştir.</p><p>Peki neden \"Hintli\"? Kolomb'un vardığı topraklar uzun süre \"Hint Adaları\" sanıldı; bugün bile Karayipler'e \"Batı Hint Adaları\" denir. Uzak ve egzotik olan her şeyi Hindistan'la anmak o çağda yaygındı. Fransızca <em>dinde</em> (d'Inde, \"Hint'ten\") de aynı mantıkla kurulmuştur.</p><p>Şaşırtıcı bir ayna etkisi de var: İngilizler aynı kuşa <em>turkey</em>, yani \"Türk kuşu\" der. Etymonline'a göre bu ad, önce Türk toprakları üzerinden Avrupa'ya getirilen başka bir kümes hayvanı için kullanılmış, sonra Amerika'dan gelen kuşa aktarılmıştır. Böylece bir Amerikan kuşu, bir dilde Hintli, öbüründe Türk olmuştur.</p>",
+   "d": "\"Yılbaşı sofrasında fırında hindi vardı.\" Mecaz: \"hindi gibi kabarmak\" (kurumlanmak).",
+   "yanlis": "",
+   "akraba": [
+    "Hint",
+    "Hindistan"
+   ],
+   "kaynak": "Nişanyan Sözlük (hindi, Hint); Etymonline (turkey); TDK Güncel Türkçe Sözlük (hindi)."
+  },
+  {
+   "k": "dolap",
+   "h": "do·lap",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "dōl (kova) + āb (su)",
+   "aile": "",
+   "video": "",
+   "a": "1. İçine eşya konan, kapaklı mobilya. 2. Su çarkı; dönen düzenek. 3. (mecaz) Hile, entrika: \"dolap çevirmek\".",
+   "o": "Farsça dōl-āb \"su çarkı\" kelimesinden alınmıştır; kelime dōl \"kova\" ile āb \"su\" kelimelerinin birleşmesidir.",
+   "zincir": [
+    [
+     "Akatça",
+     "dalū / dūlu “kova”"
+    ],
+    [
+     "Farsça",
+     "dōl “kova, çark” + āb “su”"
+    ],
+    [
+     "Farsça",
+     "dōl-āb “su çarkı; dönen mekanizma”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "dolap “su çarkı; kapaklı mobilya”"
+    ]
+   ],
+   "hikaye": "<p>Mutfaktaki dolabın, eskiden bir nehrin kıyısında dönen dev bir çark olduğunu bilir miydin? Farsça <em>dōl-āb</em>, \"su çarkı\" demekti: <em>dōl</em> \"kova\" ile <em>āb</em> \"su\" kelimelerinin birleşmesi. Kovaları suya daldırıp yukarı taşıyan, dönüp duran bir düzenek.</p><p>Nişanyan Sözlük, Farsça <em>dōl</em> kelimesini Akatça <em>dalū</em> \"kova\"ya kadar götürür; yani kelime Mezopotamya'nın en eski dillerinden birinin izini taşır. Türkçede de dolap uzun süre \"su çarkı, dönen mekanizma\" anlamında kullanıldı; \"dönme dolap\" ve \"dolap beygiri\" sözleri bu anlamın bugüne kalan izleridir.</p><p>Peki dönen çark nasıl hileye dönüştü? \"Dolap çevirmek\" deyimi, gizlice işleyen, dışarıdan görünmeyen bir düzeneği çağrıştırır; birileri arka planda çarkı çeviriyordur. Yani mutfak dolabından entrikaya uzanan bütün anlamlar, aynı dönen kovalı çarktan doğmuş.</p>",
+   "d": "\"Tabakları dolaba yerleştir.\" \"Arkamdan dolap çevirdiklerini anladım.\" \"Lunaparkta dönme dolaba bindik.\"",
+   "yanlis": "",
+   "akraba": [
+    "dönme dolap",
+    "dolap beygiri",
+    "dolap çevirmek"
+   ],
+   "kaynak": "Nişanyan Sözlük (dolap, ab); TDK Güncel Türkçe Sözlük (dolap)."
+  },
+  {
+   "k": "lavabo",
+   "h": "la·va·bo",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "lavare (yıkamak)",
+   "aile": "",
+   "video": "",
+   "a": "El ve yüz yıkamak için kullanılan, musluklu ve giderli tekne.",
+   "o": "Fransızca lavabo kelimesinden alınmıştır; kelime Latincede \"yıkayacağım\" demek olan lavabo fiil çekiminden gelir.",
+   "zincir": [
+    [
+     "Latince",
+     "lavare “yıkamak”"
+    ],
+    [
+     "Latince",
+     "lavabo “yıkayacağım”"
+    ],
+    [
+     "Fransızca (16. yy)",
+     "lavabo “ayinde rahibin el yıkadığı kâse”"
+    ],
+    [
+     "Fransızca (19. yy)",
+     "lavabo “el yıkama leğeni”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "lavabo"
+    ]
+   ],
+   "hikaye": "<p>Lavabo aslında bir isim değil, bir cümle: Latincede \"<strong>yıkayacağım</strong>\" demek. <em>Lavare</em> \"yıkamak\" fiilinin birinci tekil şahıs gelecek zaman çekimi. Bir fiil çekimi nasıl oldu da banyodaki tekneye dönüştü?</p><p>Cevap kilisede saklı. Katolik ayininde rahip, ellerini yıkarken Mezmurlar'dan bir dizeyi okurdu; dize Latincede <em>Lavabo</em> kelimesiyle başlıyordu: \"Ellerimi masumiyet içinde yıkayacağım.\" Zamanla bu dizenin ilk kelimesi, rahibin elini yıkadığı kâsenin adı oldu. Nişanyan Sözlük, Fransızcada bu anlamı 16. yüzyıla, \"el yıkama leğeni\" anlamını ise 19. yüzyıla tarihler.</p><p>Böylece kutsal bir törenin tek kelimesi, önce bir kâseye, sonra her evdeki sıradan lavaboya dönüştü. Sabah elini yüzünü yıkarken aslında Latince bir söz veriyorsun: \"Yıkayacağım.\"</p>",
+   "d": "\"Lavabonun gideri tıkanmış.\" Lavabo ile tuvalet farklı şeylerdir; lavabo yalnız el ve yüz yıkama teknesidir.",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Nişanyan Sözlük (lavabo); TDK Güncel Türkçe Sözlük (lavabo)."
+  }
+ ]
+}

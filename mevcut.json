@@ -707,6 +707,7 @@
   "deli",
   "diksiyon",
   "divan",
+  "dolap",
   "drama",
   "dumur",
   "dâhi",
@@ -715,6 +716,7 @@
   "ekmek",
   "filinta",
   "fiyasko",
+  "fonetik",
   "gebe",
   "gebermek",
   "gerzek",
@@ -724,6 +726,7 @@
   "hayal",
   "hazine",
   "herkes",
+  "hindi",
   "husumet",
   "hısım",
   "ifade",
@@ -755,6 +758,7 @@
   "köle",
   "kıyafet",
   "latife",
+  "lavabo",
   "lavuk",
   "magazin",
   "manyak",
@@ -776,6 +780,7 @@
   "pazartesi",
   "perde",
   "pijama",
+  "portakal",
   "prova",
   "reklam",
   "restoran",
@@ -793,9 +798,11 @@
   "sözcük",
   "sıfır",
   "tabela",
+  "tabla",
   "tablo",
   "takdir",
   "tavla",
+  "telefon",
   "teşekkür",
   "tirat",
   "tiyatro",
@@ -1287,7 +1294,8 @@
    "kelimeler": [
     "tavla",
     "tablo",
-    "tabela"
+    "tabela",
+    "tabla"
    ]
   },
   "sal": {
@@ -1296,6 +1304,13 @@
     "salata",
     "salam",
     "salça"
+   ]
+  },
+  "phōnḗ": {
+   "kok": "phōnḗ (ses)",
+   "kelimeler": [
+    "telefon",
+    "fonetik"
    ]
   }
  },
