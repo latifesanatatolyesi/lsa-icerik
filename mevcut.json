@@ -532,6 +532,14 @@
   {
    "slug": "meisner-teknigi-nedir",
    "baslik": "Meisner Tekniği Nedir? Tekrar Egzersizi Adım Adım"
+  },
+  {
+   "slug": "siir-nasil-okunur",
+   "baslik": "Şiir Nasıl Okunur? Sesli Okuma İçin 7 Adım"
+  },
+  {
+   "slug": "telefonda-etkili-konusma",
+   "baslik": "Telefonda Etkili Konuşma: Sesinle Güven Vermenin 8 Yolu"
   }
  ],
  "tiratlar": [
@@ -563,6 +571,7 @@
   "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
   "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
+  "Hırçın Kız (Petruchio) | Petruchio | William Shakespeare",
   "Hırçın Kız | Katherina | William Shakespeare",
   "II. Richard | Kral Richard | William Shakespeare",
   "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
@@ -579,12 +588,14 @@
   "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
   "Küçük Burjuvalar | Maksim Gorki",
+  "Kış Masalı (Paulina) | Paulina | William Shakespeare",
   "Kış Masalı | Hermione | William Shakespeare",
   "Lysistrata | Aristophanes",
   "Macbeth (Lady Macbeth) | W. Shakespeare",
   "Macbeth | Macbeth | W. Shakespeare",
   "Martı (Treplev) | Treplev | Anton Çehov",
   "Medea | Seneca",
+  "Midas'ın Kulakları (Berber) | Berber | Güngör Dilmen",
   "Misantrop | Alceste | Molière",
   "Nemrut | Gülşah Banda",
   "On İkinci Gece | Viola | William Shakespeare",
@@ -601,6 +612,7 @@
   "Satıcının Ölümü (Linda) | Linda | Arthur Miller",
   "Sersem Kocanın Kurnaz Karısı | Tomas Fasülyeciyan | Haldun Taner",
   "Sevgili Doktor | Anton Çehov",
+  "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
   "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
   "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
   "Sonu İyi Biten İyidir | Helena | William Shakespeare",
@@ -620,9 +632,11 @@
   "Albatros | Charles Baudelaire",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Bana Seni Gerek Seni | Yunus Emre",
+  "Barbara | Jacques Prévert",
   "Bayrak | Arif Nihat Asya",
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
+  "Bir Günün Sonunda Arzu | Ahmet Haşim",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Davet | Nâzım Hikmet Ran",
@@ -631,6 +645,7 @@
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
   "Gezginin Gece Şarkısı | Johann Wolfgang von Goethe",
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
+  "Gitar | Federico García Lorca",
   "Göğe Bakma Durağı | Turgut Uyar",
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
@@ -654,6 +669,7 @@
   "Sonbahar Şarkısı | Paul Verlaine",
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
+  "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
@@ -672,6 +688,7 @@
   "Ayrılık Çeşmesi",
   "ahbap",
   "aktör",
+  "alkol",
   "alkış",
   "altmış",
   "amatör",
@@ -689,6 +706,7 @@
   "defter",
   "deli",
   "diksiyon",
+  "divan",
   "drama",
   "dumur",
   "dâhi",
@@ -704,15 +722,19 @@
   "gıdı",
   "hasım",
   "hayal",
+  "hazine",
   "herkes",
   "husumet",
   "hısım",
   "ifade",
+  "jilet",
   "kader",
   "kahvaltı",
   "kahve",
   "kalem",
+  "kanepe",
   "karakter",
+  "karantina",
   "kardeş",
   "karın",
   "kaygı",
@@ -724,7 +746,9 @@
   "konak",
   "kondüktör",
   "konuk",
+  "kostüm",
   "kovboy",
+  "kravat",
   "kudret",
   "kulis",
   "kâtip",
@@ -732,7 +756,9 @@
   "kıyafet",
   "latife",
   "lavuk",
+  "magazin",
   "manyak",
+  "mağaza",
   "mektup",
   "merhaba",
   "meyhane",
@@ -743,11 +769,13 @@
   "nüans",
   "orkestra",
   "palavra",
+  "palyaço",
   "papyon",
   "parola",
   "pavyon",
   "pazartesi",
   "perde",
+  "pijama",
   "prova",
   "reklam",
   "restoran",
@@ -755,11 +783,19 @@
   "rüya",
   "safsata",
   "sahne",
+  "salam",
+  "salata",
+  "salça",
+  "sandviç",
+  "silüet",
   "sufle",
   "suflör",
   "sözcük",
   "sıfır",
+  "tabela",
+  "tablo",
   "takdir",
+  "tavla",
   "teşekkür",
   "tirat",
   "tiyatro",
@@ -832,6 +868,7 @@
   "hamlet-oyuncular",
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
+  "hircin-kiz-petruchio",
   "ii-richard-kral-richard",
   "iii-richard",
   "iii-richard-lady-anne",
@@ -846,6 +883,7 @@
   "kanli-dugun-gelin",
   "kesanli-ali-destani-zilha",
   "kis-masali-hermione",
+  "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
   "kral-john-constance",
   "kral-lear-edmund",
@@ -864,6 +902,7 @@
   "matmazel-julie",
   "medea-euripides",
   "medea-seneca",
+  "midas-in-kulaklari-berber",
   "misantrop-alceste",
   "mufettis-osip",
   "nemrut",
@@ -886,6 +925,7 @@
   "saticinin-olumu-linda",
   "sersem-kocanin-kurnaz-karisi-tomas-fasulyeciyan",
   "sevgili-doktor-anlatici-aksirik",
+  "sezuan-in-iyi-insani-shen-te",
   "size-nasil-geliyorsa-jaques",
   "size-nasil-geliyorsa-rosalind",
   "sonu-iyi-biten-iyidir-helena",
@@ -1233,10 +1273,36 @@
     "palavra",
     "parola"
    ]
+  },
+  "√χzn": {
+   "kok": "√χzn (saklamak, depolamak)",
+   "kelimeler": [
+    "mağaza",
+    "magazin",
+    "hazine"
+   ]
+  },
+  "tabula": {
+   "kok": "tabula (tahta, levha)",
+   "kelimeler": [
+    "tavla",
+    "tablo",
+    "tabela"
+   ]
+  },
+  "sal": {
+   "kok": "sal (tuz)",
+   "kelimeler": [
+    "salata",
+    "salam",
+    "salça"
+   ]
   }
  },
  "yazi_anahtarlari": [
   "Meisner tekniği",
-  "ses ısıtma egzersizleri"
+  "ses ısıtma egzersizleri",
+  "telefonda etkili konuşma",
+  "şiir nasıl okunur"
  ]
 }
