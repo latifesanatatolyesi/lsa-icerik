@@ -1,0 +1,203 @@
+{
+  "tarih": "2026-12-12",
+  "incelenen": [
+    "mağaza",
+    "magazin",
+    "hazine",
+    "tavla",
+    "tablo",
+    "tabela",
+    "salata",
+    "salam",
+    "salça",
+    "silüet",
+    "sandviç",
+    "kravat",
+    "kanepe",
+    "pijama",
+    "divan",
+    "karantina",
+    "palyaço",
+    "kostüm",
+    "alkol",
+    "jilet",
+    "tabla",
+    "telefon",
+    "fonetik",
+    "portakal",
+    "hindi",
+    "dolap",
+    "lavabo",
+    "pastırma",
+    "hoşaf",
+    "çarşamba",
+    "domates",
+    "çikolata",
+    "avukat",
+    "ünlü",
+    "ünlem",
+    "suflör",
+    "sufle",
+    "papyon",
+    "pavyon",
+    "sıfır",
+    "şifre",
+    "kilise",
+    "reklam",
+    "klarnet",
+    "palavra",
+    "parola",
+    "kulis",
+    "orkestra",
+    "kıyafet",
+    "kondüktör"
+  ],
+  "bulgular": [
+    {
+      "kelime": "mağaza",
+      "adres": "magaza",
+      "tur": "hata",
+      "onem": "yüksek",
+      "aciklama": "Kayıt, mağazanın Türkçeye doğrudan Arapça çoğul maχāzin'den geçtiğini söylüyor (koken_dil Arapça, zincirde Arapça → Osmanlı Türkçesi; hikâyede İtalyanca magazzino yalnız yan yol). Nişanyan Sözlük'e göre ise kelime Venedikçe magazén \"ambar, ticari eşya deposu\" sözcüğünden alıntıdır; Venedikçe biçim Arapça maχāzin'den gelir. Arapçadan doğrudan alınan kardeş biçim mahzen'dir; Ottoman Turkish مغازه için Wiktionary de aynı yolu (Arapça → Venedikçe → Osmanlıca) verir.",
+      "oneri": "Köken dilini İtalyanca (Venedikçe) yap; zincire Venedikçe magazén adımını ekle; hikâyede \"Türkçeye geçen biçim aslında bu kelimenin çoğuludur\" ifadesini Venedik aracılığıyla düzelt ve doğrudan gelen kardeşi mahzen'i akraba olarak ekle.",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/ma%C4%9Faza (mağaza: Venedikçe magazén < Ar. maχāzin; bkz. mahzen)",
+        "Wiktionary, مغازه (Ottoman Turkish): Venetian magazén < Arabic maḵāzin — yardımcı kaynak"
+      ],
+      "alanlar": {
+        "koken_dil": "İtalyanca",
+        "o": "Venedikçe magazén \"ambar, ticari eşya deposu\" kelimesinden gelir; bu kelime Arapça maχzan \"depo\" kelimesinin çoğulu maχāzin'e dayanır.",
+        "zincir": [
+          [
+            "Arapça",
+            "χazana “saklamak, biriktirmek”"
+          ],
+          [
+            "Arapça",
+            "maχzan “depo, ambar”, çoğulu maχāzin “depolar”"
+          ],
+          [
+            "Venedikçe (İtalyanca)",
+            "magazén “ambar, ticari eşya deposu”"
+          ],
+          [
+            "Osmanlı Türkçesi",
+            "mağaza “ambar; dükkân”"
+          ]
+        ],
+        "hikaye": "<p>Bugün mağaza deyince vitrinler, ışıklı tabelalar ve kasada sıra bekleyen insanlar gelir aklımıza. Oysa kelimenin ilk anlamında satış yoktu; <strong>saklamak</strong> vardı. Arapçada <em>χ-z-n</em> kökü \"saklamak, biriktirmek\" demektir ve <em>maχzan</em> \"malların saklandığı yer\", yani depo, ambardır.</p><p>Bu kelimenin çoğulu <em>maχāzin</em> \"depolar\", Akdeniz ticaretiyle Venedik ağzına <em>magazén</em> \"ambar, ticari eşya deposu\" olarak geçti. Türkçeye de doğrudan Arapçadan değil, Venedikli tüccarların dilinden girdi. Kelimenin Arapçadaki <em>χ</em> sesini değil de <em>ğ</em> sesini taşıması, bu dolambaçlı yolculuğun izidir.</p><p>Asıl şaşırtıcı olan, aynı Arapça kelimenin Türkçede üç ayrı kılıkta yaşamasıdır: Arapçadan doğrudan gelen tekil biçim <em>mahzen</em> (yer altındaki depo), Venedik üzerinden gelen çoğul biçim <em>mağaza</em> ve Fransızca üzerinden gelen <em>magazin</em>. Yani bodrumdaki mahzen, köşedeki mağaza ve elindeki magazin dergisi, aynı \"depo\" kelimesinin üç torunudur.</p>",
+        "akraba": [
+          "mahzen",
+          "magazin",
+          "hazine",
+          "hazne"
+        ],
+        "kaynak": "Nişanyan Sözlük (mağaza, mahzen, magazin, hazine); TDK Güncel Türkçe Sözlük; Etymonline (magazine)."
+      }
+    },
+    {
+      "kelime": "tabla",
+      "adres": "tabla",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Hikâyede tavlanın Türkçeye \"Yunanca ve Farsça üzerinden\" girdiği yazıyor. Nişanyan Sözlük'e göre tavla Yunanca távli'den alıntıdır; Farsça ṭawla \"tavla\" ise aktarım halkası değil, eş kökenli bir kelimedir. Sitedeki tavla maddesi de yalnız Yunanca yolu verir; iki madde birbiriyle çelişiyor.",
+      "oneri": "\"Bir kez Yunanca ve Farsça üzerinden tavla olarak\" yerine \"Bir kez Yunanca távli üzerinden tavla olarak\" yaz; Farsça ṭawla'yı eş kökenli kardeş olarak an.",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/tavla1 (tavla: Yun. távli'den alıntı; Fa. ṭawla eş kökenli)",
+        "https://www.nisanyansozluk.com/kelime/tabla"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Simitçinin başındaki tabla, eski evlerde yer sofrası olarak kullanılan büyük bakır tepsi, marangoz tezgâhının düz yüzü… Hepsine <strong>tabla</strong> deriz. Kelime Türkçeye Arapça <em>ṭabla</em>'dan geldi; ama asıl kökü Arap dünyasında değil, Roma'da.</p><p>Nişanyan Sözlük'e göre Arapça kelime, Aramice-Süryanice <em>ṭablā</em> \"tablet, yazı veya oyun tahtası, hesap cetveli\" kelimesinden alınmıştır; o da Latince <em>tabula</em>'dan gelir. Tabula, düz bir levha demekti: Üzerine yazı yazılan tahta, hesap yapılan tablet, oyun oynanan tahta.</p><p>Böylece aynı Latince kelime, farklı yollardan dolaşarak Türkçeye iki kez girmiş oldu: Bir kez Yunanca <em>távli</em> üzerinden <em>tavla</em> olarak, bir kez de Aramice ve Arapça üzerinden <em>tabla</em> olarak. (Farsçadaki <em>ṭawla</em> \"tavla\" da aynı Latince kelimenin bir başka torunudur.) Elindeki tepside çay taşırken, aslında kahvehanedeki tavla tahtasının kuzenini taşıyorsun.</p>"
+      }
+    },
+    {
+      "kelime": "çikolata",
+      "adres": "cikolata",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "Hikâyede \"Türkçedeki 'çi' sesi de İtalyanca söyleyişin izidir: cioccolata 'çokolata' diye okunur\" deniyor; cümle kendi içinde çelişiyor, çünkü İtalyanca cioccolata'da \"çi\" hecesi okunmaz ([tʃokkoˈlaːta]). Nişanyan Sözlük'te bu yönde bir açıklama yok. Ayrıca domates \"aynı yoldan gelen bir akraba\" olarak anılıyor; oysa sitedeki domates maddesi Türkçeye Yunanca üzerinden geldiğini söylüyor ve tomatl ile xocolatl ayrı kelimeler (etimolojik akraba değil).",
+      "oneri": "\"Çi\" sesi cümlesini çıkar; domates paragrafını \"aynı okyanusu aşan ama akraba olmayan yol arkadaşı\" biçiminde düzelt.",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/%C3%A7ikolata (İt. cioccolata < İsp. chocolate < Nahuatl xocolatl; söyleyiş notu yok)",
+        "https://www.nisanyansozluk.com/kelime/domates"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Çikolatanın adı ilk duyulduğunda bir tatlının değil, bir içeceğin adıydı. Nişanyan Sözlük'e göre kelimenin kaynağı, Aztek dili Nahuatl'daki <em>xocolatl</em>dır ve \"kakao içeceği\" anlamına gelir. Sözlük, kelimeyi \"acı\" anlamındaki <em>xocolli</em> ile \"su\" anlamındaki <em>atl</em> kelimelerine bağlar; ancak Nahuatl içindeki bu çözümleme konusunda farklı görüşler de vardır, yani kelimenin \"acı su\" demek olduğu kesin değildir.</p><p>Kesin olan şu: Kelime Amerika'dan Avrupa'ya İspanyolca <em>chocolate</em> olarak geldi, İtalyancada <em>cioccolata</em> oldu ve Türkçeye İtalyancadan geçti.</p><p>Sofrada bir yol arkadaşı daha var: domates. O da Nahuatl dilinden (<em>tomatl</em>) çıkıp İspanyolların gemileriyle Avrupa'ya ulaştı; ama Türkçeye Yunanca üzerinden geldi. İki kelime akraba değil, yalnız aynı okyanusu aşan iki yolcudur.</p>"
+      }
+    },
+    {
+      "kelime": "karantina",
+      "adres": "karantina",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "akraba listesinde \"kırk\" var. Kırk, Eski Türkçeden gelen öz Türkçe bir sayı adıdır; Latince quadraginta / İtalyanca quaranta ile kökteşliği yoktur, yalnız anlamca karşılığıdır. akraba alanı aynı kökten kelimeler içindir; bu hâliyle okura iki kelimenin akraba olduğu izlenimini verir.",
+      "oneri": "akraba listesinden \"kırk\"ı çıkar (hikâyedeki \"içinde bir sayı saklı: kırk\" anlatımı doğru, kalabilir).",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/k%C4%B1rk (Eski Türkçe kırk)",
+        "Etymonline (quarantine: It. quaranta giorni < Lat. quadraginta)"
+      ],
+      "alanlar": {
+        "akraba": []
+      }
+    },
+    {
+      "kelime": "sıfır",
+      "adres": "sifir",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "zincir \"eskiden yeniye\" biçim zinciridir ama ilk adımı Sanskritçe śūnya; bu, sıfır kelimesinin Sanskritçeden türediği izlenimini verir. Etymonline'a göre Arapça ṣifr, Sanskritçe śūnya'nın anlam çevirisidir (calque); biçimce ondan gelmez. Hikâye bunu doğru anlatıyor, zincir ise yanıltıcı.",
+      "oneri": "Sanskritçe adımı zincirden çıkar ve Arapça kökten başlat; çeviri ilişkisini hikâyede bırak.",
+      "kaynaklar": [
+        "Etymonline (zero, cipher: Arabic sifr, a translation of Sanskrit sunya)",
+        "https://www.nisanyansozluk.com/kelime/s%C4%B1f%C4%B1r"
+      ],
+      "alanlar": {
+        "zincir": [
+          [
+            "Arapça",
+            "ṣafira “boş olmak” (√ṣfr)"
+          ],
+          [
+            "Arapça",
+            "ṣifr “boş; sıfır sayısı” (Sanskritçe śūnya “boş” teriminin çevirisi)"
+          ],
+          [
+            "Türkçe",
+            "sıfır"
+          ]
+        ]
+      }
+    },
+    {
+      "kelime": "dolap",
+      "adres": "dolap",
+      "tur": "aile",
+      "onem": "düşük",
+      "aciklama": "dolap (Fa. dōl + āb) ile aynı gün eklenen hoşaf (Fa. χoş + āb) aynı Farsça āb \"su\" kelimesini taşıyor; iki maddenin kok alanında da āb yazıyor. Ama dolabın ailesi boş, hoşafınki yalnız kendisini içeren \"χoş\". Sitede iki kelimeyi bağlayacak ortak bir aile yok.",
+      "oneri": "İki kelimeyi ortak \"āb\" (su) ailesinde topla: dolap ve hoşaf için aile = \"āb\"; ileride gelecek âb-ı hayat, gülab, abdest gibi kelimeler de bu aileye girer.",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/dolap (Fa. dōl-āb < dōl + āb)",
+        "https://www.nisanyansozluk.com/kelime/ho%C5%9Faf (Fa. χoşāb < χoş + āb)"
+      ],
+      "alanlar": {
+        "aile": "āb"
+      }
+    },
+    {
+      "kelime": "hoşaf",
+      "adres": "hosaf",
+      "tur": "aile",
+      "onem": "düşük",
+      "aciklama": "dolap bulgusunun eşi: hoşafın ailesi \"χoş\" olarak tek başına açılmış; ikinci bileşen āb \"su\" dolapla ortak. Aile adı ikisinde birebir aynı olmalı.",
+      "oneri": "hoşafın aile alanını \"āb\" yap (mevcut.json → aileler: \"āb\": kok \"āb (su)\", kelimeler [\"dolap\", \"hoşaf\"]; \"χoş\" ailesi boşalır).",
+      "kaynaklar": [
+        "https://www.nisanyansozluk.com/kelime/ho%C5%9Faf",
+        "https://www.nisanyansozluk.com/kelime/dolap"
+      ],
+      "alanlar": {
+        "aile": "āb"
+      }
+    }
+  ],
+  "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-12.json"
+}
