@@ -1,0 +1,311 @@
+{
+ "tarih": "2026-12-12",
+ "ozet": "Günün dördüncü ve son parçası (hedef bu paketle tamamlanıyor). Yazı: 'kelime kökeni' (Türkçe ve kelime kökenleri alanı; bugünkü diğer yazılar nefes-ses, oyunculuk, şiir-tirat yöntemi ve iş iletişimi alanlarındaydı). TDK sözlük portalı, Nişanyan Sözlük ve TÜBA'nın Tietze lügati tanıtım metni kaynak alındı. Tiratlar: Maşa (Üç Kız Kardeş, III. perde) Rusça aslından LSA çevirisi, metin azbyka.ru baskısıyla cümle cümle karşılaştırıldı; Mahmud (Murathan Mungan, Mahmud ile Yezida) yalnız künye, sahne bilgisi DergiPark'taki bir incelemeye dayanıyor. Şiirler: Rimbaud 'Duyum' (Sensation) Fransızca aslından LSA çevirisi; Attilâ İlhan 'Sisler Bulvarı' yalnız künye. Kelimeler: pastırma, hoşaf, çarşamba, domates, çikolata, avukat; hepsi Nişanyan Sözlük maddeleriyle doğrulandı; yeni aileler: bas-, χoş, šabbāt, tomatl, xocolatl, vocare. Perşembe, ayrı kaynakla doğrulanamadığı için kelime olarak eklenmedi (yalnız çarşamba maddesinde akraba). instagram.txt boş olduğundan video bağlantısı yok.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "kelime-kokeni-nasil-bulunur",
+   "title": "Kelime Kökeni Nasıl Bulunur? Etimoloji Sözlükleri Rehberi",
+   "anahtar": "kelime kökeni",
+   "excerpt": "Kelime kökeni nasıl bulunur? TDK, Nişanyan ve Tietze gibi etimoloji sözlüklerini adım adım kullan, halk etimolojisi tuzağına düşme.",
+   "body": "<p>Bir kelime kökeni ararken en güvenli yol, kelimeyi önce TDK'nin sözlüğünde bulup hangi dilden geldiğine bakmak, sonra Nişanyan Sözlük gibi bir etimoloji sözlüğünde kelimenin hangi biçimlerden geçtiğini ve Türkçede ilk ne zaman görüldüğünü okumaktır. Tek bir sözlüğe ya da internette dolaşan \"ilginç bilgi\" paylaşımlarına güvenme; kökeni en az iki güvenilir kaynakla karşılaştırırsan halk etimolojisi tuzağına düşmezsin.</p>\n\n<p>Bu rehberde etimoloji sözlüklerinin hangisinin ne işe yaradığını, bir kelimenin kökenini adım adım nasıl araştıracağını ve sık yapılan hataları bulacaksın. Atölyede kelime kökenlerini sevmemizin nedeni basit: Bir kelimenin nereden geldiğini bilen kişi onu daha bilinçli, daha doğru ve daha etkili kullanır.</p>\n\n<h2>Etimoloji nedir, kelime kökeni neden önemlidir?</h2>\n\n<p>Etimoloji, kelimelerin kökenini ve zaman içinde biçim ve anlam bakımından nasıl değiştiğini inceleyen bilim dalıdır. Bir etimoloji sözlüğü sana yalnız \"bu kelime Arapçadır\" demez; kelimenin hangi kökten türediğini, hangi dillerden geçerek geldiğini, yolda nasıl ses ve anlam değiştirdiğini gösterir.</p>\n\n<p>Bu bilgi yalnız meraklılar için değil, konuşan herkes için işe yarar:</p>\n\n<ul>\n<li><strong>Doğru yazım:</strong> Kökenini bilen kişi \"askerî\" ile \"asgari\"yi ya da \"hısım\" ile \"hasım\"ı karıştırmaz. Bu çiftleri <a href=\"yazi-yanlis-bilinen-kelimeler.html\">yanlış bilinen ve karıştırılan kelimeler</a> yazımızda ayrıntılı ele aldık.</li>\n<li><strong>Doğru telaffuz:</strong> Arapça ve Farsça kökenli kelimelerdeki uzun ünlüler ve ince söylenen ünsüzler, kökene bakınca anlam kazanır.</li>\n<li><strong>Kelime hazinesi:</strong> Aynı kökten gelen kelimeleri bir aile olarak öğrenmek, ezberi kolaylaştırır. \"Kitap\", \"mektup\" ve \"kâtip\" aynı Arapça kökten gelir; birini bilen ötekilerin anlamını sezer.</li>\n<li><strong>İfade gücü:</strong> Sahnede ya da sunumda bir kelimenin taşıdığı eski anlamı bilmek, onu nasıl vurgulayacağına dair sana ipucu verir.</li>\n</ul>\n\n<h2>Kelime kökeni araştırırken kullanacağın etimoloji sözlükleri</h2>\n\n<p>Her sözlüğün güçlü olduğu bir alan vardır. Aşağıdaki tablo, en sık başvurulan kaynakları ve ne zaman işine yarayacaklarını özetliyor.</p>\n\n<table>\n<tr><th>Kaynak</th><th>Ne verir?</th><th>Ne zaman kullanılır?</th></tr>\n<tr><td>TDK Güncel Türkçe Sözlük</td><td>Bugünkü anlam, yazım, kelimenin geldiği dil</td><td>Her aramanın ilk adımı</td></tr>\n<tr><td>Nişanyan Sözlük</td><td>Köken zinciri, Türkçede ilk tanıklık, akraba kelimeler</td><td>Kelimenin yolculuğunu görmek için</td></tr>\n<tr><td>Tietze, Tarihî ve Etimolojik Türkiye Türkçesi Lugati</td><td>Tarihî tanıklıklar ve ayrıntılı köken tartışmaları</td><td>Derinlemesine, akademik araştırma için</td></tr>\n<tr><td>Clauson ve Räsänen</td><td>Eski Türkçe kökler ve Türk dillerindeki karşılıklar</td><td>Türkçe kökenli kelimeler için</td></tr>\n<tr><td>Kubbealtı Lugatı</td><td>Arapça ve Farsça kökenli kelimelerin kökleri, örnek cümleler</td><td>Osmanlıca kökenli kelimeler için</td></tr>\n<tr><td>Etymonline</td><td>İngilizce, Latince ve Yunanca kökler</td><td>Batı dillerinden gelen kelimeler için</td></tr>\n</table>\n\n<h3>TDK Güncel Türkçe Sözlük: ilk durak</h3>\n\n<p><a href=\"https://sozluk.gov.tr/\" rel=\"noopener\">TDK'nin sözlük portalı</a>, bir kelimenin bugünkü anlamını ve doğru yazımını verir. Alıntı kelimelerde maddenin başında kelimenin hangi dilden geldiği kısaltmayla gösterilir. Bu, araştırmanın yönünü belirler: Kelime Fransızcaysa Batı dillerine, Arapçaysa Arapça köklere doğru ilerlersin. TDK'nin portalında ayrıca bir köken bilgisi sözlüğü bölümü de bulunur.</p>\n\n<h3>Nişanyan Sözlük: kelimenin yolculuğu</h3>\n\n<p>Nişanyan Sözlük, çağdaş Türkçenin etimolojik sözlüğüdür ve çevrim içi olarak okunabilir. En değerli yanı, kelimenin geçtiği aşamaları sırayla göstermesi ve Türkçede kelimenin görüldüğü en eski yazılı örneği tarihleriyle vermesidir. Örneğin \"domates\" maddesinde kelimenin Yunancadan, onun da Fransızca ve İspanyolca aracılığıyla Aztek dili Nahuatl'daki <em>tomatl</em> kelimesinden geldiği görülür.</p>\n\n<h3>Tietze, Clauson, Räsänen: akademik derinlik</h3>\n\n<p>Andreas Tietze'nin başlattığı <em>Tarihî ve Etimolojik Türkiye Türkçesi Lugati</em>, Türkiye Bilimler Akademisi (TÜBA) tarafından 2020'de dizin cildiyle birlikte on cilt olarak tamamlandı. Gerard Clauson'un Eski Türkçe sözlüğü ve Martti Räsänen'in Türk dillerinin etimolojik sözlüğü ise özellikle Türkçe kökenli kelimelerde başvurulan temel eserlerdir. Bunlar ilk bakışta ağır gelebilir; ama bir kelimede kaynaklar birbirini tutmuyorsa son sözü genellikle bu eserler söyler.</p>\n\n<h2>Kelime kökeni nasıl araştırılır? Adım adım yöntem</h2>\n\n<p>Aşağıdaki sırayı izlersen, bir kelimenin kökenini on beş yirmi dakikada güvenilir biçimde öğrenebilirsin.</p>\n\n<ol>\n<li><strong>Kelimeyi doğru yaz.</strong> Şapkalı harfler ve kesme işaretleri aramayı değiştirir. \"Hâlâ\" ile \"hala\" ayrı maddelerdir.</li>\n<li><strong>TDK'de bugünkü anlama ve köken diline bak.</strong> Kelime Türkçe mi, alıntı mı? Alıntıysa hangi dilden?</li>\n<li><strong>Etimoloji sözlüğünde zinciri oku.</strong> Kelimenin hangi biçimlerden geçtiğini sırayla not et: eski biçim, anlam, aracı dil.</li>\n<li><strong>Kökü bul.</strong> Arapça kelimelerde genellikle üç ünsüzden oluşan bir kök vardır (√ktb \"yazmak\" gibi). Türkçe kelimelerde ise bir fiil ya da isim kökü ve ona eklenen ekler aranır: \"pastırma\", Nişanyan'a göre \"bastırılarak kurutulmuş et\" anlamındaki <em>bastırma</em>dan gelir ve <em>bas-</em> fiiline bağlanır.</li>\n<li><strong>İkinci bir kaynakla karşılaştır.</strong> İki sözlük aynı şeyi söylüyorsa rahatla. Ayrılıyorlarsa kökeni \"tartışmalı\" diye not et ve kesin konuşma.</li>\n<li><strong>Akraba kelimeleri listele.</strong> Aynı kökten gelen kelimeler, öğrendiğini kalıcı kılar. LSA Sözlük'teki kök aileleri tam olarak bunun için var.</li>\n<li><strong>Kaynağını yaz.</strong> Bir bilgiyi paylaşacaksan hangi sözlükten aldığını belirt. Bu hem seni korur hem okuyana araştırmayı sürdürme imkânı verir.</li>\n</ol>\n\n<h2>Arapça, Farsça ve Batı kökenli kelimelerde nelere dikkat etmeli?</h2>\n\n<h3>Arapça kökenli kelimeler</h3>\n\n<p>Arapçada anlam, çoğunlukla üç ünsüzlü bir köke ve o köke uygulanan kalıplara bağlıdır. Bu yüzden Arapça kökenli bir kelimenin kökünü bulduğunda, aynı kökten gelen onlarca kelimenin kapısı açılır. \"Takdir\", \"kader\" ve \"kudret\" aynı kökten gelir; üçünde de \"ölçmek, güç yetirmek\" fikri yaşar.</p>\n\n<h3>Farsça kökenli kelimeler</h3>\n\n<p>Farsça kelimeler çoğu zaman iki parçanın birleşmesiyle oluşur ve bu parçalar ayrı ayrı Türkçede de yaşayabilir. \"Hoşaf\", Farsça \"hoş\" ile \"su\" anlamındaki <em>āb</em> kelimesinin birleşiminden gelir; yani kelimenin ilk anlamı \"tatlı, hoş su\"dur. \"Çarşamba\" da \"dört\" ile \"cumartesi\" anlamındaki kelimelerin birleşimidir: Cumartesiden saymaya başlanan haftanın dördüncü günü.</p>\n\n<h3>Batı dillerinden gelen kelimeler</h3>\n\n<p>Fransızca, İtalyanca ya da İngilizceden gelen kelimelerin çoğunun kökü Latince ya da Yunancadır. Burada iki katman vardır: Türkçeye doğrudan hangi dilden geçtiği ve o dilin kelimeyi nereden aldığı. \"Avukat\" Türkçeye İtalyancadan gelmiştir ama kökünde Latince <em>advocatus</em>, yani \"mahkemeye çağrılan kişi\" vardır. Etymonline gibi kaynaklar bu ikinci katmanı izlemek için kullanışlıdır.</p>\n\n<h2>Halk etimolojisi tuzağı: kulağa hoş gelen ama yanlış kökenler</h2>\n\n<p>Halk etimolojisi, bir kelimenin kökenini sesine ya da çağrıştırdığı şeye bakarak tahmin etmektir. Bu açıklamalar genellikle eğlencelidir, hızla yayılır ve çoğu zaman yanlıştır. Sosyal medyada \"bu kelime meğer şuradan geliyormuş\" diye dolaşan pek çok bilgi, hiçbir sözlükte karşılığı olmayan söylencelerdir.</p>\n\n<p>Bir köken açıklamasının güvenilir olup olmadığını anlamak için şu sorulara bak:</p>\n\n<ul>\n<li>Bir sözlük adı ya da kaynak veriliyor mu?</li>\n<li>Açıklama tarihî biçimlere dayanıyor mu, yoksa yalnız iki kelimenin birbirine benzemesine mi?</li>\n<li>Hikâye fazla mı mükemmel? Çok düzgün oturan hikâyeler en çok şüphelenmen gerekenlerdir.</li>\n<li>İkinci bir güvenilir kaynak aynı şeyi söylüyor mu?</li>\n</ul>\n\n<p>Bir söylence ilginçse onu anlatmak serbesttir; yeter ki \"yaygın bir söylenceye göre\" diyerek gerçek kökenden ayır. Bu dürüstlük, sahnede de sunumda da dinleyicinin sana güvenmesini sağlar.</p>\n\n<h2>Kelime kökenlerini diksiyon ve konuşma çalışmasına nasıl taşırsın?</h2>\n\n<p>Kelime kökeni bilgisi, kuru bir bilgi olarak kalmamalı. <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimizde</a> kelime bilincini telaffuz ve vurgu çalışmasının bir parçası olarak ele alıyoruz. Derslerde en sık gördüğümüz durumlardan biri, bir kelimeyi yıllarca yanlış söyleyen kişinin kökenini öğrendiği anda doğrusunu bir daha unutmamasıdır.</p>\n\n<p>Evde deneyebileceğin küçük bir çalışma:</p>\n\n<ol>\n<li>Her gün bir kelime seç ve kökenini yukarıdaki adımlarla araştır.</li>\n<li>Kelimeyi içeren üç cümle kur ve yüksek sesle oku.</li>\n<li>Aynı kökten gelen bir akraba kelime bul ve onu da bir cümlede kullan.</li>\n<li>Haftanın sonunda yedi kelimeyi birine anlat. Anlatmak, öğrenmenin en kalıcı yoludur.</li>\n</ol>\n\n<p>Kendi listeni oluştururken <a href=\"sozluk.html\">LSA Sözlük</a> sana başlangıç noktası olabilir; her kelimenin kökenini, köken zincirini ve kaynaklarını orada bulabilirsin. Örneğin <a href=\"sozluk-kitap.html\">kitap kelimesinin kökeni</a>, aynı aileden \"mektup\" ve \"kâtip\"le birlikte okunduğunda kök mantığını çok iyi gösterir. Etimolojinin neden bu kadar ilgi çektiğini merak ediyorsan <a href=\"yazi-kelimelerin-hikayesi-etimoloji.html\">kelimelerin hikâyesi üzerine yazımıza</a>, Arapça ve Farsça kökenli kelimeleri doğru söylemek için de <a href=\"yazi-arapca-farsca-kokenli-kelimelerin-telaffuzu.html\">bu telaffuz rehberine</a> göz at.</p>\n\n<p>Kelimelerle daha bilinçli bir ilişki kurmak ve kendini daha etkili ifade etmek istiyorsan <a href=\"kayit.html\">ön kayıt formunu doldurarak</a> derslerimiz hakkında bilgi alabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Bir kelimenin kökenini öğrenmek için hangi sözlüğe bakmalıyım?</h3>\n<p>İlk adımda TDK Güncel Türkçe Sözlük'e bakıp kelimenin bugünkü anlamını ve hangi dilden geldiğini öğren. Ardından Nişanyan Sözlük gibi bir etimoloji sözlüğünde köken zincirini oku. Emin olmak için en az iki kaynağı karşılaştır.</p>\n\n<h3>Nişanyan Sözlük güvenilir mi?</h3>\n<p>Nişanyan Sözlük, kaynak ve tarihli tanıklık gösteren, yaygın olarak başvurulan bir etimoloji sözlüğüdür. Yine de her sözlükte olduğu gibi bazı maddeler tartışmalı olabilir. Önemli bir bilgiyi paylaşmadan önce TDK, Tietze ya da Kubbealtı gibi ikinci bir kaynakla karşılaştırmak iyi bir alışkanlıktır.</p>\n\n<h3>Etimoloji sözlüğü ile normal sözlük arasındaki fark nedir?</h3>\n<p>Normal bir sözlük kelimenin bugünkü anlamını ve yazımını verir. Etimoloji sözlüğü ise kelimenin nereden geldiğini, hangi biçimlerden geçtiğini ve anlamının zamanla nasıl değiştiğini anlatır.</p>\n\n<h3>Halk etimolojisi ne demek?</h3>\n<p>Halk etimolojisi, bir kelimenin kökenini sesine ya da çağrıştırdığı anlama bakarak tahmin etmektir. Bu açıklamalar genellikle kulağa hoş gelir ama sözlüklerde karşılığı yoktur. Kaynağı belirtilmeyen köken hikâyelerine temkinle yaklaşmak gerekir.</p>\n\n<h3>Kelime kökeni öğrenmek diksiyona katkı sağlar mı?</h3>\n<p>Evet. Kökenini bildiğin kelimeyi daha doğru yazar, daha doğru söyler ve daha bilinçli vurgularsın. Özellikle Arapça ve Farsça kökenli kelimelerdeki uzun ünlüler ve ince ünsüzler, kökene bakınca daha kolay akılda kalır.</p>",
+   "kapak": "gorsel/kelime-kokeni-nasil-bulunur.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Üç Kız Kardeş (Maşa)",
+   "karakter": "Maşa",
+   "yazar": "Anton Çehov",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Anton Pavloviç Çehov, Три сестры / Üç Kız Kardeş (1900; ilk sahneleniş Moskova Sanat Tiyatrosu, 1901), III. Perde. Rusça metin: azbyka.ru elektronik baskısı ile karşılaştırıldı.",
+   "baglam": "Kentte büyük bir yangın çıkmıştır; gece yarısı Olga ile İrina'nın odasında herkes yorgun ve gergindir. On sekiz yaşında evlendiği lise öğretmeni Kulıgin'le mutsuz bir evlilik süren Maşa, kente yeni gelen evli ve iki kız babası batarya komutanı Verşinin'e âşık olmuştur. Odadan Natalya mumla sessizce geçer; bir süre susan Maşa, kız kardeşlerine sırrını açmaya karar verir. Olga duymak istemez, İrina ise dinler.",
+   "ipucu": "Bu bir itiraf sahnesi: Maşa hem anlatmak hem de anlatmamak arasında bocalıyor. Kesik cümleler ve üç noktalar düşüncenin yarıda kaldığı yerlerdir; her birinde gerçekten bir şey yutup vazgeçiyormuş gibi dur. 'Seviyorum' kelimesini üç kez aynı söyleme: ilki ürkek, ikincisi kararlı, üçüncüsü bir rahatlama olsun. Olga'nın 'duymuyorum' itirazı Maşa'yı susturmaz, tersine onu daha da açılmaya iter. Sondaki 'sükût… sükût…', Gogol'ün 'Bir Delinin Hatıra Defteri' öyküsüne yapılmış bir göndermedir; kendi kendine yarı alaycı, yarı hüzünlü bir kapanış olarak söyle.",
+   "metin": "<p>Sevgili kardeşlerim, size bir şey itiraf etmek istiyorum. İçim içimi yiyor. Size açılacağım, sonra bir daha hiç kimseye, hiçbir zaman… Hemen şimdi söyleyeceğim. <em>(Alçak sesle.)</em> Bu benim sırrım, ama hepiniz bilmelisiniz… Susamıyorum… <em>(Durur.)</em> Seviyorum, seviyorum… O adamı seviyorum… Az önce gördünüz onu… Neyse, ne diye uzatayım. Kısacası, Verşinin'i seviyorum…</p><p><em>(Olga paravanının arkasına geçer: \"Bırak bunu. Ben zaten duymuyorum.\")</em></p><p>Ne yapayım! <em>(Başını ellerinin arasına alır.)</em> İlk başta bana tuhaf geldi, sonra ona acıdım… sonra sevdim… Sesiyle, sözleriyle, talihsizlikleriyle, iki küçük kızıyla birlikte sevdim onu…</p><p><em>(Olga, paravanın arkasından: \"Ben yine de duymuyorum. Ne saçmalarsan saçmala, duymuyorum.\")</em></p><p>Ah, ne aptalsın sen, Olya. Seviyorum; demek ki yazgım bu. Demek ki payıma bu düşmüş… O da beni seviyor… Bütün bunlar korkunç. Değil mi? Kötü bir şey mi bu? <em>(İrina'yı elinden tutup kendine çeker.)</em> Ah, canım benim… Nasıl yaşayıp gideceğiz bu hayatı, ne olacak bizim hâlimiz… Bir roman okurken bütün bunlar eskimiş, her şey apaçıkmış gibi gelir insana; ama insan kendisi âşık olunca görür ki kimse hiçbir şey bilmiyor ve herkes kendi kararını kendisi vermek zorunda… Canlarım, kardeşlerim… Size açıldım, artık susacağım… Bundan sonra Gogol'ün delisi gibi olacağım… sükût… sükût…</p>",
+   "_yazar_olum": 1904
+  },
+  {
+   "ad": "Mahmud ile Yezida (Mahmud)",
+   "karakter": "Mahmud",
+   "yazar": "Murathan Mungan",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Erkek",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Murathan Mungan, Mahmud ile Yezida (yazılışı 1980); yazarın Mezopotamya Üçlemesi'nin (Mahmud ile Yezida, Taziye, Geyikler Lanetler) ilk oyunu, Metis Yayınları. Mahmud'un, ağabeyi Kebik'in getirdiği Havvas Ağa'nın isteklerini reddettiği sahne (7. sahne). Metni kendi baskından çalış.",
+   "baglam": "Oyun, 1960'lar ve 70'lerde Mardin yöresinde geçer. Müslüman bir köyün güçlü ve gururlu delikanlısı Mahmud, iki topluluk arasındaki husumete rağmen Ezidi köyünün ağası Miro Ağa'nın kızı Yezida'ya âşık olur; ikisi kaçmaya karar verir. Ağabeyi Kebik, Havvas Ağa'nın isteklerini ona iletip boyun eğmesini ister. Mahmud bu istekleri reddeder ve hiçbir ağaya boyun eğmeyeceğini ilan eder.",
+   "ipucu": "Mahmud'un gücü öfkesinden çok onurundan gelir; bu yüzden bağırarak değil, kararlı ve kök salmış bir duruşla konuş. Karşında ağabeyin var: Ona hem sevgi hem kırgınlık duyuyorsun, bu iki duyguyu sesinde birlikte taşı. Oyunun dili şiirseldir; cümlelerin ritmine güven, ama şiir okur gibi değil, bir şeyi gerçekten savunur gibi konuş. Mahmud'un karşı koyuşu onu trajik sonuna götürecek adımdır; bu bilinci son cümlelere sezdir ama oynama.",
+   "metin": "",
+   "_yazar_olum": 0
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Duyum",
+   "sair": "Arthur Rimbaud",
+   "yil": "1870",
+   "donem": "Dünya şiiri",
+   "tema": "Doğa",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Fransızca aslından)",
+   "kaynak": "Arthur Rimbaud, \"Sensation\" (Mart 1870 tarihli; şairin 24 Mayıs 1870'te Théodore de Banville'e gönderdiği mektupta yer alır, sonra Douai defterine girmiştir). Fransızca metin lexilogos.com ve fr.wikisource.org üzerinden karşılaştırıldı. Şair 1891'de öldüğü için şiir telif koruması dışındadır.",
+   "ipucu": "Rimbaud bu şiiri on beş yaşındayken yazdı; şiirin bütün dilbilgisi gelecek zamandır, yani henüz yaşanmamış, hayal edilen bir özgürlük yürüyüşü anlatılır. Birinci kıtayı duyulara yaslanarak, her imgeyi (başaklar, ince otlar, serin toprak, rüzgâr) gerçekten hissediyormuş gibi yavaş oku. İkinci kıtanın başındaki 'Konuşmayacağım, hiçbir şey düşünmeyeceğim' dizesinden sonra kısa bir sessizlik bırak. 'Uzaklara, çok uzaklara' tekrarında sesini açarak ufka doğru uzat; son dizeyi coşkuyla değil, dingin bir mutlulukla bitir.",
+   "sozluk": "",
+   "metin": "Mavi yaz akşamlarında patikalara düşeceğim,\nbaşaklar tenime batarken, ince otları çiğneyerek:\ndüşlere dalmış, serinliğini duyacağım ayaklarımda.\nRüzgâra bırakacağım çıplak başımı yıkasın diye.\n\nKonuşmayacağım, hiçbir şey düşünmeyeceğim:\nama sonsuz bir sevgi yükselecek ruhuma,\nve gideceğim uzaklara, çok uzaklara, bir çingene gibi,\nDoğa'nın içinden, bir kadınla birlikteymişim gibi mutlu.",
+   "_yazar_olum": 1891
+  },
+  {
+   "ad": "Sisler Bulvarı",
+   "sair": "Attilâ İlhan",
+   "yil": "1954 (Sisler Bulvarı)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Aşk",
+   "ton": "Hüzünlü",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Attilâ İlhan, \"Sisler Bulvarı\", Sisler Bulvarı (İstanbul: Seçilmiş Hikâyeler, 1954); kitaba adını veren şiir, kitabın \"Kaptan\" bölümündedir. Sonraki baskılar için yayınevinin güncel katalogunu kontrol et.",
+   "ipucu": "Şiir bir sevgiliye 'sen' diye seslenir ve sis imgesi etrafında kurulur; yalnızlık, kaçış isteği ve izlenme korkusu aşkla iç içedir. Şair şiiri Paris dönüşü İstanbul'da, Lâleli'de yazdığını söylemiştir; Paris'te geçtiği sanılsa da mekân İstanbul'dur. Anlatım sinematiktir: her kıtayı bir film sahnesi gibi düşün ve sahneler arasında geçiş duraklarını belirgin tut. Hayal edilen kaçış ve ölüm imgelerinde tempoyu yavaşlat, kente dönüşte sesini yeniden somut ve yakın bir tona getir. Duyguyu büyütmek yerine sisin içinde fısıldar gibi, yoğun ama kontrollü bir sesle oku.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 2005
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "pastırma",
+   "h": "pas·tır·ma",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Yeme içme",
+   "kok": "bas- (bastırmak)",
+   "aile": "bas-",
+   "video": "",
+   "a": "Tuzlanıp preslendikten sonra çemenle kaplanarak kurutulan sığır eti.",
+   "o": "Türkçe bas- fiilinden türeyen bastırma \"bastırılarak kurutulmuş et\" kelimesinden gelir.",
+   "zincir": [
+    [
+     "Türkçe",
+     "bas- “bastırmak, üstüne ağırlık koymak”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "bastırma “bastırılarak kurutulmuş et”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "pastırma"
+    ],
+    [
+     "Rumence → Yidiş → Amerikan İngilizcesi",
+     "pastramă → pastrame → pastrami"
+    ]
+   ],
+   "hikaye": "<p>Pastırmanın adı, yapılışını olduğu gibi anlatır. Nişanyan Sözlük'e göre kelime, \"bastırılarak kurutulmuş et\" anlamındaki <em>bastırma</em>dan gelir; kökünde de bildiğimiz <em>bas-</em> fiili vardır. Et tuzlanır, suyu çıksın diye üstüne ağırlık konarak bastırılır, sonra kurutulur. Kelimenin başındaki <em>b</em> zamanla <em>p</em>'ye dönmüş, \"bastırma\" \"pastırma\" olmuştur.</p><p>Asıl şaşırtıcı yolculuk bundan sonra başlar. Kelime Rumenceye <em>pastramă</em> olarak geçmiş, oradan Doğu Avrupa Yahudilerinin dili Yidişe <em>pastrame</em> diye girmiştir. 19. yüzyılın ikinci yarısında Romanya ve Besarabya'dan Amerika'ya göç eden Yahudiler bu eti New York'a taşıdı. İngilizcedeki <em>pastrami</em> yazımının, aynı şarküterilerde satılan <em>salami</em> kelimesine benzetilerek ortaya çıktığı düşünülür.</p><p>Yani New York'un ünlü pastrami sandviçinin adında, bizim \"bastırmak\" fiilimiz saklıdır.</p>",
+   "d": "\"Kayseri pastırması\" \"Kahvaltıda pastırmalı yumurta yaptık.\"",
+   "yanlis": "",
+   "akraba": [
+    "basmak",
+    "bastırmak",
+    "baskı"
+   ],
+   "kaynak": "Nişanyan Sözlük (pastırma, bas-); İngilizce pastrami için Wikipedia \"Pastrami\" maddesi (Rumence ve Yidiş aşamaları)."
+  },
+  {
+   "k": "hoşaf",
+   "h": "ho·şaf",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Yeme içme",
+   "kok": "χoş (güzel, tatlı) + āb (su)",
+   "aile": "χoş",
+   "video": "",
+   "a": "Kuru ya da taze meyvenin şekerli suda kaynatılmasıyla yapılan tatlı içecek, komposto.",
+   "o": "Farsça χoşāb \"tatlı su, şerbet, komposto\" kelimesinden gelir; χoş \"güzel, tatlı\" ile āb \"su\" kelimelerinin birleşimidir.",
+   "zincir": [
+    [
+     "Farsça",
+     "χoş “güzel, tatlı, hoş” + āb “su”"
+    ],
+    [
+     "Farsça",
+     "χoşāb “tatlı su, şerbet, komposto”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "hoşaf"
+    ]
+   ],
+   "hikaye": "<p>Hoşaf, adı kadar içi de basit bir tatlıdır: Farsçada \"hoş su\" demektir. Nişanyan Sözlük'e göre kelime, Farsça <em>χoşāb</em> ya da <em>χʷaşāb</em> biçiminden alınmıştır ve \"tatlı su, şerbet, komposto\" anlamına gelir. Kelimenin ilk yarısı, Türkçede bugün de her gün kullandığımız <em>hoş</em> kelimesidir; ikinci yarısı ise \"su\" anlamındaki <em>āb</em>.</p><p>Kelimenin sonundaki <em>b</em> sesi Türkçede <em>f</em>'ye dönmüştür. Bu yüzden \"hoşaf\" dediğimizde aslında \"hoşab\" diyoruz; söyleyiş değişmiş, anlam yerinde kalmıştır. Farsçadaki <em>āb</em> kelimesini Türkçede başka birleşik sözlerde de görürsün: \"ölümsüzlük suyu\" anlamındaki <em>âb-ı hayat</em> bunlardan biridir.</p><p>Bir dahaki sefere kayısı hoşafı içerken, aslında birkaç yüzyıl önce birinin \"ne hoş su!\" dediği bir kelimeyi tekrar ettiğini hatırla.</p>",
+   "d": "\"Pilavın yanına kayısı hoşafı yaptım.\"",
+   "yanlis": "",
+   "akraba": [
+    "hoş",
+    "âb-ı hayat"
+   ],
+   "kaynak": "Nişanyan Sözlük (hoşaf, hoş, ab); TDK Güncel Türkçe Sözlük (hoşaf)."
+  },
+  {
+   "k": "çarşamba",
+   "h": "çar·şam·ba",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "šabbāt (dinlenme günü, cumartesi)",
+   "aile": "šabbāt",
+   "video": "",
+   "a": "Haftanın salıdan sonra, perşembeden önce gelen günü.",
+   "o": "Farsça çahārşanba \"haftanın dördüncü günü\" kelimesinden gelir; çahār \"dört\" ile şanba \"cumartesi\" kelimelerinin birleşimidir.",
+   "zincir": [
+    [
+     "İbranice / Aramice",
+     "šabbāt / šabbətā “dinlenme günü, cumartesi”"
+    ],
+    [
+     "Farsça",
+     "şanba “cumartesi”; çahār “dört”"
+    ],
+    [
+     "Farsça",
+     "çahārşanba / çārşanba “haftanın dördüncü günü”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "çarşamba"
+    ]
+   ],
+   "hikaye": "<p>Çarşamba kelimesinin içinde bir sayı saklıdır: Farsçada <em>çahār</em> \"dört\" demektir. Nişanyan Sözlük'e göre kelime, Farsça <em>çahārşanba</em> ya da kısaltılmış biçimiyle <em>çārşanba</em>dan gelir ve \"haftanın dördüncü günü\" anlamına gelir.</p><p>Peki çarşamba neden dördüncü gün? Çünkü bu sayım cumartesiden başlar. Kelimenin ikinci parçası olan <em>şanba</em>, Farsçada \"cumartesi\" demektir ve İbranice ya da Aramicedeki <em>šabbāt</em> \"dinlenme günü\" kelimesinden gelir; Türkçedeki \"şabat\" da aynı kelimedir. Cumartesiden sonraki günler sayıyla anılır; çarşamba bu sayımda dördüncü sıraya düşer. Perşembe de aynı mantıkla \"beşinci gün\" anlamına gelir.</p><p>Türkiye'de hafta günlerinin adları 1925'te kabul edilen bir kanunla resmîleşmiş, ama Osmanlı döneminden gelen bu adlar korunmuştur. Yani her çarşamba, haftayı cumartesiden sayan çok eski bir takvimi anıyoruz.</p>",
+   "d": "\"Toplantı çarşamba günü saat onda.\" \"Her çarşamba pazara gideriz.\"",
+   "yanlis": "",
+   "akraba": [
+    "perşembe",
+    "şabat"
+   ],
+   "kaynak": "Nişanyan Sözlük (çarşamba, çehar, şabat); hafta günlerinin resmîleşmesi için TRT Haber, \"Gün isimleri 100, ay isimleri 70 yaşında\"."
+  },
+  {
+   "k": "domates",
+   "h": "do·ma·tes",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Yeme içme",
+   "kok": "tomatl (yumru, şişkin)",
+   "aile": "tomatl",
+   "video": "",
+   "a": "Patlıcangillerden, kırmızı, sulu meyvesi sebze olarak yenen bitki ve bu bitkinin meyvesi.",
+   "o": "Yunanca tomátes (çoğul, \"domatesler\") kelimesinden gelir; kelime Fransızca ve İspanyolca tomate aracılığıyla Nahuatl dilindeki tomatl \"yumru, şişkin\" kelimesine dayanır.",
+   "zincir": [
+    [
+     "Nahuatl (Aztek dili)",
+     "tomatl “yumru, şişkin” < tomana “şişmek”"
+    ],
+    [
+     "İspanyolca",
+     "tomate"
+    ],
+    [
+     "Fransızca",
+     "tomate"
+    ],
+    [
+     "Yunanca",
+     "tomátes (çoğul) “domatesler”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "domates"
+    ]
+   ],
+   "hikaye": "<p>Domates, mutfağımızın en yerli görünen sebzelerinden biri; ama adı da kendisi de okyanus ötesinden gelir. Nişanyan Sözlük'e göre kelimenin en eski kaynağı, Aztek dili Nahuatl'daki <em>tomatl</em>dır ve \"yumru, şişkin\" anlamına gelir; kökünde \"şişmek\" anlamındaki <em>tomana</em> fiili vardır.</p><p>Bitki Amerika'dan Avrupa'ya İspanyollar aracılığıyla ulaştı; kelime İspanyolcada ve Fransızcada <em>tomate</em> oldu. Türkçeye ise Yunancadan geçti. İşte şaşırtıcı ayrıntı burada: Türkçedeki biçim, Yunancadaki çoğul hâle, yani \"domatesler\" anlamındaki <em>tomátes</em> biçimine dayanır. Kelimenin sonundaki <em>-s</em> aslında bir çoğul ekidir. Pazarda tek bir domates isterken bile, dilbilgisi açısından \"domatesler\" demiş oluyoruz.</p><p>Başkalarına bakınca fark daha da belirginleşir: İngilizcede <em>tomato</em>, İspanyolcada <em>tomate</em> derken biz Yunanca çoğulu benimsemişiz.</p>",
+   "d": "\"Salataya iki domates doğradım.\" \"Domates salçası\"",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Nişanyan Sözlük (domates); TDK Güncel Türkçe Sözlük (domates)."
+  },
+  {
+   "k": "çikolata",
+   "h": "çi·ko·la·ta",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Yeme içme",
+   "kok": "xocolatl (kakao içeceği)",
+   "aile": "xocolatl",
+   "video": "",
+   "a": "Kakao, şeker ve çeşitli katkılarla yapılan tatlı ya da bu karışımla hazırlanan içecek.",
+   "o": "İtalyanca cioccolata kelimesinden gelir; kelime İspanyolca chocolate aracılığıyla Nahuatl dilindeki xocolatl \"kakao içeceği\" kelimesine dayanır.",
+   "zincir": [
+    [
+     "Nahuatl (Aztek dili)",
+     "xocolatl “kakao içeceği”"
+    ],
+    [
+     "İspanyolca",
+     "chocolate “kakao ve şekerden yapılan yiyecek”"
+    ],
+    [
+     "İtalyanca",
+     "cioccolata"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "çikolata"
+    ]
+   ],
+   "hikaye": "<p>Çikolatanın adı ilk duyulduğunda bir tatlının değil, bir içeceğin adıydı. Nişanyan Sözlük'e göre kelimenin kaynağı, Aztek dili Nahuatl'daki <em>xocolatl</em>dır ve \"kakao içeceği\" anlamına gelir. Sözlük, kelimeyi \"acı\" anlamındaki <em>xocolli</em> ile \"su\" anlamındaki <em>atl</em> kelimelerine bağlar; ancak Nahuatl içindeki bu çözümleme konusunda farklı görüşler de vardır, yani kelimenin \"acı su\" demek olduğu kesin değildir.</p><p>Kesin olan şu: Kelime Amerika'dan Avrupa'ya İspanyolca <em>chocolate</em> olarak geldi, İtalyancada <em>cioccolata</em> oldu ve Türkçeye İtalyancadan geçti. Türkçedeki \"çi\" sesi de İtalyanca söyleyişin izidir: <em>cioccolata</em> \"çokolata\" diye okunur.</p><p>Aynı yoldan gelen bir akraba daha var: domates. İkisi de Nahuatl dilinden çıkıp İspanyolların gemileriyle Avrupa'ya, oradan da sofralarımıza ulaştı.</p>",
+   "d": "\"Bir kalıp bitter çikolata aldım.\" \"Sıcak çikolata\"",
+   "yanlis": "\"Çukulata\" ve \"çikulata\" söyleyişleri standart değildir; doğru yazım ve söyleyiş \"çikolata\"dır.",
+   "akraba": [],
+   "kaynak": "Nişanyan Sözlük (çikolata); TDK Güncel Türkçe Sözlük (çikolata)."
+  },
+  {
+   "k": "avukat",
+   "h": "a·vu·kat",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "vocare (çağırmak, seslenmek)",
+   "aile": "vocare",
+   "video": "",
+   "a": "Mahkemede ve hukuki işlerde kişileri temsil eden, onlara hukuki danışmanlık veren meslek sahibi.",
+   "o": "İtalyanca avvocato kelimesinden gelir; kökeni Latince advocatus \"mahkemeye çağrılan tanık, savunucu\" kelimesidir.",
+   "zincir": [
+    [
+     "Latince",
+     "vocare “çağırmak, seslenmek” → ad- + vocare = advocare “mahkemeye çağırmak”"
+    ],
+    [
+     "Latince",
+     "advocatus “mahkemeye çağrılan tanık, savunucu, avukat”"
+    ],
+    [
+     "İtalyanca",
+     "avvocato"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "avukat"
+    ]
+   ],
+   "hikaye": "<p>Avukat kelimesinin özünde bir seslenme vardır. Nişanyan Sözlük'e göre Türkçeye İtalyanca <em>avvocato</em>dan geçen kelimenin kökeni, Latince <em>advocatus</em>tur. Bu kelime, \"mahkemeye çağırmak\" anlamındaki <em>advocare</em> fiilinden türemiştir; o da \"-e doğru\" anlamındaki <em>ad-</em> öneki ile \"çağırmak, seslenmek\" anlamındaki <em>vocare</em>nin birleşimidir.</p><p>Yani avukat, kelime anlamıyla \"çağrılmış kişi\"dir: Eski Roma'da biri mahkemeye düştüğünde yardımına çağırdığı, onun adına konuşan kişi. Bu yüzden avukatlık baştan beri bir konuşma mesleğidir; sesi, sözü ve ikna gücü işin merkezindedir.</p><p>Aynı <em>vocare</em> kökü sahne ve ses dünyasında da karşına çıkar: Şarkıcı için kullandığımız <em>vokal</em> kelimesi de bu köke bağlanır. Duruşmada savunma yapan bir avukatla sahnede şarkı söyleyen bir vokalist, kelimelerin derinliğinde aynı \"ses\"i paylaşır.</p>",
+   "d": "\"Davayı takip etmesi için bir avukat tuttu.\" \"Avukatı aracılığıyla açıklama yaptı.\"",
+   "yanlis": "\"Avokat\" ya da \"abukat\" söyleyişleri yanlıştır.",
+   "akraba": [
+    "vokal"
+   ],
+   "kaynak": "Nişanyan Sözlük (avukat, vokal); TDK Güncel Türkçe Sözlük (avukat)."
+  }
+ ]
+}

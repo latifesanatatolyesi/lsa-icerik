@@ -540,6 +540,10 @@
   {
    "slug": "telefonda-etkili-konusma",
    "baslik": "Telefonda Etkili Konuşma: Sesinle Güven Vermenin 8 Yolu"
+  },
+  {
+   "slug": "kelime-kokeni-nasil-bulunur",
+   "baslik": "Kelime Kökeni Nasıl Bulunur? Etimoloji Sözlükleri Rehberi"
   }
  ],
  "tiratlar": [
@@ -593,6 +597,7 @@
   "Lysistrata | Aristophanes",
   "Macbeth (Lady Macbeth) | W. Shakespeare",
   "Macbeth | Macbeth | W. Shakespeare",
+  "Mahmud ile Yezida (Mahmud) | Mahmud | Murathan Mungan",
   "Martı (Treplev) | Treplev | Anton Çehov",
   "Medea | Seneca",
   "Midas'ın Kulakları (Berber) | Berber | Güngör Dilmen",
@@ -625,6 +630,7 @@
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
+  "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
   "Üç Kız Kardeş (İrina) | İrina | Anton Çehov"
  ],
@@ -640,6 +646,7 @@
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Davet | Nâzım Hikmet Ran",
+  "Duyum | Arthur Rimbaud",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
   "Eğer | Rudyard Kipling",
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
@@ -663,6 +670,7 @@
   "Panter | Rainer Maria Rilke",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
+  "Sisler Bulvarı | Attilâ İlhan",
   "Sizi Sevdim | Aleksandr Puşkin",
   "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
   "Sonbahar Günü | Rainer Maria Rilke",
@@ -695,6 +703,7 @@
   "aptal",
   "asgari",
   "askerî",
+  "avukat",
   "ayna",
   "baldız",
   "bayram",
@@ -708,6 +717,7 @@
   "diksiyon",
   "divan",
   "dolap",
+  "domates",
   "drama",
   "dumur",
   "dâhi",
@@ -727,6 +737,7 @@
   "hazine",
   "herkes",
   "hindi",
+  "hoşaf",
   "husumet",
   "hısım",
   "ifade",
@@ -776,6 +787,7 @@
   "palyaço",
   "papyon",
   "parola",
+  "pastırma",
   "pavyon",
   "pazartesi",
   "perde",
@@ -818,6 +830,8 @@
   "yurt",
   "yürek",
   "ziyaret",
+  "çarşamba",
+  "çikolata",
   "çorba",
   "öfke",
   "öğrenci",
@@ -903,6 +917,7 @@
   "lysistrata",
   "macbeth",
   "macbeth-lady-macbeth",
+  "mahmud-ile-yezida-mahmud",
   "marti-nina",
   "marti-treplev",
   "masanin-altinda-drogomir",
@@ -938,6 +953,7 @@
   "sonu-iyi-biten-iyidir-helena",
   "tartuffe",
   "uc-kiz-kardes-irina",
+  "uc-kiz-kardes-masa",
   "uc-kiz-kardes-olga",
   "v-henry-kral-henry",
   "vanya-dayi-astrov",
@@ -1312,10 +1328,47 @@
     "telefon",
     "fonetik"
    ]
+  },
+  "bas-": {
+   "kok": "bas- (bastırmak)",
+   "kelimeler": [
+    "pastırma"
+   ]
+  },
+  "χoş": {
+   "kok": "χoş (güzel, tatlı) + āb (su)",
+   "kelimeler": [
+    "hoşaf"
+   ]
+  },
+  "šabbāt": {
+   "kok": "šabbāt (dinlenme günü, cumartesi)",
+   "kelimeler": [
+    "çarşamba"
+   ]
+  },
+  "tomatl": {
+   "kok": "tomatl (yumru, şişkin)",
+   "kelimeler": [
+    "domates"
+   ]
+  },
+  "xocolatl": {
+   "kok": "xocolatl (kakao içeceği)",
+   "kelimeler": [
+    "çikolata"
+   ]
+  },
+  "vocare": {
+   "kok": "vocare (çağırmak, seslenmek)",
+   "kelimeler": [
+    "avukat"
+   ]
   }
  },
  "yazi_anahtarlari": [
   "Meisner tekniği",
+  "kelime kökeni",
   "ses ısıtma egzersizleri",
   "telefonda etkili konuşma",
   "şiir nasıl okunur"
