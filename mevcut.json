@@ -560,6 +560,10 @@
   {
    "slug": "kalem-egzersizi-diksiyon",
    "baslik": "Kalem Egzersizi: Diksiyon İçin Adım Adım Kalemle Okuma"
+  },
+  {
+   "slug": "tok-ses-nasil-elde-edilir",
+   "baslik": "Tok Ses Nasıl Elde Edilir? Rezonans İçin 7 Egzersiz"
   }
  ],
  "tiratlar": [
@@ -599,6 +603,7 @@
   "II. Richard | Kral Richard | William Shakespeare",
   "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
   "III. Richard | Richard | William Shakespeare",
+  "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
   "Julius Caesar (Portia) | Portia | William Shakespeare",
@@ -611,12 +616,14 @@
   "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
   "Küçük Burjuvalar | Maksim Gorki",
+  "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
   "Kış Masalı | Hermione | William Shakespeare",
   "Lysistrata | Aristophanes",
   "Macbeth (Lady Macbeth) | W. Shakespeare",
   "Macbeth | Macbeth | W. Shakespeare",
   "Mahmud ile Yezida (Mahmud) | Mahmud | Murathan Mungan",
+  "Martı (Arkadina) | Arkadina | Anton Çehov",
   "Martı (Treplev) | Treplev | Anton Çehov",
   "Medea | Seneca",
   "Midas'ın Kulakları (Berber) | Berber | Güngör Dilmen",
@@ -684,6 +691,7 @@
   "Han Duvarları | Faruk Nafiz Çamlıbel",
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
+  "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
@@ -691,6 +699,7 @@
   "Lavinia | Özdemir Asaf",
   "Masa da Masaymış Ha | Edip Cansever",
   "Merdiven | Ahmet Haşim",
+  "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
@@ -748,9 +757,11 @@
   "bilim",
   "boykot",
   "budala",
+  "cehennem",
   "davar",
   "defter",
   "deli",
+  "derbi",
   "diksiyon",
   "diploma",
   "divan",
@@ -764,6 +775,7 @@
   "egzoz",
   "ekmek",
   "erkete",
+  "evlat",
   "eylül",
   "eşofman",
   "falso",
@@ -789,10 +801,12 @@
   "husumet",
   "hısım",
   "ifade",
+  "ihtiyar",
   "jenerik",
   "jest",
   "jilet",
   "kader",
+  "kadın",
   "kahvaltı",
   "kahve",
   "kalem",
@@ -828,6 +842,7 @@
   "latife",
   "lavabo",
   "lavuk",
+  "linç",
   "magazin",
   "manyak",
   "maval",
@@ -837,6 +852,9 @@
   "merhaba",
   "meyhane",
   "meze",
+  "milat",
+  "muhtar",
+  "mütevazı",
   "mızıkçı",
   "nankör",
   "nargile",
@@ -903,6 +921,7 @@
   "zırnık",
   "çarşamba",
   "çikolata",
+  "çile",
   "çorba",
   "öfke",
   "öğrenci",
@@ -967,6 +986,7 @@
   "ii-richard-kral-richard",
   "iii-richard",
   "iii-richard-lady-anne",
+  "iv-henry-1-bolum-falstaff",
   "iv-murat-sultan-murat",
   "julius-caesar-antonius",
   "julius-caesar-brutus",
@@ -980,6 +1000,7 @@
   "kis-masali-hermione",
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
+  "kizgin-damdaki-kedi-maggie",
   "kral-john-constance",
   "kral-lear-edmund",
   "kral-lear-firtina",
@@ -992,6 +1013,7 @@
   "macbeth",
   "macbeth-lady-macbeth",
   "mahmud-ile-yezida-mahmud",
+  "marti-arkadina",
   "marti-nina",
   "marti-treplev",
   "masanin-altinda-drogomir",
@@ -1457,6 +1479,20 @@
     "medeni",
     "Medine"
    ]
+  },
+  "√χyr": {
+   "kok": "√χyr (iyi olmak, seçmek)",
+   "kelimeler": [
+    "ihtiyar",
+    "muhtar"
+   ]
+  },
+  "√wld": {
+   "kok": "√wld (doğurmak)",
+   "kelimeler": [
+    "milat",
+    "evlat"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -1468,6 +1504,7 @@
   "konservatuvar sınavında sorulan sorular",
   "ses ısıtma egzersizleri",
   "telefonda etkili konuşma",
+  "tok ses",
   "şiir nasıl okunur"
  ]
 }
