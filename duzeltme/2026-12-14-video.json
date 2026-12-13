@@ -1,0 +1,14 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "mutevazi",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/Ct9Joo1tvm_/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"mütevazı\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
