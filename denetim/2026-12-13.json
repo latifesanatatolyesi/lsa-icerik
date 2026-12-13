@@ -1,0 +1,154 @@
+{
+  "tarih": "2026-12-13",
+  "incelenen": [
+    "tellak",
+    "kürdan",
+    "nargile",
+    "kapora",
+    "zırnık",
+    "fitil",
+    "maval",
+    "gazoz",
+    "zembil",
+    "erkete",
+    "falso",
+    "jest",
+    "jenerik",
+    "abajur",
+    "kumar",
+    "pansuman",
+    "benzin",
+    "egzoz",
+    "hoparlör",
+    "folklor",
+    "çile",
+    "kadın",
+    "derbi",
+    "linç",
+    "ihtiyar",
+    "muhtar",
+    "milat",
+    "evlat",
+    "cehennem",
+    "mütevazı",
+    "diploma",
+    "patates",
+    "terlik",
+    "haziran",
+    "eylül",
+    "boykot",
+    "krupiye",
+    "ayyuk",
+    "kerata",
+    "karat",
+    "medeni",
+    "Medine",
+    "tarçın",
+    "kuaför",
+    "eşofman",
+    "tütün",
+    "papatya",
+    "panik",
+    "orkide",
+    "avokado"
+  ],
+  "bulgular": [
+    {
+      "kelime": "mütevazı",
+      "adres": "mutevazi",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Hikâye, kelimenin kalın ı ile bitmesini Arapçadaki son ayn sesine bağlıyor ve bunu bir ses kuralı gibi sunuyor. Bu açıklama doğru değil: TDK'de ayn ile biten pek çok Arapça kelime ince i ile yazılır: tabi (tâbiʿ), mani (mâniʿ), vaki (vâqiʿ), mevzi (mawḍiʿ, üstelik mütevazı ile aynı √wḍʿ kökünden). Yazım doğru (\"mütevazı\"), yalnız gerekçe yanlış.",
+      "oneri": "Ayn sesine dayanan gerekçeyi çıkar; kalın ı'nın yerleşmiş geleneksel söyleniş olduğunu söyle, ayn'ın tek başına bunu açıklamadığını örneklerle belirt.",
+      "kaynaklar": [
+        "TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu (mütevazı; tabi, mani, vaki, mevzi maddeleri: hepsi Arapça ayn ile biter, ince i ile yazılır)",
+        "Nişanyan Sözlük (mevzi, Ar. mawḍiʿ, √wḍʿ)"
+      ],
+      "alanlar": {
+        "hikaye": "<p>\"Mütevazı\" kelimesinin içinde \"kendini yere koymak\" fikri saklıdır. Kelime, Arapça √wḍʿ \"koymak, yere indirmek\" kökünden gelir. Bu kökten türeyen <em>tawāḍuʿ</em>, kişinin kendini olduğundan aşağıda tutması, yani alçak gönüllülüktür; Türkçeye \"tevazu\" olarak geçmiştir. <em>Mutawāḍiʿ</em> ise bu erdeme sahip olan, yani mütevazı kişidir.</p><p>Aynı kök Türkçede şaşırtıcı yerlerde karşımıza çıkar: \"vaziyet\" bir şeyin konuluş biçimi, \"mevzu\" konulmuş şey, yani konu demektir.</p><p>Kelimenin yazımı sık karıştırılır. TDK'ye göre doğrusu \"mütevazı\"dır, \"mütevazi\" yanlıştır. Kalın ı, kelimenin Osmanlı Türkçesinden beri yerleşmiş geleneksel söylenişini yansıtır; bu yüzden son hece \"zı\" diye kalın söylenir. (Sondaki <em>ayn</em> sesi tek başına bunu açıklamaz: <em>tâbi</em>, <em>mani</em>, <em>vaki</em>, <em>mevzi</em> gibi ayn ile biten kelimeler ince i ile yazılır.)</p>"
+      }
+    },
+    {
+      "kelime": "orkide",
+      "adres": "orkide",
+      "tur": "derinlik",
+      "onem": "düşük",
+      "aciklama": "Hikâye salebi orkidenin \"yerli adı\" olarak anıyor ama salep kelimesinin kendisinin de aynı benzetmeye dayandığını söylemiyor. Salep, Arapça saḥlab'dan gelir; OED ve Wiktionary'ye göre saḥlab, ḫuṣā aṯ-ṯaʿlab (ḫuṣyat aṯ-ṯaʿlab) \"tilki hayaları\" ifadesinin kısalmasıdır ve adı çift yumrudan alır. Yani Yunanca órkhis ile Arapça kaynaklı salep, birbirinden bağımsız olarak aynı benzetmeyi yapar.",
+      "oneri": "Son paragrafa salebin Arapça \"tilki hayaları\" kökenini ekle; akraba listesindeki salep bağını gerekçelendirir.",
+      "kaynaklar": [
+        "Wiktionary, salep (Türkçe: Osmanlıca sālep < Arapça ḫuṣyat aṯ-ṯaʿlab \"tilki hayası\"; İngilizce: OED'ye atıfla saḥlab < ḵuṣā aṯ-ṯaʿlab): https://en.wiktionary.org/wiki/salep",
+        "Merriam-Webster, salep"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Zarafetin simgesi sayılan orkidenin adı, kulağa hiç de zarif gelmeyen bir yerden gelir. Kelime Fransızca <em>orchidée</em> yoluyla Türkçeye geçmiştir; kökünde Antik Yunanca <em>órkhis</em> vardır. Bu kelimenin ilk anlamı “testis”tir, yani erkek üreme bezi.</p><p>Neden böyle bir ad? Sözlüklerin açıklaması bitkinin toprak altındaki kısmında: Bazı orkide türlerinin yan yana duran iki yumru kökü, eskilere bu organı hatırlatmış. Yunanlılar bitkiye bu benzetmeyle <em>órkhis</em> dedi; Latince <em>orchis</em> adını aynen aldı.</p><p>Bilim dünyası bitki ailesine önce <em>Orchideae</em>, daha sonra <em>Orchidaceae</em> adını verdi; Fransızca <em>orchidée</em> ve İngilizce <em>orchid</em> bu bilimsel addan türedi. Böylece eski bir benzetme, vitrinlerde satılan en şık saksı çiçeğinin adına dönüştü.</p><p>Türkçede orkidenin bir de yerli adı var: Bazı orkide türlerinin yumrusundan <em>salep</em> elde edilir; bu yüzden orkideler Türkçede <em>salepgiller</em> ailesinde anılır. Asıl şaşırtıcı olan, <em>salep</em> kelimesinin de aynı benzetmeyi taşımasıdır: Kelime Arapça <em>saḥlab</em>'dan gelir; bu da <em>ḫuṣā aṯ-ṯaʿlab</em> \"tilki hayaları\" ifadesinin kısalmışıdır. Yani Yunanlar da Araplar da bu çiftli yumruya aynı organın adını vermiştir; orkide ile kış akşamı içtiğimiz salep, aynı benzetmenin iki dildeki torunlarıdır.</p>"
+      }
+    },
+    {
+      "kelime": "Medine",
+      "adres": "medine",
+      "tur": "derinlik",
+      "onem": "düşük",
+      "aciklama": "Kayıt, madīna'nın Aramice məḏīntā'dan geldiğini söylüyor ama Aramice kelimenin kökenini vermiyor. American Heritage Dictionary'ye göre Aramice mədīntā \"yargı alanı, bölge\" anlamındadır ve dān \"yargılamak, yönetmek\" (√dyn) fiilinden türemiştir; Wiktionary de İbranice מדינה için aynı kökü ve \"hüküm verilen yer\" anlamını verir. Yani \"şehir\"in en eski anlamı \"yargı bölgesi\"dir; Arapçadaki √mdn kökü, alıntı kelimeden sonradan çıkarılmış ikincil bir köktür.",
+      "oneri": "Hikâyeye ve zincirin ilk adımına Aramice √dyn \"yargılamak\" kökünü ve \"yargı bölgesi\" anlamını ekle. (Aynı bilgi medeni kaydına da kısa bir cümleyle eklenebilir.)",
+      "kaynaklar": [
+        "American Heritage Dictionary, medina (Arabic madīna < Aramaic mədīntā \"jurisdiction, district\" < dān \"to judge, administer\"; Semitic roots: dyn)",
+        "Wiktionary, İbranice מדינה (√d-y-n; Aramice məḏīntā'dan alıntı olası)"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Dünyada adı doğrudan “Şehir” olan pek az yer vardır; Medine bunlardan biridir. Arapçada <em>madīna</em> “şehir” demektir ve kelimenin Arapçaya Aramiceden (<em>məḏīntā</em>) geçtiği düşünülür. Aramice kelimenin kendisi ise √dyn “yargılamak, hüküm vermek” kökünden gelir ve önce “yargı bölgesi, il” demekti: bir yargıcın hüküm verdiği yer. Arapça kelimeyi alınca m-d-n harflerini yeni bir kök gibi işledi; <em>medeni</em>, <em>temeddün</em>, <em>medeniyet</em> bu ikincil kökten türedi. İbranicedeki <em>medina</em> “devlet” kelimesi de aynı Aramice kelimenin akrabasıdır.</p><p>Şehrin eski adı <em>Yesrib</em>'di; Kur'an'da da bir kez bu adla geçer. Hicretten sonra şehre olumlu anlamlı yeni adlar verildi; bunların en yaygınları <em>Medînetü'n-nebî</em> ya da <em>Medînetü'r-resûl</em>, yani “Peygamber'in şehri”ydi. Bugün şehir en çok kısaca <em>el-Medîne</em>, yani “Şehir” diye anılır. Türkçede sık duyduğun <em>Medine-i Münevvere</em> “nurlu şehir” demektir.</p><p>Kelimenin bugünkü yaygınlığı da şaşırtıcı: Kuzey Afrika şehirlerinde surlarla çevrili eski şehir bölgesine hâlâ <em>medina</em> denir; İngilizce sözlükler de kelimeyi bu anlamla kaydeder. Türkçedeki <em>medeni</em> “şehirli, uygar” ve <em>medeniyet</em> “uygarlık” kelimeleri de aynı “şehir” kelimesinden doğmuştur.</p>",
+        "zincir": [
+          [
+            "Aramice",
+            "dīn “yargılamak” (√dyn) → məḏīntā “yargı bölgesi, il”"
+          ],
+          [
+            "Arapça",
+            "madīna “şehir”"
+          ],
+          [
+            "Arapça",
+            "Madīnat an-nabī / Madīnat ar-rasūl “Peygamber'in şehri” → al-Madīna “Şehir”"
+          ],
+          [
+            "Türkiye Türkçesi",
+            "Medine"
+          ]
+        ]
+      }
+    },
+    {
+      "kelime": "ihtiyar",
+      "adres": "ihtiyar",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "Hikâyenin ilk cümlesi ihtiyar'ı \"seçilmiş\" anlamında sunuyor; oysa Arapça iχtiyār, VIII. kalıp fiilin mastarıdır ve \"seçme, tercih etme\" demektir (kaydın kendi o alanı ve zinciri de böyle diyor). \"Seçilmiş\" anlamı aynı fiilin ortacı muχtār'a (muhtar) aittir. Cümle, iki kelimenin anlamını birbirine karıştırıyor.",
+      "oneri": "İlk cümleyi \"seçme\" anlamına uygun biçimde düzelt; \"seçilmiş\" anlamını muhtar'a bırak.",
+      "kaynaklar": [
+        "Nişanyan Sözlük (ihtiyar: Arapça iχtiyār \"seçme, tercih\"; muhtar: Arapça muχtār \"seçilmiş\")",
+        "TDK Güncel Türkçe Sözlük (ihtiyar, ihtiyarî, muhtar)"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Bir yaşlıya \"ihtiyar\" derken aslında bir \"seçim\"den söz ediyoruz. Kelime Arapça <em>iχtiyār</em> \"seçme, tercih etme\" sözcüğünden gelir; \"seçilmiş\" anlamındaki kelime ise aynı fiilden gelen <em>muχtār</em>, yani muhtardır. Kökü, \"hayır\", \"hayırlı\" kelimelerinde de gördüğümüz √χyr \"iyi olmak\" köküdür: seçmek, iyi olanı ayırmaktır.</p><p>Bu eski anlam bugün de yaşıyor. Okulda \"ihtiyarî ders\" isteğe bağlı ders demektir; hukukta \"ihtiyarî\" kendi isteğiyle yapılan şeyi anlatır.</p><p>Peki \"seçme\" nasıl \"yaşlı\" oldu? Kesin bir kayıt yok, ama en yaygın açıklama şöyledir: Köy ve mahallelerin işlerini görmek için tecrübeli, saygın kişiler seçilirdi ve bunlar çoğu zaman yaşlılardı. Bugün hâlâ muhtarın yanındaki kurula \"ihtiyar heyeti\" denmesi bu bağın izidir. Wiktionary, bu kelimenin Türkçede yaşlı için kullanılan \"aksakal\" sözünün yerini aldığını da not eder.</p><p>Aynı kökten bir kelime daha sınırlarımızdan çıkmadı: \"muhtar\", yani \"seçilmiş kişi\". İhtiyar ile muhtar, aynı seçimin iki yüzüdür.</p>"
+      }
+    },
+    {
+      "kelime": "çile",
+      "adres": "cile",
+      "tur": "aile",
+      "onem": "düşük",
+      "aciklama": "akraba listesinde erbain var; ama erbain Arapça arbaʿīn \"kırk\"tır ve çile'nin kaynağı olan Farsça čihil \"kırk\" ile kökteş değildir, yalnız eş anlamlıdır (hikâye de bunu \"aynı anlama gelen Arapça kelime\" diye doğru anlatıyor). akraba alanı aynı kökten kelimeler içindir.",
+      "oneri": "erbain'i akraba listesinden çıkar.",
+      "kaynaklar": [
+        "Nişanyan Sözlük (çile: Farsça čilla < čihil \"kırk\"; erbain: Arapça arbaʿīn \"kırk\")",
+        "TDV İslâm Ansiklopedisi, \"Çile\" maddesi (erbaîn'i eş anlamlı Arapça terim olarak anar)"
+      ],
+      "alanlar": {
+        "akraba": [
+          "çilekeş",
+          "çilehane"
+        ]
+      }
+    }
+  ],
+  "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-13.json"
+}
