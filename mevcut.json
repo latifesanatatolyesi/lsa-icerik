@@ -584,6 +584,14 @@
   {
    "slug": "tirat-nasil-calisilir",
    "baslik": "Tirat Nasıl Çalışılır? İlk Okumadan Sahneye 8 Adım"
+  },
+  {
+   "slug": "sunuma-nasil-baslanir",
+   "baslik": "Sunuma Nasıl Başlanır? İlk 60 Saniye İçin 7 Teknik"
+  },
+  {
+   "slug": "oyunculuk-egzersizleri",
+   "baslik": "Oyunculuk Egzersizleri: Evde Yapabileceğin 12 Çalışma"
   }
  ],
  "tiratlar": [
@@ -593,6 +601,7 @@
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
   "Bebek Evi | Nora | Henrik İbsen",
+  "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Bir Evlenme Teklifi | Anton Çehov",
   "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
@@ -619,6 +628,7 @@
   "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
   "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
+  "Hortlaklar | Bayan Alving (Helene Alving) | Henrik İbsen",
   "Hürrem Sultan | Hürrem | Orhan Asena",
   "Hırçın Kız (Petruchio) | Petruchio | William Shakespeare",
   "Hırçın Kız | Katherina | William Shakespeare",
@@ -670,6 +680,7 @@
   "Romeo ve Juliet (İksir) | Juliet | William Shakespeare",
   "Romeo ve Juliet | W. Shakespeare",
   "Satıcının Ölümü (Linda) | Linda | Arthur Miller",
+  "Satıcının Ölümü (Willy) | Willy Loman | Arthur Miller",
   "Sersem Kocanın Kurnaz Karısı | Tomas Fasülyeciyan | Haldun Taner",
   "Sevgili Doktor | Anton Çehov",
   "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
@@ -692,13 +703,15 @@
   "Ölçüye Ölçü | Isabella | William Shakespeare",
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
-  "Üç Kız Kardeş (İrina) | İrina | Anton Çehov"
+  "Üç Kız Kardeş (İrina) | İrina | Anton Çehov",
+  "İvanov | Nikolay Alekseyeviç İvanov | Anton Çehov"
  ],
  "siirler": [
   "Albatros | Charles Baudelaire",
   "Anadolu | Ahmed Arif",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
+  "Atlının Şarkısı | Federico García Lorca",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
   "Bayrak | Arif Nihat Asya",
@@ -729,6 +742,7 @@
   "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
+  "Kerem Gibi | Nâzım Hikmet Ran",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Lavinia | Özdemir Asaf",
@@ -739,6 +753,7 @@
   "Nergisler | William Wordsworth",
   "O İyi Geceye Uysalca Girme | Dylan Thomas",
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
+  "Otopsikografi | Fernando Pessoa",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
@@ -753,6 +768,7 @@
   "Sonbahar Şarkısı | Paul Verlaine",
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
+  "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
@@ -805,6 +821,7 @@
   "bungalov",
   "cehennem",
   "davar",
+  "dağarcık",
   "defter",
   "deli",
   "demagoji",
@@ -840,9 +857,11 @@
   "gazoz",
   "gebe",
   "gebermek",
+  "gedik",
   "gerzek",
   "gönül",
   "gıdı",
+  "halis",
   "hasım",
   "hayal",
   "hazine",
@@ -851,6 +870,7 @@
   "hindi",
   "hoparlör",
   "hoşaf",
+  "huni",
   "husumet",
   "husus",
   "hususi",
@@ -869,20 +889,26 @@
   "kalem",
   "kanepe",
   "kapora",
+  "kara",
   "karakter",
+  "karaltı",
   "karantina",
   "karat",
   "kardeş",
   "karın",
+  "katil",
   "kaygı",
+  "kayyum",
   "kelime",
   "kerata",
   "kilise",
+  "kirpik",
   "kitap",
   "klarnet",
   "komedi",
   "konak",
   "kondüktör",
+  "kongre",
   "konuk",
   "koreografi",
   "kostüm",
@@ -898,6 +924,7 @@
   "kâğıt",
   "köle",
   "kürdan",
+  "küsur",
   "kıyafet",
   "latife",
   "lavabo",
@@ -907,6 +934,8 @@
   "maalesef",
   "magazin",
   "mahsus",
+  "mahzun",
+  "malum",
   "manyak",
   "maval",
   "mağaza",
@@ -916,15 +945,19 @@
   "merhaba",
   "meyhane",
   "meze",
+  "meşale",
   "milat",
   "muhabere",
   "muharebe",
   "muhatap",
   "muhtar",
+  "mutabık",
+  "muzır",
   "müddet",
   "mühlet",
   "mülteci",
   "mürteci",
+  "müteakip",
   "mütevazı",
   "müthiş",
   "mızıkçı",
@@ -1008,7 +1041,9 @@
   "çikolata",
   "çile",
   "çorba",
+  "çığır",
   "öfke",
+  "öpücük",
   "öğrenci",
   "öğrenim",
   "öğretim",
@@ -1033,6 +1068,7 @@
   "atinali-timon",
   "ayi-smirnov",
   "bebek-evi-nora",
+  "ben-anadolu-andromakhe",
   "bir-evlenme-teklifi-lomov",
   "bir-yaz-gecesi-ruyasi-bottom",
   "bir-yaz-gecesi-ruyasi-helena",
@@ -1074,6 +1110,7 @@
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
   "hircin-kiz-petruchio",
+  "hortlaklar-bayan-alving-helene-alving",
   "hurrem-sultan",
   "ii-richard-john-of-gaunt",
   "ii-richard-kral-richard",
@@ -1082,6 +1119,7 @@
   "iv-henry-1-bolum-falstaff",
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
   "iv-murat-sultan-murat",
+  "ivanov-nikolay-alekseyevic-ivanov",
   "julius-caesar-antonius",
   "julius-caesar-brutus",
   "julius-caesar-cassius",
@@ -1140,6 +1178,7 @@
   "romeo-ve-juliet-kralice-mab-mercutio",
   "saticinin-olumu-biff",
   "saticinin-olumu-linda",
+  "saticinin-olumu-willy-willy-loman",
   "sersem-kocanin-kurnaz-karisi-tomas-fasulyeciyan",
   "sevgili-doktor-anlatici-aksirik",
   "sezuan-in-iyi-insani-shen-te",
@@ -1635,6 +1674,73 @@
    "kelimeler": [
     "şair"
    ]
+  },
+  "kara": {
+   "kok": "kara (siyah)",
+   "kelimeler": [
+    "kara",
+    "karaltı"
+   ]
+  },
+  "√ʿqb": {
+   "kok": "√ʿqb (izlemek, ardından gelmek; topuk)",
+   "kelimeler": [
+    "müteakip"
+   ]
+  },
+  "√ḥzn": {
+   "kok": "√ḥzn (üzülmek, üzmek)",
+   "kelimeler": [
+    "mahzun"
+   ]
+  },
+  "√ʿlm": {
+   "kok": "√ʿlm (bilmek)",
+   "kelimeler": [
+    "malum"
+   ]
+  },
+  "√qtl": {
+   "kok": "√qtl (öldürmek)",
+   "kelimeler": [
+    "katil"
+   ]
+  },
+  "√ṭbq": {
+   "kok": "√ṭbq (örtüşmek, kapak gibi oturmak)",
+   "kelimeler": [
+    "mutabık"
+   ]
+  },
+  "√χlṣ": {
+   "kok": "√χlṣ (arınmak, saf olmak; kurtulmak)",
+   "kelimeler": [
+    "halis"
+   ]
+  },
+  "√ksr": {
+   "kok": "√ksr (kırmak)",
+   "kelimeler": [
+    "küsur"
+   ]
+  },
+  "√qwm": {
+   "kok": "√qwm (ayağa kalkmak, ayakta durmak)",
+   "kelimeler": [
+    "kayyum"
+   ]
+  },
+  "√ḍrr": {
+   "kok": "√ḍrr (zarar vermek)",
+   "kelimeler": [
+    "muzır"
+   ]
+  },
+  "√şʿl": {
+   "kok": "√şʿl (tutuşmak, alevlenmek)",
+   "kelimeler": [
+    "meşale"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -1647,8 +1753,10 @@
   "kelime kökeni",
   "konservatuvar sınavında sorulan sorular",
   "monoton konuşma",
+  "oyunculuk egzersizleri",
   "psikolojik jest",
   "ses ısıtma egzersizleri",
+  "sunuma nasıl başlanır",
   "telefonda etkili konuşma",
   "tirat nasıl çalışılır",
   "tok ses",
