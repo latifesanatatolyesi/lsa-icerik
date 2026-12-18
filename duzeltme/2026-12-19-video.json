@@ -1,0 +1,30 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "multeci",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/C40ytQ0tO2h/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"mülteci\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "murteci",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/C40ytQ0tO2h/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"mürteci\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "naif",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/Cs_PeD4IwIA/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"naif\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
