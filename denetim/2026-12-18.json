@@ -1,0 +1,114 @@
+{
+ "tarih": "2026-12-18",
+ "incelenen": [
+  "naif",
+  "nahif",
+  "mülteci",
+  "mürteci",
+  "müddet",
+  "mühlet",
+  "ajitasyon",
+  "banal",
+  "lümpen",
+  "demagoji",
+  "ortopedik",
+  "plankton",
+  "füniküler",
+  "kuzen",
+  "çay",
+  "muhatap",
+  "ıstırap",
+  "kabza",
+  "kabzımal",
+  "narsist",
+  "baskül",
+  "portmanto",
+  "vernik",
+  "husus",
+  "hususi",
+  "mahsus",
+  "meclis",
+  "tezkere",
+  "emanet",
+  "şair",
+  "füze",
+  "şampiyon",
+  "botoks",
+  "bungalov",
+  "kâğıt",
+  "maalesef",
+  "tevafuk",
+  "tesadüf",
+  "efkâr",
+  "pasaport",
+  "emoji",
+  "alarm",
+  "diva",
+  "müthiş",
+  "stat",
+  "muharebe",
+  "muhabere",
+  "öğrenim",
+  "öğretim",
+  "koreografi"
+ ],
+ "bulgular": [
+  {
+   "kelime": "lümpen",
+   "adres": "lumpen",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "Zincirde ve hikâyede Lumpenproletariat teriminin Marx tarafından “ilk kez 1850'de” kullanıldığı yazıyor. Oysa terim Marx ve Engels'in 1845–46'da yazdığı Die deutsche Ideologie'de (Alman İdeolojisi) geçer ve 1848 tarihli Komünist Manifesto'nun Almanca özgün metninde de vardır (“Das Lumpenproletariat, diese passive Verfaulung der untersten Schichten der alten Gesellschaft…”). 1850 tarihli Die Klassenkämpfe in Frankreich ilk kullanım değil, terimin ayrıntılı işlendiği sonraki bir metindir.",
+   "oneri": "Zincirdeki “(Marx, 1850)” yerine “(Marx ve Engels, Die deutsche Ideologie 1845–46; Komünist Manifesto 1848)” yaz; hikâyedeki ilk kullanım cümlesini düzelt.",
+   "kaynaklar": [
+    "Wikipedia, \"Lumpenproletariat\" (The German Ideology 1845–46'da ilk kullanım; Communist Manifesto 1848): https://en.wikipedia.org/wiki/Lumpenproletariat",
+    "Marxists Internet Archive, Encyclopedia of Marxism, \"Lumpenproletariat\" (terim The German Ideology'de türetildi; sonra Manifesto ve Class Struggles in France): https://www.marxists.org/glossary/terms/l/u.htm",
+    "Manifest der Kommunistischen Partei (1848), Almanca özgün metin, I. bölüm (Wikisource)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Almanca",
+      "Lumpen “paçavra, eski bez; pejmürde kimse”"
+     ],
+     [
+      "Almanca",
+      "Lumpenproletariat “proletaryanın en alt katmanı” (Marx ve Engels, Die deutsche Ideologie 1845–46; Komünist Manifesto 1848)"
+     ],
+     [
+      "Türkiye Türkçesi",
+      "lümpen, lümpen proletarya"
+     ]
+    ],
+    "hikaye": "<p><strong>Lümpen</strong> kelimesi bugün çoğunlukla bir hakaret olarak kullanılır: kaba, görgüsüz, ne yaptığını bilmeyen kişi. Oysa kelimenin ilk anlamı çok daha somuttur: paçavra. Almanca <em>Lumpen</em>, “eski bez, yırtık pırtık kumaş” demektir.</p><p>Terimi ilk kez Marx ve Engels, 1845–46'da yazdıkları <em>Alman İdeolojisi</em>'nde kullandı; 1848'de yayımlanan <em>Komünist Manifesto</em>'da da “eski toplumun en alt katmanlarının edilgen çürümesi” diye anılır. Marx, 1850'de <em>Fransa'da Sınıf Mücadeleleri</em> yazılarında terimi ayrıntılı biçimde işledi. Marx bu kelimeyle, işçi sınıfının da altında kalan, örgütlenmeyen ve her an kimin işine yararsa onun safına geçebilen kesimi anlatıyordu. Nişanyan Sözlük bu kesimi “işe yaramaz berduşlar” diye açıklar.</p><p>Paçavralı proletarya zamanla kısalıp yalnız “lümpen” olarak kaldı. Etymonline'a göre Almancada kelimenin “kaba, kafasız insanlar” anlamı da olduğu için <em>lumpen-</em> öğesi zamanla “aydınlanmamış, görgüsüz” anlamında kullanılmaya başladı. Türkçede de bugün “lümpen tavırlar” derken artık bir sınıftan değil, bir davranış biçiminden söz ederiz. Yani bir kumaş parçası, önce bir toplumsal sınıfın, sonra da bir üslubun adı olmuştur.</p>",
+    "kaynak": "Nişanyan Sözlük (lümpen: Almanca Lumpenproletariat, Marx'ın proletaryanın en alt tabakası için kullandığı terim); Etymonline (lumpenproletariat: Almanca Lumpen “paçavra”); Marxists Internet Archive, Encyclopedia of Marxism (Lumpenproletariat: Die deutsche Ideologie, 1845–46; Komünist Manifesto, 1848; Die Klassenkämpfe in Frankreich, 1850)."
+   }
+  },
+  {
+   "kelime": "müddet",
+   "adres": "muddet",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "Hikâye √mdd ailesinden yalnız med ve temdit'i anıyor. Aynı kökten, günlük dilde çok sık kullanılan ve “uzatmak” anlamıyla şaşırtıcı biçimde bağlanan medet (Arapça madad “yardım”) ve imdat (Arapça imdād, amadda “yardım etti, destek verdi” fiilinin masdarı) da gelir; yardım, “uzatılan el” fikrinden doğar. Arapça mādda “madde” de √mdd köküne bağlanır.",
+   "oneri": "Hikâyeye medet ve imdat bağını ekle (öneri metni alanlarda); akrabaya medet, imdat, madde ekle.",
+   "kaynaklar": [
+    "Küre Ansiklopedi, \"Medet\" (Kubbealtı Lugatı, Nişanyan Sözlük ve TDK'ye dayanarak: Arapça madad < √mdd, madda “uzatmak”): https://kureansiklopedi.com/tr/detay/medet-8dff0",
+    "Wiktionary, \"imdat\" (Osmanlıca imdad < Arapça imdād, amadda'nın masdarı; Redhouse 1890)",
+    "Wiktionary, \"مادة\" (mādda: √mdd, madda “uzatmak”)"
+   ],
+   "alanlar": {
+    "hikaye": "<p><strong>Müddet</strong> dediğimizde aklımıza bir takvim gelir: “Bir müddet bekledik.” Ama kelimenin kökünde aslında bir uzama hareketi saklıdır. Nişanyan Sözlük'e göre müddet, Arapça √mdd kökünden gelen <em>mudda(t)</em> sözcüğünden alınmıştır. Bu kelime “zamanda ya da mekânda uzunluk” demektir; kök fiil <em>madda</em> ise “uzadı, uzattı” anlamındadır.</p><p>Yani müddet, zamanın bir ip gibi uzatılmış hâlidir. Aynı kökten gelen başka kelimeler de bu uzama fikrini taşır: Denizin yükselmesini anlatan <em>med</em> (med cezir), süreyi uzatma anlamındaki <em>temdit</em> gibi. Daha da şaşırtıcısı, “yardım” demek olan <em>medet</em> (Arapça <em>madad</em>) ve <em>imdat</em> (Arapça <em>imdād</em>, “yardım etme”) da aynı kökten gelir: Yardım, darda kalana “uzatılan” eldir. “Medet!” ya da “İmdat!” diye bağıran kişi, kelimenin özünde bir el uzatılmasını istemektedir. Arapça <em>mādda</em> “uzayan şey, öz, cevher” sözcüğünden gelen <em>madde</em> de bu ailedendir.</p><p>Müddet, <strong>mühlet</strong> ile çok sık karıştırılır; çünkü ikisi de zamanla ilgilidir ve sesleri birbirine benzer. Fark şudur: Müddet tarafsız bir süredir, “ne kadar sürdüğü”nü anlatır. Mühlet ise birine tanınan ek zamandır; bir işin yapılması için verilen, sonu belli bir erteleme. “Bir müddet sustu” deriz ama “Borcunu ödemesi için bir ay mühlet verildi” deriz. Kısacası her mühlet bir müddettir; ama her müddet bir mühlet değildir.</p>",
+    "akraba": [
+     "med",
+     "temdit",
+     "müddetçe",
+     "medet",
+     "imdat",
+     "madde"
+    ],
+    "kaynak": "Nişanyan Sözlük (müddet: Arapça mudda(t) “zamanda veya mekânda uzunluk, süre” < √mdd, madda “uzadı”); Küre Ansiklopedi, \"Medet\" (Kubbealtı, Nişanyan, TDK'ye dayanarak: madad < √mdd); Wiktionary (imdat: Arapça imdād < amadda; mādda < √mdd)."
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-18.json"
+}
