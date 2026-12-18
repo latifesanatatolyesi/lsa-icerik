@@ -580,6 +580,10 @@
   {
    "slug": "genizden-konusma-neden-olur-nasil-duzelir",
    "baslik": "Genizden Konuşma Neden Olur, Nasıl Düzelir? 6 Egzersiz"
+  },
+  {
+   "slug": "tirat-nasil-calisilir",
+   "baslik": "Tirat Nasıl Çalışılır? İlk Okumadan Sahneye 8 Adım"
   }
  ],
  "tiratlar": [
@@ -623,6 +627,7 @@
   "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
   "III. Richard | Richard | William Shakespeare",
   "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
+  "IV. Henry, 1. Bölüm (Hotspur) | Hotspur (Henry Percy) | William Shakespeare",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
   "Julius Caesar (Portia) | Portia | William Shakespeare",
@@ -635,6 +640,7 @@
   "Kurban | Güngör Dilmen",
   "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
+  "Köprüden Görünüş (Beatrice) | Beatrice Carbone | Arthur Miller",
   "Küçük Burjuvalar | Maksim Gorki",
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
@@ -690,6 +696,7 @@
  ],
  "siirler": [
   "Albatros | Charles Baudelaire",
+  "Anadolu | Ahmed Arif",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
   "Bana Seni Gerek Seni | Yunus Emre",
@@ -730,6 +737,7 @@
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
+  "O İyi Geceye Uysalca Girme | Dylan Thomas",
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
   "Ozymandias | Percy Bysshe Shelley",
@@ -785,6 +793,7 @@
   "ayyuk",
   "baldız",
   "banal",
+  "baskül",
   "bayram",
   "benzin",
   "bilge",
@@ -814,6 +823,7 @@
   "efkâr",
   "egzoz",
   "ekmek",
+  "emanet",
   "emoji",
   "erkete",
   "evlat",
@@ -842,6 +852,8 @@
   "hoparlör",
   "hoşaf",
   "husumet",
+  "husus",
+  "hususi",
   "hısım",
   "ifade",
   "ihtiyar",
@@ -894,9 +906,11 @@
   "lümpen",
   "maalesef",
   "magazin",
+  "mahsus",
   "manyak",
   "maval",
   "mağaza",
+  "meclis",
   "medeni",
   "mektup",
   "merhaba",
@@ -940,6 +954,7 @@
   "pijama",
   "plankton",
   "portakal",
+  "portmanto",
   "prova",
   "reklam",
   "restoran",
@@ -968,6 +983,7 @@
   "terlik",
   "tesadüf",
   "tevafuk",
+  "tezkere",
   "teşekkür",
   "tirat",
   "tiyatro",
@@ -979,6 +995,7 @@
   "uhde",
   "ukde",
   "ukulele",
+  "vernik",
   "yalnız",
   "yoğurt",
   "yurt",
@@ -1000,6 +1017,7 @@
   "ünlem",
   "ünlü",
   "ıstırap",
+  "şair",
   "şampiyon",
   "şerbet",
   "şifre",
@@ -1062,6 +1080,7 @@
   "iii-richard",
   "iii-richard-lady-anne",
   "iv-henry-1-bolum-falstaff",
+  "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
   "iv-murat-sultan-murat",
   "julius-caesar-antonius",
   "julius-caesar-brutus",
@@ -1077,6 +1096,7 @@
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
   "kizgin-damdaki-kedi-maggie",
+  "kopruden-gorunus-beatrice-beatrice-carbone",
   "kral-john-constance",
   "kral-lear-edmund",
   "kral-lear-firtina",
@@ -1583,6 +1603,38 @@
     "kabza",
     "kabzımal"
    ]
+  },
+  "√χṣṣ": {
+   "kok": "√χṣṣ (ayırmak, özgü kılmak)",
+   "kelimeler": [
+    "husus",
+    "hususi",
+    "mahsus"
+   ]
+  },
+  "√cls": {
+   "kok": "√cls (oturmak)",
+   "kelimeler": [
+    "meclis"
+   ]
+  },
+  "√ḏkr": {
+   "kok": "√ḏkr (anmak, hatırlamak)",
+   "kelimeler": [
+    "tezkere"
+   ]
+  },
+  "√ʾmn": {
+   "kok": "√ʾmn (güvenmek, inanmak)",
+   "kelimeler": [
+    "emanet"
+   ]
+  },
+  "√şʿr": {
+   "kok": "√şʿr (şiir söylemek; geleneksel olarak “sezmek, bilmek”)",
+   "kelimeler": [
+    "şair"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -1598,6 +1650,7 @@
   "psikolojik jest",
   "ses ısıtma egzersizleri",
   "telefonda etkili konuşma",
+  "tirat nasıl çalışılır",
   "tok ses",
   "şiir nasıl okunur"
  ]
