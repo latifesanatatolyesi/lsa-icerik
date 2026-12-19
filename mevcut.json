@@ -600,6 +600,10 @@
   {
    "slug": "ses-projeksiyonu-bagirmadan-sesini-duyurmak",
    "baslik": "Ses Projeksiyonu Nedir? Bağırmadan Sesini Duyurmanın 8 Yolu"
+  },
+  {
+   "slug": "kadin-tiratlari-sinav-icin-oneriler",
+   "baslik": "Kadın Tiratları: Sınav İçin Öneriler ve Seçim Rehberi"
   }
  ],
  "tiratlar": [
@@ -615,6 +619,7 @@
   "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Titania) | Titania | William Shakespeare",
   "Biraz Gelir misiniz? | Aziz Nesin",
+  "Bütün Oğullarım (Chris) | Chris Keller | Arthur Miller",
   "Cadı Kazanı (Abigail) | Abigail Williams | Arthur Miller",
   "Cadı Kazanı | John Proctor | Arthur Miller",
   "Cesaret Ana ve Çocukları | B. Brecht",
@@ -622,6 +627,7 @@
   "Danton’un Ölümü | G. Büchner",
   "Doktor Faustus | Faustus | Christopher Marlowe",
   "Don Juan | Don Juan | Molière",
+  "Doña Rosita la Soltera (Rosita) | Rosita | Federico García Lorca",
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
@@ -753,6 +759,7 @@
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
+  "Hürriyete Doğru | Orhan Veli Kanık",
   "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
@@ -793,11 +800,13 @@
   "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
   "Yaşamaya Dair | Nâzım Hikmet Ran",
   "Yelken | Mihail Lermontov",
+  "Yüreğimde Ağlıyor (Il pleure dans mon cœur) | Paul Verlaine",
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
   "Çağırayım Mevlâm Seni | Yunus Emre",
   "Ölüm İçin Duramadığımdan | Emily Dickinson",
   "Üvercinka | Cemal Süreya",
+  "Üçüncü Şahsın Şiiri | Attilâ İlhan",
   "İstanbul'u Dinliyorum | Orhan Veli Kanık",
   "İstiklâl Marşı | Mehmet Âkif Ersoy",
   "İthaka | Konstantinos Kavafis"
@@ -808,6 +817,7 @@
   "Medine",
   "abajur",
   "ahbap",
+  "ahkâm",
   "ajitasyon",
   "aktör",
   "alarm",
@@ -852,6 +862,7 @@
   "drama",
   "dumur",
   "dâhi",
+  "düstur",
   "düş",
   "düşünmek",
   "efkâr",
@@ -877,12 +888,15 @@
   "foya",
   "füniküler",
   "füze",
+  "gassal",
   "gazoz",
   "gebe",
   "gebermek",
   "gedik",
   "gerzek",
   "geyşa",
+  "gezegen",
+  "gömlek",
   "gönül",
   "gıdı",
   "halis",
@@ -890,6 +904,7 @@
   "hayal",
   "hazine",
   "haziran",
+  "hergele",
   "herkes",
   "hindi",
   "hoparlör",
@@ -901,6 +916,7 @@
   "hısım",
   "ifade",
   "ihtiyar",
+  "inkılap",
   "jenerik",
   "jest",
   "jilet",
@@ -983,6 +999,7 @@
   "müddet",
   "mühlet",
   "mülteci",
+  "müptela",
   "mürteci",
   "müteakip",
   "mütevazı",
@@ -1028,6 +1045,8 @@
   "salata",
   "salça",
   "sandviç",
+  "saye",
+  "serbest",
   "seyran",
   "silüet",
   "stat",
@@ -1041,6 +1060,7 @@
   "takdir",
   "tarçın",
   "tavla",
+  "tazyik",
   "taşra",
   "telefon",
   "tellak",
@@ -1110,6 +1130,7 @@
   "bir-yaz-gecesi-ruyasi-puck",
   "bir-yaz-gecesi-ruyasi-titania",
   "biraz-gelir-misiniz-mateh",
+  "butun-ogullarim-chris-chris-keller",
   "cadi-kazani-abigail-abigail-williams",
   "cadi-kazani-john-proctor",
   "cesaret-ana-ve-cocuklari",
@@ -1119,6 +1140,7 @@
   "danton-un-olumu",
   "doktor-faustus",
   "don-juan",
+  "dona-rosita-la-soltera-rosita",
   "dugun-sarkisi-kadin",
   "eski-fotograflar-kadin",
   "evlenme-agafya-tihonovna",
@@ -1336,7 +1358,8 @@
   "köŋül": {
    "kok": "köŋül (göğüs)",
    "kelimeler": [
-    "gönül"
+    "gönül",
+    "gömlek"
    ]
   },
   "manía": {
@@ -1870,6 +1893,66 @@
    "kelimeler": [
     "zıkkım"
    ]
+  },
+  "χar": {
+   "kok": "χar (eşek) + gala (sürü)",
+   "kelimeler": [
+    "hergele"
+   ]
+  },
+  "√ġsl": {
+   "kok": "√ġsl (yıkamak)",
+   "kelimeler": [
+    "gassal"
+   ]
+  },
+  "√blw": {
+   "kok": "√blw (sınamak, belaya uğratmak)",
+   "kelimeler": [
+    "müptela"
+   ]
+  },
+  "√qlb": {
+   "kok": "√qlb (çevirmek, ters döndürmek)",
+   "kelimeler": [
+    "inkılap"
+   ]
+  },
+  "√ḥkm": {
+   "kok": "√ḥkm (yargılamak, hükmetmek)",
+   "kelimeler": [
+    "ahkâm"
+   ]
+  },
+  "bastan": {
+   "kok": "sar (baş) + bastan (bağlamak)",
+   "kelimeler": [
+    "serbest"
+   ]
+  },
+  "gez-": {
+   "kok": "gez- (dolaşmak)",
+   "kelimeler": [
+    "gezegen"
+   ]
+  },
+  "sāya": {
+   "kok": "sāya (gölge)",
+   "kelimeler": [
+    "saye"
+   ]
+  },
+  "dast": {
+   "kok": "dast (el) + āvar (sahip)",
+   "kelimeler": [
+    "düstur"
+   ]
+  },
+  "√ḍyq": {
+   "kok": "√ḍyq (darlaşmak, sıkışmak)",
+   "kelimeler": [
+    "tazyik"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -1879,6 +1962,7 @@
   "asansör konuşması",
   "dolgu kelimeleri",
   "genizden konuşma",
+  "kadın tiratları",
   "kalem egzersizi",
   "kelime kökeni",
   "konservatuvar sınavında sorulan sorular",
