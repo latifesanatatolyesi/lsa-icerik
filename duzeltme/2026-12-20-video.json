@@ -1,0 +1,30 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "arefe",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/C5RGxs7tZp9/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"arefe\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "baharat",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/DFLLL4JNwpH/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"baharat\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "embesil",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/C5dw-66tCwk/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"embesil\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
