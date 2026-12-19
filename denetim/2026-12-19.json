@@ -1,0 +1,93 @@
+{
+ "tarih": "2026-12-19",
+ "incelenen": [
+  "arefe",
+  "peyderpey",
+  "seyran",
+  "pantufla",
+  "geyşa",
+  "şecere",
+  "estağfurullah",
+  "lağvetmek",
+  "feyiz",
+  "endaze",
+  "fahiş",
+  "taşra",
+  "baharat",
+  "varoş",
+  "embesil",
+  "murdar",
+  "çirkef",
+  "mahsur",
+  "foya",
+  "zıkkım",
+  "gömlek",
+  "hergele",
+  "gassal",
+  "müptela",
+  "inkılap",
+  "ahkâm",
+  "serbest",
+  "gezegen",
+  "saye",
+  "düstur",
+  "tazyik",
+  "öpücük",
+  "kara",
+  "karaltı",
+  "kirpik",
+  "çığır",
+  "gedik",
+  "dağarcık",
+  "kongre",
+  "huni",
+  "müteakip",
+  "mahzun",
+  "malum",
+  "katil",
+  "mutabık",
+  "halis",
+  "küsur",
+  "kayyum",
+  "muzır",
+  "meşale"
+ ],
+ "bulgular": [
+  {
+   "kelime": "gezegen",
+   "adres": "gezegen",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Akraba listesinde “seyyare” var; oysa seyyare Türkçe gez- kökünden değil, Arapça √syr “yürümek, yol almak” kökünden gelir (sayyāra < sayyār “çok yol alan”; “gezegen” anlamı kawkab sayyār “gezen yıldız” ifadesinden). Yani gezegenin etimolojik akrabası değil, anlamdaş karşılığıdır; hikâyede doğru biçimde “Arapçadaki karşılığı” olarak anlatılıyor. Akraba listesinde kalırsa sitede gez- ailesiyle √syr ailesi (seyran, seyir, seyirci) birbirine karışır.",
+   "oneri": "gezegen'in akraba listesinden “seyyare”yi çıkar; seyyare istenirse √syr ailesine (seyran'ın akrabalarına) eklenebilir.",
+   "kaynaklar": [
+    "Wiktionary, سيارة (sayyāra): kök س ي ر, sayyār “çok yol alan” + -a; “gezegen” anlamı kawkab sayyār “gezen yıldız”tan (eskimiş): https://en.wiktionary.com/wiki/%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9",
+    "Nişanyan Sözlük, gezegen maddesi (krş. Arapça seyyāre < seyr; karşılaştırma notu, türetme değil)"
+   ],
+   "alanlar": {
+    "akraba": [
+     "gezgin",
+     "gezi",
+     "gezinti"
+    ]
+   }
+  },
+  {
+   "kelime": "geyşa",
+   "adres": "geysa",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Akraba listesindeki “maiko” (舞妓: mai 舞 “dans” + ko 妓 “eğlence kadını”) geisha 芸者 kelimesinin gei 芸 ya da sha 者 öğelerinden hiçbirini taşımaz; aynı kökten değildir, yalnız aynı meslek dünyasından bir terimdir. “geiko” (芸妓) ise gei 芸 öğesini paylaştığı için akraba sayılabilir. Hikâyedeki anlatım doğru; sorun yalnız akraba alanında.",
+   "oneri": "Akraba listesini yalnız “geiko” olarak bırak; maiko hikâyede ilişkili terim olarak kalabilir.",
+   "kaynaklar": [
+    "Wiktionary, 舞妓 (maiko: 舞 “dans” + 妓 “kadın eğlence sanatçısı”) ve 芸妓 (geiko); Wiktionary, 芸者 (geisha: 芸 + 者)"
+   ],
+   "alanlar": {
+    "akraba": [
+     "geiko"
+    ]
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-19.json"
+}
