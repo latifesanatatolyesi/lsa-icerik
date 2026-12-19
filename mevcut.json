@@ -604,6 +604,14 @@
   {
    "slug": "kadin-tiratlari-sinav-icin-oneriler",
    "baslik": "Kadın Tiratları: Sınav İçin Öneriler ve Seçim Rehberi"
+  },
+  {
+   "slug": "kisaltmalar-nasil-okunur",
+   "baslik": "Kısaltmalar Nasıl Okunur? TDK'ye mi, TDK'ya mı?"
+  },
+  {
+   "slug": "epik-tiyatro-nedir-brecht",
+   "baslik": "Epik Tiyatro Nedir? Brecht, Yabancılaştırma ve 5 Egzersiz"
   }
  ],
  "tiratlar": [
@@ -680,12 +688,14 @@
   "Medea | Seneca",
   "Midas'ın Kulakları (Berber) | Berber | Güngör Dilmen",
   "Misantrop | Alceste | Molière",
+  "Mutlu Günler (Winnie) | Winnie | Samuel Beckett",
   "Müfettiş (Belediye Başkanı) | Belediye Başkanı | Nikolay Gogol",
   "Nemrut | Gülşah Banda",
   "On İkinci Gece (Malvolio) | Malvolio | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
   "Othello (Emilia) | Emilia | William Shakespeare",
   "Othello | Othello | William Shakespeare",
+  "Peer Gynt (Soğan) | Peer Gynt | Henrik İbsen",
   "Phaidra | Phèdre | Jean Racine",
   "Roberto Zucco | B.-M. Koltès",
   "Romeo ve Juliet (Balkon) | Juliet | William Shakespeare",
@@ -704,7 +714,9 @@
   "Sonu İyi Biten İyidir | Helena | William Shakespeare",
   "Sırça Hayvan Koleksiyonu (Amanda) | Amanda | Tennessee Williams",
   "Sırça Hayvan Koleksiyonu | Tom | Tennessee Williams",
+  "Tartuffe (Dorine) | Dorine | Molière",
   "Tartuffe | Orgon | Molière",
+  "Taziye (Heja) | Heja | Murathan Mungan",
   "V. Henry | Kral Henry | William Shakespeare",
   "VIII. Henry (Kraliçe Katherine) | Kraliçe Katherine | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
@@ -740,6 +752,7 @@
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
+  "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Davet | Nâzım Hikmet Ran",
@@ -783,6 +796,7 @@
   "Salkımsöğüt | Nâzım Hikmet Ran",
   "Sarhoş Olun | Charles Baudelaire",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
+  "Sevgi Duvarı | Can Yücel",
   "Sisler Bulvarı | Attilâ İlhan",
   "Sizi Sevdim | Aleksandr Puşkin",
   "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
@@ -790,6 +804,7 @@
   "Sonbahar Şarkısı | Paul Verlaine",
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
+  "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
@@ -809,13 +824,15 @@
   "Üçüncü Şahsın Şiiri | Attilâ İlhan",
   "İstanbul'u Dinliyorum | Orhan Veli Kanık",
   "İstiklâl Marşı | Mehmet Âkif Ersoy",
-  "İthaka | Konstantinos Kavafis"
+  "İthaka | Konstantinos Kavafis",
+  "Şehir (Η Πόλις) | Konstantinos Kavafis"
  ],
  "kelimeler": [
   "Alparslan",
   "Ayrılık Çeşmesi",
   "Medine",
   "abajur",
+  "acayip",
   "ahbap",
   "ahkâm",
   "ajitasyon",
@@ -833,15 +850,19 @@
   "avukat",
   "ayna",
   "ayyuk",
+  "aşüfte",
   "baharat",
   "baldız",
   "banal",
   "baskül",
   "bayram",
+  "bendeniz",
   "benzin",
+  "beynelmilel",
   "bilge",
   "bilgi",
   "bilim",
+  "birader",
   "botoks",
   "boykot",
   "budala",
@@ -855,6 +876,7 @@
   "derbi",
   "diksiyon",
   "diploma",
+  "dirayet",
   "diva",
   "divan",
   "dolap",
@@ -871,6 +893,7 @@
   "emanet",
   "embesil",
   "emoji",
+  "enayi",
   "endaze",
   "erkete",
   "estağfurullah",
@@ -878,7 +901,9 @@
   "eylül",
   "eşofman",
   "fahiş",
+  "falan",
   "falso",
+  "feraset",
   "feyiz",
   "filinta",
   "fitil",
@@ -985,7 +1010,10 @@
   "medeni",
   "mektup",
   "merhaba",
+  "mest",
+  "metres",
   "meyhane",
+  "meymenet",
   "meze",
   "meşale",
   "milat",
@@ -1029,6 +1057,7 @@
   "pavyon",
   "pazartesi",
   "perde",
+  "peydah",
   "peyderpey",
   "pijama",
   "plankton",
@@ -1064,6 +1093,7 @@
   "taşra",
   "telefon",
   "tellak",
+  "tenzih",
   "terlik",
   "tesadüf",
   "tevafuk",
@@ -1076,6 +1106,8 @@
   "tsunami",
   "tuğra",
   "tütün",
+  "tıynet",
+  "ucube",
   "uhde",
   "ukde",
   "ukulele",
@@ -1083,12 +1115,16 @@
   "vernik",
   "yalnız",
   "yoğurt",
+  "yuhalamak",
   "yurt",
   "yürek",
+  "zede",
   "zembil",
   "ziyaret",
   "zıkkım",
   "zırnık",
+  "zıvana",
+  "çapkın",
   "çarşamba",
   "çay",
   "çikolata",
@@ -1218,6 +1254,7 @@
   "misantrop-alceste",
   "mufettis-belediye-baskani",
   "mufettis-osip",
+  "mutlu-gunler-winnie",
   "nemrut",
   "ofke-jimmy",
   "olcuye-olcu-isabella",
@@ -1227,6 +1264,7 @@
   "othello",
   "othello-emilia",
   "othello-iago",
+  "peer-gynt-sogan",
   "phaidra-ph-dre",
   "roberto-zucco",
   "romeo-ve-juliet",
@@ -1247,6 +1285,8 @@
   "size-nasil-geliyorsa-rosalind",
   "sonu-iyi-biten-iyidir-helena",
   "tartuffe",
+  "tartuffe-dorine",
+  "taziye-heja",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
   "uc-kiz-kardes-olga",
@@ -1927,7 +1967,8 @@
   "bastan": {
    "kok": "sar (baş) + bastan (bağlamak)",
    "kelimeler": [
-    "serbest"
+    "serbest",
+    "bendeniz"
    ]
   },
   "gez-": {
@@ -1953,6 +1994,115 @@
    "kelimeler": [
     "tazyik"
    ]
+  },
+  "mast": {
+   "kok": "mast (sarhoş)",
+   "kelimeler": [
+    "mest"
+   ]
+  },
+  "paydā": {
+   "kok": "paydā (görünen, apaçık)",
+   "kelimeler": [
+    "peydah"
+   ]
+  },
+  "zadan": {
+   "kok": "zadan (vurmak)",
+   "kelimeler": [
+    "zede"
+   ]
+  },
+  "√nzh": {
+   "kok": "√nzh (kötü ve nahoş şeyden uzak olmak, arı olmak)",
+   "kelimeler": [
+    "tenzih"
+   ]
+  },
+  "√dry": {
+   "kok": "√dry (bilmek)",
+   "kelimeler": [
+    "dirayet"
+   ]
+  },
+  "√ṭyn": {
+   "kok": "√ṭyn (çamur, balçık)",
+   "kelimeler": [
+    "tıynet"
+   ]
+  },
+  "√frs": {
+   "kok": "√frs (tafarrasa: dikkatle bakmak, inceden incelemek)",
+   "kelimeler": [
+    "feraset"
+   ]
+  },
+  "√ymn": {
+   "kok": "√ymn (sağ, sağ taraf; uğur, bereket)",
+   "kelimeler": [
+    "meymenet"
+   ]
+  },
+  "magister": {
+   "kok": "magister (yönetici, usta, öğretmen)",
+   "kelimeler": [
+    "metres"
+   ]
+  },
+  "fulān": {
+   "kok": "fulān (filanca kişi)",
+   "kelimeler": [
+    "falan"
+   ]
+  },
+  "√ʿcb": {
+   "kok": "√ʿcb (şaşmak, hayret etmek)",
+   "kelimeler": [
+    "ucube",
+    "acayip"
+   ]
+  },
+  "yuh": {
+   "kok": "yuh (kınama ünlemi)",
+   "kelimeler": [
+    "yuhalamak"
+   ]
+  },
+  "çap-": {
+   "kok": "çap- (hızla gitmek, akın etmek)",
+   "kelimeler": [
+    "çapkın"
+   ]
+  },
+  "ʾanā": {
+   "kok": "ʾanā (ben)",
+   "kelimeler": [
+    "enayi"
+   ]
+  },
+  "āşuftan": {
+   "kok": "āşuftan (sarsılmak, karışmak)",
+   "kelimeler": [
+    "aşüfte"
+   ]
+  },
+  "birādar": {
+   "kok": "birādar (erkek kardeş)",
+   "kelimeler": [
+    "birader"
+   ]
+  },
+  "zabān": {
+   "kok": "zabān (dil)",
+   "kelimeler": [
+    "zıvana"
+   ]
+  },
+  "√mll": {
+   "kok": "√mll / milla (din topluluğu, millet)",
+   "kelimeler": [
+    "beynelmilel"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -1961,11 +2111,13 @@
   "artikülasyon nedir",
   "asansör konuşması",
   "dolgu kelimeleri",
+  "epik tiyatro nedir",
   "genizden konuşma",
   "kadın tiratları",
   "kalem egzersizi",
   "kelime kökeni",
   "konservatuvar sınavında sorulan sorular",
+  "kısaltmalar nasıl okunur",
   "monoton konuşma",
   "oyunculuk egzersizleri",
   "psikolojik jest",
