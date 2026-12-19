@@ -592,6 +592,14 @@
   {
    "slug": "oyunculuk-egzersizleri",
    "baslik": "Oyunculuk Egzersizleri: Evde Yapabileceğin 12 Çalışma"
+  },
+  {
+   "slug": "artikulasyon-nedir",
+   "baslik": "Artikülasyon Nedir? Ses Organları ve 6 Egzersiz"
+  },
+  {
+   "slug": "ses-projeksiyonu-bagirmadan-sesini-duyurmak",
+   "baslik": "Ses Projeksiyonu Nedir? Bağırmadan Sesini Duyurmanın 8 Yolu"
   }
  ],
  "tiratlar": [
@@ -622,6 +630,7 @@
   "Fırtına (Caliban) | Caliban | William Shakespeare",
   "Fırtına (Prospero) | Prospero | William Shakespeare",
   "Geyikler Lanetler | Murathan Mungan",
+  "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
   "Halk Düşmanı | Doktor Stockmann | Henrik İbsen",
   "Hamlet (Kralın Duası) | Claudius | William Shakespeare",
@@ -693,10 +702,12 @@
   "V. Henry | Kral Henry | William Shakespeare",
   "VIII. Henry (Kraliçe Katherine) | Kraliçe Katherine | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
+  "Vanya Dayı (Yelena) | Yelena Andreyevna | Anton Çehov",
   "Vanya Dayı | Anton Çehov",
   "Venedik Taciri (Portia) | Portia | William Shakespeare",
   "Venedik Taciri (Shylock) | Shylock | William Shakespeare",
   "Verona'nın İki Beyefendisi (Julia) | Julia | William Shakespeare",
+  "Verona'nın İki Beyefendisi (Launce) | Launce | William Shakespeare",
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Yerma | Yerma | Federico García Lorca",
@@ -704,7 +715,8 @@
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
   "Üç Kız Kardeş (İrina) | İrina | Anton Çehov",
-  "İvanov | Nikolay Alekseyeviç İvanov | Anton Çehov"
+  "İvanov | Nikolay Alekseyeviç İvanov | Anton Çehov",
+  "İçerdekiler (Tutuklu) | Tutuklu | Melih Cevdet Anday"
  ],
  "siirler": [
   "Albatros | Charles Baudelaire",
@@ -717,6 +729,7 @@
   "Bayrak | Arif Nihat Asya",
   "Bedava | Orhan Veli Kanık",
   "Beklenen | Necip Fazıl Kısakürek",
+  "Ben Hiç Kimseyim! Ya Sen Kimsin? | Emily Dickinson",
   "Ben Ruhi Bey Nasılım | Edip Cansever",
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
@@ -733,6 +746,7 @@
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
   "Gitar | Federico García Lorca",
   "Göğe Bakma Durağı | Turgut Uyar",
+  "Gün Eksilmesin Penceremden | Cahit Sıtkı Tarancı",
   "Güzel Havalar | Orhan Veli Kanık",
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
@@ -757,6 +771,7 @@
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
+  "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
   "Salkımsöğüt | Nâzım Hikmet Ran",
   "Sarhoş Olun | Charles Baudelaire",
@@ -801,12 +816,14 @@
   "altmış",
   "amatör",
   "aptal",
+  "arefe",
   "asgari",
   "askerî",
   "avokado",
   "avukat",
   "ayna",
   "ayyuk",
+  "baharat",
   "baldız",
   "banal",
   "baskül",
@@ -841,17 +858,23 @@
   "egzoz",
   "ekmek",
   "emanet",
+  "embesil",
   "emoji",
+  "endaze",
   "erkete",
+  "estağfurullah",
   "evlat",
   "eylül",
   "eşofman",
+  "fahiş",
   "falso",
+  "feyiz",
   "filinta",
   "fitil",
   "fiyasko",
   "folklor",
   "fonetik",
+  "foya",
   "füniküler",
   "füze",
   "gazoz",
@@ -859,6 +882,7 @@
   "gebermek",
   "gedik",
   "gerzek",
+  "geyşa",
   "gönül",
   "gıdı",
   "halis",
@@ -929,10 +953,12 @@
   "latife",
   "lavabo",
   "lavuk",
+  "lağvetmek",
   "linç",
   "lümpen",
   "maalesef",
   "magazin",
+  "mahsur",
   "mahsus",
   "mahzun",
   "malum",
@@ -951,6 +977,7 @@
   "muharebe",
   "muhatap",
   "muhtar",
+  "murdar",
   "mutabık",
   "muzır",
   "müddet",
@@ -975,6 +1002,7 @@
   "palyaço",
   "panik",
   "pansuman",
+  "pantufla",
   "papatya",
   "papyon",
   "parola",
@@ -984,6 +1012,7 @@
   "pavyon",
   "pazartesi",
   "perde",
+  "peyderpey",
   "pijama",
   "plankton",
   "portakal",
@@ -999,6 +1028,7 @@
   "salata",
   "salça",
   "sandviç",
+  "seyran",
   "silüet",
   "stat",
   "sufle",
@@ -1011,6 +1041,7 @@
   "takdir",
   "tarçın",
   "tavla",
+  "taşra",
   "telefon",
   "tellak",
   "terlik",
@@ -1028,6 +1059,7 @@
   "uhde",
   "ukde",
   "ukulele",
+  "varoş",
   "vernik",
   "yalnız",
   "yoğurt",
@@ -1035,11 +1067,13 @@
   "yürek",
   "zembil",
   "ziyaret",
+  "zıkkım",
   "zırnık",
   "çarşamba",
   "çay",
   "çikolata",
   "çile",
+  "çirkef",
   "çorba",
   "çığır",
   "öfke",
@@ -1054,6 +1088,7 @@
   "ıstırap",
   "şair",
   "şampiyon",
+  "şecere",
   "şerbet",
   "şifre",
   "şıllık"
@@ -1099,6 +1134,7 @@
   "ful-yapraklari-richard",
   "geyikler-lanetler-cudana",
   "godot-yu-beklerken-vladimir",
+  "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
   "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
   "gulduru-ustune-aldatma-ya-da-tam-tersi-dalgaci",
   "halk-dusmani-doktor-stockmann",
@@ -1112,6 +1148,7 @@
   "hircin-kiz-petruchio",
   "hortlaklar-bayan-alving-helene-alving",
   "hurrem-sultan",
+  "icerdekiler-tutuklu",
   "ii-richard-john-of-gaunt",
   "ii-richard-kral-richard",
   "iii-richard",
@@ -1194,10 +1231,12 @@
   "v-henry-kral-henry",
   "vanya-dayi-astrov",
   "vanya-dayi-sonya",
+  "vanya-dayi-yelena-yelena-andreyevna",
   "venedik-taciri-launcelot-gobbo",
   "venedik-taciri-portia",
   "venedik-taciri-shylock",
   "verona-nin-iki-beyefendisi-julia",
+  "verona-nin-iki-beyefendisi-launce",
   "viii-henry-kralice-katherine",
   "visne-bahcesi-lopahin",
   "visne-bahcesi-ranevskaya",
@@ -1741,11 +1780,102 @@
    "kelimeler": [
     "meşale"
    ]
+  },
+  "√ʿrf": {
+   "kok": "√ʿrf (bilmek, tanımak)",
+   "kelimeler": [
+    "arefe"
+   ]
+  },
+  "pā": {
+   "kok": "pā / pāy (ayak, adım)",
+   "kelimeler": [
+    "peyderpey"
+   ]
+  },
+  "√syr": {
+   "kok": "√syr (yürümek, yol almak)",
+   "kelimeler": [
+    "seyran"
+   ]
+  },
+  "√şcr": {
+   "kok": "√şcr (dalları birbirine girmek)",
+   "kelimeler": [
+    "şecere"
+   ]
+  },
+  "√ġfr": {
+   "kok": "√ġfr (örtmek, bağışlamak)",
+   "kelimeler": [
+    "estağfurullah"
+   ]
+  },
+  "√lġw": {
+   "kok": "√lġw (boş söz söylemek; geçersiz olmak)",
+   "kelimeler": [
+    "lağvetmek"
+   ]
+  },
+  "√fyḍ": {
+   "kok": "√fyḍ (taşmak, akmak)",
+   "kelimeler": [
+    "feyiz"
+   ]
+  },
+  "√fḥş": {
+   "kok": "√fḥş (ölçüyü aşmak; çirkin ve utanmaz olmak)",
+   "kelimeler": [
+    "fahiş"
+   ]
+  },
+  "taş (dış)": {
+   "kok": "taş (dış)",
+   "kelimeler": [
+    "taşra"
+   ]
+  },
+  "vár": {
+   "kok": "vár (kale, hisar)",
+   "kelimeler": [
+    "varoş"
+   ]
+  },
+  "*mer- (ölmek)": {
+   "kok": "*mer- (ölmek)",
+   "kelimeler": [
+    "murdar"
+   ]
+  },
+  "çirk": {
+   "kok": "çirk (pis, kir) + āb (su)",
+   "kelimeler": [
+    "çirkef"
+   ]
+  },
+  "√ḥṣr": {
+   "kok": "√ḥṣr (kuşatmak, çevirmek, sınırlamak)",
+   "kelimeler": [
+    "mahsur"
+   ]
+  },
+  "folium": {
+   "kok": "folium (yaprak)",
+   "kelimeler": [
+    "foya"
+   ]
+  },
+  "√zqm": {
+   "kok": "√zqm (zakkum)",
+   "kelimeler": [
+    "zıkkım"
+   ]
   }
  },
  "yazi_anahtarlari": [
   "Meisner tekniği",
   "alt metin",
+  "artikülasyon nedir",
   "asansör konuşması",
   "dolgu kelimeleri",
   "genizden konuşma",
@@ -1755,6 +1885,7 @@
   "monoton konuşma",
   "oyunculuk egzersizleri",
   "psikolojik jest",
+  "ses projeksiyonu",
   "ses ısıtma egzersizleri",
   "sunuma nasıl başlanır",
   "telefonda etkili konuşma",
