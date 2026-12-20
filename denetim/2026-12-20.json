@@ -1,0 +1,121 @@
+{
+ "tarih": "2026-12-20",
+ "incelenen": [
+  "Mağrip",
+  "gurbet",
+  "müşahit",
+  "şahit",
+  "deformasyon",
+  "dezenformasyon",
+  "regaip",
+  "çünkü",
+  "hakikaten",
+  "tahin",
+  "Karun",
+  "günah keçisi",
+  "galat-ı meşhur",
+  "Noel",
+  "TIR",
+  "perva",
+  "mıh",
+  "cami",
+  "cuma",
+  "Hint",
+  "sanat",
+  "zanaat",
+  "sınai",
+  "sunî",
+  "cürüm",
+  "mücrim",
+  "egale",
+  "itibarıyla",
+  "hissikablelvuku",
+  "his",
+  "mest",
+  "peydah",
+  "zede",
+  "tenzih",
+  "dirayet",
+  "tıynet",
+  "feraset",
+  "meymenet",
+  "metres",
+  "falan",
+  "ucube",
+  "acayip",
+  "bendeniz",
+  "yuhalamak",
+  "çapkın",
+  "enayi",
+  "aşüfte",
+  "birader",
+  "zıvana",
+  "beynelmilel"
+ ],
+ "bulgular": [
+  {
+   "kelime": "hissikablelvuku",
+   "adres": "hissikablelvuku",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "Kelimenin karşılığı olarak verilen Fransızca kelime yanlış yazılmış: Fransızcada “önsezi” pressentiment'tır (pressentir “önceden sezmek” fiilinden; Latince prae- “önce” + sentire “duymak”). “présentiment” biçimi Fransızcada yoktur. Hata o, zincir ve hikaye alanlarında geçiyor; hikâyedeki “pré- (önce)” ayrıştırması da buna göre düzeltilmeli.",
+   "oneri": "présentiment → pressentiment; hikâyede “pré- (önce)” → “pres- (önce; Latince prae-)”.",
+   "kaynaklar": [
+    "Larousse / TLFi (Trésor de la langue française): pressentiment, pressentir",
+    "Wiktionary (fr): pressentiment"
+   ],
+   "alanlar": {
+    "o": "Arapça ḥiss “duygu, duyma”, qabla “önce” ve al-wuqūʿ “olay, olma” kelimelerinden, Ahmed Midhat Efendi'nin Fransızca pressentiment “önsezi” karşılığı olarak kurduğu bir Yeni Osmanlıca tamlamadır.",
+    "zincir": [
+     [
+      "Fransızca",
+      "pressentiment “önsezi”"
+     ],
+     [
+      "Arapça öğeler",
+      "ḥiss “duygu” + qabla “önce” + al-wuqūʿ “olay, olma”"
+     ],
+     [
+      "Osmanlı Türkçesi (1882)",
+      "hiss-i kable'l-vukû' (Ahmed Midhat Efendi)"
+     ],
+     [
+      "Türkiye Türkçesi",
+      "hissikablelvuku “önsezi”"
+     ]
+    ],
+    "hikaye": "<p>Uzun ve ağır görünen <strong>hissikablelvuku</strong>, aslında Arapçada hazır bulunan bir kelime değildir. Nişanyan Sözlük'e göre bu tamlamayı 19. yüzyılda Ahmed Midhat Efendi, Fransızca <em>pressentiment</em> “önsezi” kelimesine karşılık olarak kurmuştur; kelimenin kaydedilen en eski örneği 1882 tarihlidir.</p><p>Kelimeyi parçalarına ayırınca anlamı kendiliğinden ortaya çıkar: <em>his</em> “duygu, duyma”, <em>kable</em> “önce”, <em>el-vuku</em> “olay, meydana gelme”. Yani “olay olmadan önceki his”. Fransızcadaki <em>pres-</em> (önce; Latince <em>prae-</em>) ve <em>sentiment</em> (his) parçalarının neredeyse birebir Arapça öğelerle çevrilmesidir.</p><p>Bu, Osmanlı aydınlarının Batı dillerinden gelen yeni kavramlara Arapça ve Farsça parçalarla karşılık ürettiği dönemin tipik bir örneğidir. Bugün aynı anlamı daha çok “önsezi” ile anlatıyoruz, ama hissikablelvuku hem şakacı bir ağırbaşlılıkla hem de diksiyon çalışmalarında zorlayıcı bir kelime olarak yaşamaya devam ediyor. Söylerken altı heceyi ayrı ayrı ve eşit tempoda çıkar: his·si·kab·lel·vu·ku.</p>"
+   }
+  },
+  {
+   "kelime": "Hint",
+   "adres": "hint",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Hint (Farsça Hind) ile sitede zaten bulunan hindi (Arapça/Farsça hindī “Hint'e ait” < Hind) aynı kelimeden gelir ve birbirlerini akraba olarak anıyor; ama ikisinin de aile alanı boş, bu yüzden sitede birbirine bağlanmıyorlar. Kök adıyla yeni bir “Hind” ailesi açılıp ikisine de aynı ad yazılmalı.",
+   "oneri": "Hint ve hindi kelimelerine aile: “Hind”; aileler bölümüne “Hind” → kök “Hind (Hindistan; < Sanskritçe Sindhu)”.",
+   "kaynaklar": [
+    "Nişanyan Sözlük: Hint; hindi",
+    "Wiktionary (fa): هند"
+   ],
+   "alanlar": {
+    "aile": "Hind"
+   }
+  },
+  {
+   "kelime": "hindi",
+   "adres": "hindi",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Sitedeki hindi (2026-12-12'de eklendi), dünkü pakette gelen Hint ile aynı kökten (Farsça/Arapça Hind > hindī) ama aile alanı boş. Hint ile aynı “Hind” ailesine bağlanmalı.",
+   "oneri": "hindi kelimesine aile: “Hind”.",
+   "kaynaklar": [
+    "Nişanyan Sözlük: hindi"
+   ],
+   "alanlar": {
+    "aile": "Hind"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-20.json"
+}
