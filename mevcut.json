@@ -612,6 +612,14 @@
   {
    "slug": "epik-tiyatro-nedir-brecht",
    "baslik": "Epik Tiyatro Nedir? Brecht, Yabancılaştırma ve 5 Egzersiz"
+  },
+  {
+   "slug": "erkek-tiratlari-sinav-icin-oneriler",
+   "baslik": "Erkek Tiratları: Konservatuvar Sınavı İçin 17 Öneri"
+  },
+  {
+   "slug": "hitabet-nedir",
+   "baslik": "Hitabet Nedir? İyi Bir Hatip Olmanın 7 Adımı"
   }
  ],
  "tiratlar": [
@@ -622,6 +630,7 @@
   "Arzu Tramvayı | T. Williams",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
+  "Bernarda Alba'nın Evi (Adela) | Adela | Federico García Lorca",
   "Bir Evlenme Teklifi | Anton Çehov",
   "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
@@ -667,6 +676,7 @@
   "Julius Caesar | W. Shakespeare",
   "Kadınlar | Dario Fo",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
+  "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
   "Kral John | Constance | William Shakespeare",
   "Kral Lear (Fırtına) | Lear | William Shakespeare",
   "Kral Oidipus | Oidipus | Sophokles",
@@ -717,6 +727,7 @@
   "Tartuffe (Dorine) | Dorine | Molière",
   "Tartuffe | Orgon | Molière",
   "Taziye (Heja) | Heja | Murathan Mungan",
+  "Tut Elimden Rovni | Rovni | Aziz Nesin",
   "V. Henry | Kral Henry | William Shakespeare",
   "VIII. Henry (Kraliçe Katherine) | Kraliçe Katherine | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
@@ -728,6 +739,7 @@
   "Verona'nın İki Beyefendisi (Launce) | Launce | William Shakespeare",
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
+  "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
   "Yerma | Yerma | Federico García Lorca",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
@@ -742,6 +754,7 @@
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
   "Atlının Şarkısı | Federico García Lorca",
+  "Açık Deniz | Yahya Kemal Beyatlı",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
   "Bayrak | Arif Nihat Asya",
@@ -756,6 +769,7 @@
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Davet | Nâzım Hikmet Ran",
+  "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
   "Duyum | Arthur Rimbaud",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
   "Eğer | Rudyard Kipling",
@@ -806,10 +820,12 @@
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
+  "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
+  "Yabancı (L'Étranger) | Charles Baudelaire",
   "Yalnızlık Şiiri | Orhan Veli Kanık",
   "Yarın, Şafakta | Victor Hugo",
   "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
@@ -830,7 +846,12 @@
  "kelimeler": [
   "Alparslan",
   "Ayrılık Çeşmesi",
+  "Hint",
+  "Karun",
+  "Mağrip",
   "Medine",
+  "Noel",
+  "TIR",
   "abajur",
   "acayip",
   "ahbap",
@@ -867,13 +888,17 @@
   "boykot",
   "budala",
   "bungalov",
+  "cami",
   "cehennem",
+  "cuma",
   "davar",
   "dağarcık",
+  "deformasyon",
   "defter",
   "deli",
   "demagoji",
   "derbi",
+  "dezenformasyon",
   "diksiyon",
   "diploma",
   "dirayet",
@@ -913,6 +938,7 @@
   "foya",
   "füniküler",
   "füze",
+  "galat-ı meşhur",
   "gassal",
   "gazoz",
   "gebe",
@@ -921,9 +947,12 @@
   "gerzek",
   "geyşa",
   "gezegen",
+  "gurbet",
   "gömlek",
   "gönül",
+  "günah keçisi",
   "gıdı",
+  "hakikaten",
   "halis",
   "hasım",
   "hayal",
@@ -1032,6 +1061,8 @@
   "müteakip",
   "mütevazı",
   "müthiş",
+  "müşahit",
+  "mıh",
   "mızıkçı",
   "nahif",
   "naif",
@@ -1057,6 +1088,7 @@
   "pavyon",
   "pazartesi",
   "perde",
+  "perva",
   "peydah",
   "peyderpey",
   "pijama",
@@ -1064,6 +1096,7 @@
   "portakal",
   "portmanto",
   "prova",
+  "regaip",
   "reklam",
   "restoran",
   "rol",
@@ -1086,6 +1119,7 @@
   "tabela",
   "tabla",
   "tablo",
+  "tahin",
   "takdir",
   "tarçın",
   "tavla",
@@ -1131,6 +1165,7 @@
   "çile",
   "çirkef",
   "çorba",
+  "çünkü",
   "çığır",
   "öfke",
   "öpücük",
@@ -1142,6 +1177,7 @@
   "ünlem",
   "ünlü",
   "ıstırap",
+  "şahit",
   "şair",
   "şampiyon",
   "şecere",
@@ -1160,6 +1196,7 @@
   "ayi-smirnov",
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
+  "bernarda-alba-nin-evi-adela",
   "bir-evlenme-teklifi-lomov",
   "bir-yaz-gecesi-ruyasi-bottom",
   "bir-yaz-gecesi-ruyasi-helena",
@@ -1225,6 +1262,7 @@
   "kanli-dugun-gelin",
   "kesanli-ali-destani-ali",
   "kesanli-ali-destani-zilha",
+  "kim-korkar-virginia-woolf-tan-martha",
   "kis-masali-hermione",
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
@@ -1287,6 +1325,7 @@
   "tartuffe",
   "tartuffe-dorine",
   "taziye-heja",
+  "tut-elimden-rovni",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
   "uc-kiz-kardes-olga",
@@ -1302,6 +1341,7 @@
   "viii-henry-kralice-katherine",
   "visne-bahcesi-lopahin",
   "visne-bahcesi-ranevskaya",
+  "visne-bahcesi-trofimov",
   "woyzeck",
   "yangin-yerinde-orkideler-nuri",
   "yerma",
@@ -2103,6 +2143,58 @@
    "kelimeler": [
     "beynelmilel"
    ]
+  },
+  "√ġrb": {
+   "kok": "√ġrb (batmak; uzaklaşmak, yabancı olmak)",
+   "kelimeler": [
+    "Mağrip",
+    "gurbet"
+   ]
+  },
+  "√şhd": {
+   "kok": "√şhd (tanık olmak, görmek, hazır bulunmak)",
+   "kelimeler": [
+    "müşahit",
+    "şahit"
+   ]
+  },
+  "forma": {
+   "kok": "forma (biçim, şekil)",
+   "kelimeler": [
+    "deformasyon",
+    "dezenformasyon"
+   ]
+  },
+  "√rġb": {
+   "kok": "√rġb (istemek, arzulamak, rağbet etmek)",
+   "kelimeler": [
+    "regaip"
+   ]
+  },
+  "√ḥqq": {
+   "kok": "√ḥqq (gerçek olmak, doğru olmak; hak)",
+   "kelimeler": [
+    "hakikaten"
+   ]
+  },
+  "√ṭḥn": {
+   "kok": "√ṭḥn (öğütmek)",
+   "kelimeler": [
+    "tahin"
+   ]
+  },
+  "natalis": {
+   "kok": "natalis (doğuma ait)",
+   "kelimeler": [
+    "Noel"
+   ]
+  },
+  "√cmʿ": {
+   "kok": "√cmʿ (toplamak, bir araya getirmek)",
+   "kelimeler": [
+    "cami",
+    "cuma"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2112,7 +2204,9 @@
   "asansör konuşması",
   "dolgu kelimeleri",
   "epik tiyatro nedir",
+  "erkek tiratları",
   "genizden konuşma",
+  "hitabet nedir",
   "kadın tiratları",
   "kalem egzersizi",
   "kelime kökeni",
