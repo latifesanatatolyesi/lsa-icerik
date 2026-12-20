@@ -620,6 +620,10 @@
   {
    "slug": "hitabet-nedir",
    "baslik": "Hitabet Nedir? İyi Bir Hatip Olmanın 7 Adımı"
+  },
+  {
+   "slug": "ses-titremesi-nasil-gecer",
+   "baslik": "Ses Titremesi Nasıl Geçer? Heyecanda Sesi Sabitlemek"
   }
  ],
  "tiratlar": [
@@ -630,6 +634,7 @@
   "Arzu Tramvayı | T. Williams",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
+  "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
   "Bernarda Alba'nın Evi (Adela) | Adela | Federico García Lorca",
   "Bir Evlenme Teklifi | Anton Çehov",
   "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
@@ -678,6 +683,7 @@
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
   "Kral John | Constance | William Shakespeare",
+  "Kral Lear (Edgar) | Edgar | William Shakespeare",
   "Kral Lear (Fırtına) | Lear | William Shakespeare",
   "Kral Oidipus | Oidipus | Sophokles",
   "Kurban | Güngör Dilmen",
@@ -749,6 +755,8 @@
   "İçerdekiler (Tutuklu) | Tutuklu | Melih Cevdet Anday"
  ],
  "siirler": [
+  "Adiloş Bebenin Ninnisi | Ahmed Arif",
+  "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
   "Albatros | Charles Baudelaire",
   "Anadolu | Ahmed Arif",
   "Anlatamıyorum | Orhan Veli Kanık",
@@ -891,6 +899,7 @@
   "cami",
   "cehennem",
   "cuma",
+  "cürüm",
   "davar",
   "dağarcık",
   "deformasyon",
@@ -913,6 +922,7 @@
   "düş",
   "düşünmek",
   "efkâr",
+  "egale",
   "egzoz",
   "ekmek",
   "emanet",
@@ -961,6 +971,8 @@
   "hergele",
   "herkes",
   "hindi",
+  "his",
+  "hissikablelvuku",
   "hoparlör",
   "hoşaf",
   "huni",
@@ -971,6 +983,7 @@
   "ifade",
   "ihtiyar",
   "inkılap",
+  "itibarıyla",
   "jenerik",
   "jest",
   "jilet",
@@ -1053,6 +1066,7 @@
   "murdar",
   "mutabık",
   "muzır",
+  "mücrim",
   "müddet",
   "mühlet",
   "mülteci",
@@ -1106,6 +1120,7 @@
   "salam",
   "salata",
   "salça",
+  "sanat",
   "sandviç",
   "saye",
   "serbest",
@@ -1114,8 +1129,10 @@
   "stat",
   "sufle",
   "suflör",
+  "sunî",
   "sözcük",
   "sıfır",
+  "sınai",
   "tabela",
   "tabla",
   "tablo",
@@ -1152,6 +1169,7 @@
   "yuhalamak",
   "yurt",
   "yürek",
+  "zanaat",
   "zede",
   "zembil",
   "ziyaret",
@@ -1196,6 +1214,7 @@
   "ayi-smirnov",
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
+  "ben-anadolu-anna-komnena",
   "bernarda-alba-nin-evi-adela",
   "bir-evlenme-teklifi-lomov",
   "bir-yaz-gecesi-ruyasi-bottom",
@@ -1269,6 +1288,7 @@
   "kizgin-damdaki-kedi-maggie",
   "kopruden-gorunus-beatrice-beatrice-carbone",
   "kral-john-constance",
+  "kral-lear-edgar",
   "kral-lear-edmund",
   "kral-lear-firtina",
   "kral-oidipus",
@@ -2195,6 +2215,29 @@
     "cami",
     "cuma"
    ]
+  },
+  "√ṣnʿ": {
+   "kok": "√ṣnʿ (yapmak, ustalıkla üretmek)",
+   "kelimeler": [
+    "sanat",
+    "zanaat",
+    "sınai",
+    "sunî"
+   ]
+  },
+  "√crm": {
+   "kok": "√crm (kesmek, koparmak; suç işlemek)",
+   "kelimeler": [
+    "cürüm",
+    "mücrim"
+   ]
+  },
+  "√ḥss": {
+   "kok": "√ḥss (duymak, sezmek)",
+   "kelimeler": [
+    "hissikablelvuku",
+    "his"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2216,6 +2259,7 @@
   "oyunculuk egzersizleri",
   "psikolojik jest",
   "ses projeksiyonu",
+  "ses titremesi",
   "ses ısıtma egzersizleri",
   "sunuma nasıl başlanır",
   "telefonda etkili konuşma",
