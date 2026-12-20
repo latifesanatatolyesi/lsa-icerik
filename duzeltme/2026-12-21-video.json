@@ -1,0 +1,38 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "cami",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/DGVwNV8tiak/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"cami\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "zede",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/DGilCKWtbjY/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"zede\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "yuhalamak",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/Cw7zqCUNDDJ/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"yuhalamak\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "deformasyon",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/CseMU26IDaG/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"deformasyon\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
