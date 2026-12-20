@@ -624,6 +624,14 @@
   {
    "slug": "ses-titremesi-nasil-gecer",
    "baslik": "Ses Titremesi Nasıl Geçer? Heyecanda Sesi Sabitlemek"
+  },
+  {
+   "slug": "oyuncular-nasil-aglar",
+   "baslik": "Oyuncular Nasıl Ağlar? Rol Gereği Ağlamanın 7 Yolu"
+  },
+  {
+   "slug": "sunum-nasil-bitirilir",
+   "baslik": "Sunum Nasıl Bitirilir? Akılda Kalan Kapanış İçin 7 Adım"
   }
  ],
  "tiratlar": [
@@ -636,6 +644,7 @@
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
   "Bernarda Alba'nın Evi (Adela) | Adela | Federico García Lorca",
+  "Bir Adam Yaratmak (Hüsrev) | Hüsrev | Necip Fazıl Kısakürek",
   "Bir Evlenme Teklifi | Anton Çehov",
   "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
@@ -657,6 +666,7 @@
   "Fizikçiler | F. Dürrenmatt",
   "Fırtına (Caliban) | Caliban | William Shakespeare",
   "Fırtına (Prospero) | Prospero | William Shakespeare",
+  "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
   "Geyikler Lanetler | Murathan Mungan",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
@@ -675,6 +685,7 @@
   "III. Richard | Richard | William Shakespeare",
   "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
   "IV. Henry, 1. Bölüm (Hotspur) | Hotspur (Henry Percy) | William Shakespeare",
+  "Jan Dark | Jeanne d'Arc | George Bernard Shaw",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
   "Julius Caesar (Portia) | Portia | William Shakespeare",
@@ -726,6 +737,7 @@
   "Sevgili Doktor | Anton Çehov",
   "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
   "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
+  "Size Nasıl Geliyorsa (Phebe) | Phebe | William Shakespeare",
   "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
   "Sonu İyi Biten İyidir | Helena | William Shakespeare",
   "Sırça Hayvan Koleksiyonu (Amanda) | Amanda | Tennessee Williams",
@@ -755,6 +767,7 @@
   "İçerdekiler (Tutuklu) | Tutuklu | Melih Cevdet Anday"
  ],
  "siirler": [
+  "15. Şiir (Me gustas cuando callas) | Pablo Neruda",
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
   "Albatros | Charles Baudelaire",
@@ -762,6 +775,7 @@
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
   "Atlının Şarkısı | Federico García Lorca",
+  "Aysel Git Başımdan | Attilâ İlhan",
   "Açık Deniz | Yahya Kemal Beyatlı",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
@@ -773,9 +787,11 @@
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
+  "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
+  "Dalgacı Mahmut | Orhan Veli Kanık",
   "Davet | Nâzım Hikmet Ran",
   "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
   "Duyum | Arthur Rimbaud",
@@ -1004,20 +1020,24 @@
   "kardeş",
   "karın",
   "katil",
+  "kavuk",
   "kaygı",
   "kayyum",
   "kelime",
   "kerata",
+  "ketenpere",
   "kilise",
   "kirpik",
   "kitap",
   "klarnet",
+  "kolektif",
   "komedi",
   "konak",
   "kondüktör",
   "kongre",
   "konuk",
   "koreografi",
+  "korna",
   "kostüm",
   "kovboy",
   "kravat",
@@ -1026,10 +1046,13 @@
   "kudret",
   "kulis",
   "kumar",
+  "kuple",
   "kuzen",
   "kâtip",
   "kâğıt",
+  "köftehor",
   "köle",
+  "kösele",
   "kürdan",
   "küsur",
   "kıyafet",
@@ -1040,6 +1063,7 @@
   "linç",
   "lümpen",
   "maalesef",
+  "madrabaz",
   "magazin",
   "mahsur",
   "mahsus",
@@ -1072,6 +1096,7 @@
   "mülteci",
   "müptela",
   "mürteci",
+  "müsamaha",
   "müteakip",
   "mütevazı",
   "müthiş",
@@ -1083,6 +1108,7 @@
   "nankör",
   "nargile",
   "narsist",
+  "nezdinde",
   "nâkil",
   "nüans",
   "orkestra",
@@ -1110,11 +1136,14 @@
   "portakal",
   "portmanto",
   "prova",
+  "puding",
+  "referans",
   "regaip",
   "reklam",
   "restoran",
   "rol",
   "rüya",
+  "sabır",
   "safsata",
   "sahne",
   "salam",
@@ -1124,6 +1153,7 @@
   "sandviç",
   "saye",
   "serbest",
+  "setre",
   "seyran",
   "silüet",
   "stat",
@@ -1138,6 +1168,7 @@
   "tablo",
   "tahin",
   "takdir",
+  "tamah",
   "tarçın",
   "tavla",
   "tazyik",
@@ -1164,6 +1195,7 @@
   "ukulele",
   "varoş",
   "vernik",
+  "yakamoz",
   "yalnız",
   "yoğurt",
   "yuhalamak",
@@ -1173,10 +1205,12 @@
   "zede",
   "zembil",
   "ziyaret",
+  "zürefa",
   "zıkkım",
   "zırnık",
   "zıvana",
   "çapkın",
+  "çapulcu",
   "çarşamba",
   "çay",
   "çikolata",
@@ -1216,6 +1250,7 @@
   "ben-anadolu-andromakhe",
   "ben-anadolu-anna-komnena",
   "bernarda-alba-nin-evi-adela",
+  "bir-adam-yaratmak-husrev",
   "bir-evlenme-teklifi-lomov",
   "bir-yaz-gecesi-ruyasi-bottom",
   "bir-yaz-gecesi-ruyasi-helena",
@@ -1246,6 +1281,7 @@
   "firtina-shakespeare-ariel",
   "fizikciler-mobius",
   "ful-yapraklari-richard",
+  "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
   "godot-yu-beklerken-vladimir",
   "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
@@ -1271,6 +1307,7 @@
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
   "iv-murat-sultan-murat",
   "ivanov-nikolay-alekseyevic-ivanov",
+  "jan-dark-jeanne-d-arc",
   "julius-caesar-antonius",
   "julius-caesar-brutus",
   "julius-caesar-cassius",
@@ -1340,6 +1377,7 @@
   "sirca-hayvan-koleksiyonu-amanda",
   "sirca-hayvan-koleksiyonu-tom",
   "size-nasil-geliyorsa-jaques",
+  "size-nasil-geliyorsa-phebe",
   "size-nasil-geliyorsa-rosalind",
   "sonu-iyi-biten-iyidir-helena",
   "tartuffe",
@@ -2131,7 +2169,8 @@
   "çap-": {
    "kok": "çap- (hızla gitmek, akın etmek)",
    "kelimeler": [
-    "çapkın"
+    "çapkın",
+    "çapulcu"
    ]
   },
   "ʾanā": {
@@ -2238,6 +2277,72 @@
     "hissikablelvuku",
     "his"
    ]
+  },
+  "kaíō": {
+   "kok": "kaíō (yanmak)",
+   "kelimeler": [
+    "yakamoz"
+   ]
+  },
+  "kāp": {
+   "kok": "kāp (torba, tulum, kılıf)",
+   "kelimeler": [
+    "kavuk"
+   ]
+  },
+  "√ẓrf": {
+   "kok": "√ẓrf (zarif olmak, incelik)",
+   "kelimeler": [
+    "zürefa"
+   ]
+  },
+  "√ṭmʿ": {
+   "kok": "√ṭmʿ (göz dikmek, hırsla istemek)",
+   "kelimeler": [
+    "tamah"
+   ]
+  },
+  "√smḥ": {
+   "kok": "√smḥ (cömert olmak, kolaylık göstermek)",
+   "kelimeler": [
+    "müsamaha"
+   ]
+  },
+  "nazd": {
+   "kok": "nazd (yanında, yakınında)",
+   "kelimeler": [
+    "nezdinde"
+   ]
+  },
+  "√ṣbr": {
+   "kok": "√ṣbr (katlanmak, dayanmak)",
+   "kelimeler": [
+    "sabır"
+   ]
+  },
+  "ferre": {
+   "kok": "ferre (taşımak, getirmek)",
+   "kelimeler": [
+    "referans"
+   ]
+  },
+  "legere": {
+   "kok": "legere (seçmek, toplamak)",
+   "kelimeler": [
+    "kolektif"
+   ]
+  },
+  "copula": {
+   "kok": "copula (bağ, çift)",
+   "kelimeler": [
+    "kuple"
+   ]
+  },
+  "√str": {
+   "kok": "√str (örtmek)",
+   "kelimeler": [
+    "setre"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2256,11 +2361,13 @@
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
   "monoton konuşma",
+  "oyuncular nasıl ağlar",
   "oyunculuk egzersizleri",
   "psikolojik jest",
   "ses projeksiyonu",
   "ses titremesi",
   "ses ısıtma egzersizleri",
+  "sunum nasıl bitirilir",
   "sunuma nasıl başlanır",
   "telefonda etkili konuşma",
   "tirat nasıl çalışılır",
