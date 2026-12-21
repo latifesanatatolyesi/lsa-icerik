@@ -1,0 +1,188 @@
+{
+  "tarih": "2026-12-21",
+  "incelenen": [
+    "yazı",
+    "köpek",
+    "zafer",
+    "muzaffer",
+    "lobut",
+    "nebat",
+    "bayrak",
+    "hayâ",
+    "internet",
+    "Antalya",
+    "Trabzon",
+    "mumya",
+    "burjuva",
+    "velet",
+    "moron",
+    "koğuş",
+    "standart",
+    "tansiyon",
+    "daktilo",
+    "uşak",
+    "kedi",
+    "yalan",
+    "tavlamak",
+    "koz",
+    "soyka",
+    "damacana",
+    "egosantrik",
+    "mükemmeliyetçi",
+    "parasosyal",
+    "CV",
+    "Kayseri",
+    "İzmir",
+    "madrabaz",
+    "ketenpere",
+    "yakamoz",
+    "kavuk",
+    "kösele",
+    "korna",
+    "puding",
+    "köftehor",
+    "çapulcu",
+    "zürefa",
+    "tamah",
+    "müsamaha",
+    "nezdinde",
+    "sabır",
+    "referans",
+    "kolektif",
+    "kuple",
+    "setre"
+  ],
+  "bulgular": [
+    {
+      "kelime": "çapulcu",
+      "adres": "capulcu",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Zincirde ve hikâyede Ebulgazi Bahadır Han'ın Şecere-i Terakime'si “Osmanlı Türkçesi” kaydı olarak gösterilmiş. Ebulgazi Hive (Harezm) Özbek hanıdır; eserini Çağatayca yazmıştır (TDV İslâm Ansiklopedisi: “XVII. yüzyıl Çağataycasının parlak bir örneğidir”). Bu kayıt Osmanlıca değil, kelimenin Doğu Türkçesindeki varlığının tanığıdır; Osmanlıca tanık Evliya Çelebi'dir.",
+      "oneri": "Zincirde Ebulgazi kaydını ayrı bir “Çağatayca (1660 öncesi)” adımına taşı; “Osmanlı Türkçesi (1665)” adımında yalnız Evliya Çelebi kalsın. Hikâyedeki cümleyi buna göre düzelt.",
+      "kaynaklar": [
+        "TDV İslâm Ansiklopedisi, “Ebülgazi Bahadır Han” (Mustafa Kafalı): Şecere-i Terâkime XVII. yüzyıl Çağataycasıyla yazılmıştır",
+        "Nişanyan Sözlük, “çapul” (Doğu Türkçesinden alıntı; ilk kayıtlar Ebulgazi ve Evliya Çelebi)",
+        "KÜRE Ansiklopedi, “çapul”"
+      ],
+      "alanlar": {
+        "zincir": [
+          [
+            "Orta Türkçe",
+            "çap- “vurmak; koşmak, akın etmek”"
+          ],
+          [
+            "Orta Türkçe (Doğu Türkçesi)",
+            "çapaġul “yağma, akın” (çap- +AgUl)"
+          ],
+          [
+            "Çağatayca (1660 öncesi)",
+            "çapul (Ebulgazi Bahadır Han, Şecere-i Terakime)"
+          ],
+          [
+            "Osmanlı Türkçesi (1665)",
+            "çapul (Evliya Çelebi, Seyahatname)"
+          ],
+          [
+            "Türkiye Türkçesi",
+            "çapulcu “yağmacı, talancı”"
+          ]
+        ],
+        "hikaye": "<p><strong>Çapulcu</strong> kelimesinin kalbinde, atlı bozkır hayatının en hızlı fiillerinden biri atar: <em>çap-</em>. Orta Türkçede bu fiil hem “vurmak” hem de “koşmak, akına çıkmak” demekti. Atını dörtnala sürüp ani bir baskın yapan süvari, kelimenin ilk sahnesidir.</p><p>Nişanyan Sözlük'e göre bu fiilden <em>+AgUl</em> ekiyle <em>çapaġul</em> “yağma, akın” türemiş. İlginç olan, bu ekin aslında Moğolca kökenli olması ve Tatarca ile Çağataycada canlı kullanılması. Kelime büyük olasılıkla Doğu Türkçesinden Osmanlıcaya geçmiş. 17. yüzyılda bir yanda Hive hanı Ebulgazi Bahadır Han'ın Çağatayca yazdığı <em>Şecere-i Terakime</em>'de, öbür yanda Evliya Çelebi'nin Osmanlıca <em>Seyahatname</em>'sinde görülür. Üstelik Farsçadaki <em>čāpawul</em> “yağma” da Türkçeden alınmıştır; yani bu kez yolculuk Türkçeden Farsçaya doğrudur.</p><p>En şaşırtıcı akrabası ise <strong>çapkın</strong>. O da aynı <em>çap-</em> fiilinden gelir ve önce “hızlı koşan at, akın” anlamındaydı. Bugün biri gönülleri “yağmalayan” kişiyi, öbürü malları yağmalayanı anlatıyor. Aynı dörtnala koşan atın iki ayrı mirası.</p>"
+      }
+    },
+    {
+      "kelime": "burjuva",
+      "adres": "burjuva",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Hikâye burç ile burjuvanın “aynı eski köke bağlandığını” kesin bilgi gibi sunuyor ve bunu Nişanyan'a dayandırıyor. Nişanyan ve KÜRE yalnız burç < Ar. burc < Aram. burgā < Yun. pýrgos zincirini verir. Pýrgos'un kökeni ise belirsizdir: Kretschmer Germence *burgz'dan (Balkan aracılığıyla) alıntı önerir, Beekes Yunanca öncesi (Pre-Greek) köken görür, Urartuca burgana da önerilmiştir. Bu nedenle bağ ancak olasılık olarak anlatılabilir; akraba listesindeki “burç” da kesin akraba sayılmamalı.",
+      "oneri": "Hikâyedeki burç paragrafını “olası, tartışmalı bağ” diliyle yeniden yaz; akraba listesinden “burç”u çıkar.",
+      "kaynaklar": [
+        "Nişanyan Sözlük, “burç” (Ar. burc < Aram. burgā < Eski Yun. pýrgos)",
+        "KÜRE Ansiklopedi, “burç”",
+        "Wiktionary, πύργος (köken belirsiz: Kretschmer'in Germence *burgz önerisi, Beekes'in Pre-Greek görüşü, Urartuca burgana)"
+      ],
+      "alanlar": {
+        "akraba": [
+          "burjuvazi"
+        ],
+        "hikaye": "<p><strong>Burjuva</strong> en başta zengin değil, <em>şehirli</em> demekti. Fransızca <em>bourg</em>, surla çevrili kenttir; surun içinde oturan, soylu olmayan halka da <em>bourgeois</em> denirdi.</p><p>Bir olasılık da surların üstünde. Türkçedeki <strong>burç</strong> kelimesinin bu aileyle uzak bir bağı olabilir. Nişanyan Sözlük'e göre burç, Yunanca <em>pýrgos</em> “kule” kelimesinden Aramice ve Arapça yoluyla gelir. Pýrgos'un kendi kökeni ise tartışmalıdır: Kimi araştırmacılar onu Germencedeki kale sözüne (*burgs) bağlar, kimileri Yunanca öncesi bir dilden kaldığını düşünür. Bağ doğruysa burjuva ile burç uzak iki akrabadır: Biri surun kulesi, öteki surun içindeki insan. Ama bu, kanıtlanmış değil, çekici bir olasılıktır.</p><p>Kelimenin tonu zamanla değişti. Bazen “görgüsüz” diye küçümsemek için, 19. yüzyıl ortasından sonra da parasıyla ya da mesleğiyle seçkinler arasına giren kişi için kullanıldı.</p><p>Türkçedeki ilk örneklerden biri Ahmed Midhat Efendi'nin 1881 tarihli <em>Karnaval</em> romanındadır. Molière'in <em>Kibarlık Budalası</em>'nın özgün adında da bu kelime geçer: <em>Le Bourgeois gentilhomme</em>.</p>"
+      }
+    },
+    {
+      "kelime": "hayâ",
+      "adres": "haya",
+      "tur": "derinlik",
+      "onem": "düşük",
+      "aciklama": "Arapça ḥayāʾ “utanma” ile ḥayāh “hayat” aynı ḥayiya (form I) fiilinin iki masdarıdır; kök ḥ-y-w / ḥ-y-y. Bu, kelimenin hikâyesine doğrulanmış ve şaşırtıcı bir katman ekler. Ayrıca zincirdeki “ḥayā ‘utanmak’” adımı fiil biçimi olarak ḥayiya (ya da istaḥyā) yazılmalı.",
+      "oneri": "Zincirin ilk adımını “ḥayiya ‘yaşadı; utandı’ (√ḥyw)” yap; hikâyeye hayat ile akrabalığı anlatan kısa bir paragraf ekle; akrabaya hayat, hayvan ve ihya ekle.",
+      "kaynaklar": [
+        "Wiktionary, حياء (ḥayiya fiilinin masdarı, kök ح ي و)",
+        "Wiktionary, حياة (ḥayiya fiilinin masdarı, kök ح ي و)",
+        "TDV İslâm Ansiklopedisi, “Hayâ” (Mustafa Çağrıcı; sözlük kaynakları “ḥyy” maddesi)"
+      ],
+      "alanlar": {
+        "zincir": [
+          [
+            "Arapça",
+            "ḥayiya “yaşadı; utandı” (√ḥyw)"
+          ],
+          [
+            "Arapça",
+            "ḥayāʾ “utanma, sıkılganlık”"
+          ],
+          [
+            "Eski Anadolu Türkçesi (1330)",
+            "hayâ (Âşık Paşa, Garibname)"
+          ],
+          [
+            "Türkiye Türkçesi",
+            "hayâ; hayâsız"
+          ]
+        ],
+        "akraba": [
+          "hayâsız",
+          "hayat",
+          "hayvan",
+          "ihya"
+        ],
+        "hikaye": "<p>Bir şapka işareti ne kadar önemli olabilir? <strong>Hayâ</strong> kelimesinde çok. Şapkalı <em>hayâ</em>, Arapçadan gelir ve “utanma duygusu” demektir. Şapkasız <em>haya</em> ise Farsça <em>χāya</em> “yumurta” kelimesinden gelir ve erkek üreme bezinin adıdır.</p><p>İki kelimenin ne kökü ne dili ortaktır; yalnız Türkçede harfleri birbirine benzemiştir. Edep anlatmak isterken şapkayı unutan yazar, istemeden edebi epeyce zorlayan bir cümle kurmuş olur.</p><p>Nişanyan Sözlük, utanma anlamındaki kelimenin Türkçedeki en eski örneğini Âşık Paşa'nın 1330 tarihli Garibname'sinde gösterir. Yedi yüzyıldır “edep, ar, hayâ” sözleri yan yana dolaşır; olumsuzu olan “hayâsız” da günlük dilde güçlü bir kınama olarak yaşar.</p><p>Arapçada bu kelimenin şaşırtıcı bir kardeşi var: <strong>hayat</strong>. İkisi de aynı <em>ḥayiya</em> fiilinin masdarıdır; fiil hem “yaşadı” hem “utandı” anlamını taşır. <em>Hayvan</em> ve <em>ihya</em> da bu köktendir. Yani dil, utanma duygusunu “canlılık” ile aynı kökte saklamış.</p><p>Fark yalnız yazıda değil, seste de duyulur. Hayâ derken son heceyi uzat ve vurguyu oraya taşı: ha-yaa. Bu küçük uzunluk, cümleni kurtaran uzunluktur.</p>"
+      }
+    },
+    {
+      "kelime": "standart",
+      "adres": "standart",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "“o” alanı ve zincir, Eski Fransızca sancak kelimesini yalnız Latince extendere'ye bağlıyor. Etymonline'da ana görüş Frenkçe *standhard “sağlam dur” açıklamasıdır (“probably”, Barnhart ve Watkins'e atıfla); Latince estendre/extendere bağını OED'in savunduğu ikinci görüş olarak verir. Hikâye bu tartışmayı doğru anlatıyor, ama “o” ve zincir tartışmalı Latince yolu kesin gibi gösteriyor. Etymonline'daki Eski Fransızca biçim de estandart'tır.",
+      "oneri": "“o” alanında kökenin tartışmalı olduğunu belirt; zincirin Latince adımına “(bir görüşe göre)” ekle, Eski Fransızca biçimi estandart yaz.",
+      "kaynaklar": [
+        "Etymonline, “standard” (Frenkçe *standhard, Barnhart, Watkins; diğer görüş [OED] estendre < Lat. extendere)",
+        "Nişanyan Sözlük, “standart”"
+      ],
+      "alanlar": {
+        "o": "İngilizce standard “sancak; ölçü olarak alınan norm” kelimesinden, o da Eski Fransızca estandart “sancak” kelimesinden gelir; bunun kökeni tartışmalıdır: Frenkçe *standhard “sağlam dur” ya da Latince extendere “açmak, yaymak”.",
+        "zincir": [
+          [
+            "Latince (bir görüşe göre)",
+            "extendere “açmak, yaymak” (ex- + tendere “germek”); öteki görüş: Frenkçe *standhard “sağlam dur”"
+          ],
+          [
+            "Eski Fransızca",
+            "estandart “sancak, flama”"
+          ],
+          [
+            "İngilizce",
+            "standard “sancak”; sonra “ölçü birimi, norm”"
+          ],
+          [
+            "Türkiye Türkçesi",
+            "standart"
+          ]
+        ]
+      }
+    }
+  ],
+  "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-21.json"
+}
