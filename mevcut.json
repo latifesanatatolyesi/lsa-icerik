@@ -644,12 +644,21 @@
   {
    "slug": "ulama-nedir",
    "baslik": "Ulama Nedir? Kuralları, Örnekleri ve Okuma Egzersizi"
+  },
+  {
+   "slug": "laban-teknigi-nedir-sekiz-temel-eylem",
+   "baslik": "Laban Tekniği Nedir? Oyuncular İçin 8 Temel Eylem"
+  },
+  {
+   "slug": "hazirliksiz-konusma-nasil-yapilir",
+   "baslik": "Hazırlıksız Konuşma: Aniden Söz Alınca Ne Yapmalı?"
   }
  ],
  "tiratlar": [
   "6 Kişi Yazarını Arıyor | L. Pirandello",
   "Ada | Athol Fugard",
   "Andromak (Hermione) | Hermione | Jean Racine",
+  "Antigone (Anouilh) | Antigone | Jean Anouilh",
   "Antigone | Antigone | Sophokles",
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
@@ -702,6 +711,7 @@
   "III. Richard | Richard | William Shakespeare",
   "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
   "IV. Henry, 1. Bölüm (Hotspur) | Hotspur (Henry Percy) | William Shakespeare",
+  "IV. Henry, 2. Bölüm (Lady Percy) | Lady Percy | William Shakespeare",
   "Jan Dark | Jeanne d'Arc | George Bernard Shaw",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
@@ -709,6 +719,7 @@
   "Julius Caesar | W. Shakespeare",
   "Kadınlar | Dario Fo",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
+  "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
   "Kral John | Constance | William Shakespeare",
   "Kral Lear (Edgar) | Edgar | William Shakespeare",
@@ -777,6 +788,7 @@
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
   "Yerma | Yerma | Federico García Lorca",
+  "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
@@ -792,6 +804,8 @@
   "Anadolu | Ahmed Arif",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
+  "Anneme (إلى أمي) | Mahmud Derviş",
+  "Anneme Mektup (Письмо матери) | Sergey Yesenin",
   "Atlının Şarkısı | Federico García Lorca",
   "Aysel Git Başımdan | Attilâ İlhan",
   "Açık Deniz | Yahya Kemal Beyatlı",
@@ -827,6 +841,7 @@
   "Gitar | Federico García Lorca",
   "Göğe Bakma Durağı | Turgut Uyar",
   "Gün Eksilmesin Penceremden | Cahit Sıtkı Tarancı",
+  "Gün Olur | Orhan Veli Kanık",
   "Güzel Havalar | Orhan Veli Kanık",
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
@@ -842,6 +857,7 @@
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Lavinia | Özdemir Asaf",
   "Masa da Masaymış Ha | Edip Cansever",
+  "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
   "Merdiven | Ahmet Haşim",
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
@@ -892,23 +908,32 @@
   "Şehir (Η Πόλις) | Konstantinos Kavafis"
  ],
  "kelimeler": [
+  "Adana",
+  "Alp",
   "Alparslan",
   "Antalya",
   "Ayrılık Çeşmesi",
+  "Berk",
   "CV",
+  "Dimyat'a pirince giderken evdeki bulgurdan olmak",
   "Hint",
   "Karun",
   "Kayseri",
+  "Malatya",
   "Mağrip",
   "Medine",
   "Noel",
+  "POS",
+  "Sivas",
   "TIR",
   "Trabzon",
+  "Tuğba",
   "abajur",
   "acayip",
   "ahbap",
   "ahkâm",
   "ajitasyon",
+  "ak",
   "aktör",
   "alarm",
   "alkol",
@@ -922,6 +947,7 @@
   "avokado",
   "avukat",
   "ayna",
+  "ayrıca",
   "ayyuk",
   "aşüfte",
   "baharat",
@@ -985,6 +1011,7 @@
   "eylül",
   "eşofman",
   "fahiş",
+  "fak",
   "falan",
   "falso",
   "feraset",
@@ -1009,7 +1036,9 @@
   "gurbet",
   "gömlek",
   "gönül",
+  "gözleri velfecri okumak",
   "günah keçisi",
+  "günaydın",
   "gıdı",
   "hakikaten",
   "halis",
@@ -1020,6 +1049,7 @@
   "haziran",
   "hergele",
   "herkes",
+  "hile-i hud'a",
   "hindi",
   "his",
   "hissikablelvuku",
@@ -1091,6 +1121,7 @@
   "köftehor",
   "köle",
   "köpek",
+  "kös",
   "kösele",
   "kürdan",
   "küsur",
@@ -1139,6 +1170,7 @@
   "mükemmeliyetçi",
   "mülteci",
   "müptela",
+  "mürekkep yalamak",
   "mürteci",
   "müsamaha",
   "müteakip",
@@ -1183,6 +1215,7 @@
   "portmanto",
   "prova",
   "puding",
+  "rage bait",
   "referans",
   "regaip",
   "reklam",
@@ -1250,6 +1283,8 @@
   "yakamoz",
   "yalan",
   "yalnız",
+  "yaradılış",
+  "yaratılış",
   "yazı",
   "yoğurt",
   "yuhalamak",
@@ -1291,6 +1326,7 @@
   "şecere",
   "şerbet",
   "şifre",
+  "şok",
   "şıllık"
  ],
  "tirat_adresleri": [
@@ -1298,6 +1334,7 @@
   "alti-kisi-yazarini-ariyor-uvey-kiz",
   "andromak-hermione",
   "antigone",
+  "antigone-anouilh",
   "antigone-kreon",
   "antonius-ve-kleopatra",
   "arzu-tramvayi-blanche",
@@ -1366,6 +1403,7 @@
   "iii-richard-lady-anne",
   "iv-henry-1-bolum-falstaff",
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
+  "iv-henry-2-bolum-lady-percy",
   "iv-murat-sultan-murat",
   "ivanov-nikolay-alekseyevic-ivanov",
   "jan-dark-jeanne-d-arc",
@@ -1378,6 +1416,7 @@
   "kadinlar-kadin",
   "kanli-dugun-gelin",
   "kesanli-ali-destani-ali",
+  "kesanli-ali-destani-izmarit-nuri",
   "kesanli-ali-destani-zilha",
   "kim-korkar-virginia-woolf-tan-martha",
   "kis-masali-hermione",
@@ -1414,6 +1453,7 @@
   "mutlu-gunler-winnie",
   "nemrut",
   "ofke-jimmy",
+  "olcuye-olcu-angelo",
   "olcuye-olcu-isabella",
   "olum-ve-kiz-paulina",
   "on-ikinci-gece-malvolio",
@@ -1498,7 +1538,8 @@
   "arslan": {
    "kok": "alp (yiğit) + arslan",
    "kelimeler": [
-    "Alparslan"
+    "Alparslan",
+    "Alp"
    ]
   },
   "bil-": {
@@ -2457,9 +2498,23 @@
    "kelimeler": [
     "CV"
    ]
+  },
+  "yarat-": {
+   "kok": "yarat- (yaratmak) < yara- (yaramak, uygun olmak)",
+   "kelimeler": [
+    "yaradılış",
+    "yaratılış"
+   ]
+  },
+  "√rkb": {
+   "kok": "√rkb (binmek; bir araya getirmek, birleştirmek)",
+   "kelimeler": [
+    "mürekkep yalamak"
+   ]
   }
  },
  "yazi_anahtarlari": [
+  "Laban tekniği",
   "Meisner tekniği",
   "alt metin",
   "artikülasyon nedir",
@@ -2468,6 +2523,7 @@
   "epik tiyatro nedir",
   "erkek tiratları",
   "genizden konuşma",
+  "hazırlıksız konuşma",
   "hitabet nedir",
   "kadın tiratları",
   "kalem egzersizi",
