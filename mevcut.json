@@ -632,11 +632,20 @@
   {
    "slug": "sunum-nasil-bitirilir",
    "baslik": "Sunum Nasıl Bitirilir? Akılda Kalan Kapanış İçin 7 Adım"
+  },
+  {
+   "slug": "sapkali-harfler-duzeltme-isareti",
+   "baslik": "Şapkalı Harfler: Nerede Kullanılır, Nasıl Okunur?"
+  },
+  {
+   "slug": "munazara-nasil-yapilir",
+   "baslik": "Münazara Nasıl Yapılır? 8 Adımda Hazırlık Rehberi"
   }
  ],
  "tiratlar": [
   "6 Kişi Yazarını Arıyor | L. Pirandello",
   "Ada | Athol Fugard",
+  "Andromak (Hermione) | Hermione | Jean Racine",
   "Antigone | Antigone | Sophokles",
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
@@ -663,6 +672,7 @@
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
+  "Figaro'nun Düğünü (Figaro) | Figaro | Pierre-Augustin Caron de Beaumarchais",
   "Fizikçiler | F. Dürrenmatt",
   "Fırtına (Caliban) | Caliban | William Shakespeare",
   "Fırtına (Prospero) | Prospero | William Shakespeare",
@@ -674,6 +684,7 @@
   "Hamlet (Kralın Duası) | Claudius | William Shakespeare",
   "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
   "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
+  "Hayvanat Bahçesi Masalı (Jerry) | Jerry | Edward Albee",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
   "Hortlaklar | Bayan Alving (Helene Alving) | Henrik İbsen",
   "Hürrem Sultan | Hürrem | Orhan Asena",
@@ -714,6 +725,7 @@
   "Martı (Trigorin) | Trigorin | Anton Çehov",
   "Medea | Seneca",
   "Midas'ın Kulakları (Berber) | Berber | Güngör Dilmen",
+  "Mikado'nun Çöpleri (Kadın) | Kadın | Melih Cevdet Anday",
   "Misantrop | Alceste | Molière",
   "Mutlu Günler (Winnie) | Winnie | Samuel Beckett",
   "Müfettiş (Belediye Başkanı) | Belediye Başkanı | Nikolay Gogol",
@@ -779,6 +791,7 @@
   "Açık Deniz | Yahya Kemal Beyatlı",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
+  "Barış (Ειρήνη) | Yannis Ritsos",
   "Bayrak | Arif Nihat Asya",
   "Bedava | Orhan Veli Kanık",
   "Beklenen | Necip Fazıl Kısakürek",
@@ -795,10 +808,12 @@
   "Davet | Nâzım Hikmet Ran",
   "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
   "Duyum | Arthur Rimbaud",
+  "Elif (İncecikten Bir Kar Yağar) | Karacaoğlan",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
   "Eğer | Rudyard Kipling",
   "Fahriye Abla | Ahmet Muhip Dıranas",
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
+  "Geyikli Gece | Turgut Uyar",
   "Gezginin Gece Şarkısı | Johann Wolfgang von Goethe",
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
   "Gitar | Federico García Lorca",
@@ -843,6 +858,7 @@
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
+  "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Terketmedi Sevdan Beni | Ahmed Arif",
@@ -869,6 +885,7 @@
  ],
  "kelimeler": [
   "Alparslan",
+  "Antalya",
   "Ayrılık Çeşmesi",
   "Hint",
   "Karun",
@@ -876,6 +893,7 @@
   "Medine",
   "Noel",
   "TIR",
+  "Trabzon",
   "abajur",
   "acayip",
   "ahbap",
@@ -900,6 +918,7 @@
   "baldız",
   "banal",
   "baskül",
+  "bayrak",
   "bayram",
   "bendeniz",
   "benzin",
@@ -912,10 +931,12 @@
   "boykot",
   "budala",
   "bungalov",
+  "burjuva",
   "cami",
   "cehennem",
   "cuma",
   "cürüm",
+  "daktilo",
   "davar",
   "dağarcık",
   "deformasyon",
@@ -982,6 +1003,7 @@
   "halis",
   "hasım",
   "hayal",
+  "hayâ",
   "hazine",
   "haziran",
   "hergele",
@@ -999,6 +1021,7 @@
   "ifade",
   "ihtiyar",
   "inkılap",
+  "internet",
   "itibarıyla",
   "jenerik",
   "jest",
@@ -1040,6 +1063,7 @@
   "korna",
   "kostüm",
   "kovboy",
+  "koğuş",
   "kravat",
   "krupiye",
   "kuaför",
@@ -1052,6 +1076,7 @@
   "kâğıt",
   "köftehor",
   "köle",
+  "köpek",
   "kösele",
   "kürdan",
   "küsur",
@@ -1061,6 +1086,7 @@
   "lavuk",
   "lağvetmek",
   "linç",
+  "lobut",
   "lümpen",
   "maalesef",
   "madrabaz",
@@ -1083,12 +1109,15 @@
   "meze",
   "meşale",
   "milat",
+  "moron",
   "muhabere",
   "muharebe",
   "muhatap",
   "muhtar",
+  "mumya",
   "murdar",
   "mutabık",
+  "muzaffer",
   "muzır",
   "mücrim",
   "müddet",
@@ -1108,6 +1137,7 @@
   "nankör",
   "nargile",
   "narsist",
+  "nebat",
   "nezdinde",
   "nâkil",
   "nüans",
@@ -1156,6 +1186,7 @@
   "setre",
   "seyran",
   "silüet",
+  "standart",
   "stat",
   "sufle",
   "suflör",
@@ -1169,6 +1200,7 @@
   "tahin",
   "takdir",
   "tamah",
+  "tansiyon",
   "tarçın",
   "tavla",
   "tazyik",
@@ -1193,14 +1225,18 @@
   "uhde",
   "ukde",
   "ukulele",
+  "uşak",
   "varoş",
+  "velet",
   "vernik",
   "yakamoz",
   "yalnız",
+  "yazı",
   "yoğurt",
   "yuhalamak",
   "yurt",
   "yürek",
+  "zafer",
   "zanaat",
   "zede",
   "zembil",
@@ -1240,6 +1276,7 @@
  "tirat_adresleri": [
   "ada-winston",
   "alti-kisi-yazarini-ariyor-uvey-kiz",
+  "andromak-hermione",
   "antigone",
   "antigone-kreon",
   "antonius-ve-kleopatra",
@@ -1275,6 +1312,7 @@
   "fehim-pasa-konagi-rasim-baba",
   "ferhad-ile-sirin-ferhad",
   "ferhat-ile-sirin-mehmene-banu",
+  "figaro-nun-dugunu-figaro",
   "firtina-caliban",
   "firtina-ostrovski-katerina",
   "firtina-prospero",
@@ -1293,6 +1331,7 @@
   "hamlet-ophelia",
   "hamlet-ophelia-nin-olumu-gertrude",
   "hamlet-oyuncular",
+  "hayvanat-bahcesi-masali-jerry",
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
   "hircin-kiz-petruchio",
@@ -1346,6 +1385,7 @@
   "medea-euripides",
   "medea-seneca",
   "midas-in-kulaklari-berber",
+  "mikado-nun-copleri-kadin",
   "misantrop-alceste",
   "mufettis-belediye-baskani",
   "mufettis-osip",
@@ -1833,7 +1873,8 @@
    "kok": "√wld (doğurmak)",
    "kelimeler": [
     "milat",
-    "evlat"
+    "evlat",
+    "velet"
    ]
   },
   "√qbḍ": {
@@ -2343,6 +2384,33 @@
    "kelimeler": [
     "setre"
    ]
+  },
+  "yaz-": {
+   "kok": "yaz- (çizmek, yazmak)",
+   "kelimeler": [
+    "yazı"
+   ]
+  },
+  "√ẓfr": {
+   "kok": "√ẓfr (yenmek, zafer kazanmak)",
+   "kelimeler": [
+    "zafer",
+    "muzaffer"
+   ]
+  },
+  "√nbt": {
+   "kok": "√nbt (bitmek, yetişmek)",
+   "kelimeler": [
+    "lobut",
+    "nebat"
+   ]
+  },
+  "tendere": {
+   "kok": "tendere (germek)",
+   "kelimeler": [
+    "standart",
+    "tansiyon"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2361,6 +2429,7 @@
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
   "monoton konuşma",
+  "münazara nasıl yapılır",
   "oyuncular nasıl ağlar",
   "oyunculuk egzersizleri",
   "psikolojik jest",
@@ -2372,6 +2441,7 @@
   "telefonda etkili konuşma",
   "tirat nasıl çalışılır",
   "tok ses",
+  "şapkalı harfler",
   "şiir nasıl okunur"
  ]
 }
