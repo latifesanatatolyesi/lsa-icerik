@@ -640,6 +640,10 @@
   {
    "slug": "munazara-nasil-yapilir",
    "baslik": "Münazara Nasıl Yapılır? 8 Adımda Hazırlık Rehberi"
+  },
+  {
+   "slug": "ulama-nedir",
+   "baslik": "Ulama Nedir? Kuralları, Örnekleri ve Okuma Egzersizi"
   }
  ],
  "tiratlar": [
@@ -665,9 +669,11 @@
   "Cesaret Ana ve Çocukları | B. Brecht",
   "Coriolanus (Volumnia) | Volumnia | William Shakespeare",
   "Danton’un Ölümü | G. Büchner",
+  "Deli İbrahim (Sultan İbrahim) | Sultan İbrahim | A. Turan Oflazoğlu",
   "Doktor Faustus | Faustus | Christopher Marlowe",
   "Don Juan | Don Juan | Molière",
   "Doña Rosita la Soltera (Rosita) | Rosita | Federico García Lorca",
+  "Elektra (Sophokles) | Elektra | Sophokles",
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
@@ -789,6 +795,7 @@
   "Atlının Şarkısı | Federico García Lorca",
   "Aysel Git Başımdan | Attilâ İlhan",
   "Açık Deniz | Yahya Kemal Beyatlı",
+  "Balıkçılar | Tevfik Fikret",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
   "Barış (Ειρήνη) | Yannis Ritsos",
@@ -803,6 +810,7 @@
   "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
+  "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Dalgacı Mahmut | Orhan Veli Kanık",
   "Davet | Nâzım Hikmet Ran",
@@ -887,8 +895,10 @@
   "Alparslan",
   "Antalya",
   "Ayrılık Çeşmesi",
+  "CV",
   "Hint",
   "Karun",
+  "Kayseri",
   "Mağrip",
   "Medine",
   "Noel",
@@ -937,6 +947,7 @@
   "cuma",
   "cürüm",
   "daktilo",
+  "damacana",
   "davar",
   "dağarcık",
   "deformasyon",
@@ -960,6 +971,7 @@
   "düşünmek",
   "efkâr",
   "egale",
+  "egosantrik",
   "egzoz",
   "ekmek",
   "emanet",
@@ -1046,6 +1058,7 @@
   "kavuk",
   "kaygı",
   "kayyum",
+  "kedi",
   "kelime",
   "kerata",
   "ketenpere",
@@ -1063,6 +1076,7 @@
   "korna",
   "kostüm",
   "kovboy",
+  "koz",
   "koğuş",
   "kravat",
   "krupiye",
@@ -1122,6 +1136,7 @@
   "mücrim",
   "müddet",
   "mühlet",
+  "mükemmeliyetçi",
   "mülteci",
   "müptela",
   "mürteci",
@@ -1151,6 +1166,7 @@
   "pantufla",
   "papatya",
   "papyon",
+  "parasosyal",
   "parola",
   "pasaport",
   "pastırma",
@@ -1186,6 +1202,7 @@
   "setre",
   "seyran",
   "silüet",
+  "soyka",
   "standart",
   "stat",
   "sufle",
@@ -1203,6 +1220,7 @@
   "tansiyon",
   "tarçın",
   "tavla",
+  "tavlamak",
   "tazyik",
   "taşra",
   "telefon",
@@ -1230,6 +1248,7 @@
   "velet",
   "vernik",
   "yakamoz",
+  "yalan",
   "yalnız",
   "yazı",
   "yoğurt",
@@ -1264,6 +1283,7 @@
   "ülke",
   "ünlem",
   "ünlü",
+  "İzmir",
   "ıstırap",
   "şahit",
   "şair",
@@ -1302,10 +1322,12 @@
   "coriolanus-volumnia",
   "cyrano-de-bergerac",
   "danton-un-olumu",
+  "deli-ibrahim-sultan-ibrahim",
   "doktor-faustus",
   "don-juan",
   "dona-rosita-la-soltera-rosita",
   "dugun-sarkisi-kadin",
+  "elektra-sophokles",
   "eski-fotograflar-kadin",
   "evlenme-agafya-tihonovna",
   "faust",
@@ -2411,6 +2433,30 @@
     "standart",
     "tansiyon"
    ]
+  },
+  "tāb": {
+   "kok": "tāb, tāv (ısı, hararet)",
+   "kelimeler": [
+    "tavlamak"
+   ]
+  },
+  "kéntron": {
+   "kok": "ego (ben) + kéntron (merkez)",
+   "kelimeler": [
+    "egosantrik"
+   ]
+  },
+  "√kml": {
+   "kok": "√kml (tamamlanmak, olgunlaşmak)",
+   "kelimeler": [
+    "mükemmeliyetçi"
+   ]
+  },
+  "currere": {
+   "kok": "currere (koşmak)",
+   "kelimeler": [
+    "CV"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2441,6 +2487,7 @@
   "telefonda etkili konuşma",
   "tirat nasıl çalışılır",
   "tok ses",
+  "ulama nedir",
   "şapkalı harfler",
   "şiir nasıl okunur"
  ]
