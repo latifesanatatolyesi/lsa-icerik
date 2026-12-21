@@ -1,0 +1,14 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "tamah",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/C4nnBsdNzuh/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"tamah\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
