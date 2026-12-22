@@ -652,6 +652,14 @@
   {
    "slug": "hazirliksiz-konusma-nasil-yapilir",
    "baslik": "Hazırlıksız Konuşma: Aniden Söz Alınca Ne Yapmalı?"
+  },
+  {
+   "slug": "ince-l-nasil-okunur",
+   "baslik": "İnce L Nasıl Okunur? Kelimeler, Ek Uyumu ve 6 Egzersiz"
+  },
+  {
+   "slug": "komik-tiratlar-sinav-icin-oneriler",
+   "baslik": "Komik Tiratlar: Sınav İçin 16 Öneri ve Çalışma Tekniği"
   }
  ],
  "tiratlar": [
@@ -721,6 +729,7 @@
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
+  "Kral John (Faulconbridge) | Philip Faulconbridge (Piç) | William Shakespeare",
   "Kral John | Constance | William Shakespeare",
   "Kral Lear (Edgar) | Edgar | William Shakespeare",
   "Kral Lear (Fırtına) | Lear | William Shakespeare",
@@ -787,6 +796,8 @@
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
+  "Yanlışlıklar Komedyası | Adriana | William Shakespeare",
+  "Yaşlı Kadının Ziyareti | Claire Zachanassian | Friedrich Dürrenmatt",
   "Yerma | Yerma | Federico García Lorca",
   "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
@@ -801,6 +812,7 @@
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
   "Albatros | Charles Baudelaire",
+  "Aldırma Gönül (Hapishane Şarkısı V) | Sabahattin Ali",
   "Anadolu | Ahmed Arif",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
@@ -824,6 +836,7 @@
   "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
+  "Bugün Pazar | Nâzım Hikmet Ran",
   "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Dalgacı Mahmut | Orhan Veli Kanık",
@@ -856,6 +869,7 @@
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Lavinia | Özdemir Asaf",
+  "Liliçka! (Лиличка!) | Vladimir Mayakovski",
   "Masa da Masaymış Ha | Edip Cansever",
   "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
   "Merdiven | Ahmet Haşim",
@@ -902,6 +916,7 @@
   "Ölüm İçin Duramadığımdan | Emily Dickinson",
   "Üvercinka | Cemal Süreya",
   "Üçüncü Şahsın Şiiri | Attilâ İlhan",
+  "İlk Görüşte Aşk (Miłość od pierwszego wejrzenia) | Wisława Szymborska",
   "İstanbul'u Dinliyorum | Orhan Veli Kanık",
   "İstiklâl Marşı | Mehmet Âkif Ersoy",
   "İthaka | Konstantinos Kavafis",
@@ -942,6 +957,7 @@
   "amatör",
   "aptal",
   "arefe",
+  "asfalya",
   "asgari",
   "askerî",
   "avokado",
@@ -968,11 +984,13 @@
   "budala",
   "bungalov",
   "burjuva",
+  "börtü böcek",
   "cami",
   "cehennem",
   "cuma",
   "cürüm",
   "daktilo",
+  "dam",
   "damacana",
   "davar",
   "dağarcık",
@@ -1033,6 +1051,7 @@
   "gerzek",
   "geyşa",
   "gezegen",
+  "goygoy",
   "gurbet",
   "gömlek",
   "gönül",
@@ -1096,6 +1115,7 @@
   "kirpik",
   "kitap",
   "klarnet",
+  "kokina",
   "kolektif",
   "komedi",
   "konak",
@@ -1126,6 +1146,7 @@
   "kürdan",
   "küsur",
   "kıyafet",
+  "lamı cimi yok",
   "latife",
   "lavabo",
   "lavuk",
@@ -1146,6 +1167,7 @@
   "meclis",
   "medeni",
   "mektup",
+  "meret",
   "merhaba",
   "mest",
   "metres",
@@ -1155,6 +1177,7 @@
   "meşale",
   "milat",
   "moron",
+  "moruk",
   "muhabere",
   "muharebe",
   "muhatap",
@@ -1174,6 +1197,7 @@
   "mürteci",
   "müsamaha",
   "müteakip",
+  "müteferriç",
   "mütevazı",
   "müthiş",
   "müşahit",
@@ -1191,6 +1215,7 @@
   "orkestra",
   "orkide",
   "ortopedik",
+  "pabucu dama atılmak",
   "palavra",
   "palyaço",
   "panik",
@@ -1225,6 +1250,7 @@
   "sabır",
   "safsata",
   "sahne",
+  "sakız",
   "salam",
   "salata",
   "salça",
@@ -1297,6 +1323,7 @@
   "ziyaret",
   "zürefa",
   "zıkkım",
+  "zımbırtı",
   "zırnık",
   "zıvana",
   "çapkın",
@@ -1304,6 +1331,7 @@
   "çarşamba",
   "çay",
   "çikolata",
+  "çil yavrusu gibi dağılmak",
   "çile",
   "çirkef",
   "çorba",
@@ -1425,6 +1453,7 @@
   "kizgin-damdaki-kedi-maggie",
   "kopruden-gorunus-beatrice-beatrice-carbone",
   "kral-john-constance",
+  "kral-john-faulconbridge-philip-faulconbridge-pic",
   "kral-lear-edgar",
   "kral-lear-edmund",
   "kral-lear-firtina",
@@ -1504,6 +1533,8 @@
   "visne-bahcesi-trofimov",
   "woyzeck",
   "yangin-yerinde-orkideler-nuri",
+  "yanlisliklar-komedyasi-adriana",
+  "yasli-kadinin-ziyareti-claire-zachanassian",
   "yerma",
   "zincire-vurulmus-prometheus"
  ],
@@ -2511,6 +2542,25 @@
    "kelimeler": [
     "mürekkep yalamak"
    ]
+  },
+  "tām": {
+   "kok": "tām (duvar; çatı)",
+   "kelimeler": [
+    "dam",
+    "pabucu dama atılmak"
+   ]
+  },
+  "√frc": {
+   "kok": "√frc (açılmak, ferahlamak)",
+   "kelimeler": [
+    "müteferriç"
+   ]
+  },
+  "√mrd": {
+   "kok": "√mrd (asi olmak, inatla direnmek)",
+   "kelimeler": [
+    "meret"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2528,6 +2578,7 @@
   "kadın tiratları",
   "kalem egzersizi",
   "kelime kökeni",
+  "komik tiratlar",
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
   "monoton konuşma",
@@ -2544,6 +2595,7 @@
   "tirat nasıl çalışılır",
   "tok ses",
   "ulama nedir",
+  "İnce L nasıl okunur",
   "şapkalı harfler",
   "şiir nasıl okunur"
  ]
