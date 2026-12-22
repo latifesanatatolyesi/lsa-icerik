@@ -1,0 +1,149 @@
+{
+ "tarih": "2026-12-22",
+ "incelenen": [
+  "kokina",
+  "dam",
+  "pabucu dama atılmak",
+  "asfalya",
+  "sakız",
+  "börtü böcek",
+  "moruk",
+  "goygoy",
+  "müteferriç",
+  "meret",
+  "zımbırtı",
+  "çil yavrusu gibi dağılmak",
+  "lamı cimi yok",
+  "ponçik",
+  "kavat",
+  "kel",
+  "çırılçıplak",
+  "TOMA",
+  "dekor",
+  "mizansen",
+  "rejisör",
+  "figüran",
+  "sevecen",
+  "küf",
+  "jüri",
+  "repertuvar",
+  "trup",
+  "lonca",
+  "loca",
+  "lobi",
+  "şok",
+  "kös",
+  "Sivas",
+  "Malatya",
+  "Adana",
+  "POS",
+  "rage bait",
+  "günaydın",
+  "ak",
+  "fak",
+  "yaradılış",
+  "yaratılış",
+  "ayrıca",
+  "mürekkep yalamak",
+  "gözleri velfecri okumak",
+  "Alp",
+  "Berk",
+  "Tuğba",
+  "hile-i hud'a",
+  "Dimyat'a pirince giderken evdeki bulgurdan olmak"
+ ],
+ "bulgular": [
+  {
+   "kelime": "kokina",
+   "adres": "kokina",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâye, kırmızı kelimesini Türkçeye “kırmız” olarak geçen ada Türkçe bir “-i eki” eklenerek doğmuş gibi anlatıyor. Kaynaklara göre kelime Türkçede türetilmedi: Arapça/Farsça qirmiz “kermes böceği ve boyası”na Arapça ilgi (nisbe) eki -ī eklenerek yapılmış qirmizī sıfatı Türkçeye hazır olarak geçti. Qirmiz de Sanskritçe kṛmi “kurt, böcek” kelimesine dayanır.",
+   "oneri": "Hikâyedeki kırmızı cümlesini “Arapça qirmiz + nisbe eki -ī → qirmizī, Türkçeye kırmızı olarak geçti” biçiminde düzelt.",
+   "kaynaklar": [
+    "KÜRE Ansiklopedi, “Kırmızı” (Köken: Arapça/Farsça ḳirmizī قرمزی, ḳirmiz “kermes” + nisbe eki -ī; Sanskritçe kṛmi “kurt, larva”; Nişanyan Sözlük'e dayanarak)",
+    "Etymonline, “kermes” (Arapça qirmiz < Sanskritçe kṛmi-ja)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Aralık gelince İstanbul'un çiçekçilerinde kokina demetleri belirir. Adı doğrudan rengini söyler: Rumcada <em>kókkinos</em> “kırmızı” demektir. KÜRE Ansiklopedi de adın Rumca “kırmızı” anlamından geldiğini yazar. Geleneğin İstanbul Rumları arasında başladığı ve sonra bütün şehre yayıldığı anlatılır.</p><p>Asıl şaşırtıcı olan, Yunancanın bu “kırmızı” kelimesini nereden bulduğu. <em>Kókkinos</em>, Eski Yunanca <em>kókkos</em> “tane, çekirdek” kelimesinden türemiştir. Antik çağda Avrupa'nın en önemli kızıl boyalarından biri, kermes meşesinin dallarındaki küçük yuvarlak “tanelerden” elde edilirdi. Etymonline'a göre bunlar aslında kurutulmuş dişi böceklerdi; ama tohuma öyle benziyorlardı ki uzun süre bitkinin tanesi sanıldılar. Yani Yunanca “kırmızı”, kelimenin tam anlamıyla “tane rengi”dir. Bu kelime zamanla günlük dilde eski <em>erythrós</em>'un yerini almıştır.</p><p>Bir sürpriz daha var: Aynı böcek Türkçeye de bir renk adı verdi. Kermes böceğinin ve ondan elde edilen boyanın Arapça ve Farsçadaki adı <em>qirmiz</em>'dir; buna Arapçanın ilgi bildiren <em>-ī</em> eki eklenerek <em>qirmizī</em> “kermes boyasıyla boyanmış, kızıl” sıfatı yapılmış, kelime Türkçeye bu hâliyle <strong>kırmızı</strong> olarak geçmiştir. <em>Qirmiz</em>'in kendisi de Sanskritçe <em>kṛmi</em> “kurt, küçük böcek” kelimesine dayanır. İki dilin “kırmızı”sı, aynı küçük boya böceğinde buluşur.</p><p>Demetin kendisi de bir oyundur: Yeşil dallar ve kırmızı taneler iki ayrı bitkiden gelir, taneler dallara elle bağlanır. Kokina gördüğünde, iki bitkiyi ve iki dilin rengini aynı anda gördüğünü hatırla.</p>"
+   }
+  },
+  {
+   "kelime": "meret",
+   "adres": "meret",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Kaydın kaynak alanı Nişanyan'a dayanan KÜRE'nin Arapça bağı kesin saymadığını not ediyor, ama hikâye bağı kesin bilgi gibi sunuyor (“farkında olmadan ona cin demiş olursun”). KÜRE'nin köken maddesi: “Arapça mrd kökünden gelen mered ‘inatçı, asi, şeytan’ sözcüğünden alıntı olabilir; ancak bu kesin değildir.” Yani TDK'nin mārid önerisinin yanında Nişanyan çizgisi hem biçimi (mered) farklı veriyor hem de bağı olasılık olarak sunuyor.",
+   "oneri": "Hikâyenin ilk paragrafını olasılık diliyle yeniden yaz; TDK'nin mārid ve Nişanyan/KÜRE'nin mered önerisini birlikte, “kesin değil” notuyla ver. o alanına da “TDK'ya göre … ; köken kesin değildir” ekle.",
+   "kaynaklar": [
+    "KÜRE Ansiklopedi, “Meret” (Köken: Ar. mrd kökünden mered “inatçı, asi, şeytan” sözcüğünden alıntı olabilir; ancak bu kesin değildir; kaynakçada Nişanyan Sözlük)",
+    "TDK Güncel Türkçe Sözlük, “meret” (Ar. mārid), kaydın kendi kaynağındaki aktarımla"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Bozulan arabana “Bu meret yine çalışmıyor!” dediğinde, belki de farkında olmadan ona cin demiş olursun. TDK, <strong>meret</strong> kelimesini Arapça <em>mārid</em>'e bağlar. Nişanyan Sözlük'e dayanan KÜRE Ansiklopedi ise kelimenin aynı kökten gelen Arapça <em>mered</em> “inatçı, asi, şeytan” sözünden alıntı olabileceğini, ama bunun kesin olmadığını belirtir. Yani bu bağ güçlü bir olasılıktır, kanıtlanmış bir köken değil.</p><p><em>Mārid</em>, “asi olmak, inatla direnmek” anlamındaki √mrd kökünün etken ortacıdır: “dik başlı, asi olan”. Kur'an'da, Sâffât suresinde <em>şeytân-ı mârid</em> “asi şeytan” tamlaması geçer. Hans Wehr'in sözlüğü kelimeye “dev” ve “şeytan” anlamlarını da ekler. Binbir Gece Masalları'nın bazı baskılarında, örneğin Balıkçı ile Cin hikâyesinde, <em>mārid</em> ile <em>ifrit</em> birbirinin yerine kullanılır.</p><p>Bu açıklama doğruysa Türkçede kelime, kötü bir varlığın adından inatçı ve uğursuz her şeye yöneltilen bir öfke sözüne dönüştü. Aynı kökün başka bir torunu da günlük dilimizde: Hukuktaki <strong>temerrüt</strong> (borcunu ödemekte direnme, gecikme) Arapça <em>tamarrud</em> “isyan, direnme” kelimesinden gelir. İnatçı kişiye eskiden <em>mütemerrit</em> denmesi de bundandır.</p><p>Sahnede bir karakter “meret” diye homurdandığında, sözün içinde o inatçı cinin gölgesi de vardır.</p>",
+    "o": "TDK'ya göre Arapça mārid “asi, inatçı; dev, zorba” kelimesinden gelir; Nişanyan çizgisindeki kaynaklar aynı √mrd kökünden mered “inatçı, asi, şeytan” sözünü önerir. İki görüşte de bağ Arapça √mrd köküyledir, ama köken kesin değildir."
+   }
+  },
+  {
+   "kelime": "ayrıca",
+   "adres": "ayrica",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Sitede aynı adır- > ayır- kökünden gelen “Ayrılık Çeşmesi” kaydı var (ayrılık < ayrıl- < ayır-), ama ayrıca'nın aile alanı boş ve akraba listesinde bu site kaydı yok. İki kelime aynı aile adıyla bağlanmalı.",
+   "oneri": "ayrıca için aile “adır-” aç, akraba listesine “Ayrılık Çeşmesi”ni ekle; Ayrılık Çeşmesi kaydının aile alanını da birebir “adır-” yap (o kaydın düzeltmesi ayrı bir düzeltme satırı olarak işlenmeli).",
+   "kaynaklar": [
+    "Kaydın kendi kaynağı: Karaman makalesi (Gülensoy ve Clauson'a atıfla ET adır- > ayır-)",
+    "Nişanyan Sözlük, “ayrı” ve “ayrılmak” (ayır- fiilinden)",
+    "mevcut.json, kelimeler listesi (Ayrılık Çeşmesi)"
+   ],
+   "alanlar": {
+    "aile": "adır-",
+    "akraba": [
+     "ayrı",
+     "ayırmak",
+     "ayrılmak",
+     "ayrılık",
+     "ayrıntı",
+     "Ayrılık Çeşmesi"
+    ]
+   }
+  },
+  {
+   "kelime": "pabucu dama atılmak",
+   "adres": "pabucu-dama-atilmak",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Hikâye pabuç'u Farsça pā “ayak” + pūş “örten” diye çözümlüyor. Sitede “pā” ailesi var (peyderpey; kökü pā / pāy “ayak, adım”) ve peyderpey'in akraba listesinde “pabuç” zaten geçiyor. Bu deyimin aile alanı “tām”da kalabilir (tek değer), ama akraba listesine site kaydı “peyderpey” eklenmeli ki bağ iki yönlü kurulsun.",
+   "oneri": "Akraba listesine “peyderpey”i ekle.",
+   "kaynaklar": [
+    "Etymonline, “babouche” (Farsça pāpūş: pā “ayak” + pūş “örtü”)",
+    "mevcut.json, aileler: “pā” (peyderpey)"
+   ],
+   "alanlar": {
+    "akraba": [
+     "dam",
+     "pabuç",
+     "Fransızca babouche (terlik)",
+     "peyderpey"
+    ]
+   }
+  },
+  {
+   "kelime": "Alp",
+   "adres": "alp",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Alp, “arslan” adlı aileye bağlanmış. Alp'in kökü arslan değil, Eski Türkçe alp “yiğit”tir; Alparslan ile ortak ögesi de alp'tir. Aile adı kökün kendisi olmalı (CLAUDE.md); bu adla kalırsa ileride eklenecek “arslan/aslan” kelimesi Alp ile yanlış biçimde akraba görünecek.",
+   "oneri": "Ailenin adını “alp” yap; Alp ve Alparslan kayıtlarının ikisinde de aile birebir “alp” olsun. Arslan için ileride ayrı bir aile açılabilir.",
+   "kaynaklar": [
+    "TDV İslâm Ansiklopedisi, “Alp” (Eski Türkçe alp “kahraman, yiğit”; Alparslan, Alp Tegin gibi adlarda unvan)",
+    "mevcut.json, aileler: “arslan” (kok: alp (yiğit) + arslan; kelimeler: Alparslan, Alp)"
+   ],
+   "alanlar": {
+    "aile": "alp",
+    "kok": "alp (yiğit, kahraman)"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-22.json"
+}
