@@ -721,6 +721,7 @@
   "Hırçın Kız | Katherina | William Shakespeare",
   "II. Richard (John of Gaunt) | John of Gaunt | William Shakespeare",
   "II. Richard | Kral Richard | William Shakespeare",
+  "III. Richard (Kraliçe Margaret) | Kraliçe Margaret | William Shakespeare",
   "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
   "III. Richard | Richard | William Shakespeare",
   "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
@@ -1167,7 +1168,10 @@
   "lavuk",
   "lağvetmek",
   "linç",
+  "lobi",
   "lobut",
+  "loca",
+  "lonca",
   "lümpen",
   "maalesef",
   "madrabaz",
@@ -1452,6 +1456,7 @@
   "ii-richard-john-of-gaunt",
   "ii-richard-kral-richard",
   "iii-richard",
+  "iii-richard-kralice-margaret",
   "iii-richard-lady-anne",
   "iv-henry-1-bolum-falstaff",
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
@@ -2590,6 +2595,14 @@
    "kok": "sev- (sevmek)",
    "kelimeler": [
     "sevecen"
+   ]
+  },
+  "laubja": {
+   "kok": "laubja (Frenkçe: barınak, çardak)",
+   "kelimeler": [
+    "lonca",
+    "loca",
+    "lobi"
    ]
   }
  },

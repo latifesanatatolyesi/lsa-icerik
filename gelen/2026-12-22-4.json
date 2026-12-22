@@ -1,0 +1,164 @@
+{
+ "tarih": "2026-12-22",
+ "ozet": "Bugünkü hedefin son eksikleri: 1 tirat ve 3 kelime. Tirat: Shakespeare'in III. Richard oyunundan Kraliçe Margaret'in beddua konuşması (I. Perde, 3. Sahne), İngilizce aslından LSA çevirisi; bugün kadın ve erkek karakter sayısı eşitlendi. Kelimeler: Frenkçe *laubja “çardak, barınak” kökünden yeni “laubja” ailesi açıldı: lonca, loca, lobi (kaynaklar: TDV İslâm Ansiklopedisi, Wiktionary, Etymonline, Wordorigins). Not: instagram.txt'teki “kapara” videosu, sözlükte zaten bulunan “kapora” kelimesinin videosu olabilir; listede “kapara” yazdığı için otomatik eşlenmedi, panelden kontrol edilebilir.",
+ "bildirimler": [],
+ "yazilar": [],
+ "tiratlar": [
+  {
+   "ad": "III. Richard (Kraliçe Margaret)",
+   "karakter": "Kraliçe Margaret",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Tragedy of King Richard the Third / III. Richard, I. Perde, 3. Sahne. Konuşma “What were you snarling all before I came,” dizesiyle başlar ve “But by some unlook'd accident cut off!” dizesiyle biter; araya kimse girmez, hemen ardından Gloucester (Richard) “Have done thy charm, thou hateful wither'd hag!” diye keser. İngilizce metin: yaygın modern basım (Globe metnine dayanan Project Gutenberg / MIT Shakespeare metni); konuşmanın sınırları MIT Shakespeare sitesindeki I. Perde 3. Sahne sayfasıyla denetlendi. Konuşmanın tamamı alındı, kesinti yapılmadı. Çeviri anlama sadık, ölçüsüz dizelerle yapıldı. Çeviri notları: “York's dread curse”, Henry VI. Bölüm 3'te (I. Perde, 4. Sahne) Margaret'in York Dükü'ne kâğıttan taç giydirip oğlu Rutland'ın kanına bulanmış mendili uzattığı sahnede York'un ona ettiği bedduadır. “That peevish brat” (mızmız velet) o sahnede öldürülen küçük Rutland'dır. “Stall'd” burada “tahta oturtulmuş, yerleşmiş” anlamındadır, “kurulmak” diye karşılandı. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Kral IV. Edward'ın sarayında Kraliçe Elizabeth, kardeşi Rivers, oğlu Dorset, Hastings ve Buckingham, Gloucester Dükü Richard'la kavga etmektedir. O sırada eski kraliçe Margaret, yani tahttan indirilip öldürülen VI. Henry'nin dul eşi, sürgünde olması gerekirken içeri süzülür ve araya girer. Richard, Margaret'in yıllar önce York Dükü'ne ve küçük oğlu Rutland'a yaptıklarını hatırlatıp “O günkü beddua şimdi senin başına çöktü” deyince, birbirine düşman olan herkes bir anda Margaret'e karşı birleşir. Margaret de bu konuşmayla hepsine tek tek beddua eder.",
+   "ipucu": "Margaret yaşlı, yenilmiş ve yalnızdır ama bu odada en güçlü kişi odur: kaybedecek hiçbir şeyi kalmamıştır. Konuşmayı bir öfke patlaması gibi değil, uzun zamandır içinde biriktirdiği bir hesaplaşma gibi kur. İlk üç dizede alaycı ol; karşındakilerin ikiyüzlülüğünü yüzlerine vur. “Beddualar bulutları delip göğe girebiliyorsa” dizesinde yönünü yukarıya çevir ve bir sesten ötekine geçer gibi tonunu yükselt; buradan sonra her beddua bir kişiye gider (önce kral, sonra Elizabeth, sonra Rivers, Dorset ve Hastings), o yüzden her bölümün başında hayalî muhatabını gözünle bul. “Edward thy son / Edward my son” karşılığındaki eşleşmeyi duyur: “oğlun Edward” ile “oğlum Edward” arasında kısa bir durak, kendi kaybını karşındakine aynen geri gönderdiğini hissettirir. Son iki dizede sesi düşür, yavaşla ve bedduayı neredeyse fısıltıyla bitir; oyunun ilerleyen sahnelerinde Rivers'ın idamı, Hastings'in kafasının kesilmesi ve Elizabeth'in oğullarının Kule'de öldürülmesiyle bu sözlerin bir kısmı gerçekleşir. Nefesini her beddua bölümünün başında al; bir bölümün ortasında nefes almak bedduanın gücünü böler.",
+   "metin": "<p>Ben gelmeden önce ne diye hırlaşıyordunuz öyle,<br>Birbirinizin gırtlağına sarılmaya hazır,<br>Şimdi bütün kininizi bana mı çeviriyorsunuz?<br>York'un o korkunç bedduası göğe bu kadar mı geçti ki<br>Henry'nin ölümü, benim güzel Edward'ımın ölümü,<br>Krallıklarının yitişi, benim acıklı sürgünüm,<br>Hepsi birden o mızmız veletin bedeli sayılsın?</p><p>Beddualar bulutları delip göğe girebiliyorsa<br>Açılın öyleyse, ağır bulutlar, benim keskin bedduama!<br>Savaşta değilse tıkınmaktan ölsün sizin kralınız,<br>Bizimki onu kral yapmak için cinayetle öldüğü gibi!<br>Şimdi Galler Prensi olan oğlun Edward,<br>Galler Prensi olan oğlum Edward'ın yerine,<br>Gençliğinde, onun gibi vakitsiz bir zorbalıkla ölsün!<br>Sen de, kraliçe olan sen, kraliçe olan benim yerime,<br>Şu zavallı ben gibi kendi şanından uzun yaşa!<br>Çok yaşa ki çocuklarını yitirip ağlayasın;<br>Ve şimdi ben seni nasıl görüyorsam, sen de bir başkasını<br>Senin haklarınla süslenmiş gör, sen benimkilere nasıl kurulduysan!<br>Mutlu günlerin, sen ölmeden çok önce ölsün;<br>Ve uzayıp giden nice keder saatinden sonra<br>Ne anne, ne eş, ne de İngiltere kraliçesi olarak öl!</p><p>Rivers ile Dorset, siz yanı başındaydınız, seyrediyordunuz,<br>Sen de öyle, Lord Hastings, oğlum<br>Kanlı hançerlerle bıçaklanırken. Tanrı'ya yalvarırım:<br>Hiçbiriniz eceliyle ölmesin,<br>Beklenmedik bir kazayla biçilsin ömrünüz!</p>",
+   "_yazar_olum": 1616
+  }
+ ],
+ "siirler": [],
+ "kelimeler": [
+  {
+   "k": "lonca",
+   "h": "lon·ca",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "laubja (Frenkçe: barınak, çardak)",
+   "aile": "laubja",
+   "video": "",
+   "a": "Osmanlı döneminde aynı zanaatı ya da ticareti yapan esnafın kurduğu, üretimi, ham maddeyi, kaliteyi ve ustalığa geçişi düzenleyen meslek örgütü; bugün mecazen kapalı, kendi kurallarıyla işleyen meslek çevreleri için de kullanılır.",
+   "o": "İtalyanca loggia “üstü örtülü, yanları açık sundurma; tüccarların toplandığı yer” kelimesinden alınmıştır; İtalyanca kelime de Frenkçe *laubja “barınak, çardak” köküne dayanır.",
+   "zincir": [
+    [
+     "Frenkçe (Eski Germen dili)",
+     "*laubja “yapraklardan barınak, çardak”"
+    ],
+    [
+     "Ortaçağ Latincesi",
+     "laubia, lobia “üstü örtülü geçit, galeri”"
+    ],
+    [
+     "İtalyanca",
+     "loggia “sundurma, revak; tüccarların toplantı ve depo yeri”"
+    ],
+    [
+     "Osmanlı Türkçesi (16. yüzyıl)",
+     "lonca “Galata'da yabancı tüccarların oda ve depoları”"
+    ],
+    [
+     "Osmanlı Türkçesi (17. yüzyıl sonu)",
+     "lonca “esnaf örgütü”"
+    ]
+   ],
+   "hikaye": "<p>Osmanlı esnafını düşününce aklına ilk gelen kelimelerden biri <em>lonca</em>dır. Ama bu çok “yerli” görünen kelime, aslında İtalyan tüccarlarla birlikte Galata'ya gelmiştir.</p><p>İtalyanca <em>loggia</em>, üstü örtülü, yanları açık bir sundurma, bir revak demektir. Venedik, Cenova ve Raguza gibi ticaret şehirlerinin tüccarları, gittikleri limanlarda mallarını sakladıkları ve toplandıkları bu tür yapılara <em>loggia</em> diyordu. TDV İslâm Ansiklopedisi'ne göre kelime Osmanlıda önce Galata'daki yabancı tüccarların oda ve depoları için kullanıldı; 1585 tarihli bir fermanda Galata'da “Lonca” adlı bir semtten söz edilir.</p><p>Asıl şaşırtıcı dönüşüm sonra gelir: Kelime zamanla toplanılan yerden, orada toplanan insanlara geçti. İstanbul'da <em>lonca</em>nın esnaf örgütü anlamında kullanıldığı en eski belge 1697 tarihlidir; 18. yüzyılda bu anlam yaygınlaşır.</p><p>Kelimenin kökü daha da eskidir: Frenkçe <em>*laubja</em>, yani yapraklardan yapılmış bir barınak, bir çardak. Etymonline'a göre bu kök büyük olasılıkla İngilizce <em>leaf</em> “yaprak” ile akrabadır. Yani lonca, adını bir zamanlar bir ağaç gölgesinden almış olabilir. Aynı kökten gelen <em>loca</em> ve <em>lobi</em> de bu ailenin öteki üyeleridir.</p>",
+   "d": "“Osmanlı'da her zanaatın kendi loncası vardı.”, “Lonca ustaları, çırağın kalfalığa geçip geçmeyeceğine karar verirdi.” Çoğulu loncalar; belirtme hâli loncayı.",
+   "yanlis": "“Lonça” ya da “lunca” diye yazılmaz; doğrusu lonca. Loca (tiyatro locası) ile aynı kökten gelir ama anlamları farklıdır, birbirinin yerine kullanılmaz.",
+   "akraba": [
+    "loca",
+    "lobi",
+    "İtalyanca loggia",
+    "Fransızca loge",
+    "İngilizce lodge",
+    "Almanca Laube (çardak)"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Lonca” (Ahmet Kal'a, c. 27, 2003, s. 211–212: İtalyanca loggia'dan; önce Galata'daki yabancı tüccarların oda ve depoları; 1585 fermanında Galata'da Lonca semti; İstanbul'da esnaf örgütü anlamında en eski belge 1697); Wiktionary, Osmanlı Türkçesi “لوجه” (loca ile lonca ikiz kelime); Etymonline, “loggia” ve “lodge” (Frenkçe *laubja “barınak”; Eski Yüksek Almanca louba, Almanca Laube; olasılıkla leaf ile akraba)."
+  },
+  {
+   "k": "loca",
+   "h": "lo·ca",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "laubja (Frenkçe: barınak, çardak)",
+   "aile": "laubja",
+   "video": "",
+   "a": "Tiyatro, opera, stadyum gibi salonlarda birkaç kişilik, öteki oturma yerlerinden ayrılmış özel bölme; ayrıca masonlarda örgütlenmenin temel birimi ve bu birimin toplandığı yer.",
+   "o": "İtalyanca loggia ya da Fransızca loge “bölme, loca” kelimesinden alınmıştır; ikisi de Frenkçe *laubja “barınak, çardak” köküne dayanır.",
+   "zincir": [
+    [
+     "Frenkçe (Eski Germen dili)",
+     "*laubja “yapraklardan barınak, çardak”"
+    ],
+    [
+     "Eski Fransızca (12. yüzyıl)",
+     "loge “çardak, üstü örtülü yol; kulübe; turnuvada seyirci yeri”"
+    ],
+    [
+     "İtalyanca / Fransızca",
+     "loggia / loge “sundurma; tiyatroda özel bölme; mason locası”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "loca “tiyatro locası; mason locası”"
+    ]
+   ],
+   "hikaye": "<p>Tiyatroda en pahalı, en gösterişli yer olan locanın adı, aslında yapraklardan örülmüş basit bir barınaktan gelir.</p><p>Kelimenin kökü Frenkçe <em>*laubja</em>'dır: barınak, çardak. Etymonline'a göre bu kökün ilk anlamının “yapraktan gölgelik” ya da “ağaç kabuğundan çatı” olduğu yaygın kabul gören bir tahmindir; Almancada <em>Laube</em> bugün de “çardak” demektir. Eski Fransızcada kelime <em>loge</em> biçimini aldı ve 12. yüzyılda çardak, kulübe, hatta turnuvaları seyretmek için kurulan tribün anlamına geldi.</p><p>Seyretmek için ayrılmış o küçük yer fikri, zamanla tiyatro salonlarına taşındı: Sahneyi çevreleyen katlardaki ayrı bölmeler <em>loge</em>, İtalyancada <em>loggia</em> oldu. Türkçeye de bu iki dilden biriyle geldi. Kelime ayrıca İngilizcede <em>lodge</em> biçimiyle masonların toplantı yerinin adı oldu; Türkçedeki “mason locası” da buradan.</p><p>Bu ailenin en sürprizli üyesi <em>lonca</em>dır. Wiktionary, <em>loca</em> ile <em>lonca</em>yı aynı kelimenin iki ayrı yoldan gelmiş “ikizleri” olarak gösterir. Biri seni sahneye bakan bir koltuğa, öteki Osmanlı esnafının toplantısına götürür.</p>",
+   "d": "“Operayı ikinci kattaki locadan izledik.”, “Stadyumun locaları maçtan önce doldu.” Çoğulu localar; belirtme hâli locayı.",
+   "yanlis": "“Loça” ya da “locca” diye yazılmaz; doğrusu loca. “Lonca” ile aynı kökten gelse de lonca esnaf örgütü demektir.",
+   "akraba": [
+    "lonca",
+    "lobi",
+    "İtalyanca loggia",
+    "Fransızca loge",
+    "İngilizce lodge",
+    "Almanca Laube (çardak)"
+   ],
+   "kaynak": "Wiktionary, Osmanlı Türkçesi “لوجه” (loca: Fransızca loge ya da İtalyanca loggia'dan; anlamları tiyatro vb. salonlarda bölme ve mason locası; lonca ile ikiz kelime); Etymonline, “lodge” (Eski Fransızca loge “çardak, üstü örtülü yol; kulübe; turnuvada tribün”, 12. yüzyıl < Frenkçe *laubja “barınak”) ve “loggia” (İtalyanca loggia < Fransızca loge; Eski Yüksek Almanca louba, Almanca Laube); TDV İslâm Ansiklopedisi, “Lonca” (Ahmet Kal'a, 2003)."
+  },
+  {
+   "k": "lobi",
+   "h": "lo·bi",
+   "t": "isim",
+   "koken_dil": "İngilizce",
+   "tema": "Toplum ve hukuk",
+   "kok": "laubja (Frenkçe: barınak, çardak)",
+   "aile": "laubja",
+   "video": "",
+   "a": "Otel, sinema, tiyatro gibi büyük yapılarda girişteki geniş bekleme salonu; ayrıca bir çıkar grubunun karar vericileri etkilemek için yürüttüğü faaliyet ve bu grubun kendisi.",
+   "o": "İngilizce lobby “giriş salonu; milletvekillerini etkilemeye çalışan grup” kelimesinden alınmıştır; İngilizce kelime Ortaçağ Latincesi lobia “üstü örtülü geçit” yoluyla Frenkçe *laubja “barınak, çardak” köküne dayanır.",
+   "zincir": [
+    [
+     "Frenkçe (Eski Germen dili)",
+     "*laubija “çardak, barınak”"
+    ],
+    [
+     "Ortaçağ Latincesi",
+     "lobia, lobium, laubia “üstü örtülü geçit, galeri”"
+    ],
+    [
+     "İngilizce (1563)",
+     "lobby “galeri, koridor”"
+    ],
+    [
+     "İngilizce (1692)",
+     "lobby “İngiliz Parlamentosu'nun giriş salonu”"
+    ],
+    [
+     "Amerikan İngilizcesi (1808)",
+     "lobby “milletvekillerini etkilemeye çalışan grup”"
+    ],
+    [
+     "Türkçe",
+     "lobi “giriş salonu; baskı ve çıkar grubu”"
+    ]
+   ],
+   "hikaye": "<p>Bir otelin lobisinde oturmakla “güçlü bir lobi” arasında ne bağ var? Cevap, bir parlamento koridorunda saklı.</p><p>İngilizce <em>lobby</em>, Ortaçağ Latincesindeki <em>lobia</em> “üstü örtülü geçit, galeri” kelimesinden gelir; bu kelime de Frenkçe <em>*laubija</em> “çardak, barınak” köküne dayanır. Wordorigins'e göre İngilizcedeki en eski kullanım 1563 tarihlidir. 1692'de kelime artık İngiliz Parlamentosu'nun giriş salonu için kullanılıyordu.</p><p>Milletvekilleriyle konuşmak isteyenler, onları en kolay bu giriş salonlarında yakalayabiliyordu. Siyasi anlam da buradan doğdu: Kelime Amerika'da 1808'de, bir karar için baskı yapan grup anlamında görülür; “lobicilik yapmak” fiili 1820'de, “lobici” 1842'de belgelenmiştir.</p><p>Yaygın bir söylenceye göre bu anlam, ABD Başkanı Grant'in Washington'daki Willard Oteli'nin lobisinde kendisinden iş isteyenleri “lobiciler” diye anmasından doğmuştur. Ama tarihler bunu çürütür: Siyasi anlam, Grant'in başkanlığından (1869–1877) onlarca yıl önce zaten kullanılıyordu. Aynı kökten gelen <em>loca</em> ve <em>lonca</em> da bu ailenin üyeleridir.</p>",
+   "d": "“Otelin lobisinde buluştuk.”, “Sektör temsilcileri yeni yasa için yoğun lobi yaptı.” Çoğulu lobiler; belirtme hâli lobiyi; “lobi yapmak”, “lobici”, “lobicilik”.",
+   "yanlis": "“Lobby” diye İngilizce yazımla yazılmaz; Türkçede doğrusu lobi.",
+   "akraba": [
+    "loca",
+    "lonca",
+    "İngilizce lodge",
+    "İtalyanca loggia",
+    "Almanca Laube (çardak)"
+   ],
+   "kaynak": "Wiktionary, Türkçe “lobi” (İngilizce lobby'den) ve İngilizce “lobby” (Ortaçağ Latincesi lobia, lobium, laubia “üstü örtülü yol, galeri” < Frenkçe *laubijā “çardak, barınak”; lodge ve loggia ile ikiz kelime); Wordorigins.org, “lobby / lobbyist” (İngilizcede ilk kullanım 1563; Parlamento giriş salonu 1692; siyasi anlam 1808, fiil 1820, lobbyist 1842; Willard Oteli ve Grant söylencesi tarihlere göre geçersiz); Etymonline, “lodge”."
+  }
+ ]
+}
