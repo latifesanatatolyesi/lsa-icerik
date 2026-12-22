@@ -664,6 +664,10 @@
   {
    "slug": "aruz-olcusu-nasil-okunur",
    "baslik": "Aruz Ölçüsü Nasıl Okunur? İmale, Med ve 7 Adım"
+  },
+  {
+   "slug": "shakespeare-tiratlari-sinav-icin-oneriler",
+   "baslik": "Shakespeare Tiratları: Sınav İçin 13 Öneri ve Çalışma Yolu"
   }
  ],
  "tiratlar": [
@@ -689,6 +693,7 @@
   "Cadı Kazanı (Abigail) | Abigail Williams | Arthur Miller",
   "Cadı Kazanı | John Proctor | Arthur Miller",
   "Cesaret Ana ve Çocukları | B. Brecht",
+  "Coriolanus (Sürgün) | Coriolanus (Caius Martius) | William Shakespeare",
   "Coriolanus (Volumnia) | Volumnia | William Shakespeare",
   "Danton’un Ölümü | G. Büchner",
   "Deli İbrahim (Sultan İbrahim) | Sultan İbrahim | A. Turan Oflazoğlu",
@@ -733,6 +738,7 @@
   "Julius Caesar (Portia) | Portia | William Shakespeare",
   "Julius Caesar | W. Shakespeare",
   "Kadınlar | Dario Fo",
+  "Kanlı Düğün (Ana) | Ana (La Madre) | Federico García Lorca",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
@@ -753,6 +759,7 @@
   "Macbeth (Lady Macbeth) | W. Shakespeare",
   "Macbeth | Macbeth | W. Shakespeare",
   "Mahmud ile Yezida (Mahmud) | Mahmud | Murathan Mungan",
+  "Mahmud ile Yezida (Yezida) | Yezida | Murathan Mungan",
   "Martı (Arkadina) | Arkadina | Anton Çehov",
   "Martı (Treplev) | Treplev | Anton Çehov",
   "Martı (Trigorin) | Trigorin | Anton Çehov",
@@ -769,6 +776,7 @@
   "Othello | Othello | William Shakespeare",
   "Peer Gynt (Soğan) | Peer Gynt | Henrik İbsen",
   "Phaidra | Phèdre | Jean Racine",
+  "Reis Bey | Reis Bey | Necip Fazıl Kısakürek",
   "Roberto Zucco | B.-M. Koltès",
   "Romeo ve Juliet (Balkon) | Juliet | William Shakespeare",
   "Romeo ve Juliet (Capulet) | Capulet | William Shakespeare",
@@ -867,6 +875,7 @@
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
+  "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно) | Mihail Lermontov",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
   "Hürriyete Doğru | Orhan Veli Kanık",
@@ -874,6 +883,7 @@
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
   "Kerem Gibi | Nâzım Hikmet Ran",
+  "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Lavinia | Özdemir Asaf",
@@ -889,6 +899,7 @@
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
   "Otopsikografi | Fernando Pessoa",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
+  "Otuz Üç Kurşun | Ahmed Arif",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
@@ -937,6 +948,7 @@
   "Alparslan",
   "Antalya",
   "Ayrılık Çeşmesi",
+  "Balıkesir",
   "Berk",
   "CV",
   "Dimyat'a pirince giderken evdeki bulgurdan olmak",
@@ -979,11 +991,14 @@
   "baharat",
   "baldız",
   "banal",
+  "barbunya",
   "baskül",
   "bayrak",
   "bayram",
+  "başın sağ olsun",
   "bendeniz",
   "benzin",
+  "berber",
   "beynelmilel",
   "bilge",
   "bilgi",
@@ -994,6 +1009,7 @@
   "budala",
   "bungalov",
   "burjuva",
+  "börek",
   "börtü böcek",
   "cami",
   "cehennem",
@@ -1038,6 +1054,7 @@
   "estağfurullah",
   "evlat",
   "eylül",
+  "eşek hoşaftan ne anlar",
   "eşofman",
   "fahiş",
   "fak",
@@ -1094,6 +1111,7 @@
   "ifade",
   "ihtiyar",
   "inkılap",
+  "insanoğlu çiğ süt emmiş",
   "internet",
   "itibarıyla",
   "jenerik",
@@ -1104,6 +1122,7 @@
   "kabzımal",
   "kader",
   "kadın",
+  "kahkaha",
   "kahvaltı",
   "kahve",
   "kalem",
@@ -1126,6 +1145,7 @@
   "kelime",
   "kerata",
   "ketenpere",
+  "keyfekeder",
   "kilise",
   "kirpik",
   "kitap",
@@ -1141,12 +1161,14 @@
   "korna",
   "kostüm",
   "kovboy",
+  "kovuk",
   "koz",
   "koğuş",
   "kravat",
   "krupiye",
   "kuaför",
   "kudret",
+  "kulağına küpe olsun",
   "kulis",
   "kumar",
   "kuple",
@@ -1171,6 +1193,7 @@
   "lobi",
   "lobut",
   "loca",
+  "lokanta",
   "lonca",
   "lümpen",
   "maalesef",
@@ -1181,6 +1204,7 @@
   "mahzun",
   "malum",
   "manyak",
+  "matine",
   "maval",
   "mağaza",
   "meclis",
@@ -1244,6 +1268,7 @@
   "papatya",
   "papyon",
   "parasosyal",
+  "parodi",
   "parola",
   "pasaport",
   "pastırma",
@@ -1288,6 +1313,7 @@
   "soyka",
   "standart",
   "stat",
+  "su küçüğün söz büyüğün",
   "sufle",
   "suflör",
   "sunî",
@@ -1301,6 +1327,7 @@
   "takdir",
   "tamah",
   "tansiyon",
+  "tantana",
   "tarçın",
   "tavla",
   "tavlamak",
@@ -1310,6 +1337,7 @@
   "tellak",
   "tenzih",
   "terlik",
+  "terzi",
   "tesadüf",
   "tevafuk",
   "tezkere",
@@ -1317,6 +1345,7 @@
   "tirat",
   "tiyatro",
   "toksik",
+  "torun",
   "trajedi",
   "trup",
   "tsunami",
@@ -1330,6 +1359,7 @@
   "uşak",
   "varoş",
   "velet",
+  "velvele",
   "vernik",
   "yakamoz",
   "yalan",
@@ -1359,6 +1389,7 @@
   "çil yavrusu gibi dağılmak",
   "çile",
   "çirkef",
+  "çocuk",
   "çorba",
   "çünkü",
   "çırılçıplak",
@@ -1411,6 +1442,7 @@
   "cadi-kazani-john-proctor",
   "cesaret-ana-ve-cocuklari",
   "cimri-harpagon",
+  "coriolanus-surgun-coriolanus-caius-martius",
   "coriolanus-volumnia",
   "cyrano-de-bergerac",
   "danton-un-olumu",
@@ -1471,6 +1503,7 @@
   "kadin-oyunlari-ulrike",
   "kadinciklar-parlak",
   "kadinlar-kadin",
+  "kanli-dugun-ana-ana-la-madre",
   "kanli-dugun-gelin",
   "kesanli-ali-destani-ali",
   "kesanli-ali-destani-izmarit-nuri",
@@ -1495,6 +1528,7 @@
   "macbeth",
   "macbeth-lady-macbeth",
   "mahmud-ile-yezida-mahmud",
+  "mahmud-ile-yezida-yezida",
   "marti-arkadina",
   "marti-nina",
   "marti-treplev",
@@ -1521,6 +1555,7 @@
   "othello-iago",
   "peer-gynt-sogan",
   "phaidra-ph-dre",
+  "reis-bey",
   "roberto-zucco",
   "romeo-ve-juliet",
   "romeo-ve-juliet-balkon",
@@ -1696,7 +1731,8 @@
   "söz": {
    "kok": "söz",
    "kelimeler": [
-    "sözcük"
+    "sözcük",
+    "su küçüğün söz büyüğün"
    ]
   },
   "theáomai": {
@@ -1755,7 +1791,8 @@
    "kok": "trágos (keçi) + ōidḗ (şarkı)",
    "kelimeler": [
     "trajedi",
-    "komedi"
+    "komedi",
+    "parodi"
    ]
   },
   "√fyd": {
@@ -1944,7 +1981,8 @@
   "χoş": {
    "kok": "χoş (güzel, tatlı) + āb (su)",
    "kelimeler": [
-    "hoşaf"
+    "hoşaf",
+    "eşek hoşaftan ne anlar"
    ]
   },
   "šabbāt": {
@@ -2604,11 +2642,19 @@
     "loca",
     "lobi"
    ]
+  },
+  "barba": {
+   "kok": "barba (sakal)",
+   "kelimeler": [
+    "berber",
+    "barbunya"
+   ]
   }
  },
  "yazi_anahtarlari": [
   "Laban tekniği",
   "Meisner tekniği",
+  "Shakespeare tiratları",
   "alt metin",
   "artikülasyon nedir",
   "aruz ölçüsü nasıl okunur",

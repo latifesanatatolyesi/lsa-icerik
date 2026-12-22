@@ -1,0 +1,897 @@
+{
+ "tarih": "2026-12-23",
+ "ozet": "23 Aralık ilk paketi (1 yazı, 4 tirat, 3 şiir, 20 kelime). Yazı: 'Shakespeare tiratları' (şiir ve tirat çalışma yöntemi / konservatuvar; sitedeki 13 Shakespeare tiradına bağlanır, çeviriyle çalışma, iambik pentametre ipuçları ve 8 adımlık çalışma sırası; rakipler StageMilk ve Backstage'in İngilizce rehberleri, dış kaynak Talât S. Halman'ın Hacettepe'de yayımlanan Shakespeare incelemesi). Tiratlar: Lorca, Kanlı Düğün / Ana (III. perde, son tablo; İspanyolca aslından LSA çevirisi) ve Shakespeare, Coriolanus / sürgün konuşması (III.3; Folger ve MIT baskılarından LSA çevirisi) tam metin; Murathan Mungan, Mahmud ile Yezida / Yezida ve Necip Fazıl Kısakürek, Reis Bey yalnız künye. Not: Ana'nın konuşması yaklaşık 95 kelimelik kısa bir parça; Mahmud ile Yezida'nın 1980 ilk basımının yayınevi ve Reis Bey'deki konuşmanın perde/sahne yeri doğrulanamadığı için künyede okura bırakıldı. Şiirler: Lermontov, 'Hem Canım Sıkılıyor Hem Hüzünlüyüm' (И скучно и грустно, 1840; Rusça Vikikaynak metninden LSA çevirisi) tam metin; Ahmed Arif, 'Otuz Üç Kurşun' ve Mahmud Derviş, 'Kimlik Kartı' yalnız künye. Tevfik Fikret'in 'Hân-ı Yağma'sı metin iki bağımsız kaynakla kesin doğrulanamadığı için bu pakete alınmadı. Kelimeler: Instagram listesinden 11 kelime/deyim (torun, çocuk, keyfekeder, börek, Balıkesir, kovuk, kulağına küpe olsun, eşek hoşaftan ne anlar, su küçüğün söz büyüğün, insanoğlu çiğ süt emmiş, başın sağ olsun) videolarıyla; ek olarak matine, lokanta, berber, barbunya, terzi, kahkaha, tantana, velvele, parodi. Yeni 'barba' ailesi (berber, barbunya); mevcut χoş, söz ve ōidḗ ailelerine bağlantı. Kaynaklar ağırlıkla Nişanyan Sözlük, Wiktionary, Etymonline, Stachowski (Türkbilig 2009), TDV İslâm Ansiklopedisi. Kökeni belirsiz olduğu için atlanan Instagram kelimeleri: şamar, yosma, sünepe, bön, zibidi, kallavi, püsküllü bela, cılk, pısırık, daniska, abur cubur, cicim, şekerrenk, kikirik, bıcırık, cimcime, çipil, kulağı kesik, vız gelir tırıs gider.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "shakespeare-tiratlari-sinav-icin-oneriler",
+   "title": "Shakespeare Tiratları: Sınav İçin 13 Öneri ve Çalışma Yolu",
+   "anahtar": "Shakespeare tiratları",
+   "excerpt": "Shakespeare tiratları arasından sınava uygun kadın ve erkek tirat önerileri; çeviri seçimi, ritim, vurgu ve adım adım çalışma yöntemi bu rehberde.",
+   "body": "<p>Shakespeare tiratları, konservatuvar sınavlarında ve oyunculuk seçmelerinde en sık tercih edilen klasik metinlerdir; çünkü kısa bir konuşmada güçlü bir ihtiyaç, net bir karşı güç ve zengin bir dil bir aradadır. Sınav için iyi bir Shakespeare tiradı, yaşına ve doğana yakın bir karakterin, sahnede birine bir şey yaptırmaya çalıştığı 1–2 dakikalık bir konuşmasıdır. Onu çalışmanın yolu da şiirin ritmini, düşüncenin akışını ve karakterin o anki amacını birlikte işlemekten geçer.</p>\n<p>Bu yazıda Shakespeare'in neden bu kadar çok seçildiğini, kadın ve erkek adaylar için sitede metnini bulabileceğin tirat önerilerini, çeviriyle çalışmanın inceliklerini ve bir tiradı adım adım sahneye hazırlama yolunu bulacaksın.</p>\n\n<h2>Shakespeare tiratları sınavda neden bu kadar sık seçilir?</h2>\n<p>William Shakespeare 1564'te doğdu, 1616'da öldü. Ölümünden yedi yıl sonra, 1623'te arkadaşlarının hazırladığı First Folio'da 36 oyunu bir araya getirildi. Bu oyunlarda yüzlerce karakter, hemen her duygu için ayrı bir konuşma vardır: aşk, kıskançlık, intikam, yas, hırs, alay.</p>\n<p>Jüri açısından Shakespeare, adayın üç şeyi aynı anda gösterebildiği bir sınavdır:</p>\n<ul>\n<li><strong>Dil ve diksiyon:</strong> Uzun, imgeli cümleleri anlaşılır biçimde taşıyabiliyor musun?</li>\n<li><strong>Düşünce:</strong> Karakter konuşurken düşünür, karar verir, fikir değiştirir. Bu değişimleri gösterebiliyor musun?</li>\n<li><strong>İhtiyaç ve eylem:</strong> Konuşma bir şiir dinletisi değil, bir eylemdir. Karakter ikna eder, yalvarır, suçlar, kendini kandırır.</li>\n</ul>\n<p>Türkiye'de de Shakespeare'in sahne geçmişi uzundur. <a href=\"https://ide.hacettepe.edu.tr/ekitap/Halman.pdf\">Talât S. Halman'ın Shakespeare'in Türkiye'deki serüvenini anlatan incelemesine</a> göre İstanbul Şehir Tiyatrosu, Muhsin Ertuğrul döneminde 1927'den başlayarak sezonlarını çoğu zaman bir Shakespeare oyunuyla açmıştır. Yani jüri üyelerinin pek çoğu bu metinleri hem okumuş hem oynamıştır; iyi bir yorumu hemen fark eder, ezberlenmiş bir \"klasik ses\"i de.</p>\n<p>Sınav yönetmeliği okuldan okula değişir; bazı okullar klasik bir metin ister, bazıları serbest bırakır. Süre ve parça koşulları için mutlaka başvurduğun okulun güncel kılavuzuna bak. Genel seçim ölçütleri için <a href=\"yazi-konservatuvar-sinavi-icin-tirat-secimi.html\">konservatuvar sınavı için tirat seçme ölçütleri</a> yazımıza da göz atabilirsin.</p>\n\n<h2>Kadın adaylar için Shakespeare tiratları</h2>\n<p>Shakespeare'in kadın karakterleri sanılandan çok daha etkin ve sözü güçlü kişilerdir. Aşağıdaki tiratların tamamı sitemizde İngilizce aslından yapılmış LSA çevirisiyle, bağlam ve çalışma notlarıyla yer alır:</p>\n<table>\n<tr><th>Tirat</th><th>Ton</th><th>Kime uygun?</th></tr>\n<tr><td><a href=\"tirat-romeo-ve-juliet-balkon.html\">Juliet, balkon konuşması</a></td><td>Lirik</td><td>Gençliği, coşkuyu ve tereddüdü bir arada gösterebilen adaylar</td></tr>\n<tr><td><a href=\"tirat-romeo-ve-juliet-iksir.html\">Juliet, iksir sahnesi</a></td><td>Trajik</td><td>Korkuyu adım adım büyütebilen, iç dünyası güçlü adaylar</td></tr>\n<tr><td><a href=\"tirat-macbeth-lady-macbeth.html\">Lady Macbeth</a></td><td>Dramatik</td><td>Yoğunluğu bağırmadan taşıyabilen adaylar</td></tr>\n<tr><td><a href=\"tirat-hircin-kiz-katherina.html\">Katherina, Hırçın Kız</a></td><td>Dramatik / ironik</td><td>Alt metinle oynamayı seven adaylar</td></tr>\n<tr><td><a href=\"tirat-olcuye-olcu-isabella.html\">Isabella, Ölçüye Ölçü</a></td><td>Dramatik</td><td>Ahlaki bir ikilemi net düşünceyle oynayabilen adaylar</td></tr>\n<tr><td><a href=\"tirat-on-ikinci-gece-viola.html\">Viola, On İkinci Gece</a></td><td>Komik / lirik</td><td>Hafiflik ve şaşkınlığı birlikte kurabilen adaylar</td></tr>\n<tr><td><a href=\"tirat-bir-yaz-gecesi-ruyasi-helena.html\">Helena, Bir Yaz Gecesi Rüyası</a></td><td>Lirik / komik</td><td>Karşılıksız aşkı kendine acımadan oynayabilen adaylar</td></tr>\n</table>\n<p>Seçerken ilk soruyu kendine sor: Bu kadın, konuşmanın sonunda neyi değiştirmek istiyor? Juliet balkonda bir karar verir, Isabella bir çıkış yolu arar, Helena kendini aklamaya çalışır. Amacını cümleyle söyleyemediğin bir tiradı henüz seçmemelisin. Kadın karakterler için daha geniş bir liste <a href=\"yazi-kadin-tiratlari-sinav-icin-oneriler.html\">kadın tiratları rehberimizde</a> yer alıyor.</p>\n\n<h2>Erkek adaylar için Shakespeare tiratları</h2>\n<p>Erkek karakterlerde de seçenek boldur; ama en çok okunan konuşmalar (ör. Hamlet'in \"Olmak ya da olmamak\"ı) jürinin defalarca dinlediği metinlerdir. Daha az yıpranmış ama aynı güçte konuşmalar seçmek seni öne çıkarabilir:</p>\n<ul>\n<li><a href=\"tirat-kral-lear-edmund.html\"><strong>Edmund, Kral Lear:</strong></a> Seyirciye doğrudan konuşan, öfkesini zekâyla birleştiren bir konuşma. Genç erkek adaylar için çok elverişli.</li>\n<li><a href=\"tirat-othello-iago.html\"><strong>Iago, Othello:</strong></a> Plan kuran bir zihnin sesli düşünmesi. Sakin kalıp tehlikeyi hissettirmek ister.</li>\n<li><a href=\"tirat-iv-henry-1-bolum-hotspur-hotspur-henry-percy.html\"><strong>Hotspur, IV. Henry:</strong></a> Hızlı, ateşli, nefes isteyen bir konuşma. Enerjini kontrol edebildiğini göstermek için iyi bir seçim.</li>\n<li><a href=\"tirat-venedik-taciri-shylock.html\"><strong>Shylock, Venedik Taciri:</strong></a> Haksızlığa uğramış bir adamın hesap sorması; olgun bir yorum ister.</li>\n<li><a href=\"tirat-julius-caesar-antonius.html\"><strong>Antonius, Julius Caesar:</strong></a> Kalabalığı adım adım ikna eden bir konuşma; ifade ve ikna çalışması için ders kitabı gibidir.</li>\n<li><a href=\"tirat-bir-yaz-gecesi-ruyasi-puck.html\"><strong>Puck, Bir Yaz Gecesi Rüyası:</strong></a> Hafif, oyunbaz, bedensel; komedi gücünü göstermek için.</li>\n</ul>\n<p>Erkek adaylar için daha fazla öneri ve ton karşılaştırması <a href=\"yazi-erkek-tiratlari-sinav-icin-oneriler.html\">erkek tiratları yazımızda</a> var. Bütün tiratları ton, süre ve cinsiyete göre süzmek için <a href=\"tiratlar.html\">tirat arama aracımızı</a> kullanabilirsin.</p>\n\n<h2>Çeviriyle çalışmak: Hangi metni ezberlemeli?</h2>\n<p>Shakespeare'i Türkçe oynuyorsan aslında bir çevirmenin metnini oynuyorsun. Çeviriler birbirinden çok farklıdır: Kimi şiirin ölçüsünü korumaya çalışır, kimi düzyazıya çevirir, kimi eskicil bir dil seçer. Bu yüzden:</p>\n<ol>\n<li><strong>Tek bir çeviriyle ezberle.</strong> İki çeviriyi karıştırmak ezberini bozar ve cümlelerin ritmini kırar.</li>\n<li><strong>Kullandığın çeviriyi künyesiyle not et.</strong> Jüri hangi çeviriden çalıştığını sorabilir; çevirmenin adını bilmek hazırlıklı olduğunu gösterir.</li>\n<li><strong>Anlamını bilmediğin hiçbir kelime bırakma.</strong> Eski ya da imgeli kelimelerin anlamını aslından ve sözlükten kontrol et. Anlamadığın kelimeyi seyirci de anlamaz.</li>\n<li><strong>Aslına bir kez bak.</strong> İngilizceyi iyi bilmesen bile bir dizenin aslındaki uzunluğunu ve tekrarlanan kelimeleri görmek, çevirinin vurgularını anlamana yardım eder.</li>\n</ol>\n\n<h2>Ritim ve vurgu: İambik pentametre oyuncuya ne söyler?</h2>\n<p>Shakespeare'in manzum konuşmalarının çoğu <em>iambik pentametre</em> ile yazılmıştır: Her dize, \"vurgusuz–vurgulu\" düzeninde beş birimden, yani yaklaşık on heceden oluşur. Türkçe çeviride bu ölçü çoğu zaman korunmaz; yine de aslındaki ritmin oyuncuya verdiği ipuçları çeviriye de taşınabilir.</p>\n<h3>Dize sonu bir düşünce birimidir</h3>\n<p>Shakespeare'de dize sonu çoğu zaman bir düşüncenin kıyısıdır. Cümleyi orada boğma, ama nefesi de bölme: Dize sonuna doğru düşünceyi taşı ve sonraki dizeye tazeleyerek geç. Nefes yerlerini belirlemek için <a href=\"yazi-durak-ve-es-nerede-nefes-alinir.html\">durak ve es yazımızdaki</a> işaretleme yöntemini kullanabilirsin.</p>\n<h3>Karşıtlıkları bul</h3>\n<p>Shakespeare düşünceyi karşıtlıklarla kurar: aşk ve nefret, gece ve gündüz, olmak ve olmamak. Metinde karşıt kelime çiftlerinin altını çiz. Bu çiftler cümlenin vurgu haritasıdır; birini öne çıkarınca öbürü de anlam kazanır.</p>\n<h3>Düzyazı ile şiir arasındaki fark</h3>\n<p>Bazı karakterler (ör. soytarılar ya da sıradan halk) çoğu zaman düzyazı konuşur; soylu karakterler ise genellikle şiirle. Bir karakterin şiirden düzyazıya geçmesi bir işarettir: Ya duygusu bozulmuştur ya da konuştuğu kişiye göre dil değiştirmektedir. Çalıştığın konuşmanın aslında manzum mu düzyazı mı olduğunu öğren.</p>\n<h3>Ritme teslim olma</h3>\n<p>Ölçü bir yol haritasıdır, bir tekerleme değil. Derslerde en sık gördüğümüz hata, her dizeyi aynı yükselip alçalan bir melodiyle söylemektir. Her cümlenin bir amacı olduğunu hatırla; ton ve vurguyu o amaca göre kur. Bu konuda <a href=\"yazi-tonlama-ayni-cumle-bes-anlam.html\">tonlama yazımız</a> işini kolaylaştırır.</p>\n\n<h2>Bir Shakespeare tiradını adım adım çalışmak</h2>\n<p>Aşağıdaki sıra, <a href=\"yazi-tirat-nasil-calisilir.html\">tirat nasıl çalışılır rehberimizin</a> Shakespeare'e uyarlanmış hâlidir:</p>\n<ol>\n<li><strong>Oyunun tamamını oku.</strong> Tiradı tek başına okumak yetmez. Karakterin bu ana nasıl geldiğini ve konuşmadan sonra ne olduğunu bilmelisin.</li>\n<li><strong>Konuşmayı kendi cümlelerinle anlat.</strong> Her cümleyi bugünkü Türkçeyle yeniden söyle. Bu, anlamı sahiplenmenin en hızlı yoludur.</li>\n<li><strong>Düşünce birimlerine böl.</strong> Karakterin yeni bir fikre geçtiği her yere bir çizgi çek. Her birime bir fiil ver: yalvarmak, suçlamak, kandırmak, kendini avutmak.</li>\n<li><strong>Muhatabı belirle.</strong> Karakter kime konuşuyor? Bir kişiye mi, seyirciye mi, kendine mi, tanrılara mı? Muhatap değiştikçe bakış ve ses de değişir.</li>\n<li><strong>Sesli oku, yavaş oku.</strong> Uzun cümleleri önce yavaş, her ünsüzü hakkını vererek oku. Artikülasyonu oturttuktan sonra tempoyu karakterin ihtiyacı belirlesin.</li>\n<li><strong>Ezberi en sona bırakma, ama ilk iş de yapma.</strong> Anlamı oturmadan ezberlenen metin mekanikleşir. Ezber için <a href=\"yazi-tirat-ezberleme-teknikleri.html\">tirat ezberleme tekniklerine</a> bakabilirsin.</li>\n<li><strong>Bedeni ekle.</strong> Karakterin bu anda oturuyor mu, kaçıyor mu, birine mi yaklaşıyor olduğunu belirle. Birkaç net hareket, gereksiz el kol hareketinden çok daha güçlüdür.</li>\n<li><strong>Başkasının önünde dene.</strong> Bir arkadaşına ya da eğitmenine oyna, sonra ona \"Karakter ne istiyordu?\" diye sor. Cevap senin hedefinle örtüşüyorsa doğru yoldasın.</li>\n</ol>\n\n<h2>Shakespeare tiratlarında sık yapılan hatalar</h2>\n<ul>\n<li><strong>\"Klasik ses\" taklidi:</strong> Metin eski diye sesi kalınlaştırmak, tonu ağırlaştırmak. Shakespeare'in karakterleri canlı insanlardır; onları bugün konuşan biri gibi oyna.</li>\n<li><strong>Kelimeleri tek tek vurgulamak:</strong> Her imgeyi ayrı ayrı \"boyamak\" düşünceyi böler. Cümlenin asıl kelimesini bul, ötekileri ona hizmet ettir.</li>\n<li><strong>Yaşına uzak karakter:</strong> Kral Lear ya da Volumnia gibi yaşlı karakterler, genç bir adayda inandırıcılığı zorlaştırır. Yaşına ve doğana yakın rolleri öne al.</li>\n<li><strong>Bağlamı bilmemek:</strong> Jüri \"Bu konuşmadan önce ne oldu?\" diye sorduğunda net bir cevap verememek, hazırlıksızlık izlenimi bırakır.</li>\n<li><strong>Uzun parçayı kısaltmayı denememek:</strong> Süre sınırını aşan bir konuşmada, düşüncenin bütünlüğünü bozmadan hangi birimleri çıkarabileceğini önceden belirle.</li>\n</ul>\n<p>Shakespeare'i doğru bir yorum ve sağlam bir diksiyonla çalışmak istiyorsan <a href=\"konservatuvar.html\">Konservatuvara Hazırlık eğitimimiz</a> bu süreci bireysel olarak yönlendirir. Ön kayıt için <a href=\"kayit.html\">kayıt sayfamızı</a> kullanabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Konservatuvar sınavında Shakespeare tiradı zorunlu mu?</h3>\n<p>Hayır, her okulda zorunlu değildir. Bazı okullar klasik ya da belirli dönemden bir parça isteyebilir, bazıları seçimi adaya bırakır. Kesin koşullar için başvurduğun okulun güncel sınav kılavuzunu oku.</p>\n<h3>Hamlet'in \"Olmak ya da olmamak\" tiradını seçmek doğru mu?</h3>\n<p>Seçebilirsin, ama jürinin bu konuşmayı çok sık dinlediğini bil. Kendine özgü, düşünülmüş bir yorumun yoksa daha az okunan ama aynı güçte bir konuşma seni daha iyi gösterir.</p>\n<h3>Shakespeare tiradı kaç dakika olmalı?</h3>\n<p>Sınavlarda genellikle 1–3 dakikalık parçalar istenir. Okulun belirttiği süre sınırına uy; sınır yoksa 1,5–2 dakika çoğu zaman güvenli bir uzunluktur.</p>\n<h3>Hangi Türkçe çeviriyi kullanmalıyım?</h3>\n<p>Dilini rahat konuşabildiğin, anlamını tam kavradığın bir çeviriyi seç ve yalnız onunla çalış. Çevirmenin adını ve yayınevini not et. Sitemizdeki tiratlar İngilizce aslından yapılmış LSA çevirileridir.</p>\n<h3>Shakespeare tiratlarında ölçüye uymak gerekir mi?</h3>\n<p>Türkçe çeviride ölçü çoğu zaman korunmaz; bu yüzden hece saymak zorunda değilsin. Ama dize sonlarını, karşıtlıkları ve düşünce birimlerini fark etmek yorumunu güçlendirir.</p>",
+   "kapak": "gorsel/shakespeare-tiratlari-sinav-icin-oneriler.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Kanlı Düğün (Ana)",
+   "karakter": "Ana (La Madre)",
+   "yazar": "Federico García Lorca",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İspanyolca aslından)",
+   "kaynak": "Federico García Lorca, Bodas de sangre / Kanlı Düğün, III. Perde, son tablo (Cuadro último: kemerli, kalın duvarlı beyaz oda). Konuşma, Komşu Kadın'ın \"Vente a mi casa; no te quedes aquí.\" (Benim eve gel, burada kalma) sözüne Ana'nın verdiği, \"Aquí. Aquí quiero estar.\" diye başlayıp \"¡Ay! ¡Ay!\" ünlemi ve \"(Se sienta transida.)\" sahne notuyla biten, araya kimsenin girmediği cevaptır; ardından Komşu Kadın \"Ten caridad de ti misma.\" der. Oyun 1932 yazında Granada'da yazıldı; ilk kez 8 Mart 1933'te Madrid'de Teatro Beatriz'de Josefina Díaz de Artigas'ın topluluğu tarafından oynandı; kitap olarak 1936'da Ediciones del Árbol (Cruz y Raya) tarafından basıldı (Universo Lorca). Üç perde, yedi tablodur. İspanyolca metin: Bogotá İdartes kurumunun yayımladığı dijital baskı (cümle cümle karşılaştırıldı). Çeviri anlama sadık kalınarak yapıldı. Çeviri notları: \"azotadas por la lluvia\" aslında hem anaları hem pencereleri niteleyebilir; çeviride bu belirsizlik korundu. \"Transida\" acıdan kaskatı kesilmiş, bitkin anlamındadır. Hemen önceki konuşma (\"Calla, he dicho.\" diye başlar) Komşu Kadın'ın tek bir repliğiyle bu bölümden ayrılır; burada yalnız kesintisiz bölüm verildi. Lorca 1936'da öldüğü için metin telifsizdir.",
+   "baglam": "Düğün gecesi Gelin, eski sevgilisi Leonardo'yla atla kaçmış; Damat, Ana'nın tek kalan oğlu, onların peşine düşmüştür. Ormanda iki erkek bıçaklarla birbirini öldürür. Son tabloda kızlar kırmızı bir yumak sararken kapıya gelen Dilenci Kadın, iki ölünün delikanlıların omuzlarında getirildiğini haber verir. Ana, kocasını ve büyük oğlunu da yıllar önce bıçakla yitirmiştir; şimdi ağlayan bir komşusuyla eve girer ve onu yanına götürmek isteyen komşusuna bu cevabı verir.",
+   "ipucu": "Bu konuşma bir ağıt değil, ağıtı reddediştir: Ana ağlamayacağını, gözyaşlarını yalnız kaldığında dökeceğini söylemiştir ve burada o sözü tutmaya çalışır. İlk cümleleri kısa, yere basan, neredeyse buz gibi bir sakinlikle söyle; \"Artık hepsi öldü\" cümlesinde sesini yükseltme, gerçeği ilk kez yüksek sesle kabul eden birinin şaşkınlığı yeter. Gece yarısı uyuyacağını söylerken bir rahatlama duyarsın; bu korkunç rahatlamayı saklama, çünkü yıllardır her bıçaktan korkmuş bir kadın artık kaybedecek hiçbir şeyi kalmadığını anlamıştır. Güvercin ve kamelya imgesinde Lorca'nın şiiri devreye girer; tempoyu yavaşlat ve sesini hafifçe aç. \"Ama hayır; mezarlık değil\" ile kendini düzeltirsin; bu tekrarı bir inat gibi kur. Kara giysili kadının girişinden sonra cümleler kısalır ve sertleşir; \"Toprak ve ben. Gözyaşlarım ve ben.\" dizilerinin her birinin arasında nefes al. Son \"Ah! Ah!\" bastırılmış yasın ilk kez dışarı sızdığı yerdir: Onu bağırarak değil, göğsünden koparak çıkar ve otururken bedenin çöksün.",
+   "metin": "<p>Burada. Burada kalmak istiyorum. Hem de sakin. Artık hepsi öldü. Gece yarısı uyuyacağım; artık ne tüfekten ne bıçaktan korkmadan uyuyacağım. Başka analar pencerelerden sarkacak, yağmurun kamçısı altında, oğullarının yüzünü görmek için. Ben değil. Ben uykumdan fildişinden, soğuk bir güvercin yapacağım; mezarlığın üstüne kırağıdan kamelyalar taşısın. Ama hayır; mezarlık değil, mezarlık değil; topraktan bir yatak, onları örten, onları göğün içinde sallayan bir döşek.</p><p><em>(Kara giysili bir kadın girer, sağa doğru gider, orada diz çöker. Komşu Kadın'a:)</em></p><p>Çek ellerini yüzünden. Korkunç günler geçireceğiz. Kimseyi görmek istemiyorum. Toprak ve ben. Gözyaşlarım ve ben. Bir de bu dört duvar. Ah! Ah!</p><p><em>(Acıdan kaskatı, oturur.)</em></p>",
+   "_yazar_olum": 1936
+  },
+  {
+   "ad": "Coriolanus (Sürgün)",
+   "karakter": "Coriolanus (Caius Martius)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Tragedy of Coriolanus / Coriolanus, III. Perde, 3. Sahne (Roma, forum). Konuşma, halkın \"It shall be so, it shall be so!\" diye sürgün kararını onaylamasından sonra Coriolanus'un \"You common cry of curs, whose breath I hate\" diye başlayıp \"There is a world elsewhere.\" dizesiyle biten, araya kimsenin girmediği 16 dizelik konuşmasıdır; ardından Coriolanus, Cominius, Menenius ve soylularla birlikte çıkar (Folger baskısında 2426–2441. satırlar). Oyun 1608 dolaylarında yazıldı, ilk kez 1623 First Folio'da basıldı. İngilizce metin: Folger Shakespeare Library ve MIT \"The Complete Works of William Shakespeare\" dijital baskıları. İki baskı bir yerde ayrılır: Folger \"Making but reservation of yourselves\", MIT \"Making not reservation of yourselves\" okur; çeviri Folger'e (Folio okuyuşuna) dayanır ve \"kendinizden başka herkesi kentten atan\" anlamını verir. Çeviri anlama sadık kalınarak yapıldı. Çeviri notları: \"cry\" burada av köpeği sürüsü demektir; \"plumes\" düşman askerlerinin miğfer sorguçlarıdır; \"abated\" alçaltılmış, boyun eğdirilmiş anlamındadır. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Caius Martius, Volsklara ait Corioli kentini neredeyse tek başına aldığı için \"Coriolanus\" unvanını kazanmış, Roma'ya kahraman olarak dönmüştür. Konsül seçilmek için halkın oyunu istemesi gerekir, ama halkı küçümsediğini gizleyemez. Halk tribünleri Sicinius ile Brutus bunu kullanır, halkı kışkırtır ve onu yargılatır. Annesi Volumnia'nın yalvarmasıyla forumda yumuşak davranmaya söz vermiş olan Coriolanus, tribünler ona \"hain\" deyince kendini tutamaz; halk onu Roma'dan ömür boyu sürgüne mahkûm eder ve Cominius'un savunmasına bile izin verilmez. Coriolanus kararı bu sözlerle karşılar.",
+   "ipucu": "Coriolanus sürgün edilen kişidir, ama konuşmayı bir hükmü tersine çeviren bir yargıç gibi kurar: \"Ben sürüyorum sizi!\" cümlesi bütün tiradın menteşesidir. İlk dört dizeyi tek bir uzun öfke soluğuyla ve bastırılmış bir sesle ver; tiksintiyi bağırarak değil, kelimeleri dişlerinin arasında ezerek göster. \"Ben sürüyorum sizi\" de durduğun yerde ağırlığını iki ayağına ver ve sesini ilk kez sonuna dek aç. Ardından gelen beddualar bir merdivendir: Her \"-sin\" ile bir basamak yüksel, ama nefesi kontrol etmezsen uzun \"ta ki sonunda\" cümlesinde yorulursun; o cümleyi önceden üçe böl ve nefes yerlerini işaretle. \"Sizin yüzünüzden bu kenti hor görerek\" dizesinde hız düşer; artık kalabalığa değil, Roma'nın kendisine bakıyorsun. Sırtını dönmeyi bir hareket olarak gerçekten yap, son cümleyi sırtın seyirciye dönükken ya da omzunun üstünden, sakin ve neredeyse hafiflemiş bir sesle söyle. Bu sakinlik, öfkeden daha tehlikelidir: Seyirci onun bir sonraki adımda düşman saflarına geçeceğini sezmeli.",
+   "metin": "<p>Sizi bayağı it sürüsü! Soluğunuzdan<br>Çürük bataklıkların leş kokusu gibi tiksindiğim,<br>Sevginizi, havamı zehirleyen gömülmemiş<br>Ölülerin cesetleri kadar değerli bildiğim sizler:<br>Ben sürüyorum sizi!<br>Kalın burada kararsızlığınızla baş başa!<br>En cılız söylenti yüreklerinizi titretsin!<br>Düşmanlarınız miğferlerinin sorgucunu sallayarak<br>Yelpazelesin sizi umutsuzluğa! Elinizde kalsın<br>Sizi savunanları sürgüne gönderme gücü; ta ki sonunda<br>Acısını duymadan hiçbir şeyi anlamayan cehaletiniz,<br>Kendinizden başka herkesi kentten atan,<br>Hep kendi kendinizin düşmanı olan sizleri,<br>Sizi tek darbe vurmadan yenen bir ulusa<br>En aşağılık tutsaklar olarak teslim edene dek!<br>Sizin yüzünüzden bu kenti hor görerek<br>İşte dönüyorum sırtımı:<br>Başka yerde de bir dünya var.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Mahmud ile Yezida (Yezida)",
+   "karakter": "Yezida",
+   "yazar": "Murathan Mungan",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Özgün Türkçe metin.",
+   "kaynak": "Murathan Mungan, Mahmud ile Yezida; yazarın Mezopotamya Üçlemesi'nin ilk oyunu (üçlemenin öbür oyunları Taziye ve Geyikler Lanetler'dir). Oyun ilk kez 1980'de yayımlandı (Sevgin Özer, \"Murathan Mungan'ın Mezopotamya Üçlemesi'nde Gündelik Hayatta Performans\", Boğaziçi Üniversitesi Metafor dergisi); üç oyun bugün Metis Yayınları'nın \"Mezopotamya Üçlemesi\" baskısında bir aradadır (makalenin kaynakçasında 2014 baskısı). İlk baskının yayınevini ve kullandığın baskının sayfa bilgisini kendi baskından not et. Üçleme, Antalya Devlet Tiyatrosu tarafından Mustafa Avkıran'ın yönetiminde sahnelendi ve 1994'te 6. Uluslararası İstanbul Tiyatro Festivali'nde tiyatro maratonu olarak oynandı (İKSV arşivi). Önerilen bölüm, oyunun sonundaki Dilek Ağacı sahnesidir: Mahmud öldürüldükten sonra Yezida, ağaçtaki yeşil bezle çevresine bir halka çizer ve halkanın içinde kalır. Bu bölümde anası Raşa, kardeşleri ve Mahmud'un anası Eyşan da sahneye girebilir; Yezida'nın tek başına konuştuğu kesimi ve araya giren replikleri elindeki baskıdan belirle. Murathan Mungan yaşadığı için metin telif koruması altındadır; buraya alıntı konmamıştır.",
+   "baglam": "Müslüman bir köyden Mahmud ile komşu Yezidi köyünden Yezida birbirini sever; Mahmud kırk gece nehri yüzerek ona gitmiştir, ama iki topluluk da bu evliliğe asla izin vermeyecektir. Toprak hırsıyla Yezidi köyünü kuşatmaya çalışan Havvas Ağa'nın oyunlarına katılmayı ve Teyfo Ağa'nın kızıyla evlenmeyi reddeden Mahmud, Yezida'yla birlikte Dilek Ağacı'na kaçmak için yola çıkar ve orada öldürülür. Yezida, ağaçtaki yeşil bezle çevresine bir halka çizip içinde ölümü beklemeye başlar; anası halkayı silmesini, kardeşleri onun da öldürülmesini ister.",
+   "ipucu": "Yezida'yı yalnızca yas tutan bir sevgili gibi oynama; halkayı çizmek bir teslimiyet değil, bir direniştir. Topluluğun ona biçtiği bütün yazgıları reddedip kendi seçtiği sınırın içinde durur. Bu yüzden bedenini halkanın içinde sabit ve dik tut; çevrendeki herkes hareket etse de sen yer değiştirme, gücün bu kıpırtısızlıktan gelsin. Mungan'ın dili Doğu anlatı geleneğinden, ağıttan ve masaldan beslenir: Cümlelerin ritmini önceden çalış, yinelemeleri ve seslenişleri birer nakarat gibi kur ama şarkıya çevirme. Anana, kardeşlerine ve Eyşan'a konuşuyorsan her biri için ayrı bir bakış yönü ve ayrı bir ses rengi belirle; Mahmud'a sesleniyorsan onu halkanın dışında değil, içinde, yanında hayal et. Sesi yükseltmek yerine alçak ve kararlı bir tonla kal; sahnenin sonundaki ağırlığı seyirci senin sessizliğinden duymalı.",
+   "metin": "",
+   "_yazar_olum": 0
+  },
+  {
+   "ad": "Reis Bey",
+   "karakter": "Reis Bey",
+   "yazar": "Necip Fazıl Kısakürek",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Özgün Türkçe metin.",
+   "kaynak": "Necip Fazıl Kısakürek, Reis Bey; üç perdelik oyun. Yazar oyunu 1960 askerî darbesinden sonra cezaevinde bulunduğu yıllarda yazdı; ilk kez 1964'te yayımlandı (akademik çalışmalarda İstanbul: Ötüken Yayınları künyesiyle anılır); bugün Büyük Doğu Yayınları baskısıyla bulunur. Kullandığın baskının yılını ve sayfasını kendi baskından not et. Oyun uzun yıllar sahnelenemedi; Muhsin Ertuğrul'un İstanbul Şehir Tiyatrolarında sahneleme girişimi sonuçsuz kaldı (DergiPark'taki bir incelemede aktarılır). İBB Şehir Tiyatroları oyunu Mart 2017'de Şükrü Türen'in yönetiminde Kadıköy Haldun Taner Sahnesi'nde sahneledi (Yeni Şafak, 3 Mart 2017). 1988'de Mesut Uçakan tarafından sinemaya uyarlandı. Önerilen bölüm, oyunun son kısmında Reis Bey'in, idama mahkûm ettiği gencin suçsuz olduğunu öğrendikten sonra merhameti adaletin temeli olarak savunduğu konuşmalarıdır. Bu bölüm karşılıklı konuşmalar içinde yer alabilir; kesimin başını, sonunu ve araya giren replikleri elindeki baskıdan belirle. Necip Fazıl Kısakürek 1983'te öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır.",
+   "baglam": "Reis Bey, otel odalarında yalnız yaşayan, hiç evlenmemiş, yasayı mutlak sayan ve merhameti adaletin düşmanı gören bir ağır ceza reisidir. Bir cinayet davasında, rastlantıların ancak delillerle inandırıcı kılabildiği bir dosyaya dayanarak genç bir adamı idama mahkûm eder ve karar uygulanır. Sonra gerçek katil ortaya çıkar. Bütün hayatını üstüne kurduğu kesinlik yıkılan Reis Bey görevinden ayrılır ve merhametin, ters dönmüş bir toplumu düzeltebilecek tek güç olduğunu savunmaya başlar.",
+   "ipucu": "Bu konuşmanın gücü bir dönüşümden gelir; seyirci Reis Bey'in eski hâlini senin sesinde hâlâ duymalı. Onu bir vaiz gibi oynama: Reis Bey yıllarca kürsüde konuşmuş, kelimeleri tartarak kullanan, otoriteye alışkın bir adamdır ve şimdi o otoritenin altının boş olduğunu kendi ağzıyla söylemektedir. Bu yüzden diksiyonu temiz, cümle sonlarını kesin tut; ama vurgularını \"ben\" yerine \"biz\"e ve \"suç\"a doğru kaydır. İtiraf anlarında tempo düşsün, savunma anlarında yükselsin; bu iki rengi sırayla kullanırsan uzun bir konuşma tekdüze olmaz. Bedeninde eski yargıcın dikliğini koru, ama ellerin artık hüküm vermesin; açık avuçlar merhamet fikrini sözden önce anlatır. Gencin hayalini sahnede bir noktaya yerleştir ve konuşmanın en zor cümlesini o noktaya bakarak söyle. Necip Fazıl'ın cümleleri uzun ve süslüdür; nefes yerlerini önceden işaretle, yoksa düşüncenin sonunu yorgun bir sesle karşılarsın.",
+   "metin": "",
+   "_yazar_olum": 1983
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно)",
+   "sair": "Mihail Lermontov",
+   "yil": "1840",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Hüzünlü",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Mihail Yuryeviç Lermontov, \"И скучно и грустно\" (ilk dizesiyle \"И скучно и грустно, и некому руку подать…\" diye anılır). Rusça Vikikaynak'taki metin, Lermontov'un Polnoye sobraniye stihotvoreniy v 2 tomah (Leningrad: Sovetskiy pisatel, 1989, c. 2, s. 41) basımına dayanır; buradaki nota göre şiir ilk kez Literaturnaya gazeta'da (1840, sayı 6, sütun 133) yayımlandı, \"Ocak 1840\" tarihi de bu yayıma göre verilir; metin şairin sağlığında çıkan Stihotvoreniya M. Lermontova (Sankt-Peterburg, 1840, s. 109–110) kitabından basılmıştır. Çeviri bu Rusça metne dayanır; Vikikaynak'taki metin nukadeti.ru'daki Rusça metinle dize dize karşılaştırıldı: on iki dize, sözcükler ve noktalama aynıdır, ikisinde de dörder dizelik üç kıta vardır. Türkçe çeviride özgün metnin üç nokta, ünlem ve tire düzeni korundu; uyak ve ölçü aktarılmadı, anlam ve söyleyiş önceliklidir. Yayımlanmış Türkçe çevirilere bakılmadı. Lermontov 27 Temmuz 1841'de Pyatigorsk'ta bir düelloda öldüğü için metin telifsizdir.",
+   "ipucu": "Şiir, yirmi altı yaşında bir genç adamın kendi kendisiyle hesaplaşmasıdır: arzu, aşk, geçmiş ve tutku tek tek ele alınır ve her biri bir soruyla düşürülür. Bu yüzden şiirin omurgası sorulardır; her soruyu gerçekten sor, cevabı kendin bulup kendin reddediyormuş gibi. Kıtalarda uzun ve kısa dizeler sırayla gelir: uzun dizeyi düşünce, kısa dizeyi onun yankısı gibi ver. Üç noktalar bu şiirde susmalardır, dolgu değil; özellikle \"Sevmek… ama kimi?..\" dizesinde her noktalamada bir an dur ve aklından geçeni seyirciye göster. Tirelerde ses hafifçe yön değiştirir. İlk kıtanın sonundaki \"en güzel yıllar!\"da tek yükseliş vardır; acıyla değil, kaçırılmış bir şeyin farkına varan bir şaşkınlıkla söyle. Kendi içine baktığın ikinci kıtada sesi içe çek, alçalt. Son kıtada tempoyu yavaşlat; \"soğuk bir dikkatle\" sözünü gerçekten soğuk, mesafeli ver ve son dizedeki \"şaka\" kelimesine acı bir gülümsemeyle var. Bitişi sert bir yargı gibi değil, havada kalan bir iç çekiş gibi bırak. Kısa bir şiir olduğu için acele etme; yaklaşık bir dakikaya yay, her kıtanın sonunda nefes al.",
+   "sozluk": "",
+   "metin": "Hem canım sıkılıyor hem hüzünlüyüm, elimi uzatacak kimse yok\nRuhumun daraldığı bir anda…\nArzular!.. Boşuna, durmadan arzulamanın ne yararı var?..\nYıllar ise geçip gidiyor — en güzel yıllar!\n\nSevmek… ama kimi?.. Bir süreliğine — zahmetine değmez,\nSonsuza dek sevmekse imkânsız.\nKendi içine mi bakarsın? — Orada geçmişin izi bile yok:\nSevinç de, acılar da, her şey önemsiz orada…\n\nTutkular mı? — Er geç onların tatlı hastalığı\nAklın tek bir sözüyle yok olup gidecek;\nVe hayat, çevrene soğuk bir dikkatle bakınca —\nÖyle boş, öyle aptalca bir şaka ki…",
+   "_yazar_olum": 1841
+  },
+  {
+   "ad": "Otuz Üç Kurşun",
+   "sair": "Ahmed Arif",
+   "yil": "Hasretinden Prangalar Eskittim (1968)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Vatan ve toplum",
+   "ton": "Dramatik",
+   "sure": "Uzun",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Ahmed Arif, \"Otuz Üç Kurşun\"; şairin şiirlerini topladığı tek kitabı Hasretinden Prangalar Eskittim'de yer alır (ilk basım 1968; bugün Metis Yayınları basımı yaygındır, 2008'de Metis şairin yazılarıyla birlikte toplu bir basım da yaptı). Şiir beş bölümden oluşur (Çayan Okuducu, bianet.org). Yusuf Aydoğdu'nun \"Ahmed Arif'in Şiir Anlayışı ve Gelenekle İlişkisi\" makalesi (Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi, 8/4, 2020, s. 1305–1313) şairin 1951'de siyasi görüşleri ve bu şiir nedeniyle gözaltına alındığını belirtir; aynı makale şiirdeki kirvelik geleneğine ve bir halk türküsünün yankısına dikkat çeker. Şiirin konusu, Temmuz 1943'te Van'ın Özalp ilçesinde, 3. Ordu Komutanı Mustafa Muğlalı'nın emriyle sorgusuz kurşuna dizilen köylülerdir (Muğlalı olayı; olay \"33 Kurşun\" adıyla anılır, Muğlalı 1950'de mahkûm edildi, yeniden yargılanmadan 1951'de cezaevinde öldü). Şiirin ilk kez hangi dergide ve hangi yıl yayımlandığı bu hazırlıkta doğrulanamadı. Ahmed Arif 2 Haziran 1991'de Ankara'da öldüğü için şiir telif koruması altındadır; metni kendi basımından çalış.",
+   "ipucu": "Bu şiir bir ağıt ile bir tanıklığın birleşimidir: dağ başında, şafak vakti sorgusuz kurşuna dizilen insanları, olayı yaşamış bir halkın içinden gelen bir sesle anlatır. Beş bölümü tek bir tonla okursan şiir ağırlaşır ve dinleyiciyi yorar; her bölüme ayrı bir yüz ver: anlatan, tanık olan, yas tutan, hesap soran. Şiirin gücü abartıdan değil somut ayrıntıdan gelir; anlatıcının kendi küçük dayısını andığı yerde ses bir an kişisel ve kırılgan olsun, sonra yeniden toparlan. Ahmed Arif'in dizeleri Anadolu ağzının, kirvelik gibi geleneklerin ve türkülerin ritmini taşır; bu ritmi bastırma, ama şarkıya da çevirme. Ünsüzleri, özellikle \"r\" ve \"k\" seslerini net tut; öfke bağırmakla değil, kelimelerin sertliğiyle duyulur. Ölümü anlatan dizelerde tempoyu düşür ve kelimelerin arasına sessizlik koy; kıyım sahnesini betimlerken sesini yükseltmek yerine alçaltmak çoğu zaman daha sarsıcıdır. Uzun bir şiir olduğu için seçmede bir ya da iki bölümünü seçip çalışmak daha doğru olabilir; hangi bölümleri seçeceğini ve süreyi kendi basımından ve hocanla belirle. Bölüm geçişlerinde mutlaka bir sessizlik bırak ve yeni bölüme yeni bir nefesle başla.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1991
+  },
+  {
+   "ad": "Kimlik Kartı (بطاقة هوية)",
+   "sair": "Mahmud Derviş",
+   "yil": "1964 (Evrâk ez-Zeytûn / Zeytin Yaprakları)",
+   "donem": "Dünya şiiri",
+   "tema": "Vatan ve toplum",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Türkçe basılı çevirinin künyesi doğrulanamadı; çalışacağın çevirinin çevirmen ve yayınevi bilgisini kendi kitabından not et.",
+   "kaynak": "Mahmud Derviş, \"بطاقة هوية\" (Bitâkat Hüviyye; Türkçede \"Kimlik Kartı\" ya da \"Kimlik\" adıyla tanınır). Şiir 1964'te yazıldı ve aynı yıl şairin Evrâk ez-Zeytûn (أوراق الزيتون, Zeytin Yaprakları) kitabında yayımlandı; Marxists Internet Archive'deki İngilizce metnin künyesi ilk yayımı Leaves of Olives, 1964 olarak gösterir ve şiirin altı kıtadan oluştuğunu belirtir. Japonya'daki CiNii kütüphane kataloğu kitabın Beyrut'ta Dâr el-Avde tarafından yapılan 11. basımını (1993, 74 s.) \"1964\" notuyla kaydeder; kitabın ilk basımını yapan yayınevi bu hazırlıkta doğrulanamadı. Northern Virginia Community College'ın edebiyat ders kitabı (pressbooks.nvcc.edu) şiiri Derviş'in en tanınmış şiiri olarak anar, 1960'larda bir protesto şarkısına dönüştüğünü ve şairin bu dönemde ev hapsine alındığını belirtir. Teksas Üniversitesi'nin (laits.utexas.edu) Derviş sayfası şiirin 1964'te yayımlandığını ve şairin 2008'de Houston'da bir hastanede öldüğünü yazar. Mahmud Derviş 9 Ağustos 2008'de öldüğü için şiir telif koruması altındadır.",
+   "ipucu": "Şiir, bir sınır kapısında ya da bir resmî dairede, karşısındaki görevliye kimliğini yazdırmak zorunda kalan bir adamın konuşmasıdır. Görevli hiç konuşmaz, ama sen onu her an karşında görmelisin: onun sessizliği, küçümseyen bakışı, kalemi. Bütün şiir ona doğrudan söylenir. Kıtalar, görevliye kimliğini yazmasını buyuran ve ardından kimliğini ilan eden aynı nakaratla kurulur; bu tekrar şiirin omurgasıdır. İlk kıtalarda tekrarı sakin, neredeyse dilekçe verir gibi söyle; adam kimlik numarasını, çocuklarını, taş ocağındaki işini sıradan bilgiler gibi sayar. Her kıtanın sonundaki öfke sorusunu ilk seferlerde alaylı, sonra giderek daha sert sor. Soy kütüğünü, köklerini anlattığı orta bölümde sesin derinleşsin; burada adam görevliye değil, toprağına ve atalarına konuşuyor gibidir. Son kıtada ton değişir: artık açıklamıyor, uyarıyor. Bu uyarıyı bağırarak değil, alçak ve tane tane söyle; tehdit, sessizlikte daha korkutucudur. Kıta geçişlerinde nefes al ve nakaratı her seferinde biraz daha dik bir duruşla başla.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 2008
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "torun",
+   "h": "to·run",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Aile ve akrabalık",
+   "kok": "torum (yavru, özellikle deve yavrusu)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/DCWy75rNXNZ/",
+   "a": "Bir kimsenin oğlunun ya da kızının çocuğu.",
+   "o": "Eski Türkçe torum “yavru, özellikle deve yavrusu” kelimesinden gelir; “çocuğun çocuğu” anlamı yalnız Türkiye Türkçesinde gelişmiştir.",
+   "zincir": [
+    [
+     "Eski Türkçe (Kaşgarlı, 1073)",
+     "torum “yavru, özellikle deve yavrusu”"
+    ],
+    [
+     "Osmanlı Türkçesi (Lugat-i Halimi, 1477)",
+     "torun"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "torun “oğlun ya da kızın çocuğu”"
+    ]
+   ],
+   "hikaye": "<p>Babaannenin “Gel bakayım, torunum!” diye seni kucaklaması ne kadar sıcak bir sahnedir. Oysa bu kelimenin ilk sahnesi bir ev değil, bir kervandı.</p><p><strong>Torun</strong>, Eski Türkçedeki <em>torum</em> kelimesinden gelir. Nişanyan Sözlük bu kelimeye “yavru, özellikle deve yavrusu” anlamını verir ve ilk kaydı Kaşgarlı Mahmud'un <em>Dîvânu Lugâti't-Türk</em>'ünde (1073) gösterir. Yani kelime önce bir hayvanın küçüğünü anlatıyordu.</p><p>Asıl şaşırtıcı ayrıntı şu: Nişanyan'a göre “çocuğun çocuğu” anlamı Türkiye Türkçesine özgüdür. Öteki Türk dillerinde kelime genellikle yalnız “hayvan yavrusu” anlamında kullanılır. Çağatayca <em>tor</em> ve <em>torlak</em> “genç, yavru” da aynı ailedendir. Türkçemizdeki <em>torlak</em> ve <em>toraman</em> kelimeleri bu eski anlamın izini hâlâ taşır.</p><p>Kelimenin komşu dillerde de akrabaları var: Ermenicede “torun” anlamında <em>toṙn</em>, Kürtçede (Kurmanci) “döl, genç” anlamında <em>torin</em> kelimeleri bulunur. Avestaca ve Sanskritçede de “genç, yavru” anlamında benzer kelimeler vardır. Hangi dilin hangisinden aldığı ise kesin değildir; Hasan Eren ve Mehmet Ölmez bu soruyu ayrıca tartışır.</p><p>Bir dahaki sefere “torun” dediğinde, kelimenin içinde annesinin peşinden koşan küçük bir deve yavrusu olduğunu hatırla.</p>",
+   "d": "“Dedemin üç torunu var.”, “Torununu okuldan almaya gitti.” Birleşik kullanım: torun torba (çoluk çocuk, bütün aile).",
+   "yanlis": "",
+   "akraba": [
+    "torlak",
+    "toraman",
+    "Çağatayca tor “yavru”"
+   ],
+   "kaynak": "Nişanyan Sözlük, “torun” (Eski Türkçe torum “yavru, özellikle deve yavrusu”; ilk kayıt Kaşgarlı, Dîvânu Lugâti't-Türk 1073 ve Lugat-i Halimi 1477; “torun” anlamının Türkiye Türkçesine özgü olduğu; Ermenice toṙn, Kurmanci torin, Avestaca ve Sanskritçe karşılaştırmaları; Eren ve Ölmez'in tartışması; torlak ve toraman bağlantısı)."
+  },
+  {
+   "k": "çocuk",
+   "h": "ço·cuk",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Aile ve akrabalık",
+   "kok": "*çağa (yavru) + +çUk (küçültme eki)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C6GuRe4tO5g/",
+   "a": "Küçük yaştaki insan; bir kimsenin oğlu ya da kızı.",
+   "o": "Kökeni tartışmalıdır: Nişanyan Sözlük'e göre kaydedilmemiş Eski Türkçe *çağa ya da *çoğa “yavru” kelimesine küçültme eki +çUk eklenerek oluşmuştur; kelime Kaşgarlı'nın sözlüğünde “domuz yavrusu” anlamıyla geçer.",
+   "zincir": [
+    [
+     "Eski Türkçe (kaydedilmemiş)",
+     "*çağa / *çoğa “yavru, küçük”"
+    ],
+    [
+     "Karahanlı Türkçesi (Kaşgarlı, 1073)",
+     "çoçuk “süt emen domuz yavrusu”"
+    ],
+    [
+     "Osmanlı Türkçesi (Meninski, 1680)",
+     "çocuk “domuz yavrusu; insan yavrusu”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "çocuk “küçük yaştaki insan”"
+    ]
+   ],
+   "hikaye": "<p>Her gün yüz kez söylediğin <strong>çocuk</strong> kelimesinin geçmişinde seni şaşırtacak bir kayıt var: Kaşgarlı Mahmud'un 1073'te tamamladığı <em>Dîvânu Lugâti't-Türk</em>'te <em>çoçuk</em> “süt emen domuz yavrusu” diye açıklanır. Çağataycada da kelime “domuz yavrusu” anlamında kaydedilmiştir. Meninski'nin 1680 tarihli sözlüğünde ise iki anlam yan yanadır: “domuzcuk” ve “çocuk”.</p><p>Peki “çocuk” gerçekten “domuz yavrusu”ndan mı türedi? Burada dürüst olmak gerekir: Dil bilimciler bu konuda anlaşamıyor. Nişanyan Sözlük ve Räsänen gibi araştırmacılar kelimeyi “yavru, çocuk” anlamındaki <em>çağa</em> kelimesine küçültme eki <em>+çUk</em> eklenmiş biçim sayar. Çağatayca, Tatarca ve Özbekçede <em>çaka/çağa</em> “çocuk” anlamında yaşar. Hüseyin Aydemir 2018'deki makalesinde kelimenin ilk anlamının sanıldığı gibi “domuz yavrusu” olmadığını savunur. Marek Stachowski ise kelimeyi “genç, küçük” anlamında başka bir eski köke bağlar ve konunun henüz kapanmadığını yazar.</p><p>Yani elimizde sağlam bir kayıt ve tartışmalı bir yorum var. Kesin olan şu: Kelime, önce genel olarak “yavru, küçük” anlamını taşıyordu ve zamanla yalnız insan yavrusunu anlatır oldu. “Yavrum” diye sevdiğin her çocuk, aslında kelimenin en eski anlamına sesleniyor.</p>",
+   "d": "“Çocuklar bahçede oynuyor.”, “Kaç çocuğun var?” Birleşikleri: çocuk bahçesi, çocuk oyuncağı, muhallebi çocuğu; ikileme: çoluk çocuk.",
+   "yanlis": "“Çocuk kelimesi kesinlikle domuz yavrusundan gelir” bilgisi doğru değildir; Kaşgarlı'daki kayıt gerçektir ama anlamın “domuz yavrusu”ndan “insan yavrusu”na geçtiği tartışmalıdır.",
+   "akraba": [
+    "çağa (Çağatayca, Tatarca, Özbekçe “çocuk”)",
+    "cücük"
+   ],
+   "kaynak": "Nişanyan Sözlük, “çocuk” (*çağa/*çoğa “yavru” + +çUk; “yavru, özellikle domuz yavrusu” anlamı; ilk kayıtlar Kaşgarlı 1073, Kitab-ı Mecmu-ı Tercüman-ı Türkî 1343); Marek Stachowski, “Yeniden Türkçe Çocuk Sözcüğünün Kökeni Üzerine”, Türkbilig 2009/17 (DLT çoçuk “süt emen domuz yavrusu”; Çağatayca kayıt; tartışmanın açık olduğu); Hüseyin Aydemir, “Çocuk Sözcüğünün Etimolojisi Üzerine”, RumeliDE 2018 (Meninski 1680 kaydı; Räsänen, Clauson, Tietze görüşlerinin özeti; ilk anlamın “domuz yavrusu” olmadığı görüşü)."
+  },
+  {
+   "k": "keyfekeder",
+   "h": "key·fe·ke·der",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Halk dili ve argo",
+   "kok": "kayfa (nasıl?) → kayf (hâl, keyif)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/DDcXVpTNvhK/",
+   "a": "Gelişigüzel, rastgele; ölçüye ve kurala bakmadan, o anki keyfe göre yapılan.",
+   "o": "Arapça kayfa “nasıl?” kelimesinden türeyen keyif ile keder kelimelerinin birleşmesiyle oluşmuştur; ilk kayıtlarda “keyif bozan” anlamındadır, bugünkü “gelişigüzel” anlamının nasıl doğduğu ise kesin değildir.",
+   "zincir": [
+    [
+     "Arapça",
+     "kayfa “nasıl?”"
+    ],
+    [
+     "Arapça",
+     "kayf “hâl, ruh durumu”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "keyif “neşe, hoşnutluk”"
+    ],
+    [
+     "Osmanlı Türkçesi (Letaif-i Asar, 1871)",
+     "keyfe keder “keyif bozan”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "keyfekeder “gelişigüzel, rastgele”"
+    ]
+   ],
+   "hikaye": "<p>“Bu işi keyfekeder yapamazsın!” cümlesini çok duymuşsundur. Kelimenin içinde iki tanıdık parça görünüyor: <em>keyif</em> ve <em>keder</em>. Ama hikâye bundan daha ilginç.</p><p>Önce <strong>keyif</strong>e bakalım. Nişanyan Sözlük'e göre kelime Arapça <em>kayf</em> “hâl, ruh durumu” kelimesinden gelir; bu da Arapçadaki <em>kayfa</em> “nasıl?” soru kelimesinden türemiştir. Yani “keyif” aslında “nasıllık”tır. Birine “Keyfin nasıl?” diye sorduğunda, farkında olmadan “Nasıllığın nasıl?” demiş olursun.</p><p><strong>Keyfekeder</strong>in Türkçedeki ilk kaydı, Nişanyan'ın tespitine göre 1871 tarihli <em>Letaif-i Asar</em> gazetesindedir. Şaşırtıcı olan şu: İlk kullanımlarda kelime “keyif bozan” anlamındadır; yani keyfe keder veren şey. Bugünkü “gelişigüzel, rastgele” anlamının nereden geldiği ise kesin değildir. Nişanyan iki ihtimal gösterir: Bu anlam <em>keyfî</em> “keyfe bağlı, kuralsız” sıfatının etkisiyle gelişmiş olabilir ya da kelime “nasıl dilerse” (<em>kayfa mā yaşā'</em>) veya “nasıl denk gelirse” (<em>kayfa mā ittafaḳ</em>) gibi Arapça kalıpların halk ağzında bozulmuş biçimi olabilir.</p><p>Kelimenin geçmişi de adı gibi biraz keyfekeder: Bir zamanlar neşeyi kaçıran şeyi anlatırken bugün özensiz, kuralsız yapılan işi anlatıyor.</p>",
+   "d": "“Raporu keyfekeder hazırlamış, hiçbir veri kontrol edilmemiş.”, “Kurallar keyfekeder değiştirilemez.”",
+   "yanlis": "Kelime “keyif ve keder” anlamına gelmez; bugün “gelişigüzel, rastgele” demektir.",
+   "akraba": [
+    "keyif",
+    "keyfî",
+    "keyfiyet",
+    "çakırkeyif"
+   ],
+   "kaynak": "Nişanyan Sözlük, “keyfe keder” (Arapça kayfa “nasıl”; ilk kayıt Letaif-i Asar 1871; ilk anlamın “keyif bozan” olduğu; bugünkü anlamın keyfî etkisiyle ya da kayfa mā yaşā' / kayfa mā ittafaḳ kalıplarından bozulmayla doğmuş olabileceği) ve “keyif” (Arapça kayf “hâl, ruh durumu” < kayfa “nasıl?”; ilk kayıt Meninski 1680)."
+  },
+  {
+   "k": "börek",
+   "h": "bö·rek",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Yeme içme",
+   "kok": "bögür (böbrek) + küçültme eki (kesin değil)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/DGN_wKhta1g/",
+   "a": "İnce açılmış hamur ya da yufka katlarının arasına peynir, kıyma, ıspanak gibi iç konularak pişirilen hamur işi.",
+   "o": "Kökeni kesin değildir; Nişanyan Sözlük'e göre büyük olasılıkla Orta Türkçe bögrek ya da bögürek “böbrekçik, bohçacık” biçiminden gelir; bazı kaynaklar ise kelimeyi “dürmek, sarmak” anlamındaki bür- fiiline bağlar.",
+   "zincir": [
+    [
+     "Eski Türkçe",
+     "bögür “böbrek”"
+    ],
+    [
+     "Orta Türkçe (önerilen)",
+     "bögrek, bögürek “böbrekçik, bohçacık”"
+    ],
+    [
+     "Memlük Kıpçakçası (Ebu Hayyan, 1312)",
+     "börek"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "börek “içli hamur işi”"
+    ]
+   ],
+   "hikaye": "<p>Sigara böreği, su böreği, kol böreği… Sofranın bu vazgeçilmezinin adı nereden geliyor? Burada iki görüş var ve ikisi de seni şaşırtabilir.</p><p>Nişanyan Sözlük'e göre <strong>börek</strong> büyük olasılıkla Orta Türkçedeki <em>bögrek</em> ya da <em>bögürek</em> biçiminden gelir. Bu kelime, Eski Türkçede “böbrek” anlamındaki <em>bögür</em> kelimesinin küçültülmüş hâlidir ve “böbrekçik, bohçacık” demektir. Yani börek, içi doldurulmuş küçük bir bohçaya, hatta küçük bir böbreğe benzetilmiş olabilir. Bugün “böğür” kelimesini vücudun yan tarafı için kullanıyoruz; eski anlamı ise başkaydı.</p><p>Öteki görüş, kelimeyi “dürmek, bükmek, sarmak” anlamındaki <em>bür-</em> fiiline bağlar. Hamuru sarıp dürdüğümüzü düşünürsen bu da akla yakın gelir. Nişanyan ise birinci açıklamayı “kesin olmamakla birlikte” diye sunar; yani son söz henüz söylenmiş değildir.</p><p>Kesin olan bir şey var: Kelime çok eskidir. Nişanyan'ın gösterdiği ilk kayıt, Ebu Hayyan'ın 1312 tarihli <em>Kitâbü'l-İdrâk</em>'idir. Kelime Türkçeden komşu dillere de yayılmıştır: Nişanyan'a göre Farsçadaki <em>būrak</em> Türkçeden alınmadır; Balkan dillerindeki <em>burek</em> de bu ailenin üyesidir.</p>",
+   "d": "“Kahvaltıya peynirli börek yaptım.”, “Fırından yeni çıkmış su böreği.” Birleşikleri: sigara böreği, kol böreği, tepsi böreği, puf böreği.",
+   "yanlis": "",
+   "akraba": [
+    "böğür",
+    "Farsça būrak",
+    "Balkan dillerinde burek"
+   ],
+   "kaynak": "Nişanyan Sözlük, “börek” (kesin olmamakla birlikte Orta Türkçe bögürek/bögrek “böbrekçik, bohçacık” < Eski Türkçe bögür “böbrek”; Farsça būrak'ın Türkçeden alıntı olduğu; ilk kayıtlar Ebu Hayyan, Kitâbü'l-İdrâk 1312 ve Osmanlı Kanunnameleri 1502); Wikipedia (İngilizce), “Börek” maddesinin Tietze ve Clauson'a dayanan bür- “sarmak, dürmek” açıklaması; Kure Ansiklopedi, “Börek (Sözlük)”."
+  },
+  {
+   "k": "Balıkesir",
+   "h": "Ba·lı·ke·sir",
+   "t": "özel ad",
+   "koken_dil": "Yunanca",
+   "tema": "Yer ve isimler",
+   "kok": "Palaiókastron (eski kale)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/DG3M9kksWuQ/",
+   "a": "Marmara Bölgesi'nde il ve bu ilin merkezi olan şehir.",
+   "o": "En çok kabul gören açıklamaya göre adı, şehrin Bizans dönemindeki Palaiókastron “Eski Kale” adının Türkçe söyleyişe uymasıyla oluşmuştur; bu açıklama güçlüdür ama kesinleşmiş değildir.",
+   "zincir": [
+    [
+     "Latince",
+     "castrum “askerî kale, ordugâh”"
+    ],
+    [
+     "Bizans Rumcası",
+     "Palaiókastron “Eski Kale” (palaiós “eski” + kástron “kale”)"
+    ],
+    [
+     "Türkçe (Karesi Beyliği ve Osmanlı dönemi)",
+     "Balıkesri, Balıkesir"
+    ]
+   ],
+   "hikaye": "<p>Balıkesir adını duyan pek çok kişi içinde “bal” ya da “balık” arar. Oysa adın en güçlü açıklaması bambaşka bir yere, eski bir kalenin yıkıntılarına uzanır.</p><p>Bugünkü Balıkesir'in olduğu yerde Roma döneminde, İmparator Hadrianus'un kurduğu ve adını taşıyan <em>Hadrianutherae</em> şehri vardı. Bizans döneminde ise buradaki küçük yerleşim, tarihçi F. W. Hasluck'un aktardığına göre <em>Palaiókastron</em>, yani “Eski Kale” diye anılıyordu. Kelime iki parçadan oluşur: Rumca <em>palaiós</em> “eski” ve <em>kástron</em> “kale”. <em>Kástron</em> da Latince <em>castrum</em> “askerî kale, ordugâh” kelimesinden alınmıştır; İngilizcedeki <em>castle</em> da aynı köke dayanır.</p><p>TDV İslâm Ansiklopedisi, Balıkesir adının bu Paleokastro adından geldiğinin “ileri sürüldüğünü” yazar. Vikisözlük de aynı açıklamayı “muhtemelen” kaydıyla verir. Yani bu, kaynakların en çok paylaştığı açıklamadır; ama kesinleşmiş bir bilgi gibi değil, güçlü bir ihtimal olarak anlatılmalıdır.</p><p>Şehir 14. yüzyılda Karesi Beyliği'nin merkezi oldu. 1911 tarihli <em>Encyclopædia Britannica</em>'da şehrin <em>Balikisri</em> diye yazılması, adın Türkçe söyleyişte bir süre “Balıkesri” biçiminde yaşadığını da hatırlatır.</p>",
+   "d": "“Balıkesir, Marmara Bölgesi'ndedir.”, “Balıkesir'e yarın gidiyoruz.”, “Balıkesirli bir arkadaşım var.”",
+   "yanlis": "Yapım eki kesme işaretiyle ayrılmaz: “Balıkesir'li” değil “Balıkesirli” yazılır. Çekim ekleri ise ayrılır: Balıkesir'de, Balıkesir'e.",
+   "akraba": [
+    "Rumca kástron “kale”",
+    "Latince castrum",
+    "İngilizce castle"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Balıkesir” (adın Paleo-Kastro kalesinin adından geldiğinin ileri sürüldüğü; Karesi Beyliği); Wiktionary, Osmanlı Türkçesi “بالیكسر” (muhtemelen Bizans Rumcası Palaiókastron < palaiós “eski” + kástron “kale”); F. W. Hasluck, Cyzicus (1910), “Hadrianutherae, Balukiser” (Bizans döneminde Palaiokastron adı); Encyclopædia Britannica (1911), “Balikisri” (Hadrianus'un kurduğu Hadrianutherae)."
+  },
+  {
+   "k": "matine",
+   "h": "ma·ti·ne",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "Matuta (şafak) → matutinum (sabahleyin)",
+   "aile": "",
+   "video": "",
+   "a": "Tiyatro, sinema ya da konser salonlarında gündüz, öğleden sonra verilen gösteri.",
+   "o": "Fransızca matinée “sabah; gündüz gösterisi” kelimesinden gelir; bu kelime matin “sabah” kelimesinden, o da Latince matutinum “sabahleyin” ve Matuta “şafak” kelimelerinden türemiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "Matuta “şafak”"
+    ],
+    [
+     "Latince",
+     "matutinum “sabahleyin, gün doğarken”"
+    ],
+    [
+     "Fransızca",
+     "matin “sabah” → matinée “sabah vakti; gündüz gösterisi”"
+    ],
+    [
+     "Osmanlı Türkçesi (1911)",
+     "matine “gündüz gösterisi”"
+    ]
+   ],
+   "hikaye": "<p>Tiyatroda “Cumartesi matinesine gidelim mi?” dendiğinde akla öğleden sonra gelir. Oysa kelimenin içinde sabah, hatta şafak saklıdır.</p><p><strong>Matine</strong>, Fransızca <em>matinée</em> kelimesinden gelir. Nişanyan Sözlük'e göre <em>matinée</em>, “sabah” anlamındaki <em>matin</em> kelimesinden türemiştir. <em>Matin</em> Latince <em>matutinum</em> “sabahleyin, gün doğarken” kelimesine, o da “şafak” anlamındaki <em>Matuta</em>'ya dayanır. Romalılar şafağı Mater Matuta adıyla bir tanrıça olarak da anarlardı.</p><p>Şaşırtıcı olan, kelimenin bugün sabahı değil gündüzü, çoğu zaman da öğleden sonrayı anlatmasıdır. Fransızcada <em>matinée</em> hem “sabah vakti” hem de “gündüz gösterisi” anlamını taşır; Türkçe kelimeyi doğrudan bu ikinci, sahneye ait anlamıyla almıştır. Nişanyan'ın gösterdiği ilk Türkçe kayıt 1911 tarihlidir.</p><p>Matinenin karşılığı da Fransızcadan gelir: <strong>suare</strong>, yani <em>soirée</em> “akşam; akşam gösterisi”. Bir oyuncu için ikisi de aynı oyundur ama salon aynı salon değildir: Her gösteride seyircinin nefesini dinleyip enerjini o güne göre ayarlamak da oyunculuğun bir parçasıdır.</p>",
+   "d": "“Oyunun pazar günü saat 15.00'te matinesi var.”, “Matine biletleri tükendi, suareye kaldık.”",
+   "yanlis": "Matine ile suare karıştırılmamalı: Matine gündüz, suare akşam gösterisidir.",
+   "akraba": [
+    "Fransızca matin “sabah”",
+    "İngilizce matinee"
+   ],
+   "kaynak": "Nişanyan Sözlük, “matine” (Fransızca matinée “sabah, gündüz gösterisi” < matin “sabah” < Latince matutinum “sabahleyin, gün doğarken” < matuta “şafak”; ilk kayıt Ali Seydi, Lisan-ı Osmanide Müstamel Lugat-i Ecnebiye 1911)."
+  },
+  {
+   "k": "lokanta",
+   "h": "lo·kan·ta",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Yeme içme",
+   "kok": "locare (yerleştirmek, kiraya vermek)",
+   "aile": "",
+   "video": "",
+   "a": "Hazır yemek ya da sipariş üzerine yemek satılan yer; aşevi.",
+   "o": "İtalyanca locanda “yatacak odaları olan han, aşevi” kelimesinden gelir; bu kelime “kiraya vermek” anlamındaki locare fiilinden türemiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "locare “yerleştirmek, para yatırmak, kiraya vermek”"
+    ],
+    [
+     "İtalyanca",
+     "locare “(ev, yatak) kiraya vermek” → locanda “odaları olan han, aşevi”"
+    ],
+    [
+     "Osmanlı Türkçesi (1856)",
+     "lokanta “yemek de verilen otel”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "lokanta “yemek yenen yer”"
+    ]
+   ],
+   "hikaye": "<p>Öğle arasında “Şu köşedeki lokantaya gidelim” dediğinde aklında yalnız bir tabak sıcak yemek vardır. Oysa kelime ilk geldiğinde yemekten çok bir yatak vaat ediyordu.</p><p><strong>Lokanta</strong>, İtalyanca <em>locanda</em> kelimesinden gelir. Nişanyan Sözlük bu kelimeyi “yatacak odaları olan han, aşevi” diye açıklar. <em>Locanda</em>, İtalyanca “(ev, yatak) kiraya vermek” anlamındaki <em>locare</em> fiilinden türemiştir; o da Latince <em>locare</em> “yerleştirmek, para yatırmak, kiraya vermek” fiilinden gelir. Kısacası lokanta, ilk anlamıyla “kiralık yer”dir.</p><p>Kelime İstanbul'a 19. yüzyılın ortalarında, İtalyancadaki anlamıyla, yani yemek de verilen bir otel anlamıyla girdi. Nişanyan'ın gösterdiği ilk kayıt 1856 tarihli <em>Ceride-i Havadis</em> gazetesidir. Zamanla kelimenin anlamı daraldı: Yatak gitti, sofra kaldı. Bugün lokanta yalnız yemek yenen yerdir.</p><p>Aynı yolculuğu yapan bir başka kelime de <em>restoran</em>dır; o da Fransızcada önce “güç toplatan et suyu” anlamındaydı. Türkçenin sofrası, başka dillerin yatak odalarından ve mutfaklarından toplanmış kelimelerle dolu.</p>",
+   "d": "“Esnaf lokantasında kuru fasulye yedik.”, “Lokanta öğlenleri çok kalabalık oluyor.”",
+   "yanlis": "",
+   "akraba": [
+    "lokal",
+    "lokasyon",
+    "İtalyanca locanda"
+   ],
+   "kaynak": "Nişanyan Sözlük, “lokanta” (İtalyanca locanda “yatacak odaları olan han, aşevi” < locare “ev, yatak kiralamak” < Latince locare “yerleştirmek, para yatırmak, kiraya vermek”; İstanbul'da 19. yüzyıl ortasında “yemek de verilen otel” anlamıyla kullanılıp sonra daraldığı; ilk kayıt Ceride-i Havadis 1856, Lehce-i Osmani 1876; lokal maddesine gönderme)."
+  },
+  {
+   "k": "berber",
+   "h": "ber·ber",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "barba (sakal)",
+   "aile": "barba",
+   "video": "",
+   "a": "Saç kesip sakal tıraşı yapan kimse; bu işin yapıldığı dükkân.",
+   "o": "İtalyanca barbiere “sakal tıraşçısı” kelimesinden, büyük olasılıkla Venedik ağzındaki barbièr biçiminden alınmıştır; kelimenin kökü Latince barba “sakal”dır.",
+   "zincir": [
+    [
+     "Latince",
+     "barba “sakal”"
+    ],
+    [
+     "İtalyanca",
+     "barbiere “sakal tıraşçısı” (Venedik ağzı: barbièr)"
+    ],
+    [
+     "Osmanlı Türkçesi (Mühimme Defterleri, 1564)",
+     "berber"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "berber “saç ve sakal tıraşı yapan kimse”"
+    ]
+   ],
+   "hikaye": "<p>Bugün berbere çoğunlukla saç kestirmeye gideriz. Kelimenin adı ise saçtan değil sakaldan gelir.</p><p><strong>Berber</strong>, İtalyanca <em>barbiere</em> kelimesinden alınmıştır; anlamı “sakal tıraşçısı”dır. <em>Barbiere</em>, Latince <em>barba</em> “sakal” kelimesine meslek bildiren bir ek getirilerek oluşmuştur. Nişanyan Sözlük ilginç bir ayrıntıya dikkat çeker: Türkçe kelimenin sonunda İtalyancadaki <em>-e</em> sesi yoktur. Bu, kelimenin büyük olasılıkla Venedik ağzındaki <em>barbièr</em> biçiminden geldiğini gösterir.</p><p>Kelime Türkçede epey eskidir: Nişanyan'ın gösterdiği ilk kayıt 1564 tarihli <em>Mühimme Defterleri</em>'dir. Evliya Çelebi'nin <em>Seyahatname</em>'sinde de geçer.</p><p>Aynı “sakal” kökü sofrana da uğrar: <strong>barbunya</strong> balığının adı da İtalyanca “koca sakal” anlamındaki bir kelimeden gelir. İngilizcedeki <em>barber</em> ve Fransızcadaki <em>barbe</em> “sakal” da bu ailedendir. Opera seversen Rossini'nin <em>Sevil Berberi</em> (<em>Il barbiere di Siviglia</em>) adında da kelimenin İtalyanca aslını duyarsın.</p>",
+   "d": "“Her ay aynı berbere gidiyor.”, “Berberde sıra bekledik.” Birleşikleri: kadın berberi, berber dükkânı.",
+   "yanlis": "",
+   "akraba": [
+    "barbunya",
+    "İngilizce barber",
+    "Fransızca barbe “sakal”"
+   ],
+   "kaynak": "Nişanyan Sözlük, “berber” (İtalyanca barbiere “sakal tıraşçısı” < barba “sakal”; son ünlünün düşmesinin Venedik ağzındaki barbièr biçimine işaret ettiği; ilk kayıt Mühimme Defterleri 1564, Evliya Çelebi 1665; barbunya maddesine gönderme)."
+  },
+  {
+   "k": "barbunya",
+   "h": "bar·bun·ya",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Yeme içme",
+   "kok": "barba (sakal)",
+   "aile": "barba",
+   "video": "",
+   "a": "Kırmızımsı renkte, çene altında iki uzun bıyığı olan bir deniz balığı (Mullus barbatus); kırmızı benekli bir fasulye türü.",
+   "o": "Rumca barbúnia (barbúni “bir balık türü” kelimesinin çoğulu) kelimesinden gelir; Rumca kelime İtalyanca barbone “koca sakal” kelimesinden, o da Latince barba “sakal”dan alınmıştır.",
+   "zincir": [
+    [
+     "Latince",
+     "barba “sakal”"
+    ],
+    [
+     "İtalyanca",
+     "barbone “koca sakal”"
+    ],
+    [
+     "Rumca",
+     "barbúni “barbunya balığı”, çoğulu barbúnia"
+    ],
+    [
+     "Osmanlı Türkçesi (Lehce-i Osmani, 1876)",
+     "barbunya “balık; fasulye türü”"
+    ]
+   ],
+   "hikaye": "<p>Barbunya dendiğinde kimi tavada kızaran kırmızı bir balığı, kimi de zeytinyağlı bir fasulye tabağını düşünür. İkisinin de adı bir sakaldan geliyor.</p><p><strong>Barbunya</strong>, Rumca <em>barbúnia</em> kelimesinden gelir. Bu, “bir balık türü” anlamındaki <em>barbúni</em> kelimesinin çoğuludur. Rumcaya kelime İtalyanca <em>barbone</em>'den geçmiştir; Nişanyan Sözlük bu kelimeye “koca sakal” anlamını verir. Kökte yine Latince <em>barba</em> “sakal” vardır; yani <strong>berber</strong> ile barbunya aynı kökten gelen iki kuzendir.</p><p>Balığa neden “koca sakal” denmiş? Barbunyanın çenesinin altında, dibi yoklamaya yarayan iki uzun bıyık vardır. Bilimsel adı da bunu söyler: <em>Mullus barbatus</em>; ikinci kelime Latincede “sakallı” demektir. Fasulyenin adı ise Nişanyan'a göre büyük olasılıkla kırmızı benekli rengini balığın rengine benzetmekten gelir.</p><p>İlginç bir ayrıntı: Türkçe kelimeyi Rumcanın tekil biçiminden değil, çoğul biçiminden almıştır. Nişanyan'ın gösterdiği ilk kayıtlar Ahmed Vefik Paşa'nın <em>Lehce-i Osmani</em>'si (1876) ve Ahmed Rasim'in <em>Şehir Mektupları</em>'dır (1897).</p>",
+   "d": "“Akşam barbunya tava yaptık.”, “Zeytinyağlı barbunya en sevdiğim yemektir.” Birleşikleri: barbunya pilaki, barbunya tava.",
+   "yanlis": "",
+   "akraba": [
+    "berber",
+    "Latince barbatus “sakallı”",
+    "İngilizce beard “sakal” (aynı Hint-Avrupa kökünden)"
+   ],
+   "kaynak": "Nişanyan Sözlük, “barbunya” (Rumca barbúnia, barbúni çoğulu “Mullus barbatus” < İtalyanca barbone “koca sakal” < Latince barba “sakal”; fasulyenin adının renk benzerliğinden gelebileceği; Fransızca barbe, İngilizce beard, Almanca Bart akrabalığı; ilk kayıtlar Lehce-i Osmani 1876, Şehir Mektupları 1897; berber maddesine bağlantı)."
+  },
+  {
+   "k": "terzi",
+   "h": "ter·zi",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "darz (dikiş)",
+   "aile": "",
+   "video": "",
+   "a": "Ölçüye göre giysi diken, giysi onaran kimse.",
+   "o": "Farsça darzī “dikici, terzi” kelimesinden gelir; bu kelime darz “dikiş, dikiş yeri” kelimesine aidiyet eki -ī getirilerek oluşmuştur.",
+   "zincir": [
+    [
+     "Orta Farsça",
+     "darzīk “terzi”"
+    ],
+    [
+     "Farsça",
+     "darz “dikiş” → darzī “dikici, terzi”"
+    ],
+    [
+     "Kıpçakça (Codex Cumanicus, 1303)",
+     "terzi"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "terzi “giysi diken kimse”"
+    ]
+   ],
+   "hikaye": "<p><strong>Terzi</strong> kelimesinin içinde bir iğne izi saklıdır. Nişanyan Sözlük'e göre kelime Farsça <em>darzī</em> “dikici, terzi” kelimesinden gelir. <em>Darzī</em>, “dikiş, dikiş yeri” anlamındaki <em>darz</em> kelimesine aidiyet eki <em>-ī</em> getirilerek yapılmıştır. Yani terzi, kelimesi kelimesine “dikişçi”dir. Kelimenin Orta Farsçadaki atası da <em>darzīk</em> “terzi”dir.</p><p>Peki <em>d</em> nasıl <em>t</em> oldu? Nişanyan, Farsçadan alınan kelimelerde baştaki <em>d</em> sesinin Türkçede sık sık <em>t</em>'ye döndüğünü belirtir. Aynı değişimi <em>tarçın</em> (Farsça <em>dārçīn</em>), <em>testere</em> ve <em>tezgâh</em> kelimelerinde de görürsün. Türkçe, kelimenin başındaki sesi kendi söyleyişine göre sertleştirmiştir.</p><p>Kelime Türkçede çok eskidir: Nişanyan'ın gösterdiği ilk kayıt, 1303 tarihli <em>Codex Cumanicus</em>'tur. Bu, Kıpçakça konuşanlar için hazırlanmış bir sözlüktür.</p><p>Bir şaşırtıcı ayrıntı daha: Nişanyan'a göre Dürzî inancının kurucularından Muhammed b. İsmâil ed-Derezî'nin lakabı da bu Farsça “terzi” kelimesinden gelir. Bugün inşaatta duvar taşlarının arasındaki çizgiye verilen <em>derz</em> adı da aynı Farsça “dikiş” kelimesidir.</p>",
+   "d": "“Pantolonun paçasını terziye kısalttım.”, “Terzi ölçünü aldı.” Birleşikleri: terzihane, terzi dükkânı. Deyim: “Terzi kendi söküğünü dikemez.”",
+   "yanlis": "",
+   "akraba": [
+    "terzihane",
+    "derz",
+    "Dürzî"
+   ],
+   "kaynak": "Nişanyan Sözlük, “terzi” (Farsça darzī “dikici, terzi” < darz “dikiş” + -ī; Orta Farsça darzīk; Farsça alıntılarda baştaki d > t değişimi, tarçın, testere, tezgâh örnekleri; ilk kayıt Codex Cumanicus 1303, Meninski 1680; derz maddesine gönderme) ve “dürzü” (Farsça darzī'den gelen ed-Derezî lakabı)."
+  },
+  {
+   "k": "kovuk",
+   "h": "ko·vuk",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "kovuk (oyuk, içi boş)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C94xYfOtRbN/",
+   "a": "Ağaç gövdesinde, kayada ya da toprakta oluşmuş oyuk; hayvanların sığındığı ya da bir şey sakladığı doğal boşluk.",
+   "o": "Eski Türkçeden bugüne neredeyse hiç değişmeden gelmiş bir kelimedir; Karahanlı Türkçesinde de kovuk biçimiyle “oyuk, içi boş” anlamında kayıtlıdır.",
+   "zincir": [
+    [
+     "Karahanlı Türkçesi (11. yüzyıl)",
+     "kovuk “oyuk, içi boş”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kovuk (قووق) “oyuk, boşluk”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "kovuk “ağaç ya da kaya oyuğu; in”"
+    ]
+   ],
+   "hikaye": "<p>Bir sincabın fındık sakladığı ağaç oyuğunu düşün. Ona <strong>kovuk</strong> diyoruz ve bu kelime, dilimizin en az yıpranmış kelimelerinden biri.</p><p>Wiktionary'nin derlediği verilere göre kelime Osmanlı Türkçesine <em>kovuk</em> (قووق) biçimiyle, ondan da bugüne geçmiştir. Daha da geriye gidince 11. yüzyılın Karahanlı Türkçesinde aynı biçimle, <em>kovuk</em> “oyuk, içi boş” anlamıyla karşılaşırız. Yaklaşık bin yıldır ne sesi ne anlamı değişmiş.</p><p>Şaşırtıcı ayrıntı, kelimenin akrabalarında saklı. Azerbaycan Türkçesinde <em>qovuq</em>, Türkmencede <em>gowak</em> “in, oyuk, mağara”, Çin'de yaşayan Salarların dilinde ise <em>qok</em> “boşluk” denir. Yani aynı kelime, Kafkasya'dan Orta Asya'ya kadar uzanan geniş bir coğrafyada hâlâ “içi boş yer” demektir.</p><p>Kovuk yalnız bir isim de değildir. Sözlüklerde “içi boş” anlamında sıfat olarak da geçer. Bu yüzden içi oyulmuş bir ağaç hem “kovuklu”dur hem de dışarıdan sağlam görünse bile içi boştur.</p><p>Sesin de kendi kovukları vardır: Ağız ve boğaz boşluğu, sesi büyüten birer oda gibidir. Diksiyon çalışırken ağzını yeterince açmak, bu odaya yer açmak demektir.</p>",
+   "d": "“Sincap, ağacın kovuğuna fındıklarını sakladı.”, “Baykuş, kayanın kovuğunda yuva yapmış.” Türevi: kovuklu (oyukları olan).",
+   "yanlis": "",
+   "akraba": [
+    "kovuklu",
+    "Azerbaycan Türkçesi qovuq",
+    "Türkmence gowak (in, mağara)",
+    "Salarca qok (boşluk)"
+   ],
+   "kaynak": "Wiktionary, “kovuk” (Osmanlı Türkçesi قووق'tan; sıfat “içi boş”, isim “oyuk, in” anlamları; Azerbaycan Türkçesi qovuq, Türkmence gowak, Salarca qok ve Karahanlı Türkçesi kovuk “oyuk” ile karşılaştırma). Nişanyan Sözlük bu çalışmada erişilemedi."
+  },
+  {
+   "k": "kulağına küpe olsun",
+   "h": "ku·la·ğı·na kü·pe ol·sun",
+   "t": "deyim",
+   "koken_dil": "Türkçe",
+   "tema": "Sahne, ses ve söz",
+   "kok": "küpe (Ana Türkçe *köpe) + kulak (Ana Türkçe *kulkak)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C4K_07itu2x/",
+   "a": "“Bu olaydan ders al, bu sözü hiç unutma” anlamında söylenen öğüt sözü. Deyimin temel biçimi “kulağına küpe olmak”tır: bir olaydan ya da bir sözden ders almak.",
+   "o": "Deyimdeki iki kelime de öz Türkçedir: küpe Ana Türkçe *köpe'den, kulak *kulkak'tan gelir; deyim, akılda kalması gereken öğüdü kulaktan hiç çıkmayan bir küpeye benzetir.",
+   "zincir": [
+    [
+     "Ana Türkçe (yeniden kurulmuş)",
+     "*köpe “küpe”; *kulkak “kulak”"
+    ],
+    [
+     "Karahanlı Türkçesi",
+     "küpe “küpe”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "küpe (كوپه); kulağına küpe olmak"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "kulağına küpe olsun “bundan ders al, unutma”"
+    ]
+   ],
+   "hikaye": "<p>Birisi sana acı bir tecrübeden sonra “Bu da kulağına küpe olsun.” dediğinde aslında küçük bir şiir söylüyor.</p><p>Deyimin iki kelimesi de çok eskidir. Wiktionary'ye göre <strong>küpe</strong>, Osmanlı Türkçesindeki <em>küpe</em> (كوپه) üzerinden Ana Türkçe <em>*köpe</em>'ye dayanır; Karahanlı Türkçesinde de aynı biçimle geçer. <strong>Kulak</strong> ise Ana Türkçe <em>*kulkak</em>'tan gelir. Bu kelimenin Moğolcadaki benzer bir kelimeyle bağı araştırılmıştır ama kesinleşmemiştir.</p><p>Peki neden küpe? Deyimin gücü imgesinden gelir. Küpe kulağa bir kez takılır ve orada kalır; her gün seninledir, aynaya her baktığında görürsün. Öğüt de böyle olmalıdır: Bir kere duyulup unutulmamalı, kulağında asılı kalmalıdır.</p><p>İnternette bu deyimin “ilk ortaya çıkışı” üzerine anlatılan hikâyeler var. Bunların hiçbiri güvenilir bir kaynakta belgelenmiş değil. O yüzden biz yalnız belgelenmiş olanı söyleyelim: Deyim, Türkçede “kulağına küpe olmak” ve “kulağına küpe etmek” biçimleriyle yaşar.</p><p>Söylerken tonuna dikkat et: Azarlar gibi değil, yol gösterir gibi söylendiğinde öğüt gerçekten küpe olur.</p>",
+   "d": "“Yine kefil oldun ve borcu sen ödedin; bu da kulağına küpe olsun.”, “O gün yaşadıklarım kulağıma küpe oldu.” Benzer biçim: kulağına küpe etmek (bir öğüdü hiç unutmamak).",
+   "yanlis": "",
+   "akraba": [
+    "küpe",
+    "kulak",
+    "kulağına küpe etmek",
+    "kulak vermek"
+   ],
+   "kaynak": "Wiktionary, “kulağına küpe olmak” (anlamı: öğüt tutmak, yanlışından ders almak; “kulağına küpe etmek” biçimi; örnek cümle); Wiktionary, “küpe” (Osmanlı Türkçesi كوپه < Ana Türkçe *köpe; Karahanlı Türkçesi küpe); Wiktionary, Ana Türkçe *kulkak (Moğolca *kulkï ile bağı belirsiz)."
+  },
+  {
+   "k": "eşek hoşaftan ne anlar",
+   "h": "e·şek ho·şaf·tan ne an·lar",
+   "t": "deyim",
+   "koken_dil": "Türkçe",
+   "tema": "Yeme içme",
+   "kok": "χoş (güzel, tatlı) + āb (su)",
+   "aile": "χoş",
+   "video": "https://www.instagram.com/reel/DJRvL1ntZvK/",
+   "a": "Bilgisiz, görgüsüz kişinin ince ve güzel şeylerin zevkine varamayacağını, değerini ölçemeyeceğini anlatan atasözü.",
+   "o": "Atasözünün anahtar kelimesi hoşaf, Farsça χoş “güzel, tatlı” ve āb “su” kelimelerinin birleşiminden gelir; atasözü bu “güzel su”yu değerini bilmeyene sunmanın boşunalığını anlatır.",
+   "zincir": [
+    [
+     "Farsça",
+     "χoş “güzel, tatlı” + āb “su” → χoşāb “güzel su”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hoşab, hoşaf “kuru meyve suyu, komposto”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "Eşek hoşaftan ne anlar. “değerli şeyi bilmeyene sunmak boşunadır”"
+    ]
+   ],
+   "hikaye": "<p>Hoşaf, kuru üzüm, kayısı ya da erik kaynatılarak yapılan, sofranın en zarif tatlılarından biridir. Adı da bu zarafeti anlatır: Farsça <em>χoş āb</em>, yani “güzel su”.</p><p>Atasözü bu inceliği ondan anlamayacak birine sunmayı anlatır. TDK Atasözleri ve Deyimler Sözlüğü anlamını şöyle verir: Bilgisiz, görgüsüz kimse ince, güzel şeylerin zevkine varamaz, değerini ölçemez. Eşek burada hayvanın kendisi değil, inceliği fark etmeyen tavrın simgesidir.</p><p>Şaşırtıcı olan, aynı fikrin başka dillerde de yaşaması. Wikipedia'nın hoşaf maddesi bu atasözünü İngilizcedeki “domuzların önüne inci atmak” (İncil kaynaklı) deyimiyle karşılar. Bir kültür hoşafı, öteki inciyi seçmiş; ikisi de “değerli şey, onu anlamayana sunulursa boşa gider” der.</p><p>Hoşafın Türkçede bir deyimi daha var: <strong>hoşafın yağı kesilmek</strong>, yani bir durumu açıklayamaz, bahane bulamaz hâle gelmek.</p><p>Diksiyon notu: Atasözü soru gibi görünür ama cevap beklemez; bu bir sözde sorudur. Vurguyu “ne” kelimesine verip sonu düşürdüğünde anlam yerine oturur. Yine de kaba bir söz olduğunu unutma; birinin yüzüne söylemek kırıcı olur.</p>",
+   "d": "“Ona en güzel plağımı dinlettim ama hiç ilgilenmedi; ne yapalım, eşek hoşaftan ne anlar.” Benzer anlamda: “Domuzun önüne inci atmak.”",
+   "yanlis": "",
+   "akraba": [
+    "hoşaf",
+    "hoş",
+    "hoşafın yağı kesilmek",
+    "Farsça χoşāb"
+   ],
+   "kaynak": "TDK Atasözleri ve Deyimler Sözlüğü (anlam: “Bilgisiz, görgüsüz kimse ince, güzel şeylerin zevkine varamaz, değerini ölçemez”; egitimsistem.com'daki TDK aktarımı üzerinden doğrulandı); Wikipedia, “Hoşaf” (Farsça khosh ab “güzel su”; atasözü, İngilizce karşılığı ve “hoşafın yağı kesilmek” deyimi); LSA Sözlük “hoşaf” maddesi."
+  },
+  {
+   "k": "su küçüğün söz büyüğün",
+   "h": "su kü·çü·ğün söz bü·yü·ğün",
+   "t": "deyim",
+   "koken_dil": "Türkçe",
+   "tema": "Sahne, ses ve söz",
+   "kok": "söz",
+   "aile": "söz",
+   "video": "https://www.instagram.com/reel/DIO7EqHtV8h/",
+   "a": "Su ikram edilirken küçüklere, söz söylemeye başlarken büyüklere öncelik verilmesi gerektiğini anlatan atasözü.",
+   "o": "Atasözünün iki anahtar kelimesi de öz Türkçedir: su Ana Türkçe *sub'dan, söz Ana Türkçe *söŕ'den gelir; Eski Türkçede su sub biçiminde yazılırdı.",
+   "zincir": [
+    [
+     "Ana Türkçe (yeniden kurulmuş)",
+     "*sub “su”; *söŕ “söz”"
+    ],
+    [
+     "Eski Türkçe",
+     "sub “su”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "söz “söz; vaat, ant”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "Su küçüğün, söz büyüğün. “suda küçüğe, sözde büyüğe öncelik”"
+    ]
+   ],
+   "hikaye": "<p>Bu atasözü iki ayrı sofra kuralını tek nefeste söyler: Su dağıtılırken önce küçüklere uzatılır, sohbet açılırken ise söz önce büyüklere bırakılır.</p><p>Kelimeler dilimizin en eski katmanından gelir. Ana Türkçe <em>*sub</em>, Eski Türk yazıtlarında <em>sub</em> diye yazılır; zamanla sondaki <em>b</em> düşmüş ve bugünkü <strong>su</strong> kalmıştır. <strong>Söz</strong> ise Ana Türkçe <em>*söŕ</em>'e dayanır. Eski Anadolu Türkçesinde yalnız “kelime” değil, “vaat, ant” anlamına da geliyordu. “Söz vermek” deyimi bu eski anlamı hâlâ taşır.</p><p>Asıl şaşırtıcı olan atasözünün kuruluşu. İki yarım birbirinin aynasıdır: <em>su</em> ile <em>söz</em> aynı sesle başlar, <em>küçüğün</em> ile <em>büyüğün</em> aynı sesle biter. Bu ses benzerliği atasözünü akılda tutar. Halk, öğüdünü ezberlenecek bir müzikle paketlemiştir.</p><p>Okurken iki yarımın arasında kısa bir durak ver ve vurguyu karşıtlıklara koy: “SU küçüğün, SÖZ büyüğün.” Böylece dinleyen, iki kuralı ayrı ayrı duyar.</p>",
+   "d": "Sofrada sürahi önce çocuklara uzatılır, mecliste ise ilk sözü en yaşlı kişi alır: “Su küçüğün, söz büyüğün.” Yazılışta iki yarım arasına virgül konur.",
+   "yanlis": "“Su küçüğün, sus büyüğün” biçimi yanlıştır; atasözünde “sus” değil “söz” vardır.",
+   "akraba": [
+    "söz",
+    "sözcük",
+    "söz vermek",
+    "su"
+   ],
+   "kaynak": "TDK Atasözleri ve Deyimler Sözlüğü (atasözünün anlamı; egitim.net.tr açıklamasıyla karşılaştırıldı: “Su ikramında küçüklere, konuşmaya başlamada ise büyüklere öncelik verilmesini anlatır”, “sus” biçiminin bu atasözünde kullanılmadığı); Wiktionary, Ana Türkçe *sub (Eski Türkçe sub, Türkçe su); Wiktionary, Eski Anadolu Türkçesi “سوز” (< Ana Türkçe *söŕ; “söz” ve “vaat, ant” anlamları)."
+  },
+  {
+   "k": "insanoğlu çiğ süt emmiş",
+   "h": "in·sa·noğ·lu çiğ süt em·miş",
+   "t": "deyim",
+   "koken_dil": "Türkçe",
+   "tema": "Duygu ve karakter",
+   "kok": "*čīg (yaş, nemli; çiy; pişmemiş) + *em- (emmek)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C5Yyl-8tisO/",
+   "a": "İnsanın her zaman iyi davranmayabileceğini, iyilik beklenen yerden kötülük de gelebileceğini anlatan atasözü; “İnsanoğlu çiğ süt emmiştir.” biçimiyle de söylenir.",
+   "o": "Atasözündeki çiğ, Ana Türkçe *čīg “yaş, nemli; çiy; pişmemiş” kelimesinden, emmek ise Ana Türkçe *em- “emmek” fiilinden gelir; “çiğ süt” ateşte olgunlaşmamış, ham olanı anlatır.",
+   "zincir": [
+    [
+     "Ana Türkçe (yeniden kurulmuş)",
+     "*čīg “yaş, nemli; çiy; pişmemiş”; *em- “emmek”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "çiğ (چیك) “pişmemiş, ham”; emmek (اممك) “emerek içmek”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "İnsanoğlu çiğ süt emmiştir. “insandan her şey beklenebilir”"
+    ]
+   ],
+   "hikaye": "<p>Bir iyiliğe nankörlükle karşılık verildiğinde büyüklerimiz içini çeker: “İnsanoğlu çiğ süt emmiş.”</p><p>Atasözünün kilit kelimesi <strong>çiğ</strong>. Wiktionary'ye göre kelime Ana Türkçe <em>*čīg</em>'e dayanır ve bu kökün anlamları şaşırtıcıdır: “yaş, nemli”, “çiy (sabah nemi)” ve “pişmemiş”. Yani sabah çimenlerin üstündeki <em>çiy</em> ile <em>çiğ</em> köfte aynı kökten gelir. İkisinin ortak noktası, ateş görmemiş olmalarıdır.</p><p>Çiğ kelimesi bugün de yalnız mutfakta kalmaz. “Çiğ ışık”, “çiğ bir şaka” deriz; sert, kaba, inceltilmemiş olanı anlatırız. Atasözü de bu anlamı kullanır: Çiğ süt pişirilmemiş, olgunlaşmamış süttür. İnsanın özünde de böyle ham bir yan olduğunu söyler.</p><p>Yaygın bir açıklamaya göre bebek, anne sütünü pişirilmeden, olduğu gibi emer; bu yüzden insan doğuştan gelen hamlığını ancak eğitimle ve hayatla olgunlaştırır. Bu açıklama atasözünün imgesini yorumlar; kesin bir köken hikâyesi değildir.</p><p><strong>Emmek</strong> ise Ana Türkçe <em>*em-</em>'den gelir ve Çuvaşçadan Kazakçaya kadar pek çok Türk dilinde yaşar. Atasözünün <em>Âdemoğlu çiğ süt emmiştir</em> biçimi de kullanılır.</p>",
+   "d": "“Bunca iyiliğine rağmen arkasından konuşmuş; ne diyelim, insanoğlu çiğ süt emmiş.” Benzer biçim: “Âdemoğlu çiğ süt emmiştir.”",
+   "yanlis": "“Çiğ” ile “çiy” aynı kökten gelse de bugün ayrı yazılır: pişmemiş süt “çiğ süt”, sabah nemi “çiy”dir. “Çiy süt” yazımı yanlıştır.",
+   "akraba": [
+    "çiğ",
+    "çiy",
+    "emmek",
+    "Âdemoğlu çiğ süt emmiştir"
+   ],
+   "kaynak": "Wiktionary, “çiğ” (Osmanlı Türkçesi چیك < Ana Türkçe *čīg “yaş, nemli; çiy; çiğ”; “sert (ışık, ses)” ve “kaba” anlamları; isim olarak “çiy”in yanlış yazımı); Wiktionary, “emmek” (Osmanlı Türkçesi اممك < Ana Türkçe *em-) ve Ana Türkçe *em- (Çuvaşça, Kazakça, Tuvaca devamları); atasözünün anlamı ve “çiğ süt” yorumu için egitimsistem.com açıklaması; “Âdemoğlu” biçimi için bilgenc.com."
+  },
+  {
+   "k": "başın sağ olsun",
+   "h": "ba·şın sağ ol·sun",
+   "t": "deyim",
+   "koken_dil": "Türkçe",
+   "tema": "Toplum ve hukuk",
+   "kok": "baş (Ana Türkçe *baĺč) + sağ (Ana Türkçe *sag)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C9UTUl9Nt4y/",
+   "a": "Yakınını kaybetmiş birine söylenen baş sağlığı dileği; saygı ve çoğul biçimi “Başınız sağ olsun.”",
+   "o": "Deyim iki öz Türkçe kelimeden kurulur: baş Ana Türkçe *baĺč “baş”tan, sağ Ana Türkçe *sag'dan gelir; sağ hem “sağ taraf” hem de “yaşayan, sağlıklı” anlamını taşır ve dilekte bu ikinci anlam öne çıkar.",
+   "zincir": [
+    [
+     "Ana Türkçe (yeniden kurulmuş)",
+     "*baĺč “baş”; *sag “sağ”"
+    ],
+    [
+     "Eski Türkçe ve Karahanlı Türkçesi",
+     "baş “baş”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "baş (باش), sağ (صاغ) “diri, sağlam; sağ taraf”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "başın sağ olsun “baş sağlığı dileği”"
+    ]
+   ],
+   "hikaye": "<p>Bir cenazede söylenecek en zor söz, en kısa olanıdır: “Başın sağ olsun.”</p><p>Kelimelere tek tek bakınca dileğin ne kadar yalın olduğu ortaya çıkar. <strong>Baş</strong>, Ana Türkçe <em>*baĺč</em>'tan gelir; Göktürk yazıtlarında ve Karahanlı Türkçesinde de <em>baş</em> biçimindedir. Türkçede baş çoğu zaman kişinin bütününü temsil eder: “kişi başı”, “baş sağlığı” derken de öyledir. <strong>Sağ</strong> ise Ana Türkçe <em>*sag</em>'a dayanır ve Wiktionary'ye göre bugün aynı kelime hem “sağ taraf” hem “yaşayan” hem de “sağlıklı” demektir.</p><p>Yani “Başın sağ olsun.” sözünün özü şudur: “Sen sağ ol, esen kal.” Ölüm karşısında, geride kalanın hayatına bir dilek.</p><p>Şaşırtıcı bağlantı gündelik dilimizde: Teşekkür ederken söylediğimiz <strong>sağ ol</strong> da sözcüğü sözcüğüne “sağlıklı ol” demektir. Aynı kelime hem en sevinçli hem en acılı anımızda karşımızdakine aynı şeyi diler: yaşasın, iyi olsun.</p><p>Bu sözü acele etmeden, alçak bir sesle ve göz teması kurarak söyle. Bu anda önemli olan cümlenin kendisinden çok, sesindeki sıcaklıktır.</p>",
+   "d": "“Babanızı kaybettiğinizi duydum, başınız sağ olsun.” Genellikle şöyle karşılık verilir: “Dostlar sağ olsun.” ya da “Sağ olun.”",
+   "yanlis": "“Başın sağolsun” biçimi yanlıştır; “sağ olsun” ayrı yazılır. “Baş sağlığı” da ayrı yazılır.",
+   "akraba": [
+    "sağ ol",
+    "baş sağlığı",
+    "sağlık",
+    "sağlam"
+   ],
+   "kaynak": "Wiktionary, “baş” (Osmanlı Türkçesi باش < Ana Türkçe *baĺč; Karahanlı Türkçesi ve Eski Türkçe baš ile karşılaştırma); Wiktionary, “sağ” (Osmanlı Türkçesi صاغ < Ana Türkçe *sag; “sağ taraf”, “yaşayan”, “sağlıklı” anlamları); Wiktionary, “sağ ol” (sözcüğü sözcüğüne “sağlıklı ol”, “teşekkür ederim”); ayrı yazım için TDK Yazım Kılavuzu."
+  },
+  {
+   "k": "kahkaha",
+   "h": "kah·ka·ha",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "qahqaha (sesini yineleyerek gülme)",
+   "aile": "",
+   "video": "",
+   "a": "Yüksek sesle ve art arda gelen gülüş.",
+   "o": "Arapça qahqaha “gülüşünde sesini yineleyerek, katıla katıla gülme” kelimesinden gelir; kelimenin “qah-qah” yapısı da bu yinelenen gülüş sesini yansıtır.",
+   "zincir": [
+    [
+     "Arapça",
+     "qahqaha (قهقهة) “sesini yineleyerek, şiddetle gülme”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kahkaha (قهقهه) “gürültülü gülüş”; ayrıca “gündüzsefası, sarmaşık türleri”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "kahkaha “yüksek sesle gülüş”; kahkaha çiçeği"
+    ]
+   ],
+   "hikaye": "<p>Bazı kelimeler anlamlarını söylerken bile canlandırır. <strong>Kahkaha</strong> bunlardan biri: Söylediğinde ağzından neredeyse küçük bir gülüş çıkar.</p><p>Kelime Arapça <em>qahqaha</em>'dan gelir. Klasik Arapça sözlüklerden Fîrûzâbâdî'nin <em>el-Kâmûsü'l-Muhît</em>'i fiili “gülüşünde sesini yineledi ya da gülüşü şiddetlendi” diye tanımlar. İbn Sîde de kahkahayı “gülmenin şiddetlenmesi” olarak açıklar. Kelimenin iki kez tekrarlanan <em>qah</em> hecesi, bu art arda gelen gülüşü kulağa taşır.</p><p>Şaşırtıcı ayrıntı Osmanlı Türkçesinde. Wiktionary'nin Osmanlı Türkçesi maddesine göre <em>kahkaha</em> yalnız “gürültülü gülüş” değil, gündüzsefası ve benzeri sarmaşık bitkilerinin de adıydı. Bugün de çiçekçilerde “kahkaha çiçeği” adını duyarsın. Bitkiye bu adın neden verildiği ise kaynaklarda açıklanmaz; o yüzden tahmin yürütmeyelim.</p><p>Sahne için küçük bir not: Gerçek bir kahkaha, nefesin kısa ve art arda verilmesiyle oluşur. Oyuncular sahnede kahkahayı “ha-ha-ha” diye okuyarak değil, nefesi kesik kesik bırakarak kurar. Kelimenin kendisi de zaten bunu söyler: kah, kah, ha.</p>",
+   "d": "“Salonda bir kahkaha koptu.”, “Fıkrayı duyunca kahkahayı bastı.” Kalıplar: kahkaha atmak, kahkahalarla gülmek, kahkahayı basmak.",
+   "yanlis": "Konuşmada sık duyulan “kakaha” ya da “kahkaa” söyleyişleri yanlıştır; iki “h” sesi de duyulmalıdır: kah·ka·ha.",
+   "akraba": [
+    "kahkaha atmak",
+    "kahkahayı basmak",
+    "kahkaha çiçeği"
+   ],
+   "kaynak": "Wiktionary, Osmanlı Türkçesi “قهقهه” (Arapça qahqaha'dan alıntı; “gürültülü gülüş” ve “gündüzsefası, sarmaşık türleri” anlamları); arabiclexicon.hawramani.com, “قهقه” (Fîrûzâbâdî, el-Kâmûsü'l-Muhît: “gülüşünde sesini yineledi ya da gülüşü şiddetlendi”; İbn Sîde, el-Muhkem: “gülmenin şiddetlenmesi”; Salmone, Arabic-English Dictionary)."
+  },
+  {
+   "k": "tantana",
+   "h": "tan·ta·na",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "ṭanṭana (çınlama, tınlama; yansıma)",
+   "aile": "",
+   "video": "",
+   "a": "Göz kamaştırmak için yapılan gösteriş, debdebe, şatafat.",
+   "o": "Arapça ṭanṭana “tınlama, çınlama, davul gümbürtüsü” kelimesinden gelir; ses yansımalı bir kelimedir ve “çınlamak” anlamındaki ṭanna fiiliyle akrabadır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṭanna “çınlamak” → ṭanṭana “tınlama, çınlama, davul gümbürtüsü”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tantana (طنطنه) “uğultu, vızıltı; şatafat, gösteriş”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "tantana “gösteriş, debdebe”; tantanalı"
+    ]
+   ],
+   "hikaye": "<p>“Açılış büyük bir tantanayla yapıldı.” dediğimizde aklımıza ışıklar, kalabalık ve gösteriş gelir. Oysa kelimenin ilk anlamı bir sesti.</p><p>Wiktionary'ye göre Osmanlı Türkçesindeki <strong>tantana</strong> (طنطنه), Arapça <em>ṭanṭana</em> kelimesinden alınmıştır. Arapçada bu kelime “tınlama, çınlama, davul gümbürtüsü” demektir ve ses yansımalıdır. Kökünde “çınlamak” anlamındaki <em>ṭanna</em> fiili vardır. Kelimeyi yüksek sesle söyle: <em>tan-ta-na</em>. Bir davulun ya da bir telin titreşimini duyar gibi olursun.</p><p>Osmanlı Türkçesinde kelime iki anlamı yan yana taşıyordu: “uğultu, vızıltı” ve “şatafat, gösteriş”. Gürültülü bir alayın sesi, zamanla o alayın gösterişinin adı olmuştur. Bugün ilk anlam unutuldu, yalnız gösteriş kaldı.</p><p>Şaşırtıcı ayrıntı: Kelime Osmanlıcadan komşu dillere de yayıldı. Ermenicede <em>tʻantʻana</em>, Rumencede <em>dandana</em> biçimiyle yaşar.</p><p>Sahne dilinde iyi bir uyarıdır bu: Tantana dikkat çeker ama akılda kalan, gösterişin değil içeriğin sesidir.</p>",
+   "d": "“Düğün büyük bir tantanayla yapıldı.”, “Tantanalı bir açılış töreni.” Türevi: tantanalı (gösterişli).",
+   "yanlis": "",
+   "akraba": [
+    "tantanalı",
+    "Arapça ṭannān (çınlayan)",
+    "Ermenice tʻantʻana",
+    "Rumence dandana"
+   ],
+   "kaynak": "Wiktionary, Osmanlı Türkçesi “طنطنه” (Arapça ṭanṭana “tınlama, çınlama, davul gümbürtüsü”; yansıma kökenli; ṭanna “çınlamak” ve ṭannān “çınlayan” ile akraba; tantanalı türevi; Türkçe tantana, Ermenice tʻantʻana, Rumence dandana devamları); kaikki.org'daki Wiktionary verisi (Osmanlı Türkçesinde “uğultu, vızıltı” ve “şatafat, gösteriş” anlamları)."
+  },
+  {
+   "k": "velvele",
+   "h": "vel·ve·le",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "walwala (“vay” diye feryat etmek)",
+   "aile": "",
+   "video": "",
+   "a": "Gereksiz telaş, gürültü, patırtı; ortalığı birbirine katan heyecan.",
+   "o": "Arapça walwala “art arda feryat etme, ‘vay’ diye bağırma” kelimesinden gelir; klasik Arapça sözlükler bu sesi “vay” anlamındaki wayl ünlemiyle tanımlar.",
+   "zincir": [
+    [
+     "Arapça",
+     "wayl “vay, yazık!”; walwala “art arda ‘vay’ diye feryat etme”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "velvele (ولوله)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "velvele “gereksiz telaş ve gürültü”; velveleye vermek"
+    ]
+   ],
+   "hikaye": "<p>Küçük bir gecikme için ortalığı ayağa kaldıran birine “Ne bu velvele?” deriz. Kelimenin geçmişi ise çok daha ağır bir sese dayanır.</p><p>Türkçeye Arapça <em>walwala</em>'dan geçen <strong>velvele</strong>, klasik Arapça sözlüklerde yas sesidir. İbn Manzûr'un <em>Lisânü'l-Arab</em>'ı fiili şöyle tanımlar: Kadın “vay” diye feryat etti. Aynı sözlüğe göre <em>velvele</em>, “vay” diye ve yardım dileyerek art arda çıkarılan sestir. Zebîdî'nin <em>Tâcü'l-Arûs</em>'u da benzer bir tanım verir. Yani kelime, acı karşısında yükselen feryadın adıdır.</p><p>Şaşırtıcı olan anlamın Türkçede nasıl hafiflediği. Bugün velvele yas feryadını değil, gereksiz telaşı ve abartılı gürültüyü anlatır. Küre Ansiklopedisi, Nişanyan Sözlük ve TDK'ye dayanarak kelimeyi “gereksiz telaş, gürültü ve heyecan” diye açıklar. Ağır bir kelimenin gündelik dilde yumuşaması, dillerde sık görülen bir yolculuktur.</p><p>Kelimenin yapısı da sesini taşır: <em>vel-ve-le</em>. İki kez tekrarlanan “vel” hecesi, kesintisiz bir yakınmayı kulağa getirir. Bir sahnede velveleyi oynarken de aynı şeyi yaparsın: Ses bir kez yükselmez, dalga dalga tekrar eder.</p>",
+   "d": "“Biraz geç kaldık diye bu kadar velvele koparmaya gerek yok.”, “Haber bütün mahalleyi velveleye verdi.”",
+   "yanlis": "",
+   "akraba": [
+    "velvele koparmak",
+    "velveleye vermek"
+   ],
+   "kaynak": "Küre Ansiklopedisi, “Velvele” (Nişanyan Sözlük ve TDK'ye dayanarak: Arapça velvele(t) “gürültü, feryat”; bugünkü anlam ve örnekler); arabiclexicon.hawramani.com, “ولول” (İbn Manzûr, Lisânü'l-Arab: “kadın ‘vay’ diye feryat etti”, “velvele: ‘vay’ diye ve yardım dileyerek art arda çıkarılan ses”; Zebîdî, Tâcü'l-Arûs; Salmone sözlüğü: “çığlık attı, feryat etti”)."
+  },
+  {
+   "k": "parodi",
+   "h": "pa·ro·di",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "parōidía: para (yanında) + ōidḗ (şarkı)",
+   "aile": "ōidḗ",
+   "video": "",
+   "a": "Ciddi bir eseri ya da üslubu, biçimini koruyup içeriğini değiştirerek alaya alan taklit; edebiyatta ve sahnede bir tür.",
+   "o": "Fransızca parodie üzerinden Yunanca parōidía “gülünç şarkı ya da şiir” kelimesinden gelir; kelime para “yanında, ona benzer biçimde” ve ōidḗ “şarkı” parçalarından oluşur.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "para “yanında, ona benzer biçimde” + ōidḗ “şarkı” → parōidía “gülünç şarkı ya da şiir”"
+    ],
+    [
+     "Latince",
+     "parodia"
+    ],
+    [
+     "Fransızca (17. yüzyıl)",
+     "parodie “ciddi bir eserin gülünç taklidi”"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "parodi"
+    ]
+   ],
+   "hikaye": "<p>Ünlü bir şarkının sözlerini değiştirip güldüren bir skeç izlediğinde, aslında kelimenin ilk anlamına çok yakın bir şey izliyorsun.</p><p><strong>Parodi</strong>, Yunanca <em>parōidía</em>'dan gelir. Etymonline'a göre kelime <em>para-</em> “yanında, ona benzer biçimde” ve <em>ōidḗ</em> “şarkı” parçalarından oluşur ve “gülünç şarkı ya da şiir” demektir. Yani parodi, asıl şarkının yanında söylenen ikinci bir şarkıdır. Aslının hemen yanında durur, onu taklit eder ama başka bir şey söyler.</p><p>Şaşırtıcı akrabalık sitemizin sözlüğünde: <em>ōidḗ</em>, <strong>trajedi</strong> ve <strong>komedi</strong> kelimelerinin de ikinci parçasıdır. Tiyatronun iki büyük türü ile onların alaycı kardeşi, aynı “şarkı” kökünü paylaşır.</p><p>Kelime Latince <em>parodia</em> ve Fransızca <em>parodie</em> yoluyla yayıldı. Académie française sözlüğü, Fransızcada 17. yüzyıldan beri kullanıldığını belirtir. İngilizcedeki ilk kaydı ise Etymonline'a göre 1590'lara, Ben Jonson'a uzanır. “Kötü, zayıf taklit” anlamı ise İngilizcede ancak 1830'da kaydedilir.</p><p>Oyunculuk için önemli bir ders: İyi parodi, aslını çok iyi tanımayı gerektirir. Neyi abarttığını bilmeyen, kimseyi güldüremez.</p>",
+   "d": "“Oyunun ikinci perdesi, ünlü bir operanın parodisiydi.”, “Haber bültenlerinin parodisini yaptılar.”",
+   "yanlis": "Parodi ile ironi aynı şey değildir: Parodi belirli bir eseri ya da üslubu taklit ederek güldürür; ironi ise söylenenin tersini kastetmektir.",
+   "akraba": [
+    "trajedi",
+    "komedi",
+    "İngilizce parody",
+    "İngilizce ode"
+   ],
+   "kaynak": "Etymonline, “parody” (Latince parodia < Yunanca parōidía “gülünç şarkı ya da şiir”; para- “yanında, paralel; alaycı” + ōidē “şarkı”; İngilizcede ilk kayıt 1590'lar, Ben Jonson; “zayıf taklit” anlamı 1830); Dictionnaire de l'Académie française, 9. baskı, “parodie” (17. yüzyıl; Yunanca parôdia “şiirsel bir parçanın gülünç taklidi”); bugünkü anlam için TDK tanımı (Habertürk aktarımı)."
+  }
+ ]
+}
