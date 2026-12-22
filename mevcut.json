@@ -660,6 +660,10 @@
   {
    "slug": "komik-tiratlar-sinav-icin-oneriler",
    "baslik": "Komik Tiratlar: Sınav İçin 16 Öneri ve Çalışma Tekniği"
+  },
+  {
+   "slug": "aruz-olcusu-nasil-okunur",
+   "baslik": "Aruz Ölçüsü Nasıl Okunur? İmale, Med ve 7 Adım"
   }
  ],
  "tiratlar": [
@@ -670,6 +674,7 @@
   "Antigone | Antigone | Sophokles",
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
+  "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
@@ -707,6 +712,7 @@
   "Hamlet (Kralın Duası) | Claudius | William Shakespeare",
   "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
   "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
+  "Hastalık Hastası (Argan) | Argan | Molière",
   "Hayvanat Bahçesi Masalı (Jerry) | Jerry | Edward Albee",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
   "Hortlaklar | Bayan Alving (Helene Alving) | Henrik İbsen",
@@ -848,6 +854,7 @@
   "Eğer | Rudyard Kipling",
   "Fahriye Abla | Ahmet Muhip Dıranas",
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
+  "Generalim, Tankınız Ne Güçlü | Bertolt Brecht",
   "Geyikli Gece | Turgut Uyar",
   "Gezginin Gece Şarkısı | Johann Wolfgang von Goethe",
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
@@ -876,6 +883,7 @@
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
+  "O Belde | Ahmet Haşim",
   "O İyi Geceye Uysalca Girme | Dylan Thomas",
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
   "Otopsikografi | Fernando Pessoa",
@@ -941,6 +949,7 @@
   "POS",
   "Sivas",
   "TIR",
+  "TOMA",
   "Trabzon",
   "Tuğba",
   "abajur",
@@ -996,6 +1005,7 @@
   "dağarcık",
   "deformasyon",
   "defter",
+  "dekor",
   "deli",
   "demagoji",
   "derbi",
@@ -1034,6 +1044,7 @@
   "falso",
   "feraset",
   "feyiz",
+  "figüran",
   "filinta",
   "fitil",
   "fiyasko",
@@ -1087,6 +1098,7 @@
   "jenerik",
   "jest",
   "jilet",
+  "jüri",
   "kabza",
   "kabzımal",
   "kader",
@@ -1104,10 +1116,12 @@
   "kardeş",
   "karın",
   "katil",
+  "kavat",
   "kavuk",
   "kaygı",
   "kayyum",
   "kedi",
+  "kel",
   "kelime",
   "kerata",
   "ketenpere",
@@ -1143,6 +1157,7 @@
   "köpek",
   "kös",
   "kösele",
+  "küf",
   "kürdan",
   "küsur",
   "kıyafet",
@@ -1176,6 +1191,7 @@
   "meze",
   "meşale",
   "milat",
+  "mizansen",
   "moron",
   "moruk",
   "muhabere",
@@ -1236,6 +1252,7 @@
   "peyderpey",
   "pijama",
   "plankton",
+  "ponçik",
   "portakal",
   "portmanto",
   "prova",
@@ -1243,7 +1260,9 @@
   "rage bait",
   "referans",
   "regaip",
+  "rejisör",
   "reklam",
+  "repertuvar",
   "restoran",
   "rol",
   "rüya",
@@ -1259,6 +1278,7 @@
   "saye",
   "serbest",
   "setre",
+  "sevecen",
   "seyran",
   "silüet",
   "soyka",
@@ -1294,6 +1314,7 @@
   "tiyatro",
   "toksik",
   "trajedi",
+  "trup",
   "tsunami",
   "tuğra",
   "tütün",
@@ -1336,6 +1357,7 @@
   "çirkef",
   "çorba",
   "çünkü",
+  "çırılçıplak",
   "çığır",
   "öfke",
   "öpücük",
@@ -1367,6 +1389,7 @@
   "antonius-ve-kleopatra",
   "arzu-tramvayi-blanche",
   "atinali-timon",
+  "ayak-bacak-fabrikasi-vatandas-1-vatandas",
   "ayi-smirnov",
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
@@ -1418,6 +1441,7 @@
   "hamlet-ophelia",
   "hamlet-ophelia-nin-olumu-gertrude",
   "hamlet-oyuncular",
+  "hastalik-hastasi-argan",
   "hayvanat-bahcesi-masali-jerry",
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
@@ -2561,6 +2585,12 @@
    "kelimeler": [
     "meret"
    ]
+  },
+  "sev-": {
+   "kok": "sev- (sevmek)",
+   "kelimeler": [
+    "sevecen"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2568,6 +2598,7 @@
   "Meisner tekniği",
   "alt metin",
   "artikülasyon nedir",
+  "aruz ölçüsü nasıl okunur",
   "asansör konuşması",
   "dolgu kelimeleri",
   "epik tiyatro nedir",
