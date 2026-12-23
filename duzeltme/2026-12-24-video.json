@@ -1,0 +1,22 @@
+{
+  "rapor": "instagram.txt",
+  "duzeltmeler": [
+    {
+      "tur": "kelime",
+      "adres": "su-kucugun-soz-buyugun",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/DIO1fMItVhM/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"su küçüğün söz büyüğün\" videosu var; kelimeye bağlandı."
+    },
+    {
+      "tur": "kelime",
+      "adres": "kovuk",
+      "alanlar": {
+        "video": "https://www.instagram.com/reel/CvFykqJteNs/"
+      },
+      "neden": "Atölyenin Instagram listesinde (instagram.txt) \"kovuk\" videosu var; kelimeye bağlandı."
+    }
+  ],
+  "uygulanmayanlar": []
+}
