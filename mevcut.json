@@ -684,6 +684,14 @@
   {
    "slug": "kendini-tanitma-nasil-yapilir",
    "baslik": "Kendini Tanıtma Nasıl Yapılır? 30 Saniyede 5 Adım"
+  },
+  {
+   "slug": "hece-olcusu-nasil-okunur",
+   "baslik": "Hece Ölçüsü Nasıl Okunur? Durak, Vurgu ve 6 Adım"
+  },
+  {
+   "slug": "mizansen-nedir-sahnede-konum-ve-hareket",
+   "baslik": "Mizansen Nedir? Sahnede Konum ve Hareketin 7 Kuralı"
   }
  ],
  "tiratlar": [
@@ -699,6 +707,7 @@
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
+  "Ben Anadolu (Kybele) | Kybele (Kübele) | Güngör Dilmen",
   "Bernarda Alba'nın Evi (Adela) | Adela | Federico García Lorca",
   "Bir Adam Yaratmak (Hüsrev) | Hüsrev | Necip Fazıl Kısakürek",
   "Bir Evlenme Teklifi | Anton Çehov",
@@ -738,6 +747,7 @@
   "Hastalık Hastası (Argan) | Argan | Molière",
   "Hayvanat Bahçesi Masalı (Jerry) | Jerry | Edward Albee",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
+  "Horace (Camille) | Camille | Pierre Corneille",
   "Hortlaklar | Bayan Alving (Helene Alving) | Henrik İbsen",
   "Hürrem Sultan | Hürrem | Orhan Asena",
   "Hırçın Kız (Petruchio) | Petruchio | William Shakespeare",
@@ -837,7 +847,9 @@
   "Yedi Kocalı Hürmüz (Hürmüz) | Hürmüz | Sadık Şendil",
   "Yerma | Yerma | Federico García Lorca",
   "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
+  "Ölçüye Ölçü (Claudio) | Claudio | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
+  "Üç Kuruşluk Opera (Peachum) | Jonathan Jeremiah Peachum | Bertolt Brecht",
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
   "Üç Kız Kardeş (İrina) | İrina | Anton Çehov",
@@ -848,6 +860,7 @@
   "15. Şiir (Me gustas cuando callas) | Pablo Neruda",
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
+  "Akşam Erken İner Mahpushaneye | Ahmed Arif",
   "Albatros | Charles Baudelaire",
   "Aldırma Gönül (Hapishane Şarkısı V) | Sabahattin Ali",
   "Anadolu | Ahmed Arif",
@@ -903,6 +916,7 @@
   "Hayatta Ben En Çok Babamı Sevdim | Can Yücel",
   "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно) | Mihail Lermontov",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
+  "Hoşuma Gidiyor (Мне нравится, что вы больны не мной…) | Marina Tsvetayeva",
   "Hân-ı Yağma | Tevfik Fikret",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
   "Hürriyete Doğru | Orhan Veli Kanık",
@@ -918,6 +932,7 @@
   "Masa da Masaymış Ha | Edip Cansever",
   "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
   "Merdiven | Ahmet Haşim",
+  "Mona Roza | Sezai Karakoç",
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
@@ -962,6 +977,7 @@
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
   "Çağırayım Mevlâm Seni | Yunus Emre",
+  "Çocuklar Üzerine (On Children) | Halil Cibran",
   "Ölüm İçin Duramadığımdan | Emily Dickinson",
   "Üvercinka | Cemal Süreya",
   "Üçüncü Şahsın Şiiri | Attilâ İlhan",
@@ -1002,6 +1018,7 @@
   "ahkâm",
   "ajitasyon",
   "ak",
+  "akrobat",
   "aktör",
   "alarm",
   "alkol",
@@ -1010,6 +1027,7 @@
   "amatör",
   "aptal",
   "arefe",
+  "arena",
   "asfalya",
   "asgari",
   "askerî",
@@ -1021,6 +1039,7 @@
   "aşüfte",
   "baharat",
   "baldız",
+  "balkon",
   "banal",
   "barbunya",
   "baskül",
@@ -1104,6 +1123,7 @@
   "folklor",
   "fonetik",
   "foya",
+  "fuaye",
   "füniküler",
   "füze",
   "galat-ı meşhur",
@@ -1164,6 +1184,8 @@
   "kahve",
   "kalamar",
   "kalem",
+  "kamara",
+  "kamera",
   "kanepe",
   "kapora",
   "kaptan",
@@ -1200,6 +1222,7 @@
   "konuk",
   "koreografi",
   "korna",
+  "koro",
   "kostüm",
   "kovboy",
   "kovuk",
@@ -1213,6 +1236,7 @@
   "kulis",
   "kumar",
   "kumbara",
+  "kumpanya",
   "kuple",
   "kuzen",
   "kâtip",
@@ -1262,7 +1286,9 @@
   "meymenet",
   "meze",
   "meşale",
+  "mikrofon",
   "milat",
+  "mimik",
   "mizansen",
   "moron",
   "moruk",
@@ -1306,6 +1332,7 @@
   "pabucu dama atılmak",
   "palavra",
   "palyaço",
+  "pandomim",
   "panik",
   "pansuman",
   "pantufla",
@@ -1362,6 +1389,8 @@
   "sevecen",
   "seyran",
   "silüet",
+  "sirk",
+  "skeç",
   "soyka",
   "standart",
   "stat",
@@ -1489,6 +1518,7 @@
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
   "ben-anadolu-anna-komnena",
+  "ben-anadolu-kybele-kybele-kubele",
   "bernarda-alba-nin-evi-adela",
   "bir-adam-yaratmak-husrev",
   "bir-evlenme-teklifi-lomov",
@@ -1543,6 +1573,7 @@
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
   "hircin-kiz-petruchio",
+  "horace-camille",
   "hortlaklar-bayan-alving-helene-alving",
   "hurrem-sultan",
   "icerdekiler-tutuklu",
@@ -1609,6 +1640,7 @@
   "nemrut",
   "ofke-jimmy",
   "olcuye-olcu-angelo",
+  "olcuye-olcu-claudio",
   "olcuye-olcu-isabella",
   "olum-ve-kiz-paulina",
   "on-ikinci-gece-malvolio",
@@ -1646,6 +1678,7 @@
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
   "uc-kiz-kardes-olga",
+  "uc-kurusluk-opera-peachum-jonathan-jeremiah-peachum",
   "v-henry-kral-henry",
   "vanya-dayi-astrov",
   "vanya-dayi-sonya",
@@ -2034,7 +2067,8 @@
    "kok": "phōnḗ (ses)",
    "kelimeler": [
     "telefon",
-    "fonetik"
+    "fonetik",
+    "mikrofon"
    ]
   },
   "bas-": {
@@ -2766,6 +2800,26 @@
     "serseri",
     "serlevha"
    ]
+  },
+  "khorós": {
+   "kok": "khorós (halka dansı, dans yeri)",
+   "kelimeler": [
+    "koro"
+   ]
+  },
+  "mîmos": {
+   "kok": "mîmos (taklitçi) + pan (her şey)",
+   "kelimeler": [
+    "pandomim",
+    "mimik"
+   ]
+  },
+  "camera": {
+   "kok": "kamára / camera (kubbeli oda)",
+   "kelimeler": [
+    "kamera",
+    "kamara"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2781,6 +2835,7 @@
   "erkek tiratları",
   "genizden konuşma",
   "hazırlıksız konuşma",
+  "hece ölçüsü nasıl okunur",
   "hitabet nedir",
   "kadın tiratları",
   "kalem egzersizi",
@@ -2790,6 +2845,7 @@
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
+  "mizansen nedir",
   "monoton konuşma",
   "münazara nasıl yapılır",
   "oyuncular nasıl ağlar",
