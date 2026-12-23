@@ -668,6 +668,14 @@
   {
    "slug": "shakespeare-tiratlari-sinav-icin-oneriler",
    "baslik": "Shakespeare Tiratları: Sınav İçin 13 Öneri ve Çalışma Yolu"
+  },
+  {
+   "slug": "metot-oyunculuk-nedir-strasberg",
+   "baslik": "Metot Oyunculuk Nedir? Strasberg Tekniği ve 6 Egzersiz"
+  },
+  {
+   "slug": "seslendirme-nasil-yapilir",
+   "baslik": "Seslendirme Nasıl Yapılır? Yeni Başlayanlar İçin 8 Adım"
   }
  ],
  "tiratlar": [
@@ -726,6 +734,7 @@
   "Hırçın Kız | Katherina | William Shakespeare",
   "II. Richard (John of Gaunt) | John of Gaunt | William Shakespeare",
   "II. Richard | Kral Richard | William Shakespeare",
+  "III. Henry VI (York) | York Dükü Richard Plantagenet | William Shakespeare",
   "III. Richard (Kraliçe Margaret) | Kraliçe Margaret | William Shakespeare",
   "III. Richard (Lady Anne) | Lady Anne | William Shakespeare",
   "III. Richard | Richard | William Shakespeare",
@@ -750,6 +759,7 @@
   "Kurban | Güngör Dilmen",
   "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
+  "Köprüden Görünüş (Alfieri) | Alfieri | Arthur Miller",
   "Köprüden Görünüş (Beatrice) | Beatrice Carbone | Arthur Miller",
   "Küçük Burjuvalar | Maksim Gorki",
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
@@ -834,6 +844,7 @@
   "Anneme (إلى أمي) | Mahmud Derviş",
   "Anneme Mektup (Письмо матери) | Sergey Yesenin",
   "Atlının Şarkısı | Federico García Lorca",
+  "Ayrılış | Orhan Veli Kanık",
   "Aysel Git Başımdan | Attilâ İlhan",
   "Açık Deniz | Yahya Kemal Beyatlı",
   "Balıkçılar | Tevfik Fikret",
@@ -875,6 +886,7 @@
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
+  "Hayatta Ben En Çok Babamı Sevdim | Can Yücel",
   "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно) | Mihail Lermontov",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
@@ -928,7 +940,9 @@
   "Yarın, Şafakta | Victor Hugo",
   "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
   "Yaşamaya Dair | Nâzım Hikmet Ran",
+  "Yaşlandığında (When You Are Old) | W. B. Yeats",
   "Yelken | Mihail Lermontov",
+  "Yine de Yükselirim (Still I Rise) | Maya Angelou",
   "Yüreğimde Ağlıyor (Il pleure dans mon cœur) | Paul Verlaine",
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
@@ -1004,6 +1018,7 @@
   "bilgi",
   "bilim",
   "birader",
+  "bisküvi",
   "botoks",
   "boykot",
   "budala",
@@ -1018,6 +1033,7 @@
   "daktilo",
   "dam",
   "damacana",
+  "dantel",
   "davar",
   "dağarcık",
   "deformasyon",
@@ -1040,6 +1056,7 @@
   "düstur",
   "düş",
   "düşünmek",
+  "efendi",
   "efkâr",
   "egale",
   "egosantrik",
@@ -1085,6 +1102,7 @@
   "gömlek",
   "gönül",
   "gözleri velfecri okumak",
+  "gümrük",
   "günah keçisi",
   "günaydın",
   "gıdı",
@@ -1125,9 +1143,11 @@
   "kahkaha",
   "kahvaltı",
   "kahve",
+  "kalamar",
   "kalem",
   "kanepe",
   "kapora",
+  "kaptan",
   "kara",
   "karakter",
   "karaltı",
@@ -1140,6 +1160,8 @@
   "kavuk",
   "kaygı",
   "kayyum",
+  "kaşkol",
+  "kaşkorse",
   "kedi",
   "kel",
   "kelime",
@@ -1171,6 +1193,7 @@
   "kulağına küpe olsun",
   "kulis",
   "kumar",
+  "kumbara",
   "kuple",
   "kuzen",
   "kâtip",
@@ -1210,6 +1233,7 @@
   "meclis",
   "medeni",
   "mektup",
+  "mendil",
   "meret",
   "merhaba",
   "mest",
@@ -1293,14 +1317,17 @@
   "reklam",
   "repertuvar",
   "restoran",
+  "robot",
   "rol",
   "rüya",
   "sabır",
   "safsata",
   "sahne",
+  "sakarin",
   "sakız",
   "salam",
   "salata",
+  "salep",
   "salça",
   "sanat",
   "sandviç",
@@ -1350,6 +1377,8 @@
   "trup",
   "tsunami",
   "tuğra",
+  "tülbent",
+  "türban",
   "tütün",
   "tıynet",
   "ucube",
@@ -1366,6 +1395,7 @@
   "yalnız",
   "yaradılış",
   "yaratılış",
+  "yat",
   "yazı",
   "yoğurt",
   "yuhalamak",
@@ -1408,7 +1438,10 @@
   "şahit",
   "şair",
   "şampiyon",
+  "şampuan",
   "şecere",
+  "şef",
+  "şeker",
   "şerbet",
   "şifre",
   "şok",
@@ -1487,6 +1520,7 @@
   "icerdekiler-tutuklu",
   "ii-richard-john-of-gaunt",
   "ii-richard-kral-richard",
+  "iii-henry-vi-york-york-duku-richard-plantagenet",
   "iii-richard",
   "iii-richard-kralice-margaret",
   "iii-richard-lady-anne",
@@ -1513,6 +1547,7 @@
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
   "kizgin-damdaki-kedi-maggie",
+  "kopruden-gorunus-alfieri",
   "kopruden-gorunus-beatrice-beatrice-carbone",
   "kral-john-constance",
   "kral-john-faulconbridge-philip-faulconbridge-pic",
@@ -2649,6 +2684,40 @@
     "berber",
     "barbunya"
    ]
+  },
+  "dulband": {
+   "kok": "dulband (Fa. başa sarılan ince bez)",
+   "kelimeler": [
+    "tülbent",
+    "türban"
+   ]
+  },
+  "cacher": {
+   "kok": "cacher (Fr. saklamak)",
+   "kelimeler": [
+    "kaşkol",
+    "kaşkorse"
+   ]
+  },
+  "caput": {
+   "kok": "caput (Lat. baş)",
+   "kelimeler": [
+    "şef",
+    "kaptan"
+   ]
+  },
+  "kálamos": {
+   "kok": "kálamos (Yun. kamış, kalem)",
+   "kelimeler": [
+    "kalamar"
+   ]
+  },
+  "śárkarā": {
+   "kok": "śárkarā (Skt. çakıl, kum tanesi)",
+   "kelimeler": [
+    "şeker",
+    "sakarin"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2671,6 +2740,7 @@
   "komik tiratlar",
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
+  "metot oyunculuk",
   "monoton konuşma",
   "münazara nasıl yapılır",
   "oyuncular nasıl ağlar",
@@ -2679,6 +2749,7 @@
   "ses projeksiyonu",
   "ses titremesi",
   "ses ısıtma egzersizleri",
+  "seslendirme nasıl yapılır",
   "sunum nasıl bitirilir",
   "sunuma nasıl başlanır",
   "telefonda etkili konuşma",
