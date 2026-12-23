@@ -676,11 +676,20 @@
   {
    "slug": "seslendirme-nasil-yapilir",
    "baslik": "Seslendirme Nasıl Yapılır? Yeni Başlayanlar İçin 8 Adım"
+  },
+  {
+   "slug": "unlu-daralmasi-nedir",
+   "baslik": "Ünlü Daralması Nedir? Yazımı, Okunuşu ve 5 Egzersiz"
+  },
+  {
+   "slug": "kendini-tanitma-nasil-yapilir",
+   "baslik": "Kendini Tanıtma Nasıl Yapılır? 30 Saniyede 5 Adım"
   }
  ],
  "tiratlar": [
   "6 Kişi Yazarını Arıyor | L. Pirandello",
   "Ada | Athol Fugard",
+  "Andromak (Andromakhe) | Andromakhe (Andromaque) | Jean Racine",
   "Andromak (Hermione) | Hermione | Jean Racine",
   "Antigone (Anouilh) | Antigone | Jean Anouilh",
   "Antigone | Antigone | Sophokles",
@@ -709,6 +718,7 @@
   "Don Juan | Don Juan | Molière",
   "Doña Rosita la Soltera (Rosita) | Rosita | Federico García Lorca",
   "Elektra (Sophokles) | Elektra | Sophokles",
+  "Eski Fotoğraflar (Erkek) | Erkek | Dinçer Sümer",
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
@@ -796,6 +806,7 @@
   "Romeo ve Juliet | W. Shakespeare",
   "Satıcının Ölümü (Linda) | Linda | Arthur Miller",
   "Satıcının Ölümü (Willy) | Willy Loman | Arthur Miller",
+  "Scapin'in Dolapları (Scapin) | Scapin | Molière",
   "Sersem Kocanın Kurnaz Karısı | Tomas Fasülyeciyan | Haldun Taner",
   "Sevgili Doktor | Anton Çehov",
   "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
@@ -823,6 +834,7 @@
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
   "Yanlışlıklar Komedyası | Adriana | William Shakespeare",
   "Yaşlı Kadının Ziyareti | Claire Zachanassian | Friedrich Dürrenmatt",
+  "Yedi Kocalı Hürmüz (Hürmüz) | Hürmüz | Sadık Şendil",
   "Yerma | Yerma | Federico García Lorca",
   "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
@@ -839,6 +851,7 @@
   "Albatros | Charles Baudelaire",
   "Aldırma Gönül (Hapishane Şarkısı V) | Sabahattin Ali",
   "Anadolu | Ahmed Arif",
+  "Angina Pektoris | Nâzım Hikmet Ran",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
   "Anneme (إلى أمي) | Mahmud Derviş",
@@ -850,6 +863,7 @@
   "Balıkçılar | Tevfik Fikret",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
+  "Barbarları Beklerken (Περιμένοντας τους βαρβάρους) | Konstantinos Kavafis",
   "Barış (Ειρήνη) | Yannis Ritsos",
   "Bayrak | Arif Nihat Asya",
   "Bedava | Orhan Veli Kanık",
@@ -889,6 +903,7 @@
   "Hayatta Ben En Çok Babamı Sevdim | Can Yücel",
   "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно) | Mihail Lermontov",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
+  "Hân-ı Yağma | Tevfik Fikret",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
   "Hürriyete Doğru | Orhan Veli Kanık",
   "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
@@ -975,11 +990,13 @@
   "Noel",
   "POS",
   "Sivas",
+  "Sünnî",
   "TIR",
   "TOMA",
   "Trabzon",
   "Tuğba",
   "abajur",
+  "abur cubur",
   "acayip",
   "ahbap",
   "ahkâm",
@@ -1028,6 +1045,7 @@
   "börtü böcek",
   "cami",
   "cehennem",
+  "cimcime",
   "cuma",
   "cürüm",
   "daktilo",
@@ -1121,6 +1139,7 @@
   "hissikablelvuku",
   "hoparlör",
   "hoşaf",
+  "hoşbeş",
   "huni",
   "husumet",
   "husus",
@@ -1229,6 +1248,7 @@
   "manyak",
   "matine",
   "maval",
+  "mayhoş",
   "mağaza",
   "meclis",
   "medeni",
@@ -1331,8 +1351,13 @@
   "salça",
   "sanat",
   "sandviç",
+  "sarhoş",
   "saye",
   "serbest",
+  "serlevha",
+  "serseri",
+  "serzeniş",
+  "serüven",
   "setre",
   "sevecen",
   "seyran",
@@ -1345,6 +1370,7 @@
   "suflör",
   "sunî",
   "sözcük",
+  "sünnet",
   "sıfır",
   "sınai",
   "tabela",
@@ -1450,6 +1476,7 @@
  "tirat_adresleri": [
   "ada-winston",
   "alti-kisi-yazarini-ariyor-uvey-kiz",
+  "andromak-andromakhe-andromakhe-andromaque",
   "andromak-hermione",
   "antigone",
   "antigone-anouilh",
@@ -1485,6 +1512,7 @@
   "dona-rosita-la-soltera-rosita",
   "dugun-sarkisi-kadin",
   "elektra-sophokles",
+  "eski-fotograflar-erkek",
   "eski-fotograflar-kadin",
   "evlenme-agafya-tihonovna",
   "faust",
@@ -1601,6 +1629,7 @@
   "saticinin-olumu-biff",
   "saticinin-olumu-linda",
   "saticinin-olumu-willy-willy-loman",
+  "scapin-in-dolaplari-scapin",
   "sersem-kocanin-kurnaz-karisi-tomas-fasulyeciyan",
   "sevgili-doktor-anlatici-aksirik",
   "sezuan-in-iyi-insani-shen-te",
@@ -1634,6 +1663,7 @@
   "yangin-yerinde-orkideler-nuri",
   "yanlisliklar-komedyasi-adriana",
   "yasli-kadinin-ziyareti-claire-zachanassian",
+  "yedi-kocali-hurmuz-hurmuz",
   "yerma",
   "zincire-vurulmus-prometheus"
  ],
@@ -2017,7 +2047,10 @@
    "kok": "χoş (güzel, tatlı) + āb (su)",
    "kelimeler": [
     "hoşaf",
-    "eşek hoşaftan ne anlar"
+    "eşek hoşaftan ne anlar",
+    "sarhoş",
+    "mayhoş",
+    "hoşbeş"
    ]
   },
   "šabbāt": {
@@ -2345,7 +2378,8 @@
   "zadan": {
    "kok": "zadan (vurmak)",
    "kelimeler": [
-    "zede"
+    "zede",
+    "serzeniş"
    ]
   },
   "√nzh": {
@@ -2718,6 +2752,20 @@
     "şeker",
     "sakarin"
    ]
+  },
+  "√snn": {
+   "kok": "√snn (yol açmak, kural koymak)",
+   "kelimeler": [
+    "Sünnî",
+    "sünnet"
+   ]
+  },
+  "ser": {
+   "kok": "ser (Fa. sar “baş”)",
+   "kelimeler": [
+    "serseri",
+    "serlevha"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2737,6 +2785,7 @@
   "kadın tiratları",
   "kalem egzersizi",
   "kelime kökeni",
+  "kendini tanıtma",
   "komik tiratlar",
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
@@ -2756,6 +2805,7 @@
   "tirat nasıl çalışılır",
   "tok ses",
   "ulama nedir",
+  "ünlü daralması",
   "İnce L nasıl okunur",
   "şapkalı harfler",
   "şiir nasıl okunur"
