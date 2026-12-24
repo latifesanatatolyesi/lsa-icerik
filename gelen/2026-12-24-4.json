@@ -1,0 +1,42 @@
+{
+ "tarih": "2026-12-24",
+ "ozet": "24 Aralık dördüncü paketi; günün son eksiği olan 2 tirat bununla tamamlanır (yazı, şiir ve kelime hedefi önceki paketlerde doldu). Tiratlar: Shakespeare, VI. Henry 1. Bölüm / Jeanne (La Pucelle), III. Perde 3. Sahne, Burgundy Dükü'nü İngilizlerden koparan ikna konuşması (İngilizce aslından LSA çevirisi, tam metin; İngilizce metin MIT Shakespeare baskısının GitHub'daki kopyasından alındı ve Folger baskısındaki sahne bölümüyle eşleşiyor). Melih Cevdet Anday, Mikado'nun Çöpleri / Erkek (yalnız künye; sitedeki Kadın tiradının eşi; Erkek'in anlattığı hikâyeler DergiPark'taki oyun incelemesinden, sayfa numaraları Everest'in 2014 Toplu Oyunlar I basımına göre). Günün tiratları: 5 kadın / 5 erkek, 5 telifli / 5 telifsiz, 3 Türk / 7 yabancı. Not: Strindberg'in Matmazel Julie'si sitede vardı; Çehov'un 'Tragik Mecburen' (Tolkaçov) ve Namık Kemal'in 'Vatan yahut Silistre' (İslam Bey) adayları özgün metne bu çalışmada erişilemediği için sonraya bırakıldı.",
+ "bildirimler": [],
+ "yazilar": [],
+ "siirler": [],
+ "kelimeler": [],
+ "tiratlar": [
+  {
+   "ad": "VI. Henry, 1. Bölüm (Jeanne)",
+   "karakter": "Jeanne (Joan La Pucelle)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The First Part of King Henry the Sixth / VI. Henry, 1. Bölüm, III. Perde, 3. Sahne (Rouen yakınlarındaki ova). Jeanne'ın \"Look on thy country, look on fertile France\" diye başlayan on dört dizelik konuşması ile \"Besides, all French and France exclaims on thee\" diye başlayan on sekiz dizelik ikinci konuşması; aradaki Burgundy'nin iki dizelik sözü (\"Either she hath bewitch'd me with her words…\") çıkarılmış, ikinci konuşma yeni paragraf olarak eklenmiştir. İngilizce metin: MIT Shakespeare (The Complete Works of William Shakespeare) baskısı; sahne bölümü Folger Shakespeare baskısıyla karşılaştırıldı. Çeviri anlama sadık kalınarak, dize düzeni korunarak yapıldı; ölçü aktarılmadı. Çeviri notları: \"most unnatural wounds\" doğaya aykırı, yani evladın anasına açtığı yaralar anlamındadır; \"Doubting thy birth and lawful progeny\" Burgundy'nin gerçekten Fransız soyundan olup olmadığından kuşku duyulduğunu söyler. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Yüzyıl Savaşı sürerken Fransızlar, kendini Tanrı'nın gönderdiğine inanan genç köylü kızı Jeanne'ın önderliğinde direnmektedir. İngilizler Talbot komutasında Rouen'i yeniden almıştır; Fransız soyluları moral bozukluğu içindedir. Jeanne, İngilizlerle birlikte savaşan Fransız Burgundy Dükü'nü kendi saflarına çekmeyi önerir. Dük, ordusuyla İngilizlerin arkasından geçerken Fransızlar onu görüşmeye çağırır; Burgundy sabırsızdır, \"Konuş ama uzatma\" der. Jeanne bu konuşmayla onu ikna etmek zorundadır.",
+   "ipucu": "Bu bir ikna konuşmasıdır; her dizenin bir hedefi var: Burgundy'yi yerinden kıpırdatmak. Karşındaki gitmek üzere, bu yüzden ilk dize bir el kol hareketi gibi sert ve geniş çıksın (\"Bak!\"), ama hemen ardından ana-yavru benzetmesinde sesi yumuşat; kalbine dokunmaya çalışıyorsun. \"Vur incitenlere, incitme yardım edenleri\" dizesindeki karşıtlığı iki vurguyla ayır. İkinci bölümde taktik değişir: duygudan akla geçersin. Orléans Dükü örneğini bir avukat gibi, soru sorarak kur; her soruda kısa bir es ver ve cevabı Burgundy'nin yüzünde gör. Son iki dizede ton yeniden açılır: artık ikna ettiğini hissediyorsun, kollarını açar gibi söyle. Jeanne'ı bir aziz gibi değil, zekâsını kullanan cesur bir genç kadın olarak oyna; oyun boyunca onun bu yönü öne çıkar.",
+   "metin": "<p>Bak ülkene, bak bereketli Fransa'ya,<br>Gör kentleri, kasabaları, nasıl yıkmış<br>Acımasız düşmanın kasıp kavuran eli.<br>Nasıl bakarsa bir ana, ölüm kapatırken<br>Biçare yavrusunun sönen narin gözlerini,<br>Öyle bak, gör Fransa'nın eriyip tükenişini;<br>Seyret şu yaraları, akla sığmaz, öz evlat eliyle açılmış yaraları,<br>Ki onları senin ta kendin açtın onun dertli göğsünde.<br>Ah, çevir o keskin kılıcını başka yana;<br>Vur incitenlere, incitme yardım edenleri.<br>Ülkenin bağrından akıtılmış tek damla kan<br>Yabancı kanının selinden daha çok yaksın içini:<br>Dön öyleyse geri, bir gözyaşı seliyle<br>Yıka ülkenin üstündeki lekeleri.</p>\n<p>Üstelik bütün Fransızlar, bütün Fransa sana haykırıyor,<br>Soyundan, meşru kanından kuşku duyuyor.<br>Kiminle birleşiyorsun? Sana yalnız çıkarı için<br>Güvenecek, kendini beğenmiş bir milletle.<br>Talbot bir kez Fransa'ya ayağını bastı mı,<br>Seni de o kötülüğün aleti yaptı mı,<br>Kim olacak efendi, İngiliz Henry'den başka?<br>Sen de bir kaçak gibi kapı dışarı edilmeyecek misin?<br>Hatırlayalım, kanıt diye yalnız şunu düşünelim:<br>Orléans Dükü senin düşmanın değil miydi?<br>İngiltere'de tutsak değil miydi?<br>Ama senin düşmanın olduğunu duyunca<br>Fidyesini bile almadan salıverdiler onu,<br>Burgundy'nin de bütün dostlarının da inadına.<br>Gör işte, kendi yurttaşlarına karşı dövüşüyorsun,<br>Seni boğazlayacak olanlarla birleşiyorsun.<br>Gel, gel, dön; dön geri, yolunu şaşırmış efendi:<br>Charles ve ötekiler seni kucaklarına alacak.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Mikado'nun Çöpleri (Erkek)",
+   "karakter": "Erkek",
+   "yazar": "Melih Cevdet Anday",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "metin": "",
+   "kaynak": "Melih Cevdet Anday, Mikado'nun Çöpleri (iki kişilik oyun). İlk basım: Kent Yayınları, 1967. Oyun ayrıca Anday'ın Toplu Oyunlar I: Ölümsüzler cildinde yer alır (Everest Yayınları, 2014); güncel tek kitap baskısı Everest Açıkhava dizisindedir. Önerilen bölüm, Erkek'in arkadaşlarıyla çıktığı tekne gezisinde para kesesinin kaybolduğunu, bunu içlerinden birinden şüphelendiğini ve keseyi sonra evinde bulduğu hâlde bunu kimseye söylemediğini anlattığı hikâyedir (DergiPark'ta yayımlanan oyun incelemesine göre Toplu Oyunlar I basımında s. 218–219). Oyun karşılıklı konuşmalarla ilerlediği için bölümün başını ve sonunu elindeki baskıdan belirle; Kadın'ın araya giren sözlerini çıkarabilirsin. Anday 2002'de öldüğü için metin telif koruması altındadır.",
+   "baglam": "Karlı bir kış gecesi bir erkek, sokakta kucağında çocuğuyla bekleyen ve kalacak yeri olmayan bir kadını evine alır. İkisinin de adı söylenmez. Sabaha kadar birbirlerine hikâye anlatmaya karar verirler; Erkek bir de mikado oyununu, çöpleri birbirine dokundurmadan tek tek almayı önerir. Kadın'ın hikâyelerine kuşkuyla, çoğu zaman alayla yaklaşan Erkek, bu kez kendi geçmişinden utanç verici bir anı açar.",
+   "ipucu": "Erkek gece boyunca alaycı ve kendinden emin biri gibi görünür; bu hikâyede ilk kez savunmasız kalır. Anlatmaya bir eğlence, sıradan bir anı gibi başla; ama arkadaşından şüphelendiğin ana yaklaştıkça hızın düşsün. Keseyi evde bulduğun an konuşmanın merkezidir: o anı yeniden yaşa, bir an sus. Asıl itiraf keseyi bulmak değil, bunu hiç söylememiş olmaktır; bu cümleyi Kadın'a değil, önce kendine söyle. Ellerinle mikado çöplerini oynatmak sahneye doğal bir iş verir ve sinirini göstermeden göstermene yardım eder. Konuşmayı acındırmaya dönüştürme; Erkek bağışlanmak istemiyor, yalnız kendine karşı dürüst olmayı deniyor.",
+   "_yazar_olum": 2002
+  }
+ ]
+}
