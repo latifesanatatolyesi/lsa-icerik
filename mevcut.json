@@ -704,6 +704,14 @@
   {
    "slug": "kayitta-sesim-neden-farkli",
    "baslik": "Kayıtta Sesim Neden Farklı? Kendi Sesine Alışmanın 6 Yolu"
+  },
+  {
+   "slug": "dorduncu-duvar-nedir",
+   "baslik": "Dördüncü Duvar Nedir? Oyuncular İçin Anlamı ve 6 Çalışma"
+  },
+  {
+   "slug": "yabanci-isimler-nasil-okunur",
+   "baslik": "Yabancı İsimler Nasıl Okunur? Ekler ve Telaffuz Rehberi"
   }
  ],
  "tiratlar": [
@@ -733,6 +741,7 @@
   "Cesaret Ana ve Çocukları | B. Brecht",
   "Coriolanus (Sürgün) | Coriolanus (Caius Martius) | William Shakespeare",
   "Coriolanus (Volumnia) | Volumnia | William Shakespeare",
+  "Cymbeline (Imogen) | Imogen (Innogen) | William Shakespeare",
   "Danton’un Ölümü | G. Büchner",
   "Deli İbrahim (Sultan İbrahim) | Sultan İbrahim | A. Turan Oflazoğlu",
   "Doktor Faustus | Faustus | Christopher Marlowe",
@@ -752,6 +761,7 @@
   "Galileo'nun Yaşamı (Galileo) | Galileo Galilei | Bertolt Brecht",
   "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
   "Geyikler Lanetler | Murathan Mungan",
+  "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
   "Halk Düşmanı | Doktor Stockmann | Henrik İbsen",
@@ -797,6 +807,7 @@
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
   "Köprüden Görünüş (Alfieri) | Alfieri | Arthur Miller",
   "Köprüden Görünüş (Beatrice) | Beatrice Carbone | Arthur Miller",
+  "Kösem Sultan | Kösem | A. Turan Oflazoğlu",
   "Küçük Burjuvalar | Maksim Gorki",
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
@@ -851,6 +862,7 @@
   "VI. Henry, 1. Bölüm (Jeanne) | Jeanne (Joan La Pucelle) | William Shakespeare",
   "VIII. Henry (Kraliçe Katherine) | Kraliçe Katherine | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
+  "Vanya Dayı (Voynitski) | Voynitski (Vanya Dayı) | Anton Çehov",
   "Vanya Dayı (Yelena) | Yelena Andreyevna | Anton Çehov",
   "Vanya Dayı | Anton Çehov",
   "Venedik Taciri (Portia) | Portia | William Shakespeare",
@@ -967,12 +979,14 @@
   "Otuz Üç Kurşun | Ahmed Arif",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
+  "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
   "Salkımsöğüt | Nâzım Hikmet Ran",
   "Sarhoş Olun | Charles Baudelaire",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sevgi Duvarı | Can Yücel",
+  "Seçilmemiş Yol (The Road Not Taken) | Robert Frost",
   "Sisler Bulvarı | Attilâ İlhan",
   "Sizi Sevdim | Aleksandr Puşkin",
   "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
@@ -984,6 +998,7 @@
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
+  "Söz Ola Kese Savaşı | Yunus Emre",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
@@ -1035,6 +1050,7 @@
   "TOMA",
   "Trabzon",
   "Tuğba",
+  "Yemen",
   "abajur",
   "abur cubur",
   "acayip",
@@ -1063,6 +1079,7 @@
   "ayyuk",
   "aşüfte",
   "baharat",
+  "bakkal",
   "baldız",
   "balkon",
   "banal",
@@ -1235,6 +1252,7 @@
   "karaltı",
   "karantina",
   "karat",
+  "karavan",
   "kardeş",
   "kart",
   "karton",
@@ -1250,10 +1268,13 @@
   "kel",
   "kelime",
   "kerata",
+  "kervan",
+  "kervansaray",
   "ketenpere",
   "keyfekeder",
   "kilise",
   "kirpik",
+  "kitabe",
   "kitap",
   "klarnet",
   "kokina",
@@ -1292,6 +1313,7 @@
   "küf",
   "kürdan",
   "küsur",
+  "kütüphane",
   "kıyafet",
   "lamı cimi yok",
   "latife",
@@ -1308,8 +1330,12 @@
   "lonca",
   "lümpen",
   "maalesef",
+  "maarif",
   "madrabaz",
   "magazin",
+  "mahal",
+  "mahalle",
+  "mahbup",
   "mahsur",
   "mahsus",
   "mahzun",
@@ -1317,14 +1343,17 @@
   "malum",
   "mandıra",
   "manyak",
+  "marifet",
   "matine",
   "maval",
   "mayhoş",
+  "maymun",
   "mayna",
   "mağaza",
   "meclis",
   "medeni",
   "medrese",
+  "mektep",
   "mektup",
   "mendil",
   "mendirek",
@@ -1342,6 +1371,7 @@
   "mizansen",
   "moron",
   "moruk",
+  "muhabbet",
   "muhabere",
   "muharebe",
   "muhatap",
@@ -1367,6 +1397,7 @@
   "müthiş",
   "müşahit",
   "mıh",
+  "mısır",
   "mızıkçı",
   "nahif",
   "naif",
@@ -1381,6 +1412,7 @@
   "orkide",
   "ortopedik",
   "pabucu dama atılmak",
+  "pabuç",
   "palavra",
   "palyaço",
   "pandomim",
@@ -1468,6 +1500,8 @@
   "tamah",
   "tansiyon",
   "tantana",
+  "tarif",
+  "tarife",
   "tarçın",
   "tavla",
   "tavlamak",
@@ -1511,6 +1545,7 @@
   "yaratılış",
   "yat",
   "yazı",
+  "yemin",
   "yoğurt",
   "yuhalamak",
   "yurt",
@@ -1595,6 +1630,7 @@
   "cimri-harpagon",
   "coriolanus-surgun-coriolanus-caius-martius",
   "coriolanus-volumnia",
+  "cymbeline-imogen-imogen-innogen",
   "cyrano-de-bergerac",
   "danton-un-olumu",
   "deli-ibrahim-sultan-ibrahim",
@@ -1621,6 +1657,7 @@
   "galileo-nun-yasami-galileo-galileo-galilei",
   "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
+  "gizli-oturum-garcin",
   "godot-yu-beklerken-vladimir",
   "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
   "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
@@ -1673,6 +1710,7 @@
   "kizgin-damdaki-kedi-maggie",
   "kopruden-gorunus-alfieri",
   "kopruden-gorunus-beatrice-beatrice-carbone",
+  "kosem-sultan",
   "kral-john-constance",
   "kral-john-faulconbridge-philip-faulconbridge-pic",
   "kral-lear-edgar",
@@ -1748,6 +1786,7 @@
   "v-henry-kral-henry",
   "vanya-dayi-astrov",
   "vanya-dayi-sonya",
+  "vanya-dayi-voynitski-voynitski-vanya-dayi",
   "vanya-dayi-yelena-yelena-andreyevna",
   "venedik-taciri-launcelot-gobbo",
   "venedik-taciri-portia",
@@ -1977,7 +2016,10 @@
    "kelimeler": [
     "kitap",
     "mektup",
-    "kâtip"
+    "kâtip",
+    "mektep",
+    "kütüphane",
+    "kitabe"
    ]
   },
   "√lṭf": {
@@ -2052,7 +2094,9 @@
   "√ḥbb": {
    "kok": "√ḥbb (sevmek)",
    "kelimeler": [
-    "ahbap"
+    "ahbap",
+    "muhabbet",
+    "mahbup"
    ]
   },
   "√ṣġr": {
@@ -2316,13 +2360,18 @@
   "√ʿrf": {
    "kok": "√ʿrf (bilmek, tanımak)",
    "kelimeler": [
-    "arefe"
+    "arefe",
+    "tarif",
+    "tarife",
+    "maarif",
+    "marifet"
    ]
   },
   "pā": {
    "kok": "pā / pāy (ayak, adım)",
    "kelimeler": [
-    "peyderpey"
+    "peyderpey",
+    "pabuç"
    ]
   },
   "√syr": {
@@ -2510,7 +2559,10 @@
   "√ymn": {
    "kok": "√ymn (sağ, sağ taraf; uğur, bereket)",
    "kelimeler": [
-    "meymenet"
+    "meymenet",
+    "maymun",
+    "yemin",
+    "Yemen"
    ]
   },
   "magister": {
@@ -2949,6 +3001,27 @@
     "harita",
     "pankart"
    ]
+  },
+  "√ḥll": {
+   "kok": "√ḥll (konmak, konaklamak)",
+   "kelimeler": [
+    "mahal",
+    "mahalle"
+   ]
+  },
+  "kārvān": {
+   "kok": "kārvān (Fa. kervan, kafile)",
+   "kelimeler": [
+    "kervan",
+    "karavan",
+    "kervansaray"
+   ]
+  },
+  "√bql": {
+   "kok": "√bql (yeşillik, sebze)",
+   "kelimeler": [
+    "bakkal"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2960,6 +3033,7 @@
   "aruz ölçüsü nasıl okunur",
   "asansör konuşması",
   "dolgu kelimeleri",
+  "dördüncü duvar nedir",
   "epik tiyatro nedir",
   "erkek tiratları",
   "genizden konuşma",
@@ -2993,6 +3067,7 @@
   "tirat nasıl çalışılır",
   "tok ses",
   "ulama nedir",
+  "yabancı isimler nasıl okunur",
   "ünlü daralması",
   "İnce L nasıl okunur",
   "şapkalı harfler",
