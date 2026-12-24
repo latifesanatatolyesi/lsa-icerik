@@ -1,0 +1,869 @@
+{
+ "tarih": "2026-12-24",
+ "ozet": "24 Aralık ikinci paketi (2 yazı, 3 tirat, 4 şiir, 20 kelime). Yazılar: 'Sayılar nasıl okunur' (diksiyon ve Türkçe; tarih, saat, yüzde, kesir, ondalık, sıra sayısı ve rakama gelen eklerin okunuşu, tablolar, 5 diksiyon önerisi; dış kaynak TDK 'Sayıların Yazılışı' kuralları) ve 'Sunumda soru cevap' (sunum ve iş iletişimi; hazırlık, dinleme, dört adımlı cevap, soru türleri tablosu, zor sorular, ses ve nefes, online toplantı; dış kaynak Wharton İletişim Programı 'Handling Q&A'). Tiratlar: Shakespeare, III. Henry VI / Kraliçe Margaret (I.4, köstebek tepesi konuşması) ve III. Richard / Clarence'ın düşü (I.4) İngilizce aslından LSA çevirisiyle tam metin (MIT Shakespeare metni); Brecht, Galileo'nun Yaşamı / Galileo (son sürüm 14. sahne) yalnız künye. Telifli bir Türk tiradı da arandı: Vasıf Öngören'in Asiye Nasıl Kurtulur'unda Asiye'nin doğrudan hitapları türkü biçiminde olduğu, Oflazoğlu'nun Kösem Sultan'ında belirli bir tirat doğrulanamadığı için eklenmedi; bu yüzden bu pakette 3 tirat var. Strindberg'in Daha Güçlü Olan'ı ve Çehov'un Tütünün Zararları Üzerine'si özgün metne erişilemediği için ertelendi. Şiirler: Yeats, 'He Wishes for the Cloths of Heaven' (1899), Machado, 'Caminante, no hay camino' (Proverbios y cantares XXIX) ve Heine, 'Ein Fichtenbaum steht einsam' (Lyrisches Intermezzo XXXIII) özgün dillerinden LSA çevirisiyle tam metin; Nâzım Hikmet, 'Masalların Masalı' yalnız künye (yazılış yılı doğrulanamadığı için 1951–1963 dönemi verildi). Kelimeler: Doğu Akdeniz denizci dilinden (lingua franca) Türkçeye geçen 20 kelime: fırtına, pusula, iskele, alabanda, fora, mayna, dümen, halat, sünger, fener, liman, lodos, poyraz, bora, talaz, gönder, mendirek, mandıra ile fener'in akrabaları fenomen ve fantezi. Kökenler başta Matthias Kappler'in 'Lingua Franca of the Levant' maddesi (EoTLL, 2023; Kahane ve Tietze'ye dayanır), Kartallıoğlu (Dil Araştırmaları, 2016), Wiktionary ve Etymonline ile doğrulandı. Yeni aileler: 'phaínō' (fener, fenomen, fantezi), 'boréās' (poyraz, bora), 'mándra' (mendirek, mandıra). Kökeni tartışmalı olduğu için olta ve kalafat seçilmedi. Instagram listesinde kalan kelimeler bu çalışmada da kökenleri belgelenemediği için atlandı. Nişanyan Sözlük ve Wiktionary sitelerine bu ortamdan doğrudan erişilemedi. Hedefin kalanı (1 yazı, 3 tirat, 2 şiir, 17 kelime) sonraki çalışmalara kaldı.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "sayilar-nasil-okunur",
+   "title": "Sayılar Nasıl Okunur? Tarih, Saat, Yüzde ve Ekler",
+   "anahtar": "sayılar nasıl okunur",
+   "excerpt": "Sayılar nasıl okunur? Tarih, saat, yüzde, ondalık, sıra sayısı ve rakama gelen eklerin doğru okunuşunu örnek tablolarla öğren.",
+   "body": "<p>Sayılar nasıl okunur sorusunun kısa cevabı şu: Türkçede rakamla yazılan bir sayıyı her zaman kelimeleriyle, Türkçenin kendi düzeniyle söylersin; nokta binlikleri, virgül ondalığı ayırır, rakamdan sonra gelen ek de sayının okunuşuna göre seçilir. Yani \"%40'ı\" yüzde kırkı, \"2,5\" iki virgül beş, \"1990'da\" bin dokuz yüz doksanda diye okunur. Kural az, ama sesli okurken en çok takılınan yer de burasıdır.</p>\n<p>Haber metni okuyan, sunum yapan, toplantıda bütçe anlatan ya da sınavda bir metni yüksek sesle okuyan herkes sayılarla karşılaşır. Derslerde en sık gördüğümüz durum, akıcı okunan bir paragrafın ilk sayıda birden durması: Göz rakamı görür, dil ise onu nasıl söyleyeceğine karar veremez. Bu yazıda tarih, saat, yüzde, ondalık, sıra sayısı ve telefon numarası gibi en sık karşılaşılan durumları tek tek ele alıyoruz.</p>\n<h2>Sayıların okunuşunda temel kural: Yazı rakam, söz kelime</h2>\n<p>Yazıda rakam kullanmak kolaylık sağlar; konuşmada ise rakam diye bir şey yoktur. Okurken her rakam grubunu Türkçedeki sayı kelimelerine çevirirsin. Türk Dil Kurumunun <a href=\"https://tdk.gov.tr/icerik/yazim-kurallari/sayilarin-yazilisi/\">Sayıların Yazılışı kuralları</a> bu dönüşümün yazı tarafını düzenler: Birden çok kelimeden oluşan sayılar ayrı yazılır (iki yüz elli), dört ve daha çok basamaklı sayılar sondan üçlü gruplara ayrılıp aralarına nokta konur (4.567), kesirler virgülle ayrılır (15,2).</p>\n<p>Okurken bu işaretler sana yol gösterir:</p>\n<ul>\n<li><strong>Nokta (binlik ayırıcı)</strong> okunmaz; yalnızca \"bin\", \"milyon\", \"milyar\" basamağını gösterir. 1.250.000 → bir milyon iki yüz elli bin.</li>\n<li><strong>Virgül (ondalık ayırıcı)</strong> \"virgül\" diye okunur. 3,75 → üç virgül yetmiş beş.</li>\n<li><strong>\"Bin\" önüne \"bir\" gelmez</strong>, ama \"milyon\" ve \"milyar\" önüne gelir. 1.000 → bin; 1.000.000 → bir milyon. \"Bir bin lira\" demek Türkçenin doğal söyleyişine uymaz.</li>\n</ul>\n<p>Bir de İngilizcenin etkisine dikkat et: İngilizcede ondalık nokta ile, binlik virgül ile ayrılır. Yabancı kaynaktan çevrilmiş bir metinde \"2.5\" gibi bir yazım görürsen önce metnin hangi düzeni kullandığını anla; Türkçe okurken ondalık için her zaman \"virgül\" dersin, \"iki nokta beş\" demezsin.</p>\n<h2>Rakamdan sonra gelen ekler nasıl okunur?</h2>\n<p>Rakamla yazılan sayıya gelen ek kesme işaretiyle ayrılır ve ekin biçimi sayının <strong>okunuşuna</strong> göre belirlenir. Bu yüzden ekin doğru okunması, sayının son kelimesini doğru düşünmene bağlıdır.</p>\n<table>\n<tr><th>Yazım</th><th>Okunuş</th><th>Ek neden böyle?</th></tr>\n<tr><td>5'te</td><td>beşte</td><td>\"beş\" sert ünsüzle biter, ek \"-te\" olur.</td></tr>\n<tr><td>6'da</td><td>altıda</td><td>\"altı\" kalın ünlüyle biter.</td></tr>\n<tr><td>40'ı</td><td>kırkı</td><td>\"kırk\" kalın ünlülü bir kelimedir.</td></tr>\n<tr><td>100'ü</td><td>yüzü</td><td>\"yüz\" yuvarlak ünlülüdür.</td></tr>\n<tr><td>1990'da</td><td>bin dokuz yüz doksanda</td><td>Ek, son kelimeye (\"doksan\") uyar.</td></tr>\n<tr><td>2026'da</td><td>iki bin yirmi altıda</td><td>Son kelime \"altı\" olduğu için \"-da\".</td></tr>\n</table>\n<p>Yazıda yanlış ek görürsen (ör. \"1990'de\"), okurken onu düzeltme refleksi geliştirmek iyi bir okurun işaretidir; ama kendi yazında da ekin okunuşa uyduğunu kontrol et. Ek okunurken araya duraksama koyma: \"doksan... da\" değil, tek kelime gibi \"doksanda\". Bu, <a href=\"yazi-ulama-nedir.html\">ulama kurallarıyla</a> aynı akıcılık mantığıdır.</p>\n<h2>Tarih ve yıl nasıl okunur?</h2>\n<p>Tarihler gün, ay ve yıl sırasıyla okunur. 24 Aralık 2026 → yirmi dört aralık iki bin yirmi altı. Noktalarla yazılmış kısa tarih biçimi (24.12.2026) yüksek sesle okunurken genellikle ay adıyla söylenir; \"yirmi dört on iki iki bin yirmi altı\" dinleyiciyi yorar. Kayıt, resmî tutanak gibi her basamağın önemli olduğu durumlar bunun istisnasıdır.</p>\n<ul>\n<li><strong>Yıllar</strong> tek bir sayı olarak okunur: 1453 → bin dört yüz elli üç. Türkçede yıl, İngilizcedeki gibi ikişer basamak hâlinde (\"on dört elli üç\") okunmaz.</li>\n<li><strong>On yıllar</strong> \"-li\" ekiyle söylenir: 1980'li yıllar → bin dokuz yüz seksenli yıllar ya da bağlam açıksa kısaca seksenli yıllar. 2000'ler → iki binler.</li>\n<li><strong>Yüzyıllar</strong> sıra sayısıyla okunur: XX. yüzyıl → yirminci yüzyıl; 21. yüzyıl → yirmi birinci yüzyıl.</li>\n</ul>\n<h2>Saat nasıl okunur? Resmî ve gündelik söyleyiş</h2>\n<p>TDK'ye göre saat ve dakika rakamla yazıldığında nokta ile ayrılır: 17.30. Okurken iki yol vardır ve ikisi de doğrudur; önemli olan bağlama uygun olanı seçmek.</p>\n<table>\n<tr><th>Yazım</th><th>Resmî / duyuru söyleyişi</th><th>Gündelik söyleyiş</th></tr>\n<tr><td>09.30</td><td>dokuz otuz</td><td>dokuz buçuk</td></tr>\n<tr><td>14.15</td><td>on dört on beş</td><td>ikiyi çeyrek geçe</td></tr>\n<tr><td>17.45</td><td>on yedi kırk beş</td><td>altıya çeyrek var</td></tr>\n<tr><td>21.40</td><td>yirmi bir kırk</td><td>ona yirmi var</td></tr>\n</table>\n<p>Haber, anons ve program duyurusunda 24 saatlik resmî söyleyiş karışıklığı önler. Sohbette ya da hikâye anlatırken gündelik söyleyiş daha sıcak durur. Bir metinde ikisini karıştırma: \"Toplantı on dört on beşte başlıyor, ikiye çeyrek kala bitiyor\" cümlesi dinleyiciye hesap yaptırır.</p>\n<h2>Yüzde, kesir ve ondalık sayıların okunuşu</h2>\n<h3>Yüzde ve binde</h3>\n<p>Yazıda yüzde işareti sayıdan önce ve bitişik gelir: %25. Okurken de önce \"yüzde\" söylenir: yüzde yirmi beş. Ek, sayının okunuşuna göre seçilir: %25'i → yüzde yirmi beşi; %3'ü → yüzde üçü; %50'si → yüzde ellisi. Binde işareti (‰) aynı mantıkla \"binde\" diye okunur.</p>\n<h3>Bayağı kesirler</h3>\n<p>Kesirlerde önce payda, sonra pay söylenir ve paydaya bulunma eki gelir: 3/4 → dörtte üç; 1/3 → üçte bir; 2/5 → beşte iki. 1/2 için gündelik dilde \"yarım\" ya da \"yarısı\" daha doğaldır.</p>\n<h3>Ondalık sayılar ve para</h3>\n<p>Ondalık sayılarda virgül söylenir: 0,75 → sıfır virgül yetmiş beş; 12,5 → on iki virgül beş. Para tutarlarında ise ondalık kısım çoğunlukla birimiyle okunur: 12,50 TL → on iki lira elli kuruş. Kısaltmalı birimleri açarak söyle: \"5 km\" beş kilometre, \"TL\" lira ya da Türk lirası. Bu konuda ayrıntılı kurallar için <a href=\"yazi-kisaltmalar-nasil-okunur.html\">kısaltmalar nasıl okunur yazımıza</a> bakabilirsin.</p>\n<h2>Sıra sayıları, Romen rakamları ve üleştirme</h2>\n<p>Sıra sayıları rakamla iki biçimde yazılır: 15. ya da 15'inci. Okunuşları aynıdır: on beşinci. TDK'ye göre ek kullanıldığında ayrıca nokta konmaz; \"8.'inci\" yanlış bir yazımdır.</p>\n<ul>\n<li><strong>Romen rakamları</strong> hükümdar adlarında, yüzyıllarda ve tarihî olaylarda sıra sayısı olarak okunur: II. Mahmut → İkinci Mahmut; II. Dünya Savaşı → İkinci Dünya Savaşı.</li>\n<li><strong>Kesme ve ek uyumu</strong> sıra ekinde de okunuşa bağlıdır: 1'inci, 2'nci, 3'üncü, 6'ncı.</li>\n<li><strong>Üleştirme sayıları</strong> (ikişer, beşer, yüzer) TDK'ye göre rakamla değil yazıyla yazılır; okurken de zaten kelime olarak karşına çıkar.</li>\n</ul>\n<h2>Telefon numarası, skor ve sıcaklık</h2>\n<p>Telefon numaraları tek bir büyük sayı gibi okunmaz; yazıldığı gruplar hâlinde söylenir. \"0 (212) 555 12 34\" için yaygın söyleyiş: sıfır, iki yüz on iki, beş yüz elli beş, on iki, otuz dört. Gruplar arasında kısa bir es ver; dinleyici numarayı not alıyorsa bu es onun yazma süresidir.</p>\n<ul>\n<li><strong>Skorlar</strong> tireyle yazılır, tiresiz okunur: 2-1 → iki bir.</li>\n<li><strong>Eksi değerler</strong> \"eksi\" diye okunur: -5 °C → eksi beş derece.</li>\n<li><strong>Aralıklar</strong> çoğunlukla tiresiz okunur: 3-4 kişi → üç dört kişi; 1990-2000 → bin dokuz yüz doksan ile iki bin arası.</li>\n</ul>\n<h2>Sesli okumada sayılar için 5 diksiyon önerisi</h2>\n<p>Doğru okunuşu bilmek işin yarısıdır; diğer yarısı sayıyı dinleyicinin aklında tutabileceği biçimde söylemektir. Kulak, göz kadar hızlı sayı işleyemez.</p>\n<ol>\n<li><strong>Önceden çevir.</strong> Metni çalışırken her sayının okunuşunu kurşun kalemle üstüne yaz. Sahnede ya da kamerada çevirme işini kafanda yapmak akıcılığı bozar. <a href=\"yazi-sesli-okuma-pratigi.html\">Sesli okuma pratiği</a> yaparken bunu bir alışkanlık hâline getir.</li>\n<li><strong>Sayıdan önce küçük bir es.</strong> Önemli bir sayıdan hemen önce yarım saniyelik durak, dinleyicinin dikkatini toplar.</li>\n<li><strong>Vurguyu anlamlı kısma koy.</strong> \"Yüzde kırk\" ile \"yüzde dört\" arasındaki fark tek bir hecededir; o heceyi net ve tam söyle. Kelime ve cümle vurgusu için <a href=\"yazi-vurgu-nedir-kelime-ve-cumle-vurgusu.html\">vurgu yazımız</a> yol gösterir.</li>\n<li><strong>Konuşmada yuvarla, yazıda kesin kal.</strong> Sunumda \"1.247.836 kişi\" yerine \"yaklaşık bir milyon iki yüz elli bin kişi\" demek dinleyiciye daha çok şey anlatır. Kesin sayı gerekiyorsa slaytta ya da dağıtılan metinde dursun.</li>\n<li><strong>Uzun sayılarda nefesi önceden al.</strong> \"Bir milyon iki yüz elli bin dokuz yüz\" gibi bir dizinin ortasında nefes almak sayıyı ikiye böler ve yanlış anlaşılır.</li>\n</ol>\n<p>Kendi okuyuşunu kaydedip dinlemek, sayılarda nerede hızlandığını gösterir. Sitedeki <a href=\"konusma-analizi.html\">konuşma analizi aracıyla</a> temponu kontrol edebilir, bu çalışmayı derinleştirmek istersen <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimize</a> göz atabilirsin. Haftada bir ders ve dersler arasında her gün kısa bir okuma çalışması, sayıların da kelimeler kadar rahat akmasını sağlar; kayıt için <a href=\"kayit.html\">kayıt sayfasını</a> kullanabilirsin.</p>\n<h2>Sık sorulan sorular</h2>\n<h3>Sayılar yazıyla mı rakamla mı yazılır?</h3>\n<p>İkisi de mümkündür. TDK'ye göre saat, para tutarı, ölçü ve istatistik gibi durumlarda rakam kullanılır; metin içinde küçük sayılar yazıyla da yazılabilir. Cümle, zorunlu değilse rakamla başlamaz. Okurken ise her durumda kelimeleriyle söylersin.</p>\n<h3>Ondalık sayılarda virgül mü nokta mı kullanılır?</h3>\n<p>Türkçede ondalık kısım virgülle ayrılır (3,5), binlik gruplar ise noktayla (3.500). Okurken virgül \"virgül\" diye söylenir: üç virgül beş. Nokta okunmaz.</p>\n<h3>1990'lı yıllar nasıl okunur?</h3>\n<p>\"Bin dokuz yüz doksanlı yıllar\" diye okunur; bağlam açıksa kısaca \"doksanlı yıllar\" demek de doğaldır. Ek, sayının son kelimesine uyduğu için \"1990'lı\" yazılır.</p>\n<h3>Saat 09.30 \"dokuz otuz\" mu, \"dokuz buçuk\" mu okunur?</h3>\n<p>İkisi de doğrudur. Anons, haber ve resmî duyurularda \"dokuz otuz\", günlük konuşmada \"dokuz buçuk\" daha yaygındır. Önemli olan aynı metin içinde tek bir söyleyişte kalmaktır.</p>\n<h3>Yüzde işareti sayıdan önce mi sonra mı yazılır?</h3>\n<p>Türkçede yüzde işareti sayıdan önce ve bitişik yazılır: %25. Okunuşu da aynı sırayı izler: yüzde yirmi beş. Gelen ek sayıya göre seçilir: %25'i, %3'ü.</p>\n<h3>\"Bin\" mi, \"bir bin\" mi denir?</h3>\n<p>Türkçede \"bin\" sözünün önüne \"bir\" getirilmez: 1.000 bin, 1.500 bin beş yüz diye okunur. \"Milyon\" ve \"milyar\" ise \"bir\" ile söylenir: bir milyon, bir milyar.</p>",
+   "kapak": "gorsel/sayilar-nasil-okunur.jpg"
+  },
+  {
+   "slug": "sunumda-soru-cevap-bolumu-nasil-yonetilir",
+   "title": "Sunumda Soru Cevap Bölümü Nasıl Yönetilir?",
+   "anahtar": "sunumda soru cevap",
+   "excerpt": "Sunumda soru cevap bölümüne nasıl hazırlanılır, zor ve saldırgan sorulara nasıl cevap verilir? Dinleme, kısa cevap ve ses için 8 adım.",
+   "body": "<p>Sunumda soru cevap bölümünü iyi yönetmenin özü üç adımdır: soruyu sonuna kadar dinlemek, kısa ve net bir cevap vermek, sonra sözü yeniden kendi ana mesajına bağlamak. Soruları önceden tahmin edip cevaplarını prova edersen, bu bölüm sunumun en riskli değil, en ikna edici anı olur. Çünkü dinleyici, hazırlanmış konuşmanı değil, hazırlıksız anlardaki tavrını daha uzun hatırlar.</p>\n<p>Derslerde sunum çalışırken en sık gördüğümüz tablo şu: Kişi ana konuşmayı defalarca prova etmiş, ama \"Sorusu olan var mı?\" cümlesinden sonrasını hiç düşünmemiştir. Ses birden hızlanır, cevaplar uzar, kapanış dağılır. Bu yazıda soru cevap bölümünü baştan sona nasıl planlayacağını, zor sorulara nasıl yaklaşacağını ve sesini, bedenini bu anlarda nasıl kullanacağını adım adım ele alıyoruz.</p>\n<h2>Soru cevap bölümüne nasıl hazırlanılır?</h2>\n<p>İyi bir soru cevap bölümü sunum gününden önce başlar. Hazırlığın amacı her soruyu bilmek değil, sürprizlerin sayısını azaltmaktır.</p>\n<ol>\n<li><strong>Olası soruları yaz.</strong> Dinleyicinin yerine geç: Ne bilmiyorlar, neyden kuşku duyabilirler, neye itiraz edebilirler? En az on soru çıkar.</li>\n<li><strong>\"Korktuğun soruyu\" listenin başına koy.</strong> Bütçe, takvim, eksik veri gibi zayıf noktalar genellikle soru olarak geri döner. Bunlara cevabını önceden kur.</li>\n<li><strong>Cevapları sesli prova et.</strong> Cevabı kafanda bilmek ile ağzından düzgün çıkarmak farklı becerilerdir. Bir arkadaşından ya da iş arkadaşından seni sorularla sıkıştırmasını iste.</li>\n<li><strong>Yedek malzeme hazırla.</strong> Ayrıntılı tablo, ek grafik ya da kaynak listesi gibi şeyleri ana sunuma koyma; soru gelirse açmak üzere ayrı bir yedek slayta al.</li>\n</ol>\n<p>Sunumun başında soruların ne zaman alınacağını söylemek de hazırlığın parçasıdır. \"Sorularınızı sona saklarsanız hepsine vakit ayıracağım\" ya da \"Anlaşılmayan bir yer olursa hemen durdurun\" demek, dinleyicinin beklentisini baştan düzenler. Açılış cümleleri için <a href=\"yazi-sunuma-nasil-baslanir.html\">sunuma nasıl başlanır yazımıza</a> göz atabilirsin.</p>\n<h2>Soru cevap sırasında dinlemek: Cevaptan önce gelen beceri</h2>\n<p>Soru cevap bölümünün en çok atlanan adımı dinlemektir. Soru daha bitmeden cevaba başlamak, yanlış soruyu cevaplamanın en kısa yoludur.</p>\n<ul>\n<li><strong>Soruyu sonuna kadar dinle.</strong> Araya girme; soran kişi düşüncesini toparlarken bile bekle.</li>\n<li><strong>Kısa bir es ver.</strong> Bir iki saniyelik sessizlik düşünceli görünür, aceleci değil. Bu esi bir nefesle doldur.</li>\n<li><strong>Soruyu kendi cümlenle tekrar et.</strong> \"Yani takvimin gerçekçi olup olmadığını soruyorsunuz\" demek hem doğru anladığını teyit eder hem de soruyu duymayan dinleyicilere ulaştırır. Mikrofonsuz salonlarda bu adım özellikle önemlidir.</li>\n<li><strong>Göz temasını paylaştır.</strong> Cevaba soran kişiye bakarak başla, sonra bakışını salona yay ve son cümlede yeniden ona dön. Duruş ve bakış için <a href=\"yazi-sunumda-beden-dili.html\">sunumda beden dili yazımız</a> yol gösterir.</li>\n</ul>\n<p>Dinlemenin iletişimdeki yeri için <a href=\"yazi-dinlemek-iletisimin-unutulan-yarisi.html\">dinlemek üzerine yazımızı</a> da okuyabilirsin.</p>\n<h2>Kısa ve net cevap vermenin dört adımlı yapısı</h2>\n<p>Pennsylvania Üniversitesi Wharton İletişim Programı'nın <a href=\"https://communicationprogram.wharton.upenn.edu/library/handling-qa/\">soru cevap rehberi</a> de benzer bir düzen önerir: Soruyu anladığından emin ol, görüşünü söyle, onu bir kanıtla destekle ve dur. Bu düzeni şöyle uygulayabilirsin:</p>\n<ol>\n<li><strong>Ana cevap:</strong> İlk cümlede doğrudan cevabı ver. \"Evet, takvim gerçekçi\" ya da \"Hayır, bu aşamada ek bütçe gerekmiyor.\"</li>\n<li><strong>Gerekçe:</strong> Bir ya da iki cümleyle nedenini söyle.</li>\n<li><strong>Örnek ya da kanıt:</strong> Somut bir veri, bir örnek, bir karşılaştırma.</li>\n<li><strong>Dur:</strong> Cevap bittiyse bitti. \"Yani demek istediğim şu ki...\" diye başa dönme. Gerekirse \"Bu sorunuzu cevapladı mı?\" diye sor.</li>\n</ol>\n<p>Uzun cevap, güvensizlik gibi duyulur. Cevabı uzatma isteği çoğu zaman sessizlikten kaçmaktan gelir; bu boşluğu \"eee\" sesleriyle doldurmak da aynı kaygının ürünüdür. Bu alışkanlıkla baş etmek için <a href=\"yazi-dolgu-kelimeleri-eee-demeyi-birakmak.html\">dolgu kelimeleri yazımıza</a> bakabilirsin.</p>\n<h2>Zor sorulara nasıl cevap verilir?</h2>\n<p>Her soru aynı türden değildir. Sorunun türünü tanımak, doğru tavrı seçmeni kolaylaştırır.</p>\n<table>\n<tr><th>Soru türü</th><th>Nasıl tanırsın?</th><th>Yaklaşım</th></tr>\n<tr><td>Bilgi sorusu</td><td>\"Bu rakam neyi kapsıyor?\"</td><td>Kısa ve kesin cevap ver, dur.</td></tr>\n<tr><td>Varsayım sorusu</td><td>\"Peki şu olursa ne yaparsınız?\"</td><td>Bildiğin alanda kal; tahminini tahmin olarak söyle.</td></tr>\n<tr><td>İtiraz ya da saldırgan soru</td><td>Sert ton, suçlayıcı kelimeler</td><td>Tona değil, içeriğe cevap ver; endişeyi kabul et.</td></tr>\n<tr><td>Çok parçalı soru</td><td>Bir cümlede üç ayrı soru</td><td>Parçaları say, sırayla cevapla.</td></tr>\n<tr><td>Konu dışı soru</td><td>Sunumla ilgisi zayıf</td><td>Kısa bir cümleyle cevapla ya da sonrasına bırak.</td></tr>\n</table>\n<h3>Saldırgan bir soru geldiğinde</h3>\n<p>Sesini yükseltme, hızlanma, savunmaya geçme. Önce sorunun altındaki gerçek kaygıyı adlandır: \"Maliyetin kontrolden çıkmasından endişe ediyorsunuz, haklı bir soru.\" Sonra o kaygıya cevap ver. Soran kişinin kullandığı sert kelimeleri cevabında tekrar etme; tartışmanın dilini sen belirle.</p>\n<h3>Cevabını bilmediğin bir soru geldiğinde</h3>\n<p>Uydurma. \"Bu konuda elimde kesin bir veri yok; kontrol edip size yazılı olarak döneceğim\" demek, tahmin yürütmekten çok daha güvenilirdir. Sonra gerçekten dön. Bilmediğini kabul etmek, bildiklerini söylediğin cümlelerin değerini artırır.</p>\n<h3>Sessizlik olduğunda</h3>\n<p>Kimse soru sormuyorsa bu her zaman ilgisizlik değildir; dinleyici ilk soruyu sormaktan çekiniyor olabilir. Kendi hazırladığın bir soruyla başlatabilirsin: \"Bu sunumu daha önce yaptığımda en çok şu soruldu...\" Birkaç saniye bekledikten sonra hâlâ soru yoksa, zorlamadan kapanışa geç.</p>\n<h2>Soru cevap sırasında ses ve nefes</h2>\n<p>Hazırlıksız konuşma anında beden, hızla gerginlik sinyali verir: Nefes göğse çıkar, ses incelir, tempo artar. Bunu fark edip yönetmek mümkündür.</p>\n<ul>\n<li><strong>Cevaptan önce karından bir nefes al.</strong> Soruyu dinlediğin sırada nefesini yavaşlat; cevabın ilk cümlesi o nefesin üstünde rahat çıksın. Teknik için <a href=\"yazi-diyafram-nefesi-nasil-yapilir.html\">diyafram nefesi yazımıza</a> bakabilirsin.</li>\n<li><strong>İlk cümleyi biraz daha yavaş söyle.</strong> Tempo ilk cümlede oturursa cevabın geri kalanı da sakin akar.</li>\n<li><strong>Cümle sonlarını düşürme ama sorulaştırma da.</strong> Cevabın son kelimesinde sesi yükseltirsen kendinden emin olmadığın izlenimi doğar.</li>\n<li><strong>Heyecanda ses titriyorsa</strong> bunu bastırmaya çalışmak yerine nefesi derinleştir; <a href=\"yazi-ses-titremesi-nasil-gecer.html\">ses titremesi yazımızdaki</a> çalışmalar bu anlar için de geçerlidir.</li>\n</ul>\n<p>Aniden söz alma durumları genel olarak <a href=\"yazi-hazirliksiz-konusma-nasil-yapilir.html\">hazırlıksız konuşma yazımızda</a> da ele alınıyor; soru cevap bölümü bunun en sık karşılaşılan biçimidir.</p>\n<p>Hazırlığın son adımı, soru cevap bölümüne ayıracağın süreyi baştan belirlemektir. Toplam sürenin yaklaşık beşte birini bu bölüme ayırmak çoğu sunum için makul bir başlangıçtır; ama asıl önemli olan, süre dolduğunda bunu nazikçe söyleyebilmektir: \"Son bir soru alalım, diğerlerini sunumdan sonra konuşabiliriz.\" Bu cümle, bölümün kontrolünün sende olduğunu gösterir ve kapanışa yer açar.</p>\n<h2>Online toplantılarda soru cevap</h2>\n<p>Ekran üzerinden yapılan sunumlarda sorular çoğu zaman sohbet penceresinden gelir. Soruyu sesli olarak okuyarak başla; böylece dinleyen herkes aynı soruyu duyar. Soruyu soranın adını söylemek de katılımı artırır. Sessizlik çevrim içi ortamda daha uzun hissedilir, bu yüzden cevaplar yüz yüze toplantıdakinden de kısa olmalı. Kamera ve mikrofon karşısında konuşma üzerine ayrıntılar için <a href=\"yazi-online-toplantilarda-ses-ve-goruntu.html\">online toplantılarda sesiniz yazımızı</a> okuyabilirsin.</p>\n<h2>Soru cevaptan sonra sunum nasıl kapatılır?</h2>\n<p>Sunumun son sözü bir dinleyicinin sorusuna verilen cevap olmamalı. Son soruyu cevapladıktan sonra otuz saniyelik kısa bir kapanış yap: Ana mesajını bir cümleyle tekrar et ve dinleyiciden ne beklediğini söyle. Böylece en son akılda kalan, en zor soru değil, senin mesajın olur. Akılda kalan kapanış için <a href=\"yazi-sunum-nasil-bitirilir.html\">sunum nasıl bitirilir yazımıza</a> bakabilirsin.</p>\n<p>Soru cevap becerisi, prova ile gelişen bir beceridir. En etkili çalışma biçimi canlandırmadır: Biri sana soru sorar, sen cevaplarsın, cevabını kaydeder ve sonra dinlersin. Kayıtta temponun nerede hızlandığını ve cevabın nerede uzadığını açıkça duyarsın. Ayrıntılar için <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimi</a> sayfasına, prova kaydını kendi başına incelemek için <a href=\"konusma-analizi.html\">konuşma analizi aracına</a>, derslere katılmak için <a href=\"kayit.html\">kayıt sayfasına</a> göz atabilirsin.</p>\n<h2>Sık sorulan sorular</h2>\n<h3>Sunumda sorular sona mı bırakılmalı, arada mı alınmalı?</h3>\n<p>İkisi de doğru olabilir; önemli olan bunu baştan söylemektir. Kısa ve yoğun bir sunumda soruları sona bırakmak akışı korur. Uzun ya da teknik bir sunumda anlaşılmayan bir noktada araya soru almak, dinleyicinin kopmasını önler.</p>\n<h3>Cevabını bilmediğim bir soru gelirse ne yapmalıyım?</h3>\n<p>Bilmediğini açıkça söyle ve ne yapacağını belirt: \"Bunu kontrol edip size döneceğim.\" Tahmin yürütmek ya da konuyu dağıtmak güveni sarsar. Söz verdiysen sunumdan sonra gerçekten dön.</p>\n<h3>Saldırgan ya da kışkırtıcı bir soruya nasıl cevap verilir?</h3>\n<p>Tona değil içeriğe cevap ver. Sorunun altındaki kaygıyı kendi cümlelerinle adlandır, sakin bir tempoyla cevabını söyle ve soran kişinin sert kelimelerini tekrar etme. Tartışma uzuyorsa konuyu sunum sonrasına bırakmayı öner.</p>\n<h3>Soru cevap bölümünde kimse soru sormazsa ne yapmalıyım?</h3>\n<p>Kendi hazırladığın bir soruyla başlatabilirsin: \"Bu konuda en sık sorulan şey...\" Birkaç saniye bekleyip yine soru gelmezse zorlamadan kısa kapanışına geç.</p>\n<h3>Bir cevap ne kadar uzun olmalı?</h3>\n<p>Çoğu soru için bir dakikanın altında kalmak yeterlidir. Ana cevap, gerekçe, örnek ve dur: Bu dört adım tamamlandıysa cevap bitmiştir. Daha fazla ayrıntı gerekiyorsa sunum sonrasında konuşmayı öner.</p>",
+   "kapak": "gorsel/sunumda-soru-cevap-bolumu-nasil-yonetilir.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "III. Henry VI (Kraliçe Margaret)",
+   "karakter": "Kraliçe Margaret",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Henry VI, Part 3 / VI. Henry, 3. Bölüm, I. Perde, 4. Sahne (Wakefield yakınlarında savaş alanı). Northumberland'in \"What would your grace have done unto him now?\" sorusundan sonra Margaret'in \"Brave warriors, Clifford and Northumberland\" diye başlayıp \"take time to do him dead\" ile biten konuşmasıdır (Folger basımında 0476–0519. satırlar). İngilizce metin: MIT \"The Complete Works of William Shakespeare\" metni (TheMITTech/shakespeare deposu); sahne yönergesi (\"Putting a paper crown on his head\") aynı metinden alınmıştır. Oyun 1591 dolayında yazılmış, ilk kez 1595'te The True Tragedy of Richard Duke of York adıyla, bugünkü biçimiyle 1623 First Folio'da basılmıştır. Çeviri anlama sadık kalınarak, dize düzeni korunarak yapıldı; ölçü aktarılmadı. Çeviri notları: \"molehill\" köstebek tepesidir; Margaret, dağlara uzanan York'u bu küçük toprak yığınına çıkararak alaya alır. \"Dicky your boy\" ve \"crook-back prodigy\" ileride III. Richard olacak olan oğulu Richard'ı (Gloucester) anar. \"Pale your head\" burada \"başını çevrelemek, taçlandırmak\" anlamındadır. Sitedeki \"III. Henry VI (York)\" tiradı aynı sahnede York'un bu konuşmaya verdiği cevaptır. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Güller Savaşı sürmektedir. York Dükü Richard, Kral VI. Henry'den tahtı kendisine bırakacağı sözünü almış, ama Kraliçe Margaret oğlunun hakkı için ordusunu toplayıp Wakefield'da York'u yenmiştir. Clifford, babasının intikamını almak için York'un küçük oğlu Rutland'ı az önce öldürmüştür. Yakalanan York, Clifford ve Northumberland'in elindedir; Northumberland kraliçeye tutsakla ne yapmak istediğini sorar ve Margaret cevap verir.",
+   "ipucu": "Margaret burada öfkeli değil, keyiflidir; zaferin tadını çıkaran bir kraliçenin zalim oyunudur bu. Konuşmayı bağırarak kurarsan tek renk olur. Seyirci olarak yanındaki askerleri kullan: Alay ettiğin cümleleri biraz da onlara oynar gibi söyle. Sorular dizisini (\"Hani nerede…?\") tek tek, her oğlu ayrı bir bıçak darbesi gibi ver; isimleri net ve vurgulu söyle. Mendil anı konuşmanın dönüm noktasıdır: Burada tempoyu düşür, sesi alçalt, en acımasız cümleyi en sakin tonda söyle. \"Tepin, kudur, kıvran\" dizesinde fiilleri artikülasyonla keskinleştir. Kâğıt taç bölümünde bir tören havası yarat, sonra \"Ah, bu bağışlanmayacak kadar…\" ile sahte bir ahlâk öfkesine geç ve son iki dizede kararı soğuk bir emirle kapat. Kadın tiradı seçerken dikkat etmen gerekenler için sitedeki kadın tiratları yazısına bakabilirsin.",
+   "metin": "<p>Yiğit savaşçılar, Clifford, Northumberland,<br>Gelin, dikin onu şu köstebek tepesinin üstüne;<br>Kollarını uzatıp dağlara uzanan,<br>Ama eliyle yalnızca gölgeleri yaran bu adamı.<br>Ne! İngiltere'nin kralı olmak isteyen sen miydin?<br>Parlamentomuzda cümbüş eden,<br>Yüce soyunu vaaz gibi anlatan sen miydin?<br>Hani nerede seni arkalayacak o oğullar sürün?<br>Çapkın Edward, o azgın George?<br>Ya o yiğit kambur ucube nerede,<br>Homurtulu sesiyle isyanlarda<br>Babasını coşturmaya alışık oğlun Dicky?<br>Ya da ötekilerle birlikte, nerede sevgilin Rutland?<br>Bak York: Bu mendili, yiğit Clifford'un<br>Kılıcının ucuyla o oğlanın göğsünden<br>Akıttığı kanla ben boyadım;<br>Gözlerin onun ölümüne yaşarabiliyorsa,<br>Al bunu, yanaklarını kurulaman için veriyorum.<br>Zavallı York! Sana ölesiye nefret duymasaydım,<br>Bu sefil hâline acırdım.<br>Yalvarırım, yas tut da beni eğlendir, York.<br>Ne o, ateşli yüreğin içini öyle mi kavurdu ki<br>Rutland'ın ölümüne tek damla gözyaşı düşmüyor?<br>Neden bu kadar sabırlısın adam? Deliye dönmen gerek;<br>Ben de seni deli etmek için alay ediyorum işte.<br>Tepin, kudur, kıvran ki ben şarkı söyleyip dans edeyim.<br>Anlıyorum, beni eğlendirmek için ücret istiyorsun:<br>York taç giymeden konuşamaz.<br>York'a bir taç! Lortlar, önünde eğilin:<br>Siz ellerini tutun, ben tacı takayım.</p><p><em>(Başına kâğıttan bir taç koyar.)</em></p><p>Hah, işte şimdi tam bir krala benziyor!<br>Evet, Kral Henry'nin tahtına oturan bu,<br>Onun evlatlık varisi olan da bu.<br>Ama nasıl oluyor da yüce Plantagenet<br>Bu kadar çabuk taç giydi, ağır yeminini bozdu?<br>Hatırladığım kadarıyla, Kral Henry'miz<br>Ölümle el sıkışmadan sen kral olmayacaktın.<br>Şimdi, o daha hayattayken, kutsal yeminine karşın<br>Başını Henry'nin şanıyla mı çevreleyeceksin,<br>Şakaklarından tacını mı çalacaksın?<br>Ah, bu bağışlanmayacak kadar, pek pek büyük bir suç!<br>Çıkarın tacı, tacıyla birlikte başını da;<br>Biz soluk alırken vakit yitirmeden öldürün onu.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "III. Richard (Clarence'ın Düşü)",
+   "karakter": "Clarence",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Uzun",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Tragedy of King Richard the Third / III. Richard, I. Perde, 4. Sahne (Londra Kulesi). Clarence'ın Kule'nin bekçisi Brakenbury'ye anlattığı düş; \"Methoughts that I had broken from the Tower\" ile başlayıp \"Such terrible impression made the dream\" ile biter. Brakenbury'nin araya giren iki sorusu (\"Had you such leisure in the time of death…\" ve \"Awaked you not with this sore agony?\") çıkarılmış, konuşma üç paragraf hâlinde verilmiştir. İngilizce metin: MIT \"The Complete Works of William Shakespeare\" metni (TheMITTech/shakespeare deposu). Oyun 1592–1593 dolayında yazılmış, ilk kez 1597'de basılmıştır. Çeviri anlama sadık kalınarak, dize düzeni büyük ölçüde korunarak yapıldı; ölçü aktarılmadı. Çeviri notları: \"that grim ferryman which poets write of\" ölüleri yeraltı ırmağından geçiren mitolojik kayıkçı Kharon'dur. \"My great father-in-law, renowned Warwick\" Clarence'ın kayınpederi Warwick Kontu'dur; \"a shadow like an angel\" ise Clarence'ın Tewkesbury savaşında öldürülmesine katıldığı Prens Edward'dır (VI. Henry'nin oğlu). Sitede III. Richard'dan Richard, Lady Anne ve Kraliçe Margaret tiratları vardır; Clarence'ın düşü bunlardan ayrı bir kayıttır. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Gloucester Dükü Richard, tahta giden yolda önündeki engelleri tek tek temizlemektedir. Kral IV. Edward'ı, adı \"G\" ile başlayan birinin kralın soyunu yok edeceğine dair bir kehanetle kışkırtmış ve ağabeyi George'u, yani Clarence Dükü'nü Kule'ye kapattırmıştır. Clarence kardeşi Richard'ın kendisini kurtarmaya çalıştığına inanmaktadır. Kule'de korkunç bir gece geçirmiştir; sabah bekçi Brakenbury neden bu kadar kederli olduğunu sorunca gördüğü düşü anlatır. Aynı sahnenin devamında Richard'ın gönderdiği katiller gelecektir.",
+   "ipucu": "Bu konuşma bir anlatıdır ama anlatılan şey hâlâ Clarence'ın bedenindedir: Düşü hatırlamıyor, yeniden yaşıyor. İlk bölümü sakin bir hikâye gibi başlat; Gloucester'ın tökezlediği anda tempoyu kır. \"Tanrım, Tanrım! Boğulmak ne acıymış meğer!\" dizesi suya düşüşün kendisidir; nefesini burada daralt. Denizin dibindeki hazineler bölümünde görüntüleri tek tek gör ve göster; liste gibi sıralama, her nesne ayrı bir dehşet olsun. İkinci bölümde nefes alamayan ruhu anlatırken nefes desteğini koru, sesin sıkışmış ama anlaşılır olsun. Üçüncü bölüm yargı anıdır: Warwick'in ve Prens Edward'ın sözlerini taklit etme, onları duyduğun gibi aktar; asıl korku senin yüzünde görünsün. Son dizelerde uyanışın rahatlamasını değil, düşün hâlâ bitmediğini oyna: Clarence kendi suçlarıyla yüzleşmeye başlamıştır. Uzun bir tirat olduğu için sınav süresine göre ikinci bölümü kısaltabilirsin.",
+   "metin": "<p>Kuleden kaçmışım gibi geldi bana,<br>Burgonya'ya geçmek için bir gemiye binmişim;<br>Yanımda da kardeşim Gloucester.<br>Kamaramdan çıkıp güvertede yürümeye<br>Ayarttı beni; oradan İngiltere'ye baktık,<br>York ile Lancaster savaşları boyunca<br>Başımıza gelmiş binlerce korkunç anı<br>Andık birer birer. Güvertenin<br>Baş döndüren tahtaları üstünde yürürken<br>Gloucester tökezledi sandım; düşerken de<br>Onu tutmak isteyen bana çarptı, attı beni<br>Açık denizin yuvarlanan dalgalarına.<br>Tanrım, Tanrım! Boğulmak ne acıymış meğer!<br>Kulaklarımda ne korkunç bir su uğultusu!<br>Gözlerimde ne çirkin ölüm görüntüleri!<br>Binlerce korkunç gemi enkazı gördüm sandım;<br>Balıkların kemirdiği on bin adam;<br>Altın külçeler, koca çapalar, yığın yığın inci,<br>Paha biçilmez taşlar, değeri ölçülmez mücevherler,<br>Hepsi denizin dibine saçılmış:<br>Kimi ölülerin kafataslarında yatıyordu; bir zamanlar<br>Gözlerin oturduğu o oyuklara,<br>Gözlerle alay edercesine, ışıl ışıl taşlar sokulmuştu;<br>Derinliğin balçıklı dibine kur yapıyor,<br>Çevreye saçılmış ölü kemiklerle eğleniyorlardı.</p><p>Öyle sandım; ruhumu teslim etmek için<br>Kaç kez çabaladım, ama kıskanç sel<br>Ruhumu içimde tuttu, salıvermedi onu<br>Boş, uçsuz bucaksız, başıboş havayı aramaya;<br>Soluk soluğa gövdemde boğdu onu,<br>Gövdem de onu denize kusmak için neredeyse patladı.</p><p>Hayır, düşüm ölümden sonra da uzadı;<br>Ah, işte o zaman ruhumda fırtına koptu:<br>Şairlerin yazdığı o asık suratlı kayıkçıyla<br>Hüzünlü ırmağı geçip, sanki,<br>Sonsuz gecenin ülkesine vardım.<br>Orada yabancı ruhumu ilk karşılayan<br>Büyük kayınpederim, ünlü Warwick oldu;<br>Yüksek sesle haykırdı: \"Bu karanlık krallık<br>Yeminini bozan Clarence'a hangi kırbacı layık görür?\"<br>Sonra kayboldu; ardından dolaşarak<br>Melek gibi bir gölge geldi, parlak saçları<br>Kana bulanmış; ince bir sesle bağırdı:<br>\"Clarence geldi; Tewkesbury'deki savaşta beni<br>Bıçaklayan sahte, dönek, yeminbozan Clarence;<br>Yakalayın onu, Furyalar, işkencelerinize götürün!\"<br>Bunun üzerine, sanki, bir alay iğrenç şeytan<br>Sardı çevremi, kulaklarıma öyle<br>Korkunç çığlıklar uludular ki, o gürültüyle<br>Titreyerek uyandım; bir süre de<br>Cehennemde olmadığıma inanamadım,<br>Öyle dehşetli bir iz bıraktı o düş.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Galileo'nun Yaşamı (Galileo)",
+   "karakter": "Galileo Galilei",
+   "yazar": "Bertolt Brecht",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Uzun",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Bertolt Brecht, Leben des Galilei / Galileo'nun Yaşamı (Galilei'nin Yaşamı ya da Galile adlarıyla da çevrilir). Brecht oyunu 1938–1939'da Danimarka'daki sürgün yıllarında yazdı; ilk sahnelenişi 1943'te Zürih'te oldu. Charles Laughton'la birlikte hazırladığı İngilizce sürüm 1947'de ABD'de oynandı (EBSCO Research Starters, \"Galileo\" maddesi). Bugün en çok oynanan metin, Brecht'in ölümünden sonra Berliner Ensemble'da sahnelenen son Almanca sürümdür. Tirat, son Almanca sürümün 14. sahnesindedir: Ev hapsindeki yaşlı Galileo'nun kendisini ziyarete gelen eski öğrencisi Andrea Sarti'ye bilim insanının sorumluluğu üzerine yaptığı uzun konuşma. Türkçe ilk basımlarından biri: Galile, İzlem Yayınları, İstanbul, 1963 (Georgetown Üniversitesi kütüphanesi kaydı); başka çeviriler de vardır, çevirmen ve sahne numarası için elindeki basımın künyesine bak. Brecht 1956'da öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır.",
+   "baglam": "Galileo, Kopernik'in dünya merkezli olmayan evren düşüncesini gözlemleriyle kanıtlamış, ama Engizisyon'un işkence tehdidi karşısında görüşlerini açıkça inkâr etmiştir. Yıllar sonra Floransa yakınlarındaki bir köşkte, gözleri neredeyse görmez hâlde, gözetim altında yaşamaktadır. Eski öğrencisi Andrea, yurt dışına giderken ona uğrar. Galileo gizlice tamamladığı Discorsi'nin elyazmasını Andrea'ya verir; Andrea bunun üzerine hocasının inkârını bir kurnazlık, bilimi kurtarmak için yapılmış bir hamle olarak görmeye başlar. Galileo ise bu yorumu reddeder ve kendini acımasızca yargıladığı konuşmaya girişir.",
+   "ipucu": "Bu konuşmada iki tuzak var: Galileo'yu ağlayan, kendine acıyan bir yaşlı adam olarak oynamak ya da onu bir kahraman gibi yüceltmek. Brecht ikisini de istemez. Galileo burada bir bilim insanı kesinliğiyle kendi davasını inceler; duygusu, düşüncesinin netliğinden doğar. Andrea'yı karşına somut olarak yerleştir: Konuşma onun hayranlığını yıkmak için yapılır, bu yüzden her yeni gerekçe bir öncekinden daha sert gelsin. Bedenin yaşlı ve yorgun olabilir ama zihnin keskin kalsın; tempoyu düşünce akışına göre ayarla, uzun cümlelerde nefesini önceden planla. Epik tiyatro geleneğinde oyuncu karakteri seyirciye gösterir; kendini mahkûm eden cümlelerde seyirciyi de bu yargının tanığı yap. Sitedeki epik tiyatro ve Brecht yazısı bu yaklaşımı ayrıntılı anlatır.",
+   "metin": "",
+   "_yazar_olum": 1956
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Göklerin Örtülerini Diler (He Wishes for the Cloths of Heaven)",
+   "sair": "W. B. Yeats",
+   "yil": "1899",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Oyunculuk seçmesi, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Butler Yeats, \"He Wishes for the Cloths of Heaven\". Şiir ilk kez The Wind Among the Reeds (Londra: Elkin Mathews, 1899) kitabında \"Aedh Wishes for the Cloths of Heaven\" başlığıyla yayımlandı; Yeats sonraki basımlarda konuşan kişinin adı olan Aedh'i \"He\" (O) ile değiştirdi. Sekiz dizelik tek kıtadan oluşur. Çeviri anlama sadık kalınarak, dize düzeni korunarak yapıldı; ölçü ve uyak aktarılmadı. Çeviri notları: Şiirin İngilizcesinde \"cloths\" (örtüler) ve \"dreams\" (düşler) kelimeleri dize sonlarında tekrar eder; çeviride de \"örtüler\" ve \"düşler\" tekrarları korundu. \"Half-light\" alacakaranlık diye karşılandı. Yeats 28 Ocak 1939'da öldüğü için metin telifsizdir.",
+   "ipucu": "Şiir tek bir cümlenin iki yarısıdır: İlk beş dize bir \"keşke\", son üç dize bir itiraftır. İlk yarıyı geniş, renkli ve biraz da masalsı oku; örtülerin altın ve gümüş ışığını sesinle açar gibi. \"Ama ben yoksulum\" ile her şey küçülür: Burada küçük bir es ver, sesi alçalt, tempoyu yavaşlat. Son dize bir rica, neredeyse bir fısıltıdır; \"usulca\" kelimesini gerçekten usulca söyle ama sesin arkaya düşmesin, son kelime \"düşlerime\" dinleyiciye ulaşsın. Tekrar eden \"örtüler\" ve \"düşler\" kelimelerini her seferinde biraz farklı renkle ver. Kısa olduğu için diksiyon derslerinde nefes ve tonlama çalışmasına çok uygundur.",
+   "sozluk": "",
+   "metin": "Göklerin işlemeli örtüleri benim olsaydı,\nAltın ve gümüş ışıkla dokunmuş,\nGecenin, ışığın ve alacakaranlığın\nMavi, soluk ve karanlık örtüleri,\nSererdim o örtüleri ayaklarının altına:\nAma ben yoksulum, yalnızca düşlerim var;\nDüşlerimi serdim ayaklarının altına;\nUsulca bas, çünkü düşlerime basıyorsun.",
+   "_yazar_olum": 1939
+  },
+  {
+   "ad": "Yolcu, Yol Yoktur (Caminante, no hay camino)",
+   "sair": "Antonio Machado",
+   "yil": "1912",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Didaktik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Okul gösterisi, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İspanyolca aslından)",
+   "kaynak": "Antonio Machado, Campos de Castilla (1912) kitabının \"Proverbios y cantares\" (Atasözleri ve şarkılar) bölümündeki XXIX numaralı şiir; ilk dizesi \"Caminante, son tus huellas\" olup çoğunlukla \"Caminante, no hay camino\" diye anılır. On dizedir. İspanyolca metin dick.wursten.be'deki iki dilli sayfayla karşılaştırıldı; son dizede bazı basımlarda \"en la mar\", bazılarında \"en el mar\" yazımı görülür, anlam değişmez. Şiir, Joan Manuel Serrat'nın Machado şiirlerinden yaptığı \"Cantares\" şarkısıyla geniş kitlelere ulaştı. Çeviri anlama sadık kalınarak, dize düzeni korunarak yapıldı; ölçü ve uyak aktarılmadı. Çeviri notu: \"estelas\" geminin arkasında suda bıraktığı izdir; Türkçede bunun denizcilik adı \"dümen suyu\"dur ve çeviride bu karşılık kullanıldı. Machado 22 Şubat 1939'da Fransa'da Collioure'da öldüğü için metin telifsizdir.",
+   "ipucu": "Bu şiir bir öğüt gibi görünür ama vaaz tonu onu öldürür. Karşındaki yolcuya, belki de kendine, sakin ve içten konuş. \"Yolcu\" hitabı üç kez gelir: İlkinde dikkat çek, ikincisinde şaşırt, üçüncüsünde son sözü söyleyecek kadar yakınlaş. \"Yürüdükçe yapılır yol\" dizesi bir sonraki dizede ters çevrilerek tekrarlanır; bu tekrarı aynı tonda söyleme, ikincisinde düşünce derinleşsin. \"Dönüp ardına bakınca\" dizesinde gerçekten geriye bakar gibi bir an dur; bir daha basılmayacak patika şiirin hüzünlü merkezidir. Son dizedeki \"dümen suları\" açık denize doğru yayılsın: sesi kısma, uzağa gönder. Kısa ve ritmik olduğu için ezberleme ve tonlama çalışmasına çok uygundur.",
+   "sozluk": "",
+   "metin": "Yolcu, ayak izlerindir\nyol, başka bir şey değil;\nyolcu, yol yoktur,\nyürüdükçe yapılır yol.\nYürüdükçe yapılır yol,\nve dönüp ardına bakınca\ngörülür o patika, bir daha\nhiç basılmayacak olan.\nYolcu, yol yoktur,\nyalnızca denizde dümen suları.",
+   "_yazar_olum": 1939
+  },
+  {
+   "ad": "Bir Ladin Ağacı Yalnız Durur (Ein Fichtenbaum steht einsam)",
+   "sair": "Heinrich Heine",
+   "yil": "1823",
+   "donem": "Dünya şiiri",
+   "tema": "Gurbet ve özlem",
+   "ton": "Hüzünlü",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Almanca aslından)",
+   "kaynak": "Heinrich Heine, \"Ein Fichtenbaum steht einsam\". Heine'nin \"Lyrisches Intermezzo\" (Lirik Ara Oyun) dizisinin XXXIII numaralı şiiridir; dizi ilk kez 1823'te yayımlandı ve Buch der Lieder (Şarkılar Kitabı, 1827) içinde yer aldı. İki dörtlükten oluşur. Çeviri anlama sadık kalınarak, dize düzeni korunarak yapıldı; ölçü ve uyak aktarılmadı. Çeviri notları: \"Fichtenbaum\" ladin ağacıdır; Türkçe çevirilerde çoğu zaman \"çam\" diye karşılanır. Almancada \"Fichtenbaum\" eril, \"Palme\" dişil bir kelimedir; şiir bu yüzden çoğu zaman birbirine kavuşamayan iki sevgilinin şiiri olarak okunur. \"Morgenland\" Doğu, gün doğusu ülkeleri demektir. Heine 17 Şubat 1856'da Paris'te öldüğü için metin telifsizdir.",
+   "ipucu": "Şiir iki resimden oluşur: Kuzeyde karla örtülü bir ağaç, uzak Doğu'da kızgın bir kayada bir palmiye. Birinci kıtayı serin, ağır ve neredeyse uykulu bir tempoda oku; \"uyku basar onu\" dizesinde sesin gerçekten ağırlaşsın. İkinci kıtada sahne değişir: Düş, sıcak ve uzak bir yere gider. Burada sesi biraz açabilirsin ama hüzün yerinde kalsın; palmiye de ağaç kadar yalnızdır. İki kıta arasında belirgin bir es ver, çünkü dinleyici o sessizlikte kuzeyden güneye yolculuk eder. \"Yalnız ve sessiz\" kelimelerini acele etmeden, sessizliği sesinle göstererek söyle. Şiir çok kısa olduğu için her kelimenin ağırlığı büyüktür; dolgu nefeslerden kaçın.",
+   "sozluk": "",
+   "metin": "Bir ladin ağacı yalnız durur\nKuzeyde, çıplak bir tepede.\nUyku basar onu; beyaz bir örtüyle\nBuz ve kar sarar dört yanını.\n\nDüşünde bir palmiye görür,\nUzakta, gün doğusu ülkesinde,\nYalnız ve sessiz yas tutan\nKızgın bir kaya yarında.",
+   "_yazar_olum": 1856
+  },
+  {
+   "ad": "Masalların Masalı",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "1951–1963 (yurt dışı yılları)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "İnsan ve hayat",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet Ran, \"Masalların Masalı\". Nâzım Hikmet Kültür ve Sanat Vakfı'nın şairin yurt dışındaki yıllarını (1951–1963) anlatan sayfası, şiiri bu dönemin biçim bakımından yenilikçi şiirleri arasında sayar. Şiir, şairin toplu şiir kitaplarında yer alır; bugün Nâzım Hikmet'in eserleri Yapı Kredi Yayınları tarafından basılmaktadır (Bütün Şiirleri). Şiirin yazıldığı kesin tarih bu hazırlıkta doğrulanamadı; tarih için elindeki basımın dizinine bak. Şiir üzerine bir inceleme: Ümral Deveci, \"Masalın Masalı'nda Yaşamın Gerçekliği\", İdil Sanat ve Dil Dergisi, 2/7 (2013), s. 1–13. Nâzım Hikmet 3 Haziran 1963'te Moskova'da öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır.",
+   "ipucu": "Şiir bir su başında durup çevresindekileri sayan bir sesle kurulur: şair, bir çınar, bir kedi, güneş ve ömürleri. Bu sayım şiir boyunca tekrar eder ve her tekrarda biraz değişir; tekrarları aynı tonda okursan şiir tekdüzeleşir, her dönüşü yeni bir farkındalık gibi ver. İlk bölümler aydınlık ve hafiftir, neredeyse bir çocuk masalı tadındadır; bu hafifliği koru, çünkü şiirin ikinci yarısındaki ölüm düşüncesi ancak bu sükûnetin üstünde etkili olur. Kimin önce gideceğini sıralayan bölümde dramatize etme; şair bunu bir hesap gibi, sakin bir kabulle söyler. Kısa dizeler arasında küçük esler bırak, ama şiirin akışını kesme. Son bölümde sesi düşürmeden, yaşamaya duyulan şükranı duyurarak bitir.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "fırtına",
+   "h": "fır·tı·na",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "fortuna (talih, kader)",
+   "aile": "",
+   "video": "",
+   "a": "Kuvvetli rüzgârla birlikte esen, çoğu zaman yağmur ve büyük dalgalar getiren hava olayı; mecazen büyük karışıklık, kargaşa.",
+   "o": "Venedikçe fortuna “deniz fırtınası” kelimesinden gelir; bu kelimenin asıl anlamı Latincede “talih, kader”dir.",
+   "zincir": [
+    [
+     "Latince",
+     "fortuna “talih, şans, kader”"
+    ],
+    [
+     "Venedikçe / İtalyanca",
+     "fortuna “talih; denizde fırtına”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "fırtuna, fırtına “fırtına”"
+    ],
+    [
+     "Türkçe",
+     "fırtına"
+    ]
+   ],
+   "hikaye": "<p>Fırtına bize şimşek, rüzgâr ve dalgayı düşündürür; oysa kelimenin içinde bir <strong>talih</strong> saklıdır. Romalıların Fortuna'sı, elinde çark taşıyan talih tanrıçasıydı. Latincede fortuna “şans, kader” demekti.</p><p>Akdeniz denizcileri için en büyük talihsizlik açık denizde yakalanılan kötü havaydı. Venedik ve Ceneviz gemicilerinin dilinde fortuna kelimesi bu yüzden “deniz fırtınası” anlamına da geldi: Kaderin denizdeki yüzü. Doğu Akdeniz limanlarında Türk, Rum ve İtalyan denizcilerin ortak kullandığı denizci dili (lingua franca) bu kelimeyi Osmanlı gemicilerine taşıdı.</p><p>Türkçe kelimeyi kendi ses düzenine uydurdu: fortuna önce fırtuna, sonra ünlü uyumuyla fırtına oldu. Aynı yoldan gelen kardeşi de vardır: Denizin durgun hâline verilen eski <em>bonaça</em> adı da Venedikçe bonaccia'dan gelir. Bugün “bardakta fırtına koparmak” derken bile, farkında olmadan Roma'nın talih tanrıçasını anıyoruz. Kelimenin yolculuğu, bir dilin başka bir dilin kavramını değil, o kavramın denizdeki deneyimini aldığını gösterir.</p>",
+   "d": "Gece başlayan fırtına sabaha kadar dinmedi. Küçük bir meseleyi büyütmek: “bardakta fırtına koparmak”.",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Yavuz Kartallıoğlu, \"Osmanlı Türkçesinde Ara Biçim-II: Batı Kökenli Kelimeler\", Dil Araştırmaları 19 (2016); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "pusula",
+   "h": "pu·su·la",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "bussola (küçük kutu)",
+   "aile": "",
+   "video": "",
+   "a": "Mıknatıslı ibresi her zaman kuzeyi gösteren, yön bulmaya yarayan araç.",
+   "o": "İtalyanca bussola “küçük kutu” kelimesinden gelir; araç, ibrenin yerleştirildiği tahta kutunun adını almıştır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "pyxís “şimşir ağacından yapılmış kutu”"
+    ],
+    [
+     "Geç Latince",
+     "buxis “kutu”"
+    ],
+    [
+     "İtalyanca",
+     "bussola “küçük kutu; pusula”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "busola, pusola, pusla, pusula"
+    ]
+   ],
+   "hikaye": "<p>Pusulanın adı, gösterdiği yönden değil, <strong>içine konduğu kutudan</strong> gelir. Eski Yunancada pyxís, şimşir ağacından yapılmış küçük bir kutuydu. Kelime Latinceye buxis olarak geçti; İngilizcedeki box (kutu) kelimesi de bu aileden gelir.</p><p>Ortaçağ Akdeniz'inde denizciler mıknatıslanmış iğneyi rüzgârdan ve sarsıntıdan korumak için küçük bir kutunun içine yerleştirdi. İtalyanlar bu kutuya bossolo, küçüğüne bussola dedi; zamanla kutunun adı içindeki aletin adı oldu. Doğu Akdeniz'in denizci dili kelimeyi Osmanlı gemicilerine taşıdı ve Osmanlı metinlerinde busola, pusola, pusla gibi biçimlerle göründü.</p><p>Bugün kullandığımız pusula biçimi, baştaki b sesinin p'ye dönmesiyle yerleşti. Pusulanın deyimlerde de yeri büyüktür: Ne yapacağını bilemez hâle gelen birine “pusulayı şaşırdı” deriz. Yani yolunu kaybeden insanı, yönünü kaybetmiş bir kutuya benzetiriz. Pusulanın Avrupa'da yaygınlaşmasında Akdeniz denizcilerinin payı büyüktür; kelimenin İtalyanca olması da bu yüzden şaşırtıcı değildir.</p>",
+   "d": "Ormanda pusulasız yürümek tehlikelidir. Ne yapacağını bilemez duruma gelmek: “pusulayı şaşırmak”.",
+   "yanlis": "Halk ağzındaki “pusla” söyleyişi yazı dilinde kullanılmaz; doğrusu pusula.",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Yavuz Kartallıoğlu, \"Osmanlı Türkçesinde Ara Biçim-II: Batı Kökenli Kelimeler\", Dil Araştırmaları 19 (2016); Etymonline (box)"
+  },
+  {
+   "k": "iskele",
+   "h": "is·ke·le",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "scala (merdiven)",
+   "aile": "",
+   "video": "",
+   "a": "Gemilerin yanaşıp yolcu ya da yük aldığı yapı; yapı işlerinde kurulan geçici çatma; geminin sol yanı.",
+   "o": "Latince scala “merdiven” kelimesinin İtalyanca ve Rumca biçimlerinden (scala, skála) gelir.",
+   "zincir": [
+    [
+     "Latince",
+     "scala “merdiven, basamak”"
+    ],
+    [
+     "İtalyanca / Rumca",
+     "scala, skála “merdiven; gemiye inip binilen yer”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "iskele"
+    ],
+    [
+     "Türkçe",
+     "iskele"
+    ]
+   ],
+   "hikaye": "<p>İskele kelimesinin aslı bir <strong>merdivendir</strong>. Latincede scala “merdiven, basamak” demekti. Gemiden karaya inip binmek için kullanılan tahta merdivenler de bu adı aldı; zamanla merdivenin dayandığı yer, yani gemilerin yanaştığı yerin kendisi “scala” oldu.</p><p>Bu anlam Akdeniz'de o kadar yerleşti ki Fransızlar, Doğu Akdeniz'deki Osmanlı liman kentlerine Échelles du Levant dedi; kelimesi kelimesine “Doğu'nun merdivenleri”. Osmanlı denizcileri de kelimeyi İtalyan ve Rum gemicilerden aldı.</p><p>Türkçe sk- gibi iki ünsüzle başlayan kelimeleri sevmez; önüne bir ünlü ekler. Scala bu yüzden iskele oldu (istasyon, iskelet gibi). İskele bugün üç ayrı şeyi anlatır: vapur iskelesi, inşaat iskelesi ve geminin sol yanı. Denizcilikte sağ yana sancak, sol yana iskele denir. Ölçek anlamındaki skala kelimesi de aynı Latince kökten gelir; biri merdivenin basamaklarını, öteki ölçünün basamaklarını taşır.</p>",
+   "d": "Vapur iskeleye yanaştı. Geminin sol yanı iskele, sağ yanı sancaktır.",
+   "yanlis": "",
+   "akraba": [
+    "skala"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Yavuz Kartallıoğlu, \"Osmanlı Türkçesinde Ara Biçim-II: Batı Kökenli Kelimeler\", Dil Araştırmaları 19 (2016); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "alabanda",
+   "h": "a·la·ban·da",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Halk dili ve argo",
+   "kok": "alla banda (yana, bordaya)",
+   "aile": "",
+   "video": "",
+   "a": "Dümeni bir yana basarak geminin yönünü birden değiştirme; geminin yan tarafı; argoda sert azar.",
+   "o": "İtalyanca alla banda “yana doğru, bordaya” sözünden gelir.",
+   "zincir": [
+    [
+     "İtalyanca",
+     "alla banda “yana doğru, bordaya”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "alabanda “dümeni yana basarak sert dönüş”"
+    ],
+    [
+     "Türkçe",
+     "alabanda “sert dönüş; argo: azar”"
+    ]
+   ],
+   "hikaye": "<p>Alabanda, İtalyanca iki kelimenin birleşmesidir: alla “-e doğru” ve banda “yan, taraf”. Yelkenli gemilerde “alla banda!” komutu dümenin bir yana tam basılması, geminin birden yön değiştirmesi demekti. Doğu Akdeniz'in denizci dili bu komutu Osmanlı gemicilerine olduğu gibi aktardı.</p><p>Sert bir alabanda gemide ne varsa savurur: Güvertedekiler tutunacak yer arar, ambardaki yük bir yandan öbür yana kayar. İşte kelimenin karadaki anlamı da bu savrulmadan doğdu. Birine birden ve sertçe çıkışmaya, onu azarlayıp şaşkına çevirmeye halk dilinde <strong>alabanda etmek</strong> denir; azar işiten de “alabandayı yer”.</p><p>Yani bir patronun ya da öğretmenin sert çıkışı, dilimizde hâlâ bir yelkenlinin ani dönüşüne benzetilir. Kelimeyi duyan çoğu kişi onun denizden geldiğini bilmese de anlamındaki o ani sarsıntı, eski gemicilerin deneyiminden kalmadır. Denizci dilinden halk diline geçen pek çok kelime gibi alabanda da sert ve kısa sesleriyle anlamını kendi taşır.</p>",
+   "d": "Kaptan alabanda emrini verdi. Halk dilinde: “Geç kaldı diye müdürden alabandayı yedi.”",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "fora",
+   "h": "fo·ra",
+   "t": "ünlem",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "fora (dışarı)",
+   "aile": "",
+   "video": "",
+   "a": "Denizcilikte yelkenlerin açılması için verilen komut; “fora etmek” biçiminde bir şeyi açıp ortaya çıkarmak.",
+   "o": "Venedikçe fora “dışarı!” kelimesinden gelir; kökü Latince foras “dışarıya”dır.",
+   "zincir": [
+    [
+     "Latince",
+     "foras “dışarıya”"
+    ],
+    [
+     "Venedikçe",
+     "fora “dışarı!”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "fora “yelkenleri aç!”"
+    ],
+    [
+     "Türkçe",
+     "fora, fora etmek"
+    ]
+   ],
+   "hikaye": "<p>Fora, bir yelkenlinin güvertesinde bağırılan kısa bir komuttan dilimize kalmıştır. Venedikçede fora “dışarı!” demekti; standart İtalyancadaki karşılığı fuori'dir. Kelimenin kökü Latince foras “dışarıya”dır.</p><p>Gemide “fora!” komutu, sarılı yelkenlerin dışarı salınıp açılmasıydı. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, bu kelimeyi Osmanlı denizcilerinin İtalyancadan aldığı komutlar arasında sayar. Aynı listede onun tam tersi de vardır: yelkeni indirmek için verilen <strong>mayna</strong> komutu. Yani fora ile mayna, gemide yelkenin iki ucudur.</p><p>Kelime karaya çıkınca anlamı genişledi: “Fora etmek” bir şeyi açmak, kınından ya da kılıfından çıkarıp ortaya koymak anlamında kullanılır. Bir zamanlar rüzgâra açılan yelkenler için söylenen bu söz, bugün açılan bir şemsiye ya da ortaya çıkarılan bir gerçek için de söylenebilir. Sahnede de \"fora\" kelimesini kısa ve keskin söylemek, komutun gemideki gücünü duyurur.</p>",
+   "d": "“Yelkenler fora!” Halk dilinde: “Bütün kozlarını fora etti.”",
+   "yanlis": "",
+   "akraba": [
+    "mayna"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "mayna",
+   "h": "may·na",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Halk dili ve argo",
+   "kok": "maina (indir!)",
+   "aile": "",
+   "video": "",
+   "a": "Denizcilikte yelkeni indirme; “mayna etmek” biçiminde halk dilinde bir işi bırakmak, durmak, pes etmek.",
+   "o": "Venedikçe maina “indir!” komutundan gelir.",
+   "zincir": [
+    [
+     "Venedikçe",
+     "maina “(yelkeni) indir!”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "mayna “yelken indirme komutu”"
+    ],
+    [
+     "Türkçe",
+     "mayna etmek “yelkeni indirmek; argo: bırakmak, durmak”"
+    ]
+   ],
+   "hikaye": "<p>Mayna da bir yelkenli komutudur ve fora'nın tam karşıtıdır. Venedikli gemiciler yelkenin indirilmesini “maina!” diye bağırarak isterdi; İtalyancadaki ammainare fiili de “yelkeni ya da bayrağı indirmek” demektir. Doğu Akdeniz'de Türk, Rum ve İtalyan denizcilerin ortak kullandığı denizci dili bu komutu Osmanlı gemicilerine taşıdı.</p><p>Fırtınada ya da limana girerken yelken mayna edilir; gemi hız keser, durur. Kelimenin karadaki hayatı tam da buradan başlar. Halk dilinde <strong>mayna etmek</strong> bir işi bırakmak, çabayı kesmek, pes etmek anlamını kazanmıştır. Yorulup oturan bir işçi, tartışmada geri adım atan biri ya da gücü tükenen bir koşucu için de “mayna etti” denebilir.</p><p>Fora ve mayna çiftinin ikisinin de dilimizde yaşaması, Osmanlı İstanbul'unun liman şehri kimliğinin küçük bir izidir: Gemide yelkenin açılıp kapanması, karada bir işe girişip bırakmanın adı olmuştur.</p>",
+   "d": "Kaptan fırtına yaklaşınca yelkenleri mayna ettirdi. Halk dilinde: “Akşama doğru herkes mayna etti.”",
+   "yanlis": "",
+   "akraba": [
+    "fora"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "dümen",
+   "h": "dü·men",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Meslek ve iş",
+   "kok": "temō (araba oku)",
+   "aile": "",
+   "video": "",
+   "a": "Geminin, uçağın yönünü değiştirmeye yarayan düzen; mecazen bir işi yönetme; argoda hile, düzen.",
+   "o": "Ortaçağ Rumcası timóni “dümen” kelimesinden gelir; o da Venedikçe timon ve Latince temō “araba oku” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "temō, temōnis “araba ya da saban oku”"
+    ],
+    [
+     "Venedikçe",
+     "timon “dümen”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "timóni “dümen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "dümen"
+    ]
+   ],
+   "hikaye": "<p>Dümen kelimesinin atası bir <strong>araba okudur</strong>. Latincede temō, hayvanların koşulduğu ve arabayı ya da sabanı yönlendiren uzun sırığın adıydı. İtalyanlar bu kelimeyi gemiyi yönlendiren düzenin adı yaptı: Venedikçe timon, İtalyanca timone.</p><p>Kelime Rumcaya timóni olarak geçti, oradan da Osmanlı denizcilerine ulaştı. Wiktionary'deki Osmanlıca maddeye göre baştaki t sesinin d'ye dönüşmesi, Rumcada kelimenin önündeki ton tanımlığından sonra sesin yumuşamasıyla açıklanır. Türkçe de kelimeyi ünlü uyumuna uydurarak dümen yaptı.</p><p>Dümen deyimlerde çok sevilir. Geminin ardında bıraktığı ize dümen suyu denir; birinin izinden körü körüne gitmek de “birinin dümen suyuna girmek”tir. Halk dilinde “dümen çevirmek” ise hile yapmak, düzen kurmak demektir. Bir sırıktan gemiye, gemiden de dolaplara uzanan bir yolculuk. Uçaklarda da yön veren parçaya dümen denmesi, kelimenin denizden göğe de taşındığını gösterir.</p>",
+   "d": "Kaptan dümene geçti. Halk dilinde: “Bu işte bir dümen var.”",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Wiktionary (Osmanlıca دومن maddesi); Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "halat",
+   "h": "ha·lat",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Meslek ve iş",
+   "kok": "kálōs (gemi halatı)",
+   "aile": "",
+   "video": "",
+   "a": "Liflerin ya da tellerin bükülmesiyle yapılmış kalın ve sağlam ip.",
+   "o": "Ortaçağ Rumcası kalódion, kalódi “halat” kelimesinden gelir; bu da Eski Yunanca kálōs “halat” kelimesinin küçültme biçimidir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "kálōs “gemi halatı”"
+    ],
+    [
+     "Yunanca",
+     "kalṓdion “halat” (küçültme biçimi)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "halat"
+    ],
+    [
+     "Türkçe",
+     "halat"
+    ]
+   ],
+   "hikaye": "<p>Halat, Türkçeye denizden gelen kelimelerin en sağlamlarından biridir. Eski Yunancada kálōs gemi halatı demekti; Yunanca bundan kalṓdion diye bir küçültme biçimi türetti. Osmanlı denizcileri kelimeyi Rum gemicilerden duyup halat biçiminde kullanmaya başladı. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması halat'ı Yunancadan geçen denizcilik terimleri arasında sayar.</p><p>Kelimenin Yunancadaki serüveni ise çok şaşırtıcıdır. Bugünkü Yunancada aynı kelime, kalódio, artık gemi halatından çok <strong>elektrik kablosu</strong> anlamında kullanılır. Yani Türkçe gemi halatını korurken Yunanca onu modern dünyanın kablolarına taşımıştır.</p><p>Türkçede halat sahne dünyasına da girmiştir: Eski tiyatrolarda dekorları ve perdeleri halatlar taşırdı, sahne arkasında halatları çeken ekip bir gemi tayfası gibi çalışırdı. Halat bugün deniz, dağcılık ve sporda (halat çekme) hâlâ aynı sağlamlığı anlatır. Kalın ve sağlam bir iple ilgili bütün deyimlerde, örneğin halatları koparmak gibi sert bir ayrılığı anlatan söyleyişlerde, bu eski denizci kelimesinin gücü sezilir.</p>",
+   "d": "Tayfa halatı babaya bağladı. Halat çekme yarışması.",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "sünger",
+   "h": "sün·ger",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "spóngos, sphóngos (sünger)",
+   "aile": "",
+   "video": "",
+   "a": "Denizde yaşayan, gözenekli gövdeli bir hayvan; bu hayvanın iskeletinden ya da yapay maddeden yapılan, suyu emen yumuşak nesne.",
+   "o": "Rumca sfungári “sünger” kelimesinden gelir; kökü Eski Yunanca spóngos, sphóngos'tur.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "spóngos, sphóngos “sünger”"
+    ],
+    [
+     "Ortaçağ ve Yeni Yunanca",
+     "sfungári “sünger”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "sünger"
+    ],
+    [
+     "Türkçe",
+     "sünger"
+    ]
+   ],
+   "hikaye": "<p>Mutfaktaki bulaşık süngerinin adı, Ege'nin sünger avcılarından gelir. Eski Yunancada spóngos ya da sphóngos sünger demekti; Rumcada bundan sfungári biçimi doğdu. Kappler'in çalışması sünger kelimesini Doğu Akdeniz'in denizci dilinden Türkçeye geçen kelimeler arasında sayar.</p><p>Sünger bir bitki değil, deniz dibinde yaşayan bir <strong>hayvandır</strong>. Gözenekli iskeleti kurutulup temizlendiğinde suyu emen yumuşak bir nesneye dönüşür. Yüzyıllar boyunca Ege'de dalgıçlar bu süngerleri deniz dibinden topladı; Bodrum ve karşısındaki adalar bu zanaatla tanındı. Kelime de bu ticaretle birlikte Türkçeye yerleşti.</p><p>Aynı kök Latinceye spongia olarak geçti; İngilizcedeki sponge ve Fransızcadaki éponge da buradan gelir. Türkçede sünger deyimlere de girmiştir: Geçmişte olanı unutup yeniden başlamaya “üstüne sünger çekmek” deriz, tıpkı tahtadaki yazıyı ıslak bir süngerle silmek gibi. Bugün çoğu sünger yapay maddelerden üretilse de adı hâlâ o deniz hayvanını anar.</p>",
+   "d": "Bulaşıkları sünger ve sabunla yıkadı. Geçmişi unutmak: “Olanların üstüne sünger çekelim.”",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Etymonline (sponge)"
+  },
+  {
+   "k": "fener",
+   "h": "fe·ner",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "phaínō (göstermek, parlamak)",
+   "aile": "phaínō",
+   "video": "",
+   "a": "Işığı rüzgârdan koruyan camlı ya da kâğıtlı aydınlatma aracı; gemilere yol gösteren deniz feneri.",
+   "o": "Rumca fanári “fener” kelimesinden gelir; kökü Eski Yunanca phanós “ışık, meşale, fener”dir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "phaínō “göstermek, parlamak” → phanós “ışık, meşale”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "phanárion, fanári “fener”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "fanar, fener"
+    ],
+    [
+     "Türkçe",
+     "fener"
+    ]
+   ],
+   "hikaye": "<p>Fener, karanlıkta yol gösteren bir ışığın adıdır ve kökü de tam olarak bunu söyler. Eski Yunancada phaínō “göstermek, görünür kılmak, parlamak” demekti. Bu fiilden phanós “ışık, meşale” kelimesi, ondan da küçültme biçimi phanárion doğdu.</p><p>Kappler'in Doğu Akdeniz denizci dili üzerine çalışması kelimeyi fanar ve fener biçimleriyle Yunancadan geçen terimler arasında sayar. Liman ağızlarında gemilere yol gösteren kuleler, bu dilin en önemli işaretleriydi. İstanbul'daki Fener semtinin adı da Haliç kıyısındaki bir fenerle ilişkilendirilir; Rumca adı Phanári'dir.</p><p>Şaşırtıcı olan, aynı kökün dilimize bambaşka kılıklarda da girmiş olmasıdır. Göze görünen olay anlamındaki <strong>fenomen</strong> ve hayal gücünün ürünü anlamındaki <strong>fantezi</strong>, phaínō fiilinin Fransızca üzerinden gelen torunlarıdır. Yani bir deniz feneri, bir sosyal medya fenomeni ve bir fantezi romanı aynı “görünür kılmak” fikrinden doğar.</p>",
+   "d": "Sokak lambaları sönünce el fenerini yaktı. Deniz feneri gece boyunca döndü.",
+   "yanlis": "",
+   "akraba": [
+    "fenomen",
+    "fantezi"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958); Etymonline (phenomenon, fantasy)"
+  },
+  {
+   "k": "fenomen",
+   "h": "fe·no·men",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "phaínō (göstermek, görünmek)",
+   "aile": "phaínō",
+   "video": "",
+   "a": "Gözlenebilen olay, olgu; olağanüstü yeteneği ya da etkisiyle dikkat çeken kişi; sosyal medyada çok takip edilen kişi.",
+   "o": "Fransızca phénomène kelimesinden gelir; kökü Eski Yunanca phainómenon “görünen şey”dir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "phaínō “göstermek” → phainómenon “görünen şey”"
+    ],
+    [
+     "Geç Latince",
+     "phaenomenon “olay, görünüş”"
+    ],
+    [
+     "Fransızca",
+     "phénomène “olay; olağanüstü kişi ya da şey”"
+    ],
+    [
+     "Türkçe",
+     "fenomen"
+    ]
+   ],
+   "hikaye": "<p>Fenomen kelimesi bugün çoğumuza sosyal medyayı hatırlatır; oysa yolculuğu Antik Yunan felsefesinde başlar. Eski Yunancada phaínō “göstermek, görünmek” demekti; bundan türeyen phainómenon “görünen, göze görünür olan şey” anlamına geliyordu. Etymonline, kelimenin Latince phaenomenon üzerinden Avrupa dillerine yayıldığını belirtir.</p><p>Filozoflar ve bilim insanları için fenomen, gözlenebilen her olaydı: gökyüzünde bir tutulma, doğada bir değişim. Zamanla anlam genişledi ve olağanüstü, şaşırtıcı bir kişi ya da şey için de kullanılmaya başlandı. Türkçe kelimeyi Fransızca phénomène'den aldı; felsefedeki fenomenoloji terimi de aynı ailedendir.</p><p>Kelimenin akrabası çok yakınımızdadır: Yol gösteren <strong>fener</strong> de aynı phaínō fiilinden doğar. Bir fener ışığı görünür kılar, bir fenomen de kendini görünür kılar. Bugün milyonlarca kişiye görünen bir “sosyal medya fenomeni”, kelimenin ilk anlamına belki de hiç olmadığı kadar sadıktır.</p>",
+   "d": "Kuzey ışıkları ilginç bir doğa fenomenidir. Genç şarkıcı kısa sürede bir fenomene dönüştü.",
+   "yanlis": "",
+   "akraba": [
+    "fener",
+    "fantezi",
+    "fenomenoloji"
+   ],
+   "kaynak": "Etymonline (phenomenon); TDK Güncel Türkçe Sözlük"
+  },
+  {
+   "k": "fantezi",
+   "h": "fan·te·zi",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "phaínō (göstermek, görünmek)",
+   "aile": "phaínō",
+   "video": "",
+   "a": "Hayal gücünün ürünü olan düşünce ya da istek; gerçek dışı, süslü, gösterişli olan; müzikte serbest biçimli eser.",
+   "o": "Fransızca fantaisie kelimesinden gelir; kökü Eski Yunanca phantasía “görüntü, hayal gücü”dür.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "phaínō “göstermek” → phantázein “göz önüne getirmek” → phantasía “görüntü, hayal gücü”"
+    ],
+    [
+     "Latince",
+     "phantasia “hayal, tasarım”"
+    ],
+    [
+     "Fransızca",
+     "fantaisie “hayal gücü; kapris; süs”"
+    ],
+    [
+     "Türkçe",
+     "fantezi"
+    ]
+   ],
+   "hikaye": "<p>Fantezi, aklın kendi kendine gösterdiği görüntülerin adıdır. Eski Yunancada phaínō “göstermek” fiilinden phantázein “göz önüne getirmek, hayal etmek” türedi; bundan da phantasía “görüntü, hayal gücü” kelimesi doğdu. Etymonline, kelimenin Latince phantasia üzerinden Avrupa dillerine yayıldığını belirtir.</p><p>Aristoteles phantasía'yı, algıladığımız şeylerin zihindeki izi olarak tartışmıştı. Kelime yüzyıllar içinde hafifledi: Fransızcada fantaisie hem hayal gücü hem de kapris, süs anlamına geldi. Türkçe kelimeyi bu Fransızca biçimden aldı; “fantezi giyim”, “fantezi bir fikir” derken bu ikinci anlamı kullanırız. Müzikte ise fantezi, kalıplara bağlı kalmadan yazılmış serbest bir eserdir.</p><p>Aynı ailenin başka üyeleri de tanıdıktır: hayalet anlamındaki fantom, fantastik edebiyat ve hatta <strong>fener</strong> ile <strong>fenomen</strong>. Hepsi aynı fikirde buluşur: Bir şeyi görünür kılmak. Fener onu ışıkla, fantezi ise hayal gücüyle yapar.</p>",
+   "d": "Çocukların fantezi dünyası çok zengindir. Bu proje şimdilik bir fanteziden ibaret.",
+   "yanlis": "“Fantazi” yazımı yanlıştır; doğrusu fantezi.",
+   "akraba": [
+    "fener",
+    "fenomen",
+    "fantastik"
+   ],
+   "kaynak": "Etymonline (fantasy, phantasm); TDK Güncel Türkçe Sözlük"
+  },
+  {
+   "k": "liman",
+   "h": "li·man",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Yer ve isimler",
+   "kok": "limḗn (liman, sığınak)",
+   "aile": "",
+   "video": "",
+   "a": "Gemilerin barınması, yük alıp boşaltması için korunaklı kıyı yeri; mecazen sığınılan yer.",
+   "o": "Eski Yunanca limḗn “liman” kelimesinin Rumca biçiminden gelir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "limḗn “liman, sığınak”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "limḗn, limáni “liman”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "limen, liman"
+    ],
+    [
+     "Türkçe",
+     "liman"
+    ]
+   ],
+   "hikaye": "<p>Liman kelimesi Türkçeye Rum denizcilerin dilinden geçti. Eski Yunancada limḗn hem gemilerin sığındığı korunaklı koy hem de mecazen “sığınak” demekti. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, kelimenin eski Türkçe metinlerde limen ve limun gibi biçimlerle de göründüğünü kaydeder.</p><p>Osmanlı döneminde gemilerin yanaştığı yerler için hem <strong>iskele</strong> hem liman kullanıldı. İkisi arasında güzel bir fark vardır: İskele, aslı “merdiven” olan kelimeden gelir ve gemiye inip binilen noktayı anlatır; liman ise gemilerin dalgadan ve rüzgârdan korunduğu bütün su alanıdır.</p><p>Kelimenin mecaz anlamı da kökündeki sığınak fikrine sadıktır. Bir insanı, bir şehri ya da bir evi “sığınacak limanım” diye anarız; fırtınalı bir hayatta sakin kalınan yer, tıpkı denizcilerin rüzgârdan kaçtığı koy gibidir. Antik Yunanların limḗn'i bugün hem haritada hem şiirde yaşar. Türkçede pek çok kıyı kentinin semt ve sokak adlarında da liman kelimesi yaşar.</p>",
+   "d": "Gemi akşamüstü limana girdi. Mecaz: “Bu ev benim sığınacak limanım.”",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "lodos",
+   "h": "lo·dos",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "nótos (güney rüzgârı)",
+   "aile": "",
+   "video": "",
+   "a": "Güneybatıdan esen, özellikle Marmara'da denizi kabartan ılık ve sert rüzgâr.",
+   "o": "Eski Yunanca nótos “güney rüzgârı” kelimesinin Rumca biçiminden gelir; baştaki n sesi zamanla l'ye dönüşmüştür.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "nótos “güney rüzgârı; güney”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "nótos “güney rüzgârı”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "lodos"
+    ],
+    [
+     "Türkçe",
+     "lodos"
+    ]
+   ],
+   "hikaye": "<p>İstanbulluların en iyi tanıdığı rüzgârlardan biri olan lodos, adını Antik Yunan'ın güney rüzgârından alır. Eski Yunancada Nótos hem güney yönünün hem de oradan esen rüzgârın adıydı; mitolojide rüzgâr tanrılarından biri olarak kişileştirilmişti.</p><p>Kelime Rum denizcilerin dilinden Osmanlı gemicilerine geçerken ses değiştirdi: Baştaki n sesi l'ye döndü ve kelime lodos oldu. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması lodos'u “güney rüzgârı” anlamıyla, Yunanca nótos kökenli kelimeler arasında sayar. Türkçede bugün güneybatıdan esen rüzgâra verilen addır.</p><p>Lodosun en ünlü kardeşi kuzeyden gelir: <strong>poyraz</strong> da Antik Yunan'ın kuzey rüzgârı Boréās'tan doğar. Böylece İstanbul'da kışın konuşulan iki rüzgâr, yani biri ılık ve hırçın, öteki soğuk ve kuru iki rüzgâr, Antik Yunan'ın iki rüzgâr tanrısının adını taşır. Lodosla birlikte iptal edilen vapur seferleri, şehrin bu eski rüzgârla hâlâ hesaplaştığını gösterir.</p>",
+   "d": "Lodos yüzünden vapur seferleri iptal edildi.",
+   "yanlis": "",
+   "akraba": [
+    "poyraz"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "poyraz",
+   "h": "poy·raz",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "boréās (kuzey rüzgârı)",
+   "aile": "boréās",
+   "video": "",
+   "a": "Kuzeydoğudan esen soğuk ve kuru rüzgâr.",
+   "o": "Eski Yunanca boréās “kuzey rüzgârı” kelimesinin Rumca biçiminden gelir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "boréās “kuzey rüzgârı” (Boréās, kuzey rüzgârı tanrısı)"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "voriás “kuzey rüzgârı”"
+    ],
+    [
+     "Eski Osmanlıca",
+     "foryaz"
+    ],
+    [
+     "Türkçe",
+     "poyraz"
+    ]
+   ],
+   "hikaye": "<p>Poyraz, Antik Yunan'ın kuzey rüzgârı tanrısının adını taşır. Eski Yunancada Boréās hem kuzeyden esen soğuk rüzgâr hem de bu rüzgârı kişileştiren kanatlı tanrıydı. Rumcada kelime voriás biçimini aldı.</p><p>Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, kelimenin eski Türkçe metinlerde önce foryaz biçiminde göründüğünü, sonra poyraz olduğunu kaydeder. Andreas Tietze'nin çalışmaları da poyraz'ı Yunancadan geçen kelimeler arasında gösterir. Kelime, Türkçede kuzeydoğudan esen soğuk ve kuru rüzgârın adı olarak yerleşti; Anadolu'da Poyraz bir erkek adı olarak da sevilir.</p><p>Aynı kök Batı dillerine de geçmiştir: Kuzey ışıklarının bilimsel adı olan aurora borealis'teki borealis, “kuzeye ait” anlamıyla bu tanrının adından türemiştir. Akdeniz'in başka bir rüzgârı, Adriyatik'te esen sert <strong>bora</strong> da aynı köktendir. Yani bir İstanbul poyrazı ile kuzey ışıkları, aynı kanatlı tanrının iki uzak torunudur.</p>",
+   "d": "Akşama doğru poyraz çıktı, hava birden soğudu.",
+   "yanlis": "",
+   "akraba": [
+    "bora",
+    "lodos"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Yavuz Kartallıoğlu, \"Osmanlı Türkçesinde Ara Biçim-II: Batı Kökenli Kelimeler\", Dil Araştırmaları 19 (2016); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "bora",
+   "h": "bo·ra",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "boréās (kuzey rüzgârı)",
+   "aile": "boréās",
+   "video": "",
+   "a": "Kısa sürede şiddetlenen, sağanakla gelen sert fırtına; Adriyatik'te kuzeydoğudan esen soğuk ve sert rüzgâr.",
+   "o": "Venedikçe bora “sert kuzey rüzgârı” kelimesinden gelir; kökü Eski Yunanca boréās'tır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "boréās “kuzey rüzgârı”"
+    ],
+    [
+     "Latince",
+     "boreas “kuzey rüzgârı”"
+    ],
+    [
+     "Venedikçe",
+     "bora “Adriyatik'in sert kuzeydoğu rüzgârı”"
+    ],
+    [
+     "Türkçe",
+     "bora “sert fırtına”"
+    ]
+   ],
+   "hikaye": "<p>Bora, poyrazın İtalya üzerinden dolaşıp gelen kardeşidir. Eski Yunancadaki Boréās Latinceye boreas olarak geçti; Venedik ve Trieste denizcileri Adriyatik Denizi'nde dağlardan kıyıya ani ve şiddetle inen soğuk rüzgâra bora dediler. Bu rüzgâr bugün de meteoroloji dilinde bora adıyla anılır.</p><p>Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, bora kelimesini Osmanlı denizcilerinin Venedikçeden aldığı terimler arasında “sert rüzgâr” anlamıyla sayar. Türkçede kelime anlamını biraz genişletti ve birden bastıran, kısa süren ama sert fırtınaların adı oldu.</p><p>Böylece Türkçede aynı tanrının adı iki ayrı yoldan iki ayrı kelimeye dönüştü: Rumlardan gelen <strong>poyraz</strong> ve Venediklilerden gelen bora. Biri bir yönün rüzgârını, öteki bir fırtına türünü anlatır. Aynı kökün iki farklı denizci topluluğundan geçerek dilimizde ayrı kelimeler olarak yaşaması, Doğu Akdeniz'in ne kadar çok dilli bir deniz olduğunu gösterir.</p>",
+   "d": "Akşamüstü bastıran bora bütün tekneleri limana kaçırdı.",
+   "yanlis": "",
+   "akraba": [
+    "poyraz"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "talaz",
+   "h": "ta·laz",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "thálassa (deniz)",
+   "aile": "",
+   "video": "",
+   "a": "Dalga, özellikle büyük ve köpüklü dalga; mecazen dalga dalga kabaran şey.",
+   "o": "Yunanca thálassa “deniz” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "thálassa “deniz”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "thálassa “deniz; dalgalı deniz”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "talaz “fırtınalı deniz, büyük dalga”"
+    ],
+    [
+     "Türkçe",
+     "talaz"
+    ]
+   ],
+   "hikaye": "<p>Talaz, bugün pek az kullanılan ama şiirde ve edebiyatta hâlâ karşımıza çıkan güzel bir kelimedir. Kökü, Yunancadaki denizin kendisidir: thálassa. Antik Yunanlar denizi Thálassa adlı bir tanrıçayla da kişileştirirdi.</p><p>Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, talaz'ı Osmanlı denizcilerinin Yunancadan aldığı kelimeler arasında “fırtına, dalgalı deniz” anlamıyla sayar. Kelime Türkçede anlam daraltmasına uğradı: Yunancada bütün denizi anlatan kelime, Türkçede denizin en hırçın parçasının, büyük ve köpüklü dalganın adı oldu.</p><p>Bu tür anlam daralmaları alıntı kelimelerde sık görülür: Bir dilde genel bir kavramı anlatan kelime, başka bir dile geçince o kavramın en dikkat çeken yanına adını verir. Talaz bugün daha çok edebî bir kelimedir; dalgaların ya da dumanın kat kat kabarışını anlatmak için kullanılır. Yine aynı Doğu Akdeniz denizci dilinden gelen fırtına, lodos ve poyraz ile birlikte, Türkçenin deniz sözlüğünün ne kadar çok dilli olduğunu gösterir.</p>",
+   "d": "Talazlar kayalıklara çarpıp dağılıyordu.",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "gönder",
+   "h": "gön·der",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Sık karıştırılanlar",
+   "kok": "kontós (sırık, uzun değnek)",
+   "aile": "",
+   "video": "",
+   "a": "Bayrak direği; kayıkçıların kullandığı uzun sırık.",
+   "o": "Rumca kontári “sırık, kürek” kelimesinden gelir; kökü Eski Yunanca kontós “uzun sırık”tır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "kontós “uzun sırık, kayıkçı sırığı; mızrak”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "kontárion, kontári “sırık”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "gönder “sırık, kürek”"
+    ],
+    [
+     "Türkçe",
+     "gönder “bayrak direği”"
+    ]
+   ],
+   "hikaye": "<p>“Bayrağı göndere çekmek” sözündeki gönder, göndermek fiiliyle ilgili değildir. Bu iki kelime yalnızca sesçe benzer; kökleri bambaşkadır. Göndermek Türkçe bir fiilken bayrak direği anlamındaki gönder Yunancadan gelir.</p><p>Eski Yunancada kontós, kayıkçıların sığ suda tekneyi itmek için kullandıkları uzun sırık, aynı zamanda bir tür mızraktı. Rumcada bundan kontári biçimi doğdu. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, gönder kelimesini “sırık, kürek” anlamıyla Yunancadan geçen denizcilik terimleri arasında sayar.</p><p>Kelime Türkçede gemiden karaya çıkınca bayrağın çekildiği direğin adı oldu. Bugün en çok “bayrak göndere çekildi” ve yas günlerinde kullanılan “bayraklar yarıya indirildi” bağlamında karşımıza çıkar. Bir kayıkçının sırığından bir ulusun bayrağını taşıyan direğe uzanan bu yolculuk, gönder'i karıştırılan kelimelerin en ilginçlerinden biri yapar.</p>",
+   "d": "Törenle bayrak göndere çekildi.",
+   "yanlis": "“Bayrak göndere çekildi” sözündeki gönder isimdir, göndermek fiiliyle ilgisi yoktur; “bayrak gönderildi” denmez.",
+   "akraba": [],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "mendirek",
+   "h": "men·di·rek",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Meslek ve iş",
+   "kok": "mándra (ağıl, çevrili yer)",
+   "aile": "mándra",
+   "video": "",
+   "a": "Limanı dalgalardan korumak için denize yapılan taş set, dalgakıran; bu setle korunan küçük liman.",
+   "o": "Rumca mandráki “küçük liman, korunaklı koy” kelimesinden gelir; bu da mándra “ağıl” kelimesinin küçültme biçimidir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "mándra “ağıl, çevrili yer”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "mandráki “küçük ağıl; korunaklı küçük liman”"
+    ],
+    [
+     "Osmanlı denizci dili",
+     "mendirek “yapay liman, dalgakıran”"
+    ],
+    [
+     "Türkçe",
+     "mendirek"
+    ]
+   ],
+   "hikaye": "<p>Mendirek kelimesinin içinde bir <strong>koyun ağılı</strong> saklıdır. Eski Yunancada mándra, hayvanların toplandığı çevrili alan, yani ağıl demekti. Rumcada bundan mandráki diye bir küçültme biçimi türedi: “küçük ağıl”.</p><p>Denizciler bu kelimeyi çok güzel bir benzetmeyle kullandı: Taş setlerle çevrilip dalgalardan korunan küçük liman, tıpkı hayvanların kurttan korunduğu ağıl gibi teknelerin sığınağıydı. Rodos'un tarihî limanının adı bugün de Mandraki'dir. Kappler'in Doğu Akdeniz denizci dili üzerine çalışması, mendirek'i “yapay liman” anlamıyla Yunancadan geçen kelimeler arasında sayar.</p><p>Türkçede kelime zamanla limanı koruyan taş setin, dalgakıranın adı oldu. Aynı ağıl kelimesi karada başka bir yoldan da dilimize girdi: Süt ve peynirin yapıldığı <strong>mandıra</strong> da mándra'dan gelir. Yani deniz kıyısındaki dalgakıran ile köydeki mandıra, aynı ağılın iki farklı torunudur. İstanbul'dan İzmir'e pek çok kıyı kentinde mendirek, akşam yürüyüşlerinin ve balıkçıların buluşma yeridir.</p>",
+   "d": "Balıkçı tekneleri fırtınada mendireğin arkasına sığındı.",
+   "yanlis": "",
+   "akraba": [
+    "mandıra"
+   ],
+   "kaynak": "Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023); Renée Kahane ve Andreas Tietze, The Lingua Franca in the Levant: Turkish Nautical Terms of Italian and Greek Origin (1958)"
+  },
+  {
+   "k": "mandıra",
+   "h": "man·dı·ra",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Yeme içme",
+   "kok": "mándra (ağıl, çevrili yer)",
+   "aile": "mándra",
+   "video": "",
+   "a": "Sütün işlenip peynir, tereyağı gibi ürünlere dönüştürüldüğü yer; süt hayvanlarının beslendiği çiftlik.",
+   "o": "Osmanlıca mandra biçimiyle Yunanca mándra “ağıl, hayvan barınağı” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "mándra “ağıl, ahır, çevrili yer”"
+    ],
+    [
+     "Ortaçağ Rumcası",
+     "mándra “koyun ağılı”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mandra “ağıl; süt işlenen yer”"
+    ],
+    [
+     "Türkçe",
+     "mandıra"
+    ]
+   ],
+   "hikaye": "<p>Mandıra bugün bize taze peyniri, tereyağını, kaymağı düşündürür; ama kelimenin ilk anlamı çok daha basittir: hayvanların kapatıldığı <strong>ağıl</strong>. Eski Yunancada mándra çevrili hayvan barınağı demekti. Wiktionary'ye göre kelime Osmanlıcaya mandra biçiminde geçti; Türkçe iki ünsüzün yan yana gelmesini sevmediği için araya bir ünlü girdi ve kelime mandıra oldu.</p><p>Ağılda toplanan koyunların sütü çoğu zaman orada sağılır ve işlenirdi. Böylece hayvanların barınağının adı, sütün peynire dönüştüğü yerin adı oldu.</p><p>Mándra'nın Hristiyanlık tarihinde de ilginç bir yeri vardır. Erken dönem keşişlerin yalnız yaşadığı çevrili yerlere de mándra denmişti; Ortodoks kilisesinde bir manastırın başı olan din adamına verilen arşimandrit unvanı, “ağılın başı” anlamına gelen bu kelimeden türer. Denizde ise aynı kök <strong>mendirek</strong> olarak teknelerin sığınağını anlatır. Trakya'nın ünlü mandıraları, bu eski kelimenin bugün de canlı olduğunu gösterir.</p>",
+   "d": "Köyün mandırasından taze beyaz peynir aldık.",
+   "yanlis": "“Mandra” biçimi eskidir; bugünkü yazımı mandıra.",
+   "akraba": [
+    "mendirek"
+   ],
+   "kaynak": "Wiktionary (mandıra); Etymonline (archimandrite); Matthias Kappler, \"Lingua Franca of the Levant\", Encyclopedia of Turkic Languages and Linguistics Online (ed. Lars Johanson, 2023)"
+  }
+ ]
+}
