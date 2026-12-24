@@ -700,6 +700,10 @@
   {
    "slug": "sunumda-soru-cevap-bolumu-nasil-yonetilir",
    "baslik": "Sunumda Soru Cevap Bölümü Nasıl Yönetilir?"
+  },
+  {
+   "slug": "kayitta-sesim-neden-farkli",
+   "baslik": "Kayıtta Sesim Neden Farklı? Kendi Sesine Alışmanın 6 Yolu"
   }
  ],
  "tiratlar": [
@@ -740,6 +744,7 @@
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
+  "Ferhad ile Şirin (Mehmene Banu) | Mehmene Banu | Nâzım Hikmet",
   "Figaro'nun Düğünü (Figaro) | Figaro | Pierre-Augustin Caron de Beaumarchais",
   "Fizikçiler | F. Dürrenmatt",
   "Fırtına (Caliban) | Caliban | William Shakespeare",
@@ -897,6 +902,7 @@
   "Ben Sana Mecburum | Attila İlhan",
   "Beni Candan Usandırdı | Fuzûlî",
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
+  "Bir Kuşun Resmini Yapmak İçin (Pour faire le portrait d’un oiseau) | Jacques Prévert",
   "Bir Ladin Ağacı Yalnız Durur (Ein Fichtenbaum steht einsam) | Heinrich Heine",
   "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
@@ -904,6 +910,7 @@
   "Bugün Pazar | Nâzım Hikmet Ran",
   "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
+  "Cımbızlı Şiir | Orhan Veli Kanık",
   "Dalgacı Mahmut | Orhan Veli Kanık",
   "Davet | Nâzım Hikmet Ran",
   "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
@@ -1084,6 +1091,8 @@
   "cimcime",
   "cuma",
   "cürüm",
+  "dakik",
+  "dakika",
   "daktilo",
   "dam",
   "damacana",
@@ -1096,7 +1105,9 @@
   "deli",
   "demagoji",
   "derbi",
+  "ders",
   "dezenformasyon",
+  "dikkat",
   "diksiyon",
   "diploma",
   "dirayet",
@@ -1171,6 +1182,7 @@
   "hakikaten",
   "halat",
   "halis",
+  "harita",
   "hasım",
   "hayal",
   "hayâ",
@@ -1196,6 +1208,7 @@
   "insanoğlu çiğ süt emmiş",
   "internet",
   "iskele",
+  "istisna",
   "itibarıyla",
   "jenerik",
   "jest",
@@ -1221,6 +1234,8 @@
   "karantina",
   "karat",
   "kardeş",
+  "kart",
+  "karton",
   "karın",
   "katil",
   "kavat",
@@ -1296,6 +1311,7 @@
   "mahsur",
   "mahsus",
   "mahzun",
+  "makyaj",
   "malum",
   "mandıra",
   "manyak",
@@ -1306,6 +1322,7 @@
   "mağaza",
   "meclis",
   "medeni",
+  "medrese",
   "mektup",
   "mendil",
   "mendirek",
@@ -1334,6 +1351,7 @@
   "muzır",
   "mücrim",
   "müddet",
+  "müderris",
   "mühlet",
   "mükemmeliyetçi",
   "mülteci",
@@ -1365,6 +1383,7 @@
   "palyaço",
   "pandomim",
   "panik",
+  "pankart",
   "pansuman",
   "pantufla",
   "papatya",
@@ -1396,6 +1415,7 @@
   "rejisör",
   "reklam",
   "repertuvar",
+  "replik",
   "restoran",
   "robot",
   "rol",
@@ -1411,6 +1431,7 @@
   "salça",
   "sanat",
   "sandviç",
+  "saniye",
   "sarhoş",
   "saye",
   "serbest",
@@ -1456,6 +1477,7 @@
   "terlik",
   "terzi",
   "tesadüf",
+  "tetkik",
   "tevafuk",
   "tezkere",
   "teşekkür",
@@ -1504,7 +1526,9 @@
   "çapkın",
   "çapulcu",
   "çarşamba",
+  "çarşı",
   "çay",
+  "çeyrek",
   "çikolata",
   "çil yavrusu gibi dağılmak",
   "çile",
@@ -1583,6 +1607,7 @@
   "faust",
   "fehim-pasa-konagi-rasim-baba",
   "ferhad-ile-sirin-ferhad",
+  "ferhad-ile-sirin-mehmene-banu",
   "ferhat-ile-sirin-mehmene-banu",
   "figaro-nun-dugunu-figaro",
   "firtina-caliban",
@@ -2880,6 +2905,46 @@
     "mendirek",
     "mandıra"
    ]
+  },
+  "√dqq": {
+   "kok": "√dqq (inceltmek, ufalamak)",
+   "kelimeler": [
+    "dakika",
+    "dakik",
+    "dikkat",
+    "tetkik"
+   ]
+  },
+  "√ṯny": {
+   "kok": "√ṯny (ikilemek, katlamak)",
+   "kelimeler": [
+    "saniye",
+    "istisna"
+   ]
+  },
+  "√drs": {
+   "kok": "√drs (aşınmak; tekrar ederek öğrenmek)",
+   "kelimeler": [
+    "ders",
+    "medrese",
+    "müderris"
+   ]
+  },
+  "čahār": {
+   "kok": "čār / čahār (dört)",
+   "kelimeler": [
+    "çarşı",
+    "çeyrek"
+   ]
+  },
+  "khártēs": {
+   "kok": "khártēs (papirüs yaprağı)",
+   "kelimeler": [
+    "kart",
+    "karton",
+    "harita",
+    "pankart"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -2899,6 +2964,7 @@
   "hitabet nedir",
   "kadın tiratları",
   "kalem egzersizi",
+  "kayıtta sesim neden farklı",
   "kelime kökeni",
   "kendini tanıtma",
   "komik tiratlar",
