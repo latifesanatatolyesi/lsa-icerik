@@ -1,0 +1,91 @@
+{
+ "tarih": "2026-12-24",
+ "incelenen": [
+  "fırtına",
+  "pusula",
+  "iskele",
+  "alabanda",
+  "fora",
+  "mayna",
+  "dümen",
+  "halat",
+  "sünger",
+  "fener",
+  "fenomen",
+  "fantezi",
+  "liman",
+  "lodos",
+  "poyraz",
+  "bora",
+  "talaz",
+  "gönder",
+  "mendirek",
+  "mandıra",
+  "dakika",
+  "dakik",
+  "dikkat",
+  "tetkik",
+  "saniye",
+  "istisna",
+  "ders",
+  "medrese",
+  "müderris",
+  "çarşı",
+  "çeyrek",
+  "kart",
+  "karton",
+  "harita",
+  "pankart",
+  "makyaj",
+  "replik",
+  "koro",
+  "akrobat",
+  "pandomim",
+  "mimik",
+  "kamera",
+  "kamara",
+  "arena",
+  "fuaye",
+  "kumpanya",
+  "sirk",
+  "skeç",
+  "mikrofon",
+  "balkon"
+ ],
+ "bulgular": [
+  {
+   "kelime": "koreografi",
+   "adres": "koreografi",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "24 Aralık'ta eklenen koro için “khorós” ailesi açıldı, ancak aile şimdilik yalnız koro'dan oluşuyor. Sitede 18 Aralık'tan beri bulunan koreografi de aynı kökten gelir: Yunanca khoreía “toplu dans” kelimesi khorós “halka dansı, dans yeri” kelimesinden türemiştir (koro kaydının hikâyesi de bunu söylüyor). koreografi kaydının aile alanı boş olduğu için iki kelime sitede birbirine bağlanmıyor. koreografi eski bir kayıt olduğundan düzeltme panelden yapılmalı.",
+   "oneri": "koreografi kaydının aile alanına “khorós” yazılsın (akraba listesinde koro zaten var).",
+   "kaynaklar": [
+    "Etymonline, “choreography” ve “chorus” (Yun. khoreia “dans” < khoros “halka dansı, dans yeri”)",
+    "LSA Sözlük, “koreografi” kaydı (gelen/2026-12-18.json; aile boş, kok: khoreía) ve “koro” kaydı (gelen/2026-12-24.json; aile: khorós)"
+   ],
+   "alanlar": {
+    "aile": "khorós"
+   }
+  },
+  {
+   "kelime": "koro",
+   "adres": "koro",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "koro kaydının akraba listesinde orkestra da “akraba” olarak gösterilmiş. Oysa orkestra aynı kökten değildir: Yunanca orkhḗstra “koronun dans ettiği alan”, orkhéomai “dans etmek” fiilinden gelir (sitedeki orkestra kaydının kökü de böyle verilmiş); khorós ile anlam bağı var, kök bağı yok. Kaydın hikâyesi bunu doğru anlatıyor (“başka bir ‘dans’ kelimesinden”), ama akraba listesi okuru aynı aileden sanmaya yöneltiyor.",
+   "oneri": "Akraba listesinden orkestra çıkarılsın; koreografi ve yabancı dillerdeki karşılıklar kalsın. Orkestra bağı istenirse hikâyede anlam bağı olarak kalabilir.",
+   "kaynaklar": [
+    "Etymonline, “orchestra” (Yun. orkhēstra < orkheisthai “dans etmek”) ve “chorus”",
+    "LSA Sözlük, “orkestra” kaydı (gelen/2026-12-12.json; kok: orkhéomai)"
+   ],
+   "alanlar": {
+    "akraba": [
+     "koreografi (Yun. khoreía “toplu dans”)",
+     "İngilizce chorus, choir; Fransızca chœur"
+    ]
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-24.json"
+}
