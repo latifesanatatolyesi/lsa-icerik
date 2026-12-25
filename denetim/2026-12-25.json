@@ -1,0 +1,169 @@
+{
+ "tarih": "2026-12-25",
+ "incelenen": [
+  "hekim",
+  "hakem",
+  "mahkeme",
+  "hükûmet",
+  "âlem",
+  "alâmet",
+  "muallim",
+  "allame",
+  "melodi",
+  "rapsodi",
+  "senfoni",
+  "korsan",
+  "kurye",
+  "konkur",
+  "koridor",
+  "hesap",
+  "muhasebe",
+  "hasbihâl",
+  "sos",
+  "salamura",
+  "espri",
+  "nükte",
+  "nüktedan",
+  "nokta",
+  "monolog",
+  "diyalog",
+  "mizah",
+  "mizaç",
+  "maydanoz",
+  "dolar",
+  "maymun",
+  "yemin",
+  "Yemen",
+  "mahal",
+  "mahalle",
+  "kervan",
+  "karavan",
+  "kervansaray",
+  "tarif",
+  "tarife",
+  "maarif",
+  "marifet",
+  "pabuç",
+  "muhabbet",
+  "mahbup",
+  "mektep",
+  "kütüphane",
+  "kitabe",
+  "bakkal",
+  "mısır"
+ ],
+ "bulgular": [
+  {
+   "kelime": "hekim",
+   "adres": "hekim",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincirin son adımı “hekim “tabip” (Akşam gazetesi, 1930)” biçiminde, “tabip” anlamının ya da kelimenin 1930’da ortaya çıktığı izlenimini veriyor. Oysa kaynak alanındaki not da 1930’un yalnız hakîm/hekim yazım ayrımının belirginleştiği tarih olduğunu söylüyor; “tabip” anlamındaki kelime Osmanlıcada yüzyıllarca kullanıldı (hekimbaşı makamı gibi).",
+   "oneri": "Son adımı yazım ayrımını belirtecek biçimde düzelt.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “hekim” maddesi (kayıttaki kaynak notu: ayrımın harf devriminden önce belirgin olmaması, Akşam 1930)",
+    "TDV İslâm Ansiklopedisi, “Hekimbaşı” maddesi"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Aramice-Süryanice",
+      "ḥākām “bilge, âlim”"
+     ],
+     [
+      "Arapça",
+      "ḥakīm “hikmet sahibi, bilge, filozof, tabip”"
+     ],
+     [
+      "Karahanlı Türkçesi",
+      "hakīm (Kutadgu Bilig, 1069)"
+     ],
+     [
+      "Türkiye Türkçesi",
+      "hekim “tabip” (ayrı yazım olarak Latin harfleriyle; Akşam gazetesi, 1930)"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "kervan",
+   "adres": "kervan",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincirde Rabguzî’nin Kısasü'l-Enbiya’sı (1310) “Eski Türkçe” adımı olarak verilmiş. Türkoloji terminolojisinde “Eski Türkçe” Göktürk ve Uygur dönemini (yaklaşık 13. yüzyıl öncesi) anlatır; Kısasü'l-Enbiya Harezm Türkçesiyle yazılmış bir eserdir.",
+   "oneri": "Dönem etiketini “Harezm Türkçesi” yap.",
+   "kaynaklar": [
+    "TDV İslâm Ansiklopedisi, “Kısasü'l-Enbiyâ” ve “Rabgūzî” maddeleri",
+    "Nişanyan Sözlük, “kervan” maddesi (ilk tanıklık Rabguzî, 1310)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Orta Farsça",
+      "kārawān “seferdeki askerî birlik, kervan”"
+     ],
+     [
+      "Farsça",
+      "kārvān / kārbān “kervan, kafile”"
+     ],
+     [
+      "Harezm Türkçesi",
+      "kervan (Rabguzî, Kısasü'l-Enbiya, 1310)"
+     ],
+     [
+      "Türkçe",
+      "kervan"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "mahbup",
+   "adres": "mahbup",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincirde Nehcü'l-Ferâdîs (1358) “Eski Türkçe” olarak etiketlenmiş; eser Harezm Türkçesiyledir. Ayrıca hikâyenin son cümlesi aynı kökün “seveni” de anlattığını söylüyor, ama sayılan üç kelimeden hiçbiri “seven” anlamında değil: muhabbet “sevgi”, mahbup “sevilen”, ahbap “sevilen dostlar” (ḥabīb’in çoğulu).",
+   "oneri": "Dönem etiketini “Harezm Türkçesi” yap; son cümlede “seveni” yerine “sevileni (mahbup)” yaz.",
+   "kaynaklar": [
+    "TDV İslâm Ansiklopedisi, “Nehcü'l-Ferâdîs” maddesi",
+    "Nişanyan Sözlük, “mahbup” ve “ahbap” maddeleri"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Arapça",
+      "ḥabba “sevdi” (√ḥbb)"
+     ],
+     [
+      "Arapça",
+      "maḥbūb “sevilen, sevgili” (mafʿūl kalıbı)"
+     ],
+     [
+      "Harezm Türkçesi",
+      "mahbup (Nehcü'l-Ferâdîs, 1358)"
+     ],
+     [
+      "Türkçe",
+      "mahbup"
+     ]
+    ],
+    "hikaye": "<p><strong>Mahbup</strong> bugün gündelik dilde pek duyulmaz; ama Divan şiirinin, şarkı sözlerinin ve eski romanların kalbinde yaşar. Kelime Arapça <em>maḥbūb</em> biçiminden gelir ve “sevilen, sevgili” demektir. Arapçada <em>mafʿūl</em> kalıbı, bir fiilden “o işe uğrayan” anlamında edilgen bir sıfat yapar: <em>katala</em> “öldürdü”den <em>maktūl</em> “öldürülen”, <em>kataba</em> “yazdı”dan <em>mektūb</em> “yazılan”, <em>ḥabba</em> “sevdi”den <em>maḥbūb</em> “sevilen”.</p><p>Bu kalıbı fark edince Türkçedeki pek çok kelime birden aydınlanır: <em>mektup</em> “yazılmış şey”, <em>meşhur</em> “tanınmış”, <em>mahbup</em> “sevilmiş”. Nişanyan Sözlük kelimenin Türkçedeki ilk tanıklığını 1358 tarihli Nehcü'l-Ferâdîs'te gösterir. Kelimenin dişil biçimi <em>mahbube</em> de vardır ve kadın sevgili için kullanılmıştır.</p><p>Divan şiirinde mahbup, çoğu zaman yüzü aya, boyu servi ağacına, kaşı yaya benzetilen idealize edilmiş güzeldir. Aynı kökten gelen <em>muhabbet</em> sevginin kendisi, <em>ahbap</em> ise sevilen dostlardır. Üçünü yan yana koyunca Arapçanın kök sisteminin nasıl çalıştığını görürsün: Aynı üç ünsüz, farklı kalıplara girerek sevginin kendisini (muhabbet), sevileni (mahbup) ve sevilen dostların topluluğunu (ahbap) anlatır.</p>"
+   }
+  },
+  {
+   "kelime": "nükte",
+   "adres": "nukte",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "Lane’in Arapça sözlüğüne göre nakata, özellikle düşünceli ya da dalgın bir kişinin değnekle yeri dürterek iz bırakmasıdır; nukta önce bu iz, benek anlamındadır, “ince nokta, incelikli düşünce, zekice söz” anlamları buradan gelişir. Hikâyedeki “tek bir dürtüş” yorumunu somut bir görüntüyle zenginleştirir.",
+   "oneri": "Hikâyenin ilk paragrafının sonuna Lane’e dayanan bir cümle ekle.",
+   "kaynaklar": [
+    "E. W. Lane, Arabic-English Lexicon, n-k-t (نكت) maddesi"
+   ],
+   "alanlar": {
+    "hikaye": "<p><strong>Nükte</strong> kelimesinin içinde küçük bir iğne saklıdır. Nişanyan Sözlük'e göre kelime Arapça <em>nukta(t)</em> “şaka, zekâ inceliği” kelimesinden gelir ve √nkt kökündeki <em>nakata</em> “sivri bir şeyle dürtmek, dokunmak” fiiline bağlanır. Kelimenin kalıbı (fuʿla) Arapçada bir eylemin tek bir kez yapılmasını anlatır; yani nükte, kelimenin tam anlamıyla “tek bir dürtüş”tür. Lane’in Arapça sözlüğü daha da canlı bir resim verir: <em>nakata</em>, düşünceli bir kişinin elindeki değnekle yeri dürterek iz bırakmasıdır; <em>nukta</em> da önce bu tür bir iz, bir benek demektir. Anlam oradan “ince bir nokta, incelikli düşünce” ve sonunda “zekice söz”e kaymıştır.</p><p>Bu, iyi bir nükteyi çok iyi anlatır: Uzun bir açıklama değil, karşısındakini hafifçe dürten, bir anlık ve keskin bir dokunuş. Türkçede kelime çok erken görülür; Nişanyan ilk kaydı 1354 tarihli <em>Süheyl ü Nevbahar</em> çevirisinde, ardından Mercimek Ahmed'in <em>Kâbusnâme</em> çevirisinde (1432) gösterir.</p><p>Şaşırtıcı bir ayrıntı daha var: <em>Nükte</em> ile <em>nokta</em> birbirine çok benzese de Nişanyan bunları ayrı köklerden gösterir. Nükte √nkt kökünden gelirken nokta √nqṭ kökünden ve Aramiceden gelir. İkisinin de temelinde “sivri bir şeyle dokunmak, delmek” gibi bir hareket bulunması ise ilginç bir rastlantıdır. Nükte yapmayı bilen kişiye bu yüzden <em>nüktedan</em> denir.</p>"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-25.json"
+}
