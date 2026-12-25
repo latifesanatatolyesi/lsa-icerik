@@ -712,6 +712,14 @@
   {
    "slug": "yabanci-isimler-nasil-okunur",
    "baslik": "Yabancı İsimler Nasıl Okunur? Ekler ve Telaffuz Rehberi"
+  },
+  {
+   "slug": "konservatuvar-sinavina-ne-giyilir",
+   "baslik": "Konservatuvar Sınavına Ne Giyilir? 6 Adımlı Rehber"
+  },
+  {
+   "slug": "spiker-gibi-konusmak",
+   "baslik": "Spiker Gibi Konuşmak İçin 8 Adım: Haber Okuma Tekniği"
   }
  ],
  "tiratlar": [
@@ -750,6 +758,7 @@
   "Elektra (Sophokles) | Elektra | Sophokles",
   "Eski Fotoğraflar (Erkek) | Erkek | Dinçer Sümer",
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
+  "Eşeğin Gölgesi (Mansur) | Mansur | Haldun Taner",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
@@ -771,6 +780,7 @@
   "Hastalık Hastası (Argan) | Argan | Molière",
   "Hayvanat Bahçesi Masalı (Jerry) | Jerry | Edward Albee",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
+  "Hizmetçiler (Solange) | Solange | Jean Genet",
   "Horace (Camille) | Camille | Pierre Corneille",
   "Hortlaklar | Bayan Alving (Helene Alving) | Henrik İbsen",
   "Hürrem Sultan | Hürrem | Orhan Asena",
@@ -830,6 +840,7 @@
   "Nemrut | Gülşah Banda",
   "On İkinci Gece (Malvolio) | Malvolio | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
+  "Othello (Desdemona) | Desdemona | William Shakespeare",
   "Othello (Emilia) | Emilia | William Shakespeare",
   "Othello | Othello | William Shakespeare",
   "Peer Gynt (Soğan) | Peer Gynt | Henrik İbsen",
@@ -861,6 +872,7 @@
   "V. Henry | Kral Henry | William Shakespeare",
   "VI. Henry, 1. Bölüm (Jeanne) | Jeanne (Joan La Pucelle) | William Shakespeare",
   "VIII. Henry (Kraliçe Katherine) | Kraliçe Katherine | William Shakespeare",
+  "VIII. Henry (Wolsey) | Kardinal Wolsey | William Shakespeare",
   "Vanya Dayı (Astrov) | Astrov | Anton Çehov",
   "Vanya Dayı (Voynitski) | Voynitski (Vanya Dayı) | Anton Çehov",
   "Vanya Dayı (Yelena) | Yelena Andreyevna | Anton Çehov",
@@ -902,6 +914,7 @@
   "Atlının Şarkısı | Federico García Lorca",
   "Ayrılış | Orhan Veli Kanık",
   "Aysel Git Başımdan | Attilâ İlhan",
+  "Açsam Rüzgâra | Orhan Veli Kanık",
   "Açık Deniz | Yahya Kemal Beyatlı",
   "Balıkçılar | Tevfik Fikret",
   "Bana Seni Gerek Seni | Yunus Emre",
@@ -974,6 +987,7 @@
   "O Belde | Ahmet Haşim",
   "O İyi Geceye Uysalca Girme | Dylan Thomas",
   "Okuyan Bir İşçinin Soruları | Bertolt Brecht",
+  "Olvido | Ahmet Muhip Dıranas",
   "Otopsikografi | Fernando Pessoa",
   "Otuz Beş Yaş | Cahit Sıtkı Tarancı",
   "Otuz Üç Kurşun | Ahmed Arif",
@@ -990,9 +1004,11 @@
   "Sisler Bulvarı | Attilâ İlhan",
   "Sizi Sevdim | Aleksandr Puşkin",
   "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
+  "Son Buluşmanın Şarkısı (Песня последней встречи) | Anna Ahmatova",
   "Sonbahar Günü | Rainer Maria Rilke",
   "Sonbahar Şarkısı | Paul Verlaine",
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
+  "Sone 130 (Sevgilimin gözleri hiç de güneşe benzemez) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
@@ -1064,7 +1080,9 @@
   "alarm",
   "alkol",
   "alkış",
+  "allame",
   "altmış",
+  "alâmet",
   "amatör",
   "aptal",
   "arefe",
@@ -1198,17 +1216,21 @@
   "günah keçisi",
   "günaydın",
   "gıdı",
+  "hakem",
   "hakikaten",
   "halat",
   "halis",
   "harita",
+  "hasbihâl",
   "hasım",
   "hayal",
   "hayâ",
   "hazine",
   "haziran",
+  "hekim",
   "hergele",
   "herkes",
+  "hesap",
   "hile-i hud'a",
   "hindi",
   "his",
@@ -1220,6 +1242,7 @@
   "husumet",
   "husus",
   "hususi",
+  "hükûmet",
   "hısım",
   "ifade",
   "ihtiyar",
@@ -1283,10 +1306,13 @@
   "konak",
   "kondüktör",
   "kongre",
+  "konkur",
   "konuk",
   "koreografi",
+  "koridor",
   "korna",
   "koro",
+  "korsan",
   "kostüm",
   "kovboy",
   "kovuk",
@@ -1302,6 +1328,7 @@
   "kumbara",
   "kumpanya",
   "kuple",
+  "kurye",
   "kuzen",
   "kâtip",
   "kâğıt",
@@ -1336,6 +1363,7 @@
   "mahal",
   "mahalle",
   "mahbup",
+  "mahkeme",
   "mahsur",
   "mahsus",
   "mahzun",
@@ -1355,6 +1383,7 @@
   "medrese",
   "mektep",
   "mektup",
+  "melodi",
   "mendil",
   "mendirek",
   "meret",
@@ -1371,9 +1400,11 @@
   "mizansen",
   "moron",
   "moruk",
+  "muallim",
   "muhabbet",
   "muhabere",
   "muharebe",
+  "muhasebe",
   "muhatap",
   "muhtar",
   "mumya",
@@ -1444,6 +1475,7 @@
   "puding",
   "pusula",
   "rage bait",
+  "rapsodi",
   "referans",
   "regaip",
   "rejisör",
@@ -1460,6 +1492,7 @@
   "sakarin",
   "sakız",
   "salam",
+  "salamura",
   "salata",
   "salep",
   "salça",
@@ -1468,6 +1501,7 @@
   "saniye",
   "sarhoş",
   "saye",
+  "senfoni",
   "serbest",
   "serlevha",
   "serseri",
@@ -1479,6 +1513,7 @@
   "silüet",
   "sirk",
   "skeç",
+  "sos",
   "soyka",
   "standart",
   "stat",
@@ -1560,6 +1595,7 @@
   "zımbırtı",
   "zırnık",
   "zıvana",
+  "âlem",
   "çapkın",
   "çapulcu",
   "çarşamba",
@@ -1639,6 +1675,7 @@
   "dona-rosita-la-soltera-rosita",
   "dugun-sarkisi-kadin",
   "elektra-sophokles",
+  "esegin-golgesi-mansur",
   "eski-fotograflar-erkek",
   "eski-fotograflar-kadin",
   "evlenme-agafya-tihonovna",
@@ -1673,6 +1710,7 @@
   "herkesin-bildigi-sirlar-kadin",
   "hircin-kiz-katherina",
   "hircin-kiz-petruchio",
+  "hizmetciler-solange",
   "horace-camille",
   "hortlaklar-bayan-alving-helene-alving",
   "hurrem-sultan",
@@ -1750,6 +1788,7 @@
   "on-ikinci-gece-malvolio",
   "on-ikinci-gece-viola",
   "othello",
+  "othello-desdemona",
   "othello-emilia",
   "othello-iago",
   "peer-gynt-sogan",
@@ -1795,6 +1834,7 @@
   "verona-nin-iki-beyefendisi-launce",
   "vi-henry-1-bolum-jeanne-jeanne-joan-la-pucelle",
   "viii-henry-kralice-katherine",
+  "viii-henry-wolsey-kardinal-wolsey",
   "visne-bahcesi-lopahin",
   "visne-bahcesi-ranevskaya",
   "visne-bahcesi-trofimov",
@@ -1996,7 +2036,9 @@
    "kelimeler": [
     "trajedi",
     "komedi",
-    "parodi"
+    "parodi",
+    "melodi",
+    "rapsodi"
    ]
   },
   "√fyd": {
@@ -2171,7 +2213,9 @@
    "kelimeler": [
     "salata",
     "salam",
-    "salça"
+    "salça",
+    "sos",
+    "salamura"
    ]
   },
   "phōnḗ": {
@@ -2179,7 +2223,8 @@
    "kelimeler": [
     "telefon",
     "fonetik",
-    "mikrofon"
+    "mikrofon",
+    "senfoni"
    ]
   },
   "bas-": {
@@ -2312,7 +2357,11 @@
   "√ʿlm": {
    "kok": "√ʿlm (bilmek)",
    "kelimeler": [
-    "malum"
+    "malum",
+    "âlem",
+    "alâmet",
+    "muallim",
+    "allame"
    ]
   },
   "√qtl": {
@@ -2479,7 +2528,11 @@
   "√ḥkm": {
    "kok": "√ḥkm (yargılamak, hükmetmek)",
    "kelimeler": [
-    "ahkâm"
+    "ahkâm",
+    "hekim",
+    "hakem",
+    "mahkeme",
+    "hükûmet"
    ]
   },
   "bastan": {
@@ -2816,7 +2869,11 @@
   "currere": {
    "kok": "currere (koşmak)",
    "kelimeler": [
-    "CV"
+    "CV",
+    "korsan",
+    "kurye",
+    "konkur",
+    "koridor"
    ]
   },
   "yarat-": {
@@ -3022,6 +3079,14 @@
    "kelimeler": [
     "bakkal"
    ]
+  },
+  "√ḥsb": {
+   "kok": "√ḥsb (saymak, hesaplamak)",
+   "kelimeler": [
+    "hesap",
+    "muhasebe",
+    "hasbihâl"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3046,6 +3111,7 @@
   "kelime kökeni",
   "kendini tanıtma",
   "komik tiratlar",
+  "konservatuvar sınavına ne giyilir",
   "konservatuvar sınavında sorulan sorular",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
@@ -3060,6 +3126,7 @@
   "ses titremesi",
   "ses ısıtma egzersizleri",
   "seslendirme nasıl yapılır",
+  "spiker gibi konuşmak",
   "sunum nasıl bitirilir",
   "sunuma nasıl başlanır",
   "sunumda soru cevap",
