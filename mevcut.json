@@ -720,6 +720,10 @@
   {
    "slug": "spiker-gibi-konusmak",
    "baslik": "Spiker Gibi Konuşmak İçin 8 Adım: Haber Okuma Tekniği"
+  },
+  {
+   "slug": "konusma-metni-nasil-yazilir",
+   "baslik": "Konuşma Metni Nasıl Yazılır? Kulağa Yazmanın 7 Kuralı"
   }
  ],
  "tiratlar": [
@@ -746,6 +750,7 @@
   "Bütün Oğullarım (Chris) | Chris Keller | Arthur Miller",
   "Cadı Kazanı (Abigail) | Abigail Williams | Arthur Miller",
   "Cadı Kazanı | John Proctor | Arthur Miller",
+  "Caligula | Caligula | Albert Camus",
   "Cesaret Ana ve Çocukları | B. Brecht",
   "Coriolanus (Sürgün) | Coriolanus (Caius Martius) | William Shakespeare",
   "Coriolanus (Volumnia) | Volumnia | William Shakespeare",
@@ -868,6 +873,7 @@
   "Tartuffe (Dorine) | Dorine | Molière",
   "Tartuffe | Orgon | Molière",
   "Taziye (Heja) | Heja | Murathan Mungan",
+  "Troilus ve Cressida (Cressida) | Cressida | William Shakespeare",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
   "V. Henry | Kral Henry | William Shakespeare",
   "VI. Henry, 1. Bölüm (Jeanne) | Jeanne (Joan La Pucelle) | William Shakespeare",
@@ -935,6 +941,7 @@
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
   "Bugün Pazar | Nâzım Hikmet Ran",
+  "Bursa'da Zaman | Ahmet Hamdi Tanpınar",
   "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Cımbızlı Şiir | Orhan Veli Kanık",
@@ -1027,6 +1034,7 @@
   "Yaşlandığında (When You Are Old) | W. B. Yeats",
   "Yelken | Mihail Lermontov",
   "Yine de Yükselirim (Still I Rise) | Maya Angelou",
+  "Yola Çıkıyorum Yapayalnız (Выхожу один я на дорогу…) | Mihail Lermontov",
   "Yolcu, Yol Yoktur (Caminante, no hay camino) | Antonio Machado",
   "Yüreğimde Ağlıyor (Il pleure dans mon cœur) | Paul Verlaine",
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
@@ -1150,7 +1158,9 @@
   "dirayet",
   "diva",
   "divan",
+  "diyalog",
   "dolap",
+  "dolar",
   "domates",
   "drama",
   "dumur",
@@ -1171,6 +1181,7 @@
   "enayi",
   "endaze",
   "erkete",
+  "espri",
   "estağfurullah",
   "evlat",
   "eylül",
@@ -1374,6 +1385,7 @@
   "marifet",
   "matine",
   "maval",
+  "maydanoz",
   "mayhoş",
   "maymun",
   "mayna",
@@ -1397,7 +1409,10 @@
   "mikrofon",
   "milat",
   "mimik",
+  "mizah",
   "mizansen",
+  "mizaç",
+  "monolog",
   "moron",
   "moruk",
   "muallim",
@@ -1437,8 +1452,11 @@
   "narsist",
   "nebat",
   "nezdinde",
+  "nokta",
   "nâkil",
   "nüans",
+  "nükte",
+  "nüktedan",
   "orkestra",
   "orkide",
   "ortopedik",
@@ -1662,6 +1680,7 @@
   "butun-ogullarim-chris-chris-keller",
   "cadi-kazani-abigail-abigail-williams",
   "cadi-kazani-john-proctor",
+  "caligula",
   "cesaret-ana-ve-cocuklari",
   "cimri-harpagon",
   "coriolanus-surgun-coriolanus-caius-martius",
@@ -1817,6 +1836,7 @@
   "tartuffe",
   "tartuffe-dorine",
   "taziye-heja",
+  "troilus-ve-cressida-cressida",
   "tut-elimden-rovni",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
@@ -3087,6 +3107,56 @@
     "muhasebe",
     "hasbihâl"
    ]
+  },
+  "spiritus": {
+   "kok": "spiritus (nefes, ruh)",
+   "kelimeler": [
+    "espri"
+   ]
+  },
+  "√nkt": {
+   "kok": "√nkt (sivri bir şeyle dürtmek)",
+   "kelimeler": [
+    "nükte",
+    "nüktedan"
+   ]
+  },
+  "√nqṭ": {
+   "kok": "√nqṭ (noktalamak) < Aram. √nqd (delmek, gagalamak)",
+   "kelimeler": [
+    "nokta"
+   ]
+  },
+  "lógos": {
+   "kok": "lógos (söz) < légō (söylemek)",
+   "kelimeler": [
+    "monolog",
+    "diyalog"
+   ]
+  },
+  "√mzḥ": {
+   "kok": "√mzḥ (şaka etmek)",
+   "kelimeler": [
+    "mizah"
+   ]
+  },
+  "√mzc": {
+   "kok": "√mzc (karıştırmak)",
+   "kelimeler": [
+    "mizaç"
+   ]
+  },
+  "Makedonía": {
+   "kok": "Makedonía (Makedonya)",
+   "kelimeler": [
+    "maydanoz"
+   ]
+  },
+  "Tal": {
+   "kok": "Tal (Alm. vadi)",
+   "kelimeler": [
+    "dolar"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3113,6 +3183,7 @@
   "komik tiratlar",
   "konservatuvar sınavına ne giyilir",
   "konservatuvar sınavında sorulan sorular",
+  "konuşma metni nasıl yazılır",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
   "mizansen nedir",

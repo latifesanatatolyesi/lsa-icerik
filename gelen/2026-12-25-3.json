@@ -1,0 +1,480 @@
+{
+ "tarih": "2026-12-25",
+ "ozet": "25 Aralık üçüncü paketi (1 yazı, 2 tirat, 2 şiir, 10 kelime). Yazı: 'Konuşma Metni Nasıl Yazılır?' (sunum ve iş iletişimi; giriş-gelişme-sonuç, kulak için yazmanın 7 kuralı, noktalama ve nefes, süre ölçümü, yazı dili/konuşma dili karşılaştırmalı örnek; uydurma kelime/dakika istatistiği yerine kişinin kendi hızını ölçmesi önerildi; dış kaynak tdk.gov.tr). Tiratlar: Shakespeare, Troilus ve Cressida, Cressida'nın I.2 sonundaki kısa yalnız konuşması (Project Gutenberg metninden LSA çevirisi, MIT metniyle karşılaştırıldı); Camus, Caligula, IV. Perde son sahnedeki ayna monoloğu (künye; çev. Ayberk Erkay, Can Yayınları 2015). Cevat Fehmi Başkut'un Paydos'u araştırıldı ama ana karakterin Murteza Bey olduğu ve doğrulanabilir bir tirat yeri bulunamadığı için alınmadı. Şiirler: Lermontov, 'Yola Çıkıyorum Yapayalnız' (Northwestern Üniversitesi sitesindeki Rusça metinden LSA çevirisi; ilk yayım yılı kaynaklarda 1841/1843 olarak ayrıştığı için yıl yazılmadı) ve Tanpınar, 'Bursa'da Zaman' (künye; Şiirler 1961, Bütün Şiirleri haz. İnci Enginün, Dergâh; hece 6+5 bilgisi DergiPark makalesinden). Üçüncü şiir için Edip Cansever 'Mendilimde Kan Sesleri' ve Ahmed Arif 'Unutamadığım' adaylarının kitap künyesi doğrulanamadığı için bu çalışmada şiir sayısı 2'de bırakıldı. Kelimeler (Nişanyan Sözlük ağırlıklı, Etymonline ile desteklendi): yeni √nkt ailesi (nükte, nüktedan), yeni lógos ailesi (monolog, diyalog), sık karıştırılan çift mizah/mizaç (ayrı aileler √mzḥ, √mzc), espri (spiritus), nokta (√nqṭ; nükte ile ayrı kök olduğu belirtildi), maydanoz (Makedonía), dolar (Tal). Instagram listesinde kalan kelimeler önceki çalışmalarda kökeni belirsiz bulunduğu için yine alınmadı. Nişanyan'ın 'dolar' maddesinin bir özetinde Joachimsthal 'Kutná Hora' olarak geçiyordu; bu hatalı göründüğü için metinde bilinen adı Jáchymov kullanıldı. diyalog için Nişanyan'da ayrı madde açılamadı; köken Etymonline'dan, Türkçe ilk kayıt tarihi verilmeden yazıldı. Hedefin kalanı (1 şiir) sonraki çalışmaya kaldı.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "konusma-metni-nasil-yazilir",
+   "title": "Konuşma Metni Nasıl Yazılır? Kulağa Yazmanın 7 Kuralı",
+   "anahtar": "konuşma metni nasıl yazılır",
+   "excerpt": "Konuşma metni nasıl yazılır? Giriş-gelişme-sonuç düzeni, kulak için yazmanın 7 kuralı, süre ölçümü ve örnek metinle adım adım rehber.",
+   "body": "<p><strong>Konuşma metni nasıl yazılır</strong> sorusunun kısa cevabı şu: Göz için değil, kulak için yaz. Kısa cümleler kur, her cümleye tek bir fikir yükle, önemli sözü cümlenin sonuna sakla ve metni yazarken değil, sesli okurken bitir. İyi bir konuşma metni okunduğunda değil, söylendiğinde güzeldir.</p>\n<p>Bu yazıda bir konuşma metnini sıfırdan nasıl kuracağını, yazdıktan sonra sesli okumayla nasıl düzelteceğini ve metni kâğıttan sahneye taşırken nelere dikkat edeceğini adım adım anlatıyoruz. Örnekler hem iş sunumlarına hem tören, mezuniyet ya da düğün gibi özel günlere uyarlanabilir.</p>\n<h2>Konuşma metni ile yazı metni arasındaki fark</h2>\n<p>Bir makaleyi okuyan kişi geri dönebilir, bir cümleyi ikinci kez okuyabilir, paragraf başlarına bakarak yolunu bulabilir. Dinleyicinin böyle bir şansı yoktur. Söz bir kez söylenir ve geçer. Bu yüzden konuşma metni, dinleyicinin kaybolmaması için tasarlanmalıdır.</p>\n<p>Derslerde en sık gördüğümüz hata, güzel yazılmış bir metni olduğu gibi okumaya çalışmaktır. Kâğıtta etkileyici duran uzun, iç içe geçmiş cümleler sesli okununca nefesi böler, vurguyu dağıtır ve dinleyiciyi yorar. Aşağıdaki tablo iki türün temel farkını özetliyor:</p>\n<table>\n<tr><th>Yazı metni</th><th>Konuşma metni</th></tr>\n<tr><td>Uzun ve yan cümleli yapılar kullanılabilir</td><td>Kısa, düz cümleler tercih edilir</td></tr>\n<tr><td>Tekrar kusur sayılır</td><td>Bilinçli tekrar, dinleyiciye yol gösterir</td></tr>\n<tr><td>Başlıklar ve paragraflar yolu gösterir</td><td>Sözlü işaretler yolu gösterir (\"İkinci konuya geçelim.\")</td></tr>\n<tr><td>Okur kendi hızında okur</td><td>Dinleyici konuşmacının hızına uyar</td></tr>\n<tr><td>Soyut kavramlar sayfada durabilir</td><td>Somut örnekler ve imgeler akılda kalır</td></tr>\n</table>\n<h2>Konuşma metninin bölümleri: giriş, gelişme, sonuç</h2>\n<p>Her konuşma metni üç bölümden oluşur, ama bu bölümlerin ağırlığı yazı metnindekinden farklıdır. Dinleyici en çok başı ve sonu hatırlar. Bu yüzden giriş ve sonuç, metnin en çok emek verilen kısımları olmalı.</p>\n<h3>Giriş: ilk otuz saniye</h3>\n<p>Girişte dinleyicinin dikkatini yakalar ve ona neden dinlemesi gerektiğini söylersin. Bir soru, kısa bir an, şaşırtıcı ama doğru bir bilgi ya da dinleyicinin kendi hayatından bir sahne iyi bir başlangıçtır. \"Bugün size … hakkında konuşacağım\" cümlesiyle açmak yerine konuyu doğrudan bir görüntüyle başlat. Açılış seçenekleri için <a href=\"yazi-sunuma-nasil-baslanir.html\">sunuma nasıl başlanır rehberimize</a> göz atabilirsin.</p>\n<h3>Gelişme: en çok üç ana fikir</h3>\n<p>Dinleyicinin aklında tutabileceği fikir sayısı sınırlıdır. On dakikalık bir konuşmada üç ana fikir genellikle yeterlidir. Her fikri bir iddia, bir örnek ve kısa bir bağlantı cümlesiyle kur. Fikirler arasında geçiş yaparken dinleyiciye nerede olduğunu söyle: \"Birinci noktamız buydu. Şimdi asıl zor kısma gelelim.\"</p>\n<h3>Sonuç: tek bir cümle bırak</h3>\n<p>Sonuç bölümü yeni bilgi eklemek için değil, ana mesajı mühürlemek için vardır. Konuşmanın başındaki soruya ya da görüntüye geri dönmek, dinleyiciye bir bütünlük duygusu verir. Son cümleyi önceden yaz ve ezberle; sahnede en son unutulması gereken şey odur. Kapanış teknikleri için <a href=\"yazi-sunum-nasil-bitirilir.html\">sunum nasıl bitirilir yazımızı</a> okuyabilirsin.</p>\n<h2>Kulak için yazmanın 7 kuralı</h2>\n<p>Konuşma metni hazırlarken aşağıdaki kurallar, metnin kâğıttan sese geçişini kolaylaştırır. Hepsini ilk taslakta uygulamak zorunda değilsin; ikinci okumada bu listeyle metni gözden geçir.</p>\n<ol>\n<li><strong>Bir cümle, bir fikir.</strong> Bir cümlede iki fikir varsa ikiye böl. \"Proje geç başladığı için bütçe aşıldı ve ekip yoruldu\" yerine \"Proje geç başladı. Bütçe aşıldı. Ekip yoruldu.\" Üç kısa cümle, üç ayrı vurgu demektir.</li>\n<li><strong>Önemli sözü sona sakla.</strong> Türkçede yüklem sondadır ve cümlenin ağırlığı oraya düşer. \"Bu yıl en büyük başarımız, müşteri sayısını ikiye katlamak oldu\" cümlesinde dinleyici beklentiyle sona kadar gelir.</li>\n<li><strong>Somut ol.</strong> \"Çok sayıda insan etkilendi\" yerine kimin, nasıl etkilendiğini anlat. Dinleyici bir yüz, bir yer, bir an gördüğünde dinlemeye devam eder.</li>\n<li><strong>Bilinçli tekrar kullan.</strong> Yazıda gereksiz sayılan tekrar, konuşmada omurga olur. Ana mesajını girişte, ortada ve sonda farklı biçimlerde söyle.</li>\n<li><strong>Telaffuzu zor kelimeleri ayıkla.</strong> Peş peşe gelen ünsüzler, uzun yabancı terimler ve kısaltmalar sahnede dili sürçtürür. Bir kelimeyi söylerken takılıyorsan daha sade bir eş anlamlısını ara.</li>\n<li><strong>Rakamları yuvarla ve resmet.</strong> Dinleyici \"yüzde 47,3\" gibi bir sayıyı tutamaz. Doğruluğu bozmadan \"neredeyse yarısı\" de ya da sayıyı bir karşılaştırmayla somutlaştır.</li>\n<li><strong>Kendi ağzınla yaz.</strong> Metni yazarken sesli söyle. Günlük hayatta kullanmadığın bir kelime sahnede de yabancı duracaktır.</li>\n</ol>\n<h2>Konuşma metni yazarken dikkat edilmesi gerekenler: noktalama ve nefes</h2>\n<p>Konuşma metninde noktalama işaretleri, okuyucu için olduğu kadar senin için de bir nota sistemi gibi çalışır. Virgül kısa bir duraksama, nokta bir nefes, paragraf sonu daha uzun bir es demektir. Bu nedenle noktalamayı <a href=\"https://tdk.gov.tr/\">TDK'nin yazım kılavuzuna</a> uygun yapmak, sahnede doğru yerde nefes almayı da kolaylaştırır.</p>\n<p>Metnin son hâlinde kendine özel işaretler de ekleyebilirsin:</p>\n<ul>\n<li>Vurgulanacak kelimelerin altını çiz.</li>\n<li>Uzun duraklamalar için satır sonuna eğik çizgi koy (/ kısa es, // uzun es).</li>\n<li>Hızlanman ya da yavaşlaman gereken bölümleri kenara not et.</li>\n<li>Seyirciye bakacağın anları küçük bir göz işaretiyle belirt.</li>\n</ul>\n<p>Nefes almanın doğru yerini bulmak için <a href=\"yazi-durak-ve-es-nerede-nefes-alinir.html\">durak ve es nerede nefes alınır yazımızdaki</a> egzersizleri metninin üzerinde uygulayabilirsin.</p>\n<h2>Konuşma metni kaç dakika sürer? Süreyi ölçmenin yolu</h2>\n<p>Bir metnin kaç dakika süreceği, kelime sayısından çok senin konuşma hızına bağlıdır. Herkesin doğal temposu farklıdır ve heyecan bu tempoyu çoğu zaman hızlandırır. Bu yüzden hazır bir formüle güvenmek yerine kendi hızını ölç:</p>\n<ol>\n<li>Metninin bir sayfasını rahat bir tempoda sesli oku ve süreyi tut.</li>\n<li>Aynı sayfayı dinleyiciye anlatıyormuş gibi, eslerle ve vurgularla bir kez daha oku. Bu ikinci süre gerçek konuşma süreni gösterir.</li>\n<li>Sayfa sayısıyla çarp ve üzerine soru, tepki ya da gülüşmeler için pay bırak.</li>\n</ol>\n<p>Sana verilen süreyi aşıyorsan metni hızlı okuyarak sığdırmaya çalışma; bir fikri çıkar. Hızlanan konuşma anlaşılırlığı düşürür. Sesli okumanı kaydedip temponu ve duraklamalarını görmek istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> kullanabilirsin.</p>\n<h2>Konuşma metni örneği: aynı fikrin iki hâli</h2>\n<p>Bir yıl sonu toplantısında ekibe teşekkür eden bir yöneticiyi düşün. Önce yazı diliyle kurulmuş bir paragraf:</p>\n<blockquote><p>Bu yıl, piyasa koşullarının getirdiği zorluklara ve yaşanan personel değişikliklerine rağmen, ekibimizin gösterdiği özveri ve uyum sayesinde hedeflerimizin büyük bölümüne ulaşmış bulunmaktayız.</p></blockquote>\n<p>Şimdi aynı fikir, kulak için yazılmış hâliyle:</p>\n<blockquote><p>Bu yıl kolay geçmedi. Piyasa zorladı. Aramızdan ayrılan arkadaşlarımız oldu. Ama biz hedeflerimizin çoğuna ulaştık. Bunu tek bir şeye borçluyuz: bu odadaki insanlara.</p></blockquote>\n<p>İkinci metinde cümleler kısa, her biri tek bir fikir taşıyor ve en önemli söz (\"bu odadaki insanlara\") en sonda duruyor. Ayrıca konuşmacının ses tonunu değiştirebileceği, durup seyirciye bakabileceği doğal boşluklar var.</p>\n<h2>Metni yazdıktan sonra: prova ve sahneye hazırlık</h2>\n<p>Konuşma metni ilk taslakla bitmez. Asıl düzeltme sesli okumada yapılır. Metni en az üç kez sesli oku: ilkinde takıldığın kelimeleri, ikincisinde gereksiz cümleleri, üçüncüsünde vurgu ve esleri işaretle.</p>\n<p>Metni kelimesi kelimesine ezberlemek zorunda değilsin. Giriş ve sonuç cümlelerini ezberle, aradaki bölümler için anahtar kelimelerden oluşan küçük notlar hazırla. Böylece hem metne bağlı kalır hem de dinleyiciyle göz teması kurabilirsin. Konuşurken \"eee\" ve \"şey\" gibi kelimelerle boşluk dolduruyorsan <a href=\"yazi-dolgu-kelimeleri-eee-demeyi-birakmak.html\">dolgu kelimelerini bırakma yazımız</a> işine yarayacaktır.</p>\n<p>Atölyemizde her öğrencinin metni ve sesi farklı olduğu için herkese aynı reçeteyi vermiyoruz. <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitiminde</a> kendi metinlerin üzerinde nefes, vurgu ve tonlamayla çalışıyor, metni senin sesine göre yeniden kuruyoruz. Bir sunuma, bir törene ya da önemli bir konuşmaya hazırlanıyorsan <a href=\"kayit.html\">kayıt sayfamızdan</a> bize ulaşabilirsin.</p>\n<h2>Sık sorulan sorular</h2>\n<h3>Konuşma metni nasıl başlar?</h3>\n<p>Dinleyicinin dikkatini çeken bir soru, kısa bir an ya da somut bir görüntüyle başlar. \"Bugün size … anlatacağım\" gibi kalıp cümleler yerine doğrudan konunun kalbine giren bir açılış daha etkilidir.</p>\n<h3>Konuşma metni ile hitabet metni aynı şey mi?</h3>\n<p>Hitabet, topluluğa hitap ederek konuşma sanatının genel adıdır; konuşma metni ise bu konuşmanın yazılı hazırlığıdır. Her hitabet bir metinle hazırlanmaz, ama iyi hazırlanmış bir metin hitabeti güçlendirir.</p>\n<h3>Konuşma metni ezberlenmeli mi?</h3>\n<p>Kelimesi kelimesine ezber çoğu zaman konuşmayı mekanikleştirir. Giriş ve sonuç cümlelerini ezberlemek, ara bölümler için anahtar kelime notları kullanmak daha doğal bir sunum sağlar.</p>\n<h3>Konuşma metninde \"siz\" mi \"sen\" mi kullanılmalı?</h3>\n<p>Bu, dinleyiciye ve ortama bağlıdır. Resmî bir törende \"siz\", samimi bir toplulukta \"sen\" uygun olabilir. Önemli olan, metin boyunca aynı hitabı tutarlı biçimde kullanmaktır.</p>\n<h3>Konuşma metnini yapay zekâya yazdırmak doğru mu?</h3>\n<p>Fikir toplamak ya da bir taslak çıkarmak için yardım alabilirsin, ama metin sonunda senin ağzından çıkacak. Taslağı mutlaka sesli okuyup kendi kelimelerinle yeniden yazmalısın; dinleyici, konuşmacının kendine ait olmayan cümleleri kolayca fark eder.</p>",
+   "kapak": "gorsel/konusma-metni-nasil-yazilir.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Troilus ve Cressida (Cressida)",
+   "karakter": "Cressida",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Troilus and Cressida (yaklaşık 1602 yazıldı; ilk kez 1609 Quarto'da basıldı, ardından 1623 First Folio'da yer aldı). Tirat I. Perde 2. Sahne'nin sonundadır: Pandarus'un sahneden çıkmasının ardından Cressida'nın yalnız söylediği on dört dizelik konuşma (“Words, vows, gifts, tears, and love's full sacrifice” ile başlar). Çeviri, Project Gutenberg'in The Complete Works of William Shakespeare metninden dize dize yapılmış, sahne düzeni MIT'nin The Complete Works of William Shakespeare metniyle (shakespeare.mit.edu) karşılaştırılmıştır. Özgün metin uyaklı beyitlerden oluşur; çeviri anlamı korumayı öne alır, uyağı korumaz. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Truva'da savaş sürmektedir. Cressida'nın amcası Pandarus, savaştan dönen Truvalı komutanları yeğeniyle birlikte izlerken Prens Troilus'u durmadan över ve Cressida'yı ona yakınlaştırmaya çalışır. Cressida bütün sahne boyunca amcasıyla alay eder, Troilus'a ilgisizmiş gibi davranır. Troilus'un uşağı gelip Pandarus'u çağırınca Cressida yalnız kalır ve ilk kez gerçek duygusunu açık eder.",
+   "ipucu": "Bu kısa konuşmanın bütün gücü, sahne boyunca saklanan duygunun bir anda yüzeye çıkmasındadır. İlk dizeyi hâlâ amcasının arkasından gülümseyerek, sayar gibi söyle; “Oysa ben Troilus'ta…” ile maskeyi indir ve sesini yumuşat. “Yine de uzak duruyorum.” cümlesinden önce kısa bir es ver: Bu bir karardır. Ortadaki genel yargıları (kadınlar, erkekler, aşk) vaaz gibi değil, kendini ikna eden bir aklın hızıyla oku. “Ele geçen buyurur…” dizesini iki yarıya bölerek, karşıtlığı tonla göster. Son iki dizede ses alçalsın; Cressida duygusunu seyirciye itiraf ederken bile gizlemeye yemin ediyor.",
+   "metin": "<p>Sözler, yeminler, armağanlar, gözyaşları, aşkın bütün adakları…<br>Hepsini bir başkasının aracılığıyla sunuyor bana;<br>Oysa ben Troilus'ta, Pandarus'un övgü aynasında<br>Görünebilecek olanın bin katını görüyorum.<br>Yine de uzak duruyorum. Kadınlar, kur yapılırken melektir:<br>Ele geçen şey bitmiştir; sevincin ruhu peşinde koşmaktadır.<br>Bunu bilmeyen sevgili kadın hiçbir şey bilmiyor demektir:<br>Erkekler ele geçirmedikleri şeye değerinden fazla paha biçer.<br>Hiçbir kadın yoktur ki elde edilmiş bir aşkı<br>Arzunun yalvardığı günlerdeki kadar tatlı bulmuş olsun.<br>Bu yüzden aşktan şu dersi çıkarıp öğretiyorum:<br>Ele geçen buyruk altındadır; ele geçmeyene yalvarılır.</p><p>Öyleyse yüreğim ne kadar sağlam bir sevgi taşırsa taşısın,<br>Bunun hiçbir izi gözlerimden görünmeyecek.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Caligula",
+   "karakter": "Caligula",
+   "yazar": "Albert Camus",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Ayberk Erkay (Can Yayınları)",
+   "kaynak": "Albert Camus, Caligula. Oyun 1938'de yazılmaya başlandı, ilk kez Mayıs 1944'te Gallimard tarafından Le Malentendu ile birlikte basıldı; ilk sahnelenişi 26 Eylül 1945'te Paris'te Théâtre Hébertot'da, Paul Œttly'nin yönetiminde, Caligula rolünde Gérard Philipe ile oldu. Tirat, oyunun dört perdelik son biçiminde IV. Perde'nin son sahnesindeki (14. sahne) aynanın karşısındaki yalnız konuşmadır. Türkçesi: Albert Camus, Caligula (Bütün Oyunları 2), çeviren Ayberk Erkay, Can Yayınları, İstanbul (2015 baskısı). Camus 1960'ta öldüğü için oyun telifli; metin girilmemiştir, çalışmak için yayımlanmış çeviriye başvurun.",
+   "baglam": "Sevdiği kız kardeşi Drusilla'nın ölümünden sonra genç imparator Caligula, dünyanın anlamsızlığıyla yüzleşmiş ve mantığını sonuna kadar götürerek çevresine dehşet saçan bir mutlak özgürlük denemesine girişmiştir. Soylular ve şairler ona karşı birleşmiş, bir suikast hazırlanmaktadır. Caligula bunu bilir ve engellemez. Son sahnede yanındaki son insan olan Caesonia'yı da öldürür ve aynanın karşısında yalnız kalır; kendi yansımasıyla hesaplaşırken dışarıdan suikastçıların sesleri yaklaşır.",
+   "ipucu": "Bu konuşma bir delilik sahnesi gibi oynanırsa düzleşir; Caligula burada en berrak hâlindedir. Aynayı bir partner gibi kullan: Yansımana bazen “sen” diye seslen, bazen onunla “biz” olarak birleş, bu geçişi bedenle ve mesafeyle göster. Korku ile meydan okuma arasında gidip gel; nefesin sıkışsın ama sesin dağılmasın. Gülme ile soluk soluğa kalma arasındaki karşıtlık sahnenin temel ritmidir. Aynayı kırma anını önceden işaretle ve orada sesi kesin bir kararla yükselt. Metni yayımlanmış çeviriden çalış; sınavda kullanacağın çeviriyi jüriye belirtmeyi unutma.",
+   "metin": "",
+   "_yazar_olum": 1960
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Yola Çıkıyorum Yapayalnız (Выхожу один я на дорогу…)",
+   "sair": "Mihail Lermontov",
+   "yil": "1841",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Mihail Yuryeviç Lermontov, “Выхожу один я на дорогу…”. Şiir, Lermontov'un 1841 baharında Kafkasya'daki alayına dönüş yolculuğu sırasında yazdığı kabul edilen son şiirlerindendir; şairin defterinde bulunmuş ve Otečestvennye Zapiski dergisinde yayımlanmıştır. Beş dörtlükten oluşur; özgünü beş ayaklı trokeyle ve çapraz uyakla yazılmıştır. Rusça metin, Northwestern Üniversitesi'nin Rusça öğretim sitesindeki metinden (max.mmlc.northwestern.edu) dize dize alınarak çevrilmiştir; şiirin yazılış bilgisi Znanie ansiklopedisindeki maddeye dayanır. Çeviri anlamı ve imgeleri korur, ölçü ve uyağı korumaz. Lermontov 1841'de öldüğü için metin telifsizdir.",
+   "ipucu": "Şiir gece yürüyüşüyle başlar ve bir uyku dileğiyle biter; okuyuşun da bu yavaşlamayı izlemeli. İlk dörtlükte dışarıyı anlat: Sis, yol, yıldızlar. Sesin geniş ve sakin olsun. İkinci dörtlüğün sonundaki iki soruda iç dünyaya dön; soruları cevap beklemeden, kendine sorar gibi bırak. Üçüncü dörtlükteki ünlemler bağırış değil, derin bir iç çekiştir. Dördüncü dörtlüğe “Ama…” ile girerken kısa bir es ver; ölüm değil, yaşayan bir uyku istendiğini vurgula. Son dörtlükte tempoyu düşür, “eğilsin ve hışırdasın” sözlerini nefesini yavaşça boşaltarak bitir.",
+   "sozluk": "",
+   "metin": "Yola çıkıyorum yapayalnız;\nSisin içinden çakıllı yol parlıyor;\nGece sessiz. Çöl Tanrı'ya kulak veriyor,\nVe yıldız yıldızla konuşuyor.\n\nGöklerde her şey ne görkemli, ne harika!\nToprak uyuyor mavi bir ışıltıda…\nPeki neden bu kadar acıyor, bu kadar zor geliyor bana?\nBir şey mi bekliyorum? Bir şeye mi yanıyorum?\n\nHayattan artık hiçbir şey beklemiyorum,\nGeçmişe de zerre kadar yanmıyorum;\nÖzgürlük arıyorum, huzur arıyorum!\nKendimi unutup uyumak isterdim!\n\nAma mezarın o soğuk uykusuyla değil…\nÖyle uyumak isterdim ki sonsuza dek,\nGöğsümde hayatın güçleri uyuklasın,\nSoluk aldıkça göğsüm usulca kabarsın;\n\nBütün gece, bütün gün kulağımı okşayarak\nTatlı bir ses bana aşktan şarkı söylesin,\nÜstümde, sonsuza dek yeşererek,\nKoyu bir meşe eğilsin ve hışırdasın.",
+   "_yazar_olum": 1841
+  },
+  {
+   "ad": "Bursa'da Zaman",
+   "sair": "Ahmet Hamdi Tanpınar",
+   "yil": "Şiirler (1961); daha önce dergilerde üç kez yayımlandı",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "İnsan ve hayat",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Hece ölçüsü",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Okul gösterisi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Ahmet Hamdi Tanpınar, “Bursa'da Zaman”. Şairin sağlığında yayımlanan tek şiir kitabı Şiirler'de (Yeditepe Yayınları, İstanbul, 1961) yer alır; bugün Bütün Şiirleri içinde okunur (hazırlayan İnci Enginün, Dergâh Yayınları, ilk baskı 1976). Enginün'ün önsözüne göre şiir kitaba girmeden önce dergilerde üç kez basılmış ve Tanpınar'ın bir şiiri baskıdan baskıya yeniden işlemesinin en tipik örneğidir; Yapı ve Kredi Bankası Bursa şubesinin açılış kitapçığında (4 Haziran 1948) farklı bir biçimi de vardır. Şiir 6+5 duraklı on birli hece ölçüsüyle, birkaç dize dışında tam uyakla yazılmıştır (DergiPark'taki bir inceleme makalesine göre). Tanpınar 1962'de öldüğü için şiir telifli; metin girilmemiştir.",
+   "ipucu": "Şiir, Bursa'nın tarihî mekânlarında dolaşırken geçmişle şimdinin iç içe geçtiği bir zaman duygusunu anlatır; okuyuşun acele etmemeli. 6+5 durağını hisset ama her dizeyi ortadan kesip mekanik bir ritme dönüştürme; durakları anlamın izin verdiği yerde hafifçe kullan. Mekân adlarını (cami avlusu, türbe, Muradiye, Nilüfer gibi) bir fotoğrafı gösterir gibi, net ve sevgiyle söyle. Su, ses ve ışık imgelerinde sesin parlaklaşsın; ölüm ve sonsuzluk düşüncesine geçilen yerlerde tempo yavaşlasın. Son dörtlüklerde rüya hâlini korumak için sesini yükseltmek yerine derinleştir. Metni Bütün Şiirleri'nin güncel basımından çalış.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1962
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "espri",
+   "h": "es·pri",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "spiritus (nefes, ruh)",
+   "aile": "spiritus",
+   "video": "",
+   "a": "İnce ve zekice söylenmiş, güldüren söz; nükte. “Espri anlayışı” deyiminde olduğu gibi şakayı kavrama ve yapma yeteneği.",
+   "o": "Fransızca esprit “1. ruh, 2. zekâ, nükte” kelimesinden gelir; o da Latince spiritus “nefes, ruh” kelimesindendir.",
+   "zincir": [
+    [
+     "Latince",
+     "spiritus “nefes, soluk; ruh”"
+    ],
+    [
+     "Fransızca",
+     "esprit “ruh; zekâ, nükte”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "espri (Recaizade Ekrem, Araba Sevdası, 1896)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "espri “zekice söz, şaka”"
+    ]
+   ],
+   "hikaye": "<p>Bir arkadaşın güzel bir <strong>espri</strong> yaptığında aslında ondan bir “nefes” almış olursun. Nişanyan Sözlük'e göre kelime Fransızca <em>esprit</em> kelimesinden gelir; bu kelimenin iki anlamı vardır: “ruh” ve “zekâ, nükte”. Fransızca <em>esprit</em> de Latince <em>spiritus</em> “nefes, ruh” kelimesinin devamıdır.</p><p>Eski dünyada nefes ile ruh birbirinden ayrılmazdı: Canlıyı cansızdan ayıran şey, soluk alıp vermesiydi. Zamanla “ruh” anlamı “zihin, akıl”a, oradan da “zekânın parıltısı”na kaydı. Fransızlar hazırcevap, zeki insana <em>homme d'esprit</em> der. Türkçe ise kelimeyi bu son anlamıyla aldı; Nişanyan kelimenin Türkçedeki erken bir kaydını Recaizade Mahmud Ekrem'in <em>Araba Sevdası</em> (1896) romanında gösterir.</p><p>İşin bir de sahne tarafı var: İyi bir esprinin ömrü, nasıl söylendiğine bağlıdır. Vurguyu doğru kelimeye koymak, cümlenin sonunda kısa bir es vermek, yani nefesi doğru kullanmak, esprinin “ruhunu” taşır. Nişanyan aynı Latince kökün başka bir devamı olarak <em>ispirto</em> maddesine gönderme yapar.</p>",
+   "d": "Toplantıdaki gerginliği yerinde bir espriyle dağıttı. Onun espri anlayışına bayılıyorum.",
+   "yanlis": "Kelime “espiri” değil “espri” diye yazılır ve söylenir; araya fazladan “i” sesi eklenmez.",
+   "akraba": [
+    "ispirto"
+   ],
+   "kaynak": "Nişanyan Sözlük, “espri” maddesi (Fr. esprit “ruh; zekâ, nükte” < Lat. spiritus “nefes, ruh”; Recaizade Ekrem, Araba Sevdası, 1896; “ispirto” maddesine gönderme)"
+  },
+  {
+   "k": "nükte",
+   "h": "nük·te",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√nkt (sivri bir şeyle dürtmek)",
+   "aile": "√nkt",
+   "video": "",
+   "a": "İnce anlamlı, zekice ve güldürücü söz; ayrıca bir konunun ince, ilk bakışta fark edilmeyen yanı.",
+   "o": "Arapça nukta(t) “şaka, zekâ inceliği” kelimesinden gelir; kelime √nkt kökünden nakata “sivri bir şeyle dürtmek, dokunmak” fiilinin tek bir eylemi bildiren biçimidir.",
+   "zincir": [
+    [
+     "Arapça",
+     "nakata “sivri bir şeyle dürtmek, dokunmak” (√nkt)"
+    ],
+    [
+     "Arapça",
+     "nukta(t) “tek bir dürtüş; şaka, zekâ inceliği”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "nükte (Süheyl ü Nevbahar çevirisi, 1354)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "nükte “zekice, ince söz”"
+    ]
+   ],
+   "hikaye": "<p><strong>Nükte</strong> kelimesinin içinde küçük bir iğne saklıdır. Nişanyan Sözlük'e göre kelime Arapça <em>nukta(t)</em> “şaka, zekâ inceliği” kelimesinden gelir ve √nkt kökündeki <em>nakata</em> “sivri bir şeyle dürtmek, dokunmak” fiiline bağlanır. Kelimenin kalıbı (fuʿla) Arapçada bir eylemin tek bir kez yapılmasını anlatır; yani nükte, kelimenin tam anlamıyla “tek bir dürtüş”tür.</p><p>Bu, iyi bir nükteyi çok iyi anlatır: Uzun bir açıklama değil, karşısındakini hafifçe dürten, bir anlık ve keskin bir dokunuş. Türkçede kelime çok erken görülür; Nişanyan ilk kaydı 1354 tarihli <em>Süheyl ü Nevbahar</em> çevirisinde, ardından Mercimek Ahmed'in <em>Kâbusnâme</em> çevirisinde (1432) gösterir.</p><p>Şaşırtıcı bir ayrıntı daha var: <em>Nükte</em> ile <em>nokta</em> birbirine çok benzese de Nişanyan bunları ayrı köklerden gösterir. Nükte √nkt kökünden gelirken nokta √nqṭ kökünden ve Aramiceden gelir. İkisinin de temelinde “sivri bir şeyle dokunmak, delmek” gibi bir hareket bulunması ise ilginç bir rastlantıdır. Nükte yapmayı bilen kişiye bu yüzden <em>nüktedan</em> denir.</p>",
+   "d": "Konuşmasını yer yer nüktelerle süsledi. Bu sözün altındaki nükteyi herkes fark etmedi.",
+   "yanlis": "“Nokta” ile karıştırılmamalıdır: “nükte” zekice söz, “nokta” ise işaret ya da yerdir.",
+   "akraba": [
+    "nüktedan",
+    "nükteci"
+   ],
+   "kaynak": "Nişanyan Sözlük, “nükte” maddesi (Ar. nukta(t) “şaka, zekâ inceliği”, √nkt, nakata “sivri bir şeyle dürtmek”; fuʿla kalıbı, ism-i merre; Süheyl ü Nevbahar 1354, Kâbusnâme 1432); Nişanyan Sözlük, “nokta” maddesi (√nqṭ, Aram. nəqūdtā)"
+  },
+  {
+   "k": "nüktedan",
+   "h": "nük·te·dan",
+   "t": "sıfat",
+   "koken_dil": "Farsça",
+   "tema": "Duygu ve karakter",
+   "kok": "√nkt + Fa. dān- (bilmek)",
+   "aile": "√nkt",
+   "video": "",
+   "a": "Nükteli konuşmayı bilen, hazırcevap ve zekice şaka yapan (kimse).",
+   "o": "Farsça nuktadān “nükte bilen” kelimesinden gelir; Arapça nukta(t) “nükte” ile Farsça dānistan “bilmek” fiilinden gelen dān “bilen” öğesinin birleşimidir.",
+   "zincir": [
+    [
+     "Arapça",
+     "nukta(t) “nükte, ince söz”"
+    ],
+    [
+     "Farsça",
+     "nuktadān “nükte bilen, nükteci” (dān < dānistan “bilmek”)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "nüktedan (Latîfî, Tezkiretü'ş-Şuarâ, 1546)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "nüktedan “hazırcevap, nükteli konuşan”"
+    ]
+   ],
+   "hikaye": "<p>Bir insanı “çok <strong>nüktedan</strong>” diye övdüğünde aslında “o, nükteyi bilir” demiş olursun. Nişanyan Sözlük'e göre kelime Farsça <em>nuktadān</em> “nükte bilen” kelimesinden gelir. İlk parçası Arapça <em>nukta(t)</em> “nükte, ince söz”, ikinci parçası ise Farsça <em>dānistan</em> “bilmek” fiilinden gelen <em>-dān</em> “bilen” öğesidir.</p><p>Bu birleşim, Farsçanın Osmanlı Türkçesine bıraktığı en verimli kalıplardan biridir: Arapça bir isim, Farsça bir “bilen” ekiyle buluşur. Nişanyan, bu öğenin başka bir örneği olarak <em>danişment</em> maddesine de gönderme yapar.</p><p>Kelimenin Türkçedeki ilk kaydı, şairlerin hayatını ve sanatını anlatan bir eserde, Latîfî'nin <em>Tezkiretü'ş-Şuarâ</em>'sında (1546) görülür. Bu tesadüf değildir: Divan edebiyatında bir şairin nükte gücü, en çok övülen özelliklerinden biriydi. Evliya Çelebi de <em>Seyahatname</em>'de kelimeyi kullanır. Bugün nüktedan dediğimiz kişinin sırrı, zekâsı kadar zamanlamasıdır: Doğru sözü doğru anda, kısa bir esle söylemek.</p>",
+   "d": "Dedem çok nüktedan bir insandı; her soruya güldüren bir cevabı vardı.",
+   "yanlis": "“Nüktedan” bitişik yazılır; “nükte dan” ya da “nükteden” yazımları yanlıştır.",
+   "akraba": [
+    "nükte",
+    "nükteci",
+    "danişment"
+   ],
+   "kaynak": "Nişanyan Sözlük, “nüktedan” maddesi (Fa. nuktadān < Ar. nukta(t) + Fa. dān- “bilmek”; Latîfî, Tezkiretü'ş-Şuarâ 1546; Evliya Çelebi, Seyahatname 1665; “nükte” ve “danişment” maddelerine gönderme)"
+  },
+  {
+   "k": "nokta",
+   "h": "nok·ta",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√nqṭ (noktalamak) < Aram. √nqd (delmek, gagalamak)",
+   "aile": "√nqṭ",
+   "video": "",
+   "a": "Küçük, yuvarlak işaret; cümle sonuna konan noktalama işareti; belirli bir yer ya da an (dönüm noktası, nokta atışı).",
+   "o": "Arapça nuqṭa(t) “nokta, özellikle Arap yazısındaki harf noktaları” kelimesinden gelir; Arapça bunu Aramice-Süryanice nəqūdtā kelimesinden, nāqad “delmek, noktalamak, gagalamak” fiilinden almıştır.",
+   "zincir": [
+    [
+     "Aramice-Süryanice",
+     "nāqad “delmek, noktalamak, gagalamak” → nəqūdtā “nokta”"
+    ],
+    [
+     "Arapça",
+     "nuqṭa(t) “nokta, harf noktası” (√nqṭ)"
+    ],
+    [
+     "Kıpçakça",
+     "nokta (Codex Cumanicus, 1303)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "nokta"
+    ]
+   ],
+   "hikaye": "<p>Her cümlenin sonuna koyduğumuz küçük <strong>nokta</strong>, aslında bir gaga darbesinin izidir. Nişanyan Sözlük'e göre kelime Arapça <em>nuqṭa(t)</em> kelimesinden gelir ve özellikle Arap yazısındaki harf noktalarını anlatır. Arapça bu kelimeyi Aramice-Süryanice <em>nəqūdtā</em> kelimesinden almıştır; kökündeki fiil <em>nāqad</em> “delmek, noktalamak, gagalamak” demektir. Kelimenin sonundaki “t” sesi de Aramicedeki dişil ekten kalmadır.</p><p>Arap yazısında noktalar hayati önemdedir: Aynı biçimdeki birçok harf yalnız üstüne ya da altına konan noktalarla birbirinden ayrılır. Yazıya kalemle dokunup küçük bir iz bırakmak, bir kuşun gagasıyla dokunmasına benzetilmiş olmalı.</p><p>Türkçede kelime çok eskidir; Nişanyan ilk kaydı 1303 tarihli <em>Codex Cumanicus</em>'ta gösterir. Bugün <em>noktalama işareti</em>, <em>dönüm noktası</em>, <em>püf noktası</em>, <em>nokta atışı</em> gibi sözlerle yaşar. Sesli okumada nokta, okuyucuya “burada dur ve nefes al” diyen işarettir. Görünüşte çok benzeyen <em>nükte</em> ise Nişanyan'a göre başka bir kökten gelir.</p>",
+   "d": "Cümlenin sonuna nokta koymayı unutma. Bu karar, şirketin tarihinde bir dönüm noktası oldu.",
+   "yanlis": "“Nokta” (işaret, yer) ile “nükte” (zekice söz) karıştırılmamalıdır.",
+   "akraba": [
+    "noktalama",
+    "noktalı virgül",
+    "dönüm noktası",
+    "püf noktası"
+   ],
+   "kaynak": "Nişanyan Sözlük, “nokta” maddesi (Ar. nuqṭa(t), √nqṭ < Aram.-Süry. nəqūdtā, nāqad “delmek, noktalamak, gagalamak”; Codex Cumanicus 1303; noktalama işareti, dönüm noktası, püf noktası, noktai nazar)"
+  },
+  {
+   "k": "monolog",
+   "h": "mo·no·log",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "lógos (söz) < légō (söylemek)",
+   "aile": "lógos",
+   "video": "",
+   "a": "Tiyatroda bir oyuncunun tek başına söylediği konuşma; genel olarak bir kişinin karşısındakine söz bırakmadan yaptığı uzun konuşma.",
+   "o": "Fransızca monologue kelimesinden gelir; o da Eski Yunanca monólogos “tek başına konuşan” kelimesindendir (mónos “tek” + lógos “söz”).",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "mónos “tek” + lógos “söz” → monólogos “tek başına konuşan”"
+    ],
+    [
+     "Fransızca",
+     "monologue “tiyatroda tek kişilik konuşma”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "monolog (Ahmed Rasim, Şehir Mektupları, 1899)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "monolog"
+    ]
+   ],
+   "hikaye": "<p>Sahnede tek başına kalan oyuncunun konuşmasına <strong>monolog</strong> deriz. Nişanyan Sözlük'e göre kelime Fransızca <em>monologue</em> kelimesinden gelir; Fransızca bunu Eski Yunanca <em>monólogos</em> “tek başına konuşan” kelimesinden almıştır. Kelimenin iki parçası açıktır: <em>mono-</em> “tek” ve <em>-log</em> “söz”.</p><p>Bu <em>-log</em> parçası Yunanca <em>lógos</em> kelimesinden gelir. Nişanyan'a göre <em>lógos</em> “söz, söylev” olduğu kadar “açıklama, akıl, bilim, yasa” ve hatta “sayı, hesap” da demektir; kökündeki <em>légō</em> fiili “seçmek, ayırmak, saymak, söylemek” anlamlarını taşır. Yani konuşmak, eski Yunanlılar için kelimeleri seçip sıraya koymaktı.</p><p>Türkçede kelimenin erken bir kaydı Ahmed Rasim'in <em>Şehir Mektupları</em>'nda (1899) görülür. Aynı aileden <em>diyalog</em>, <em>prolog</em>, <em>epilog</em> ve <em>katalog</em> da Türkçeye Batı dilleri yoluyla girmiştir. Tiyatroda “monolog” ile “tirat” sık karıştırılır: Tirat, başka karakterlerin de bulunduğu bir sahnede söylenen uzun konuşmayı anlatır; monolog ise çoğu zaman karakterin yalnız kaldığı anın konuşmasıdır.</p>",
+   "d": "Oyunun en etkileyici anı, ikinci perdedeki monologdu. Toplantıda kimseye söz vermeden uzun bir monolog yaptı.",
+   "yanlis": "“Monoloğ” biçiminde yumuşak g ile yazılmaz: “monolog”, ek alınca “monoloğu” olur.",
+   "akraba": [
+    "diyalog",
+    "prolog",
+    "epilog",
+    "katalog",
+    "logo"
+   ],
+   "kaynak": "Nişanyan Sözlük, “monolog” maddesi (Fr. monologue < Esk. Yun. monólogos; Ahmed Rasim, Şehir Mektupları 1899); Nişanyan Sözlük, “logos” maddesi (Esk. Yun. lógos “söz, söylev; açıklama, akıl; sayı” < légō “seçmek, saymak, söylemek”; +log altında diyalog, prolog, epilog, katalog)"
+  },
+  {
+   "k": "diyalog",
+   "h": "di·ya·log",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "lógos (söz) < légō (söylemek)",
+   "aile": "lógos",
+   "video": "",
+   "a": "İki ya da daha çok kişi arasındaki karşılıklı konuşma; tiyatroda ve romanda karakterlerin konuşmaları; anlaşmak için yapılan görüşme.",
+   "o": "Fransızca dialogue kelimesinden gelir; o da Latince dialogus yoluyla Eski Yunanca dialogos “konuşma” kelimesinden, dialégesthai “karşılıklı konuşmak” fiilinden gelir (diá “arasında, karşılıklı” + légein “söylemek”).",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "diá “arasından, karşılıklı” + légein “söylemek” → dialégesthai “karşılıklı konuşmak”, dialogos “konuşma”"
+    ],
+    [
+     "Latince",
+     "dialogus"
+    ],
+    [
+     "Fransızca",
+     "dialogue (Eski Fransızca dialoge)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "diyalog"
+    ]
+   ],
+   "hikaye": "<p>Pek çok kişi <strong>diyalog</strong> kelimesinin başındaki “di”yi “iki” sanır ve diyaloğun yalnız iki kişi arasında olabileceğini düşünür. Oysa durum öyle değil. Etymonline'a göre kelime Eski Yunanca <em>dialogos</em> “konuşma” kelimesinden, <em>dialégesthai</em> “karşılıklı konuşmak” fiilinden gelir. Baştaki parça “iki” anlamındaki <em>di-</em> değil, “arasında, karşılıklı” anlamındaki <em>diá</em>'dır.</p><p>Etymonline bu yanlış anlamanın İngilizcede ilginç sonuçlar doğurduğunu da anlatır: Üç kişilik konuşma için <em>trialogue</em> gibi gereksiz kelimeler türetilmiştir. Oysa diyalog hiçbir zaman “tam iki kişi” şartı taşımadı; üç, beş ya da on kişi de diyalog kurabilir.</p><p>Kelimenin ikinci parçası, <em>monolog</em>daki ile aynıdır: Yunanca <em>légein</em> “söylemek”. Nişanyan Sözlük de <em>diyalog</em>, <em>monolog</em>, <em>prolog</em> ve <em>epilog</em> kelimelerini aynı <em>-log</em> öğesi altında, Yunanca <em>lógos</em> “söz” maddesine bağlar. Yani diyalog, kelimenin tam anlamıyla “sözün insanlar arasından geçmesi”dir.</p>",
+   "d": "Oyunun diyalogları çok doğal yazılmış. İki taraf da diyaloğa açık olduğunu söyledi.",
+   "yanlis": "“Dialog” değil “diyalog” yazılır; ek alınca son ses yumuşar: “diyaloğu, diyaloğa”. “Diyalog” yalnız iki kişi arasındaki konuşma demek değildir.",
+   "akraba": [
+    "monolog",
+    "prolog",
+    "epilog",
+    "katalog"
+   ],
+   "kaynak": "Etymonline, “dialogue” maddesi (Esk. Yun. dialogos < dialégesthai; diá “arasında” + légein “söylemek”; Lat. dialogus, Esk. Fr. dialoge; “iki” sanılmasının yanlışlığı, trialogue örneği); Nişanyan Sözlük, “logos” maddesi (+log altında diyalog)"
+  },
+  {
+   "k": "mizah",
+   "h": "mi·zah",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sık karıştırılanlar",
+   "kok": "√mzḥ (şaka etmek)",
+   "aile": "√mzḥ",
+   "video": "",
+   "a": "İnsanları güldürürken düşündüren anlatım biçimi; gülünç olanı görme ve anlatma yeteneği. Bir edebiyat türünün de adıdır.",
+   "o": "Arapça mizāḥ “şaka, şakalaşma” kelimesinden gelir; √mzḥ kökünden mazaḥa “şaka etti, eğlendi” fiilinin masdarıdır.",
+   "zincir": [
+    [
+     "Arapça",
+     "mazaḥa “şaka etti, eğlendi” (√mzḥ)"
+    ],
+    [
+     "Arapça",
+     "mizāḥ “şaka, şakalaşma” (fiʿāl kalıbında masdar)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "mizah “güldürü sanatı, gülmece”"
+    ]
+   ],
+   "hikaye": "<p><strong>Mizah</strong> ile <em>mizaç</em> kelimeleri yalnız bir harfle ayrılır, bu yüzden sık sık karıştırılır. Oysa ikisi bambaşka köklerden gelir. Nişanyan Sözlük'e göre mizah, Arapça √mzḥ kökünden gelen <em>mizāḥ</em> “şaka, şakalaşma” kelimesidir; kökteki fiil <em>mazaḥa</em> “şaka etti, eğlendi” demektir. Mizaç ise “karıştırmak” anlamındaki başka bir kökten gelir.</p><p>Bugün mizah dediğimiz şey, basit bir şakadan çok daha geniştir: Bir toplumu, bir kurumu ya da insanın kendisini güldürerek düşündüren bir sanat. Karikatür, fıkra, hiciv, kara mizah bu geniş şemsiyenin altında durur.</p><p>İşin şaşırtıcı yanı, Türkçede mizahla karıştırılan <em>mizaç</em> kelimesinin İngilizcedeki karşılığının tam da “mizah” anlamına gelmesidir. Etymonline'a göre İngilizce <em>humor</em>, Latince “sıvı” anlamındaki kelimeden gelir ve eski tıptaki “vücut sıvıları” kuramına dayanır; bu sıvıların karışımı insanın huyunu belirler sanılırdı. Yani İngilizce “humor” mizaçtan doğmuş bir mizahtır.</p>",
+   "d": "Aziz Nesin'in öykülerinde keskin bir mizah vardır. Mizah duygusu güçlü biriyle çalışmak keyiflidir.",
+   "yanlis": "“Mizah” ile “mizaç” karıştırılmamalıdır: mizah güldürü, mizaç ise huy ve yaradılıştır.",
+   "akraba": [
+    "mizahçı",
+    "mizahşör"
+   ],
+   "kaynak": "Nişanyan Sözlük, “mizah” maddesi (Ar. mizāḥ “şaka, şakalaşma”, √mzḥ, mazaḥa “şaka etti, eğlendi”, fiʿāl masdarı); Nişanyan Sözlük, “mizahşör” maddesi (mizah + silahşor); Etymonline, “humor” maddesi"
+  },
+  {
+   "k": "mizaç",
+   "h": "mi·zaç",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sık karıştırılanlar",
+   "kok": "√mzc (karıştırmak)",
+   "aile": "√mzc",
+   "video": "",
+   "a": "Bir kimsenin yaradılıştan gelen huyu, tabiatı; ruhsal ve bedensel yapısının genel özelliği.",
+   "o": "Arapça mizāc “1. karışım, bileşim; 2. eski tıpta insanın yapısını oluşturan dört sıvının karışımı, bünye; huy” kelimesinden gelir; √mzc kökünden mazaca “karıştırmak” fiilinin masdarıdır.",
+   "zincir": [
+    [
+     "Arapça",
+     "mazaca “bir şeyi başka bir şeyle karıştırmak, yoğurmak” (√mzc)"
+    ],
+    [
+     "Arapça",
+     "mizāc “karışım; dört sıvının karışımı, bünye; huy”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "mizāc (Ahmed b. Kadı-i Manyas, Gülistan çevirisi, 1429)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "mizaç “huy, yaradılış”"
+    ]
+   ],
+   "hikaye": "<p>Birine “sakin <strong>mizaçlı</strong>” dediğinde, farkında olmadan eski bir tıp kuramını anmış olursun. Nişanyan Sözlük'e göre kelime Arapça <em>mizāc</em> kelimesinden gelir ve ilk anlamı “karışım, bileşim”dir. Kökteki fiil <em>mazaca</em>, “bir şeyi başka bir şeyle karıştırmak, yoğurmak” demektir.</p><p>Kelimenin ikinci anlamı asıl hikâyeyi taşır: Eski tıpta insan bedeninde dört temel sıvının (hılt) bulunduğuna inanılırdı. Bu sıvıların her insandaki karışım oranı onun bünyesini ve huyunu belirlerdi. Mizaç, işte bu “karışım”ın adıydı. Bugün bilimsel bir dayanağı olmayan bu kuram, dilde iz bırakmaya devam ediyor.</p><p>Türkçede kelime 15. yüzyılda görülür; Nişanyan ilk kayıt olarak Ahmed b. Kadı-i Manyas'ın <em>Gülistan</em> çevirisini (1429) gösterir. Aynı kökten <em>mezc</em> “karıştırma” kelimesi gelir. Bir harf farkla benzeyen <em>mizah</em> ise “şaka etmek” anlamındaki başka bir kökten gelir; ama İngilizcede “mizah” anlamındaki <em>humor</em>'un da aynı dört sıvı kuramından doğması, iki kelimeyi beklenmedik biçimde akraba gibi gösterir.</p>",
+   "d": "İki kardeşin mizaçları birbirine hiç benzemiyor. Sahnede bu karakterin sert mizacını sesine de yansıtmalısın.",
+   "yanlis": "“Mizaç” ile “mizah” karıştırılmamalıdır. Ek alınca son ses yumuşar: “mizacı, mizacına” (mizaçı değil).",
+   "akraba": [
+    "mezc",
+    "mizaçlı"
+   ],
+   "kaynak": "Nişanyan Sözlük, “mizaç” maddesi (Ar. mizāc “karışım; dört hıltın karışımı, bünye; huy”, √mzc, mazaca “karıştırmak”, fiʿāl masdarı; Gülistan çevirisi 1429, Ferec ba'd eş-şidde 1451 öncesi; “mezc” maddesine gönderme); Etymonline, “humor” maddesi"
+  },
+  {
+   "k": "maydanoz",
+   "h": "may·da·noz",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Yeme içme",
+   "kok": "Makedonía (Makedonya)",
+   "aile": "Makedonía",
+   "video": "",
+   "a": "Yaprakları yemeklerde ve salatalarda kullanılan, kokulu, yeşil bir bitki (Petroselinum crispum). Mecazen her işe karışan kimse.",
+   "o": "Arapça maqdūnis, maqdanus ya da maʿdanus “maydanoz” kelimesinden gelir; Arapça bunu Orta Yunanca makedonísi(on) “Makedon otu” kelimesinden almıştır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "Makedonía “Makedonya”"
+    ],
+    [
+     "Orta Yunanca",
+     "makedonísi(on) “Makedon otu”"
+    ],
+    [
+     "Arapça",
+     "maqdūnis, maqdanus, maʿdanus “maydanoz”"
+    ],
+    [
+     "Kıpçakça",
+     "maydanoz (Codex Cumanicus, 1303)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "maydanoz"
+    ]
+   ],
+   "hikaye": "<p>Salatanın üstüne serptiğimiz <strong>maydanoz</strong>, adını bir ülkeden alır. Nişanyan Sözlük'e göre kelime Arapça <em>maqdūnis</em> (ya da <em>maqdanus</em>, <em>maʿdanus</em>) biçimlerinden gelir; Arapça bunu Orta Yunanca <em>makedonísi(on)</em> “Makedon otu” kelimesinden almıştır. Kelimenin kaynağı da Balkanlardaki <em>Makedonía</em> adıdır. Nişanyan, bitkinin bu Yunanca adının 4. yüzyılda Hesykhios'ta ve 10. yüzyılda Suidas'ta geçtiğini belirtir.</p><p>Türkçede kelime çok erken görülür; Nişanyan ilk kayıt olarak 1303 tarihli <em>Codex Cumanicus</em>'u, ardından Meninski'nin 1680 tarihli sözlüğünü gösterir.</p><p>Bir de söylence var: Farsça <em>miʿda-nuvāz</em> “mideyi okşayan” sözünden geldiği söylenir. Nişanyan bu açıklamayı gerçek bir köken değil, edebî bir şaka olarak değerlendirir. Kelime bugün mutfağın yanında deyimlerde de yaşar: Her konuya burnunu sokan kişi için “her yemeğin maydanozu” deriz; tıpkı her yemeğe serpilen bu ot gibi.</p>",
+   "d": "Çorbanın üstüne ince kıyılmış maydanoz serpti. Her konuşmaya karışıyor, her yemeğin maydanozu olmuş.",
+   "yanlis": "“Maydonoz” ya da “maydanos” değil, “maydanoz” yazılır.",
+   "akraba": [
+    "maydanozgiller",
+    "maydanoz olmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “maydanoz” maddesi (Ar. maqdūnis/maqdanus/maʿdanus < Orta Yun. makedonísi(on) “Makedon otu” < Makedonía; Hesykhios 4. yy, Suidas 10. yy; Codex Cumanicus 1303, Meninski 1680; Fa. miʿda-nuvāz açıklamasının edebî şaka olduğu; maydanozgiller, maydanoz ol-)"
+  },
+  {
+   "k": "dolar",
+   "h": "do·lar",
+   "t": "isim",
+   "koken_dil": "İngilizce",
+   "tema": "Yer ve isimler",
+   "kok": "Tal (Alm. vadi)",
+   "aile": "Tal",
+   "video": "",
+   "a": "ABD'nin ve başka bazı ülkelerin para birimi.",
+   "o": "İngilizce dollar kelimesinden gelir; İngilizce bunu Almanca Thaler “dökme gümüş sikke” kelimesinden almıştır; Thaler de Bohemya'daki Joachimsthal (“Joachim'in vadisi”) kasabasında basılan Joachimsthaler sikkesinin kısaltmasıdır.",
+   "zincir": [
+    [
+     "Almanca",
+     "Tal / Thal “vadi” → Joachimsthal “Joachim'in vadisi” (Bohemya'da gümüş madeni kasabası)"
+    ],
+    [
+     "Almanca",
+     "Joachimsthaler, kısaca Thaler “Joachimsthal'da basılan gümüş sikke” (1519'dan itibaren)"
+    ],
+    [
+     "İngilizce",
+     "dollar “para birimi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "dolar (Evliya Çelebi, Seyahatname, 1665)"
+    ],
+    [
+     "Türkiye Türkçesi",
+     "dolar"
+    ]
+   ],
+   "hikaye": "<p>Dünyanın en bilinen para birimi <strong>dolar</strong>, adını küçük bir vadiden alır. Nişanyan Sözlük'e göre kelime İngilizce <em>dollar</em> kelimesinden, o da Almanca <em>Thaler</em> kelimesinden gelir. <em>Thaler</em>, Bohemya'daki gümüş madenleriyle ünlü <em>Joachimsthal</em> kasabasında basılan <em>Joachimsthaler</em> sikkesinin kısaltmasıdır. Kasabanın adı “Joachim'in vadisi” demektir; Almanca <em>Tal</em> “vadi” kelimesinden. Bu kasaba bugün Çekya'daki Jáchymov'dur.</p><p>Nişanyan'a göre 1519'dan itibaren burada basılan gümüş sikkeler, o zamana kadar yaygın olan çekiçle dövme yöntemi yerine metal dökülerek yapılıyordu. Bu iri ve güvenilir sikkeler Avrupa'ya yayıldı, adları da dilden dile geçerek İngilizcede <em>dollar</em> oldu.</p><p>Türkçede kelimenin erken bir kaydı Evliya Çelebi'nin <em>Seyahatname</em>'sinde (1665) görülür. Aynı “vadi” kelimesi coğrafya terimi <em>talveg</em>'de (bir vadinin en derin çizgisi) de yaşar. Yani cebimizdeki dolarla bir derenin yatağı, aynı Almanca kelimeden doğmuş iki uzak akrabadır.</p>",
+   "d": "Bilet fiyatı dolar üzerinden belirlenmiş. Petrol fiyatları dolarla ölçülür.",
+   "yanlis": "Para birimi adları cümle içinde küçük harfle yazılır: “Dolar” değil “dolar”.",
+   "akraba": [
+    "petrodolar",
+    "talveg"
+   ],
+   "kaynak": "Nişanyan Sözlük, “dolar” maddesi (İng. dollar < Alm. Thaler < Joachimsthaler < Joachimsthal < Tal “vadi”; 1519'dan itibaren döküm yoluyla basılan gümüş sikkeler; Evliya Çelebi, Seyahatname 1665; İstılahat Lugati 1892; petrodolar, talveg)"
+  }
+ ]
+}
