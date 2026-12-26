@@ -1,0 +1,172 @@
+{
+  "tarih": "2026-12-26",
+  "incelenen": [
+    "mantık",
+    "nutuk",
+    "telaffuz",
+    "lafız",
+    "laf",
+    "nefes",
+    "teneffüs",
+    "enfes",
+    "israf",
+    "tasarruf",
+    "masraf",
+    "maaş",
+    "Ayşe",
+    "tren",
+    "portre",
+    "akort",
+    "rekor",
+    "sevda",
+    "maklube",
+    "pantolon",
+    "kurs",
+    "prolog",
+    "epilog",
+    "katalog",
+    "teori",
+    "prozodi",
+    "saksafon",
+    "gramofon",
+    "traktör",
+    "konkordato",
+    "tente",
+    "nefis",
+    "iktidar",
+    "hikmet",
+    "muhakeme",
+    "ulema",
+    "âlim",
+    "talimat",
+    "karpuz",
+    "kiraz",
+    "lahana",
+    "pırasa",
+    "patlıcan",
+    "ıspanak",
+    "elmas",
+    "pırlanta",
+    "firuze",
+    "safir",
+    "zürafa",
+    "züğürt"
+  ],
+  "bulgular": [
+    {
+      "kelime": "tren",
+      "adres": "tren",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Hikâye, tirat kelimesinin Fransızca tirer “çekmek” yoluyla trahere ailesinden olduğunu söylüyor ve akraba listesine tirat'ı koyuyor. Oysa Fransız Akademisi sözlüğü tirer fiili için “D'origine incertaine” (kökeni belirsiz) der; Etymonline da tirade maddesinde tirer/İtalyanca tirare kelime grubunun kökenini belirsiz sayar. Tren'in trahere'ye bağlanması doğrudur (train < trainer < *traginare < trahere), ama tirat bu köke bağlanamaz.",
+      "oneri": "Hikâyenin son paragrafında tirat'ı aile üyesi olarak anmaktan vazgeç, yerine kanıtlı akraba traktörü an; akraba listesinden tirat'ı çıkar.",
+      "kaynaklar": [
+        "Dictionnaire de l'Académie française, 9. baskı, “tirer” maddesi (“D'origine incertaine”): https://dictionnaire-academie.fr/article/A9T1270",
+        "Etymonline, “tirade” maddesi (tirer/tirare ile bütün Roman kelime grubunun kökeni belirsiz): https://www.etymonline.com/word/tirade",
+        "Etymonline, “train” maddesi (trainer < *traginare < trahere)"
+      ],
+      "alanlar": {
+        "hikaye": "<p><strong>Tren</strong> kelimesi icat edilmiş bir makine için yeni uydurulmuş bir ad değildir; çok eski bir fiilin, “çekmek”in, demir yoldaki yeni hayatıdır. Wiktionary'ye göre Türkçe kelime Osmanlı Türkçesi yoluyla Fransızca <em>train</em> kelimesinden gelir. Etymonline, bu kelimenin Eski Fransızcada “iz, yol, elbisenin yerde sürünen kuyruğu, sürükleme” anlamlarına geldiğini ve <em>trainer</em> “çekmek, sürüklemek” fiiline, o da Latince <em>trahere</em> “çekmek” fiiline dayandığını yazar.</p><p>Bir gelinliğin arkasında yerde sürünen uzun kuyruğu düşün. Sonra bir lokomotifin arkasından sürüklenen vagonları. İkisi de “çekilen bir dizi”dir. Etymonline, demir yolu anlamının 19. yüzyılın başlarında, “bir makinenin çektiği birbirine bağlı vagonlar dizisi” fikrinden doğduğunu belirtir.</p><p>Bu kökün sitemizde başka akrabaları da var: Resim sanatındaki <em>portre</em> Latince <em>protrahere</em> “öne çekmek” fiilinden, tarladaki <em>traktör</em> de “çeken şey” anlamındaki <em>tractor</em>dan gelir. Yani tren, portre ve traktör, aynı “çekmek” fiilinin üç ayrı yoldan gelen torunlarıdır. Sahnedeki <em>tirat</em> da Fransızca <em>tirer</em> “çekmek” fiiline dayanır; ama <em>tirer</em> fiilinin kökeni belirsizdir ve <em>trahere</em>'ye bağlanamaz, yani anlamca benzese de bu ailenin üyesi sayılmaz.</p>",
+        "akraba": [
+          "portre",
+          "traktör"
+        ]
+      }
+    },
+    {
+      "kelime": "portre",
+      "adres": "portre",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Hikâyenin son cümlesi tirat'ı trahere ailesinin üyesi sayıyor; akraba listesinde de tirat var. Fransızca tirer fiilinin kökeni belirsizdir (Fransız Akademisi sözlüğü; Etymonline, “tirade”), trahere'ye bağlanamaz. Portrenin protrahere < trahere bağı ise doğrudur.",
+      "oneri": "Son cümlede tirat yerine traktör yaz; akraba listesinde tirat yerine traktör koy.",
+      "kaynaklar": [
+        "Dictionnaire de l'Académie française, 9. baskı, “tirer” maddesi (“D'origine incertaine”): https://dictionnaire-academie.fr/article/A9T1270",
+        "Etymonline, “tirade” maddesi (tirer/tirare ile bütün Roman kelime grubunun kökeni belirsiz): https://www.etymonline.com/word/tirade",
+        "Etymonline, “portrait” maddesi (protrahere)"
+      ],
+      "alanlar": {
+        "hikaye": "<p>Bir ressam portre yaparken ne yapar? Etymonline'ın cevabı şaşırtıcıdır: Yüzü tuvalin üzerine “çekip çıkarır”. Kelimenin kökü Latince <em>protrahere</em>'dir: <em>pro</em> “öne, ileri” ve <em>trahere</em> “çekmek”. Etymonline'a göre bu fiil Latincede “öne çekmek, ortaya çıkarmak” demekken Orta Çağ Latincesinde “çizmek, resmetmek” anlamını da kazanmıştır. Eski Fransızca <em>portraire</em> “çizmek, resmetmek” fiili de buradan gelir.</p><p>Fransızca <em>portrait</em>, bu fiilin geçmiş zaman ortacıdır; yani “resmedilmiş olan”. Wiktionary, Türkçe <strong>portre</strong> kelimesini Fransızca <em>portrait</em>'nin Türkçedeki devamı olarak gösterir. Kelime zamanla özellikle bir insanın yüzünü, yaşayan bir modelden çizilen resmi anlatır olmuştur.</p><p>Oyunculukta da bir “portre” çizeriz: Bir karakteri kendi içimizden çekip çıkarır, seyircinin önüne koyarız. Gazetecilikte ise bir kişiyi tanıtan yazılara “portre” denir. Aynı <em>trahere</em> ailesinden <em>tren</em> ve <em>traktör</em> de “çekme” fikrini başka biçimlerde sürdürür.</p>",
+        "akraba": [
+          "tren",
+          "traktör",
+          "portreci"
+        ]
+      }
+    },
+    {
+      "kelime": "traktör",
+      "adres": "traktor",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Hikâye, traktörün tiratla akraba olduğunu (“onun bir tiratla akraba olduğunu hatırla”) kesin bir bilgi gibi veriyor; akraba listesinde de tirat var. Tirat'ın dayandığı Fransızca tirer fiilinin kökeni belirsizdir ve trahere'ye bağlanamaz (Fransız Akademisi sözlüğü; Etymonline, “tirade”). Traktörün trahere bağı ise doğrudur.",
+      "oneri": "Tiratla akrabalık iddiasını çıkar, yerine portre bağını kullan ve tirat'ın yalnız anlamca benzediğini belirt; akraba listesinden tirat'ı çıkar.",
+      "kaynaklar": [
+        "Dictionnaire de l'Académie française, 9. baskı, “tirer” maddesi (“D'origine incertaine”): https://dictionnaire-academie.fr/article/A9T1270",
+        "Etymonline, “tirade” maddesi (tirer/tirare ile bütün Roman kelime grubunun kökeni belirsiz): https://www.etymonline.com/word/tirade",
+        "Etymonline, “tractor” maddesi (trahere)"
+      ],
+      "alanlar": {
+        "hikaye": "<p><strong>Traktör</strong> kelimesi ne yaptığını adında taşır: “çeken şey”. Etymonline'a göre kelime, Latince <em>trahere</em> “çekmek” fiilinden türeyen Yeni Latince <em>tractor</em>dan gelir.</p><p>Ama kelimenin ilk işi tarlada değildi. Etymonline'ın aktardığına göre 1798'de “Perkins'in metal traktörü” denen, iki metal çubuktan oluşan ve vücuttaki ağrıları “çekip alacağı” iddiasıyla satılan şarlatan bir alet vardı. Kelime 1850'lerde ağır yükleri sürükleyen buharlı makinelerin adı oldu, 1890'larda da bugünkü tarım aracının.</p><p>Sitede bu “çekme” ailesinin başka şaşırtıcı üyeleri de var: Vagonlarını arkasından çeken <em>tren</em> ve birinin yüzünü kâğıda “çeken” <em>portre</em>. Bir dahaki sefere tarlada traktör gördüğünde, onun bir tablodaki portreyle akraba olduğunu hatırla. Sahnedeki <em>tirat</em> ise Fransızca <em>tirer</em> “çekmek” fiilinden gelse de bu fiilin kökeni belirsizdir; anlamca benzer ama bu ailenin kanıtlanmış bir üyesi değildir. Kelimenin sonundaki -ör ise Fransızcadaki -eur ekinin Türkçedeki karşılığıdır; tıpkı şoför ve kuaförde olduğu gibi.</p>",
+        "akraba": [
+          "traktörcü",
+          "tren",
+          "portre"
+        ]
+      }
+    },
+    {
+      "kelime": "tirat",
+      "adres": "tirat",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Dünkü tren, portre ve traktör kayıtları, sitede daha önce “trahere” aile adıyla (kök: “tirer (çekmek)”) duran tirat'a bağlandı. Ancak Fransızca tirer fiilinin kökeni belirsizdir (Fransız Akademisi sözlüğü: “D'origine incertaine”; Etymonline, “tirade”: bütün Roman kelime grubu belirsiz kökenli); tirer'in Latince trahere'den geldiği kanıtlanmamıştır. Bu yüzden tirat trahere ailesinde durmamalı; ailenin kök açıklaması da tirat yüzünden “tirer” olarak görünüyor.",
+      "oneri": "Tirat'ın aile alanını boşalt (ailede tren, portre, traktör kalır ve kök açıklaması trahere olur). Düzeltmeyi yapan, tirat kaydının hikâyesinde ve kökeninde tirer'in trahere'den geldiği yazıyorsa onu da “kökeni belirsiz” diye düzeltmeli; bu kayıt dünkü paketlerde olmadığı için metnini göremedim.",
+      "kaynaklar": [
+        "Dictionnaire de l'Académie française, 9. baskı, “tirer” maddesi (“D'origine incertaine”): https://dictionnaire-academie.fr/article/A9T1270",
+        "Etymonline, “tirade” maddesi (tirer/tirare ile bütün Roman kelime grubunun kökeni belirsiz): https://www.etymonline.com/word/tirade"
+      ],
+      "alanlar": {
+        "aile": ""
+      }
+    },
+    {
+      "kelime": "safir",
+      "adres": "safir",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "“o” alanı ve zincir, kelimeyi kesin bir bilgi gibi Sanskritçe śanipriya “Satürn'ün sevdiği” kelimesine bağlıyor. Wiktionary (sapphire) bu bağı yalnız “perhaps” (belki) diye verir; Yunanca sáppheiros'un yakın kaynağı olarak Sami dillerini (İbranice sappīr) gösterir. Hikâye bu bağı Nişanyan'a atfederek anlattığı için yerinde; ama özet cümle ve zincir olasılığı kesinlik gibi sunuyor.",
+      "oneri": "“o” alanında Sanskritçe bağın bir görüş olduğunu belirt; zincirin ilk adımına “(olası)” ekle.",
+      "kaynaklar": [
+        "Wiktionary, “sapphire” maddesi (Sami kaynak; “perhaps ultimately from … Sanskrit śanipriya”)",
+        "Nişanyan Sözlük, “safir” maddesi (kayıttaki atıf)"
+      ],
+      "alanlar": {
+        "o": "Arapça ṣafīr “mavi renkli bir süs taşı” kelimesinden gelir; kelime Aramice ve Yunanca biçimlerle aynı kökenlidir ve bazı kaynaklarca Sanskritçe śanipriya “Satürn'ün sevdiği” kelimesine bağlanır.",
+        "zincir": [
+          [
+            "Sanskritçe (olası)",
+            "śanipriya “Satürn'ün sevdiği (bir taş)”"
+          ],
+          [
+            "Eski Yunanca",
+            "sáppheiros"
+          ],
+          [
+            "Aramice / Süryanice",
+            "saphīr"
+          ],
+          [
+            "Arapça",
+            "ṣafīr “mavi süs taşı, gök yakut”"
+          ],
+          [
+            "Türkiye Türkçesi",
+            "safir"
+          ]
+        ]
+      }
+    }
+  ],
+  "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-26.json"
+}
