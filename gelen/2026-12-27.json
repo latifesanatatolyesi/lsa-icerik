@@ -1,0 +1,768 @@
+{
+ "tarih": "2026-12-27",
+ "ozet": "27 Aralık ilk paketi (2 yazı, 3 tirat, 3 şiir, 16 kelime). Yazılar: 'Pandomim Nedir? Sessiz Oyunculuğun 7 Temel Tekniği' (oyunculuk teknikleri; kelimenin kökeni, mimik/jest/dans/pandomim karşılaştırma tablosu, sabit nokta, ağırlık, izolasyon gibi 7 teknik, evde 6 egzersiz, sınavda beden çalışması için okulun güncel kılavuzuna yönlendirme; dış kaynak Britannica) ve 'Büyük Ünlü Uyumu Nedir? Kural, İstisna ve Okunuş' (Türkçe ve telaffuz; kalın/ince ünlü tablosu, ek tabloları, küçük ünlü uyumu farkı, uyuma uymayan kelimeler ve tek biçimli ekler, saatler/rolü/kalbi gibi alıntı kelimelerde ek seçimi, 5 dakikalık egzersiz; dış kaynak TDK sözlük ve tdk.gov.tr). Tiratlar: Shakespeare, Antonius ve Kleopatra / Enobarbus (II.2, Kleopatra'nın kayığı ve 'Yaş onu solduramaz' konuşması) ve Bir Yaz Gecesi Rüyası / Hermia (III.2, Demetrius'u Lysander'ı öldürmekle suçladığı konuşma) İngilizce aslından LSA çevirisiyle tam metin (MIT Shakespeare metni GitHub'daki kopyasından alındı; araya giren kısa replikler sahne notu olarak özetlendi); Sartre, Gizli Oturum / Inès (5. sahne, Florence anlatısı) yalnız künye. Türk tiyatrosundan bu çalışmada tirat eklenemedi: Namık Kemal'in Vatan yahut Silistre'si için çevrim içi yalnız sadeleştirilmiş (Remzi, haz. Şemsettin Kutlu) baskı bulundu; Orhan Asena'nın Tanrılar ve İnsanlar (Gılgamış) oyununda belirli bir tirat yeri doğrulanamadı; günün sonraki tiratlarında Türk ve erkek karakter ağırlığı gözetilmeli. Şiirler: Shakespeare, Sone 73 (MIT metninden LSA çevirisi) tam metin; Nâzım Hikmet, 'Karıma Mektup' (11 Kasım 1933, Bursa Cezaevi; tarih marxists.org'daki İngilizce çeviri sayfasıyla doğrulandı) ve Szymborska, 'Bazıları Şiiri Sever' (Koniec i początek, 1993; Türkçe çeviri künyesi doğrulanamadı) yalnız künye. Orhan Veli'nin 'İstanbul Türküsü' metni iki bağımsız kaynakla karşılaştırılamadığı için alınmadı. Kelimeler (Nişanyan Sözlük maddeleriyle doğrulandı; şantaj TLFi/CNRTL ile): yeni √ṣḥb ailesi (sahip, sohbet, musahip, musahabe), yeni √χlf ailesi (halife, kalfa: aynı kelimenin iki söylenişi), yeni ustād ailesi (usta, üstat), lokum, simit, turşu, senaryo, prömiyer, afiş, ıskarta, şantaj. instagram.txt'de kalan sözlük dışı kelimeler için uygun kaynak bulunamadı (ör. Nişanyan 'sünepe'nin kökenini bilinmiyor olarak veriyor); bu yüzden bu pakette video bağlantılı kelime yok. Çırak, gişe, bavul, mandalina, tombala ve reverans araştırıldı ama Nişanyan maddesine erişilemediği ya da köken kaynakta 'muhtemel' diye geçtiği için alınmadı.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "pandomim-nedir-sessiz-oyunculuk-teknikleri",
+   "title": "Pandomim Nedir? Sessiz Oyunculuğun 7 Temel Tekniği",
+   "anahtar": "pandomim nedir",
+   "excerpt": "Pandomim nedir, nasıl yapılır? Sessiz oyunculuğun 7 temel tekniği, evde yapabileceğin 6 egzersiz ve konservatuvar hazırlığına katkısı.",
+   "body": "<p><strong>Pandomim nedir?</strong> Pandomim, bir duyguyu, olayı ya da hikâyeyi hiç söz kullanmadan; yalnız beden, jest, mimik ve hayalî nesnelerle anlatan sahne sanatıdır. Oyuncu ortada olmayan bir duvarı, ipi ya da bavulu seyircinin gözünde gerçek kılar. Oyunculuk eğitiminde pandomim, bedenin de en az ses kadar \"konuşabildiğini\" öğreten temel çalışmalardan biridir.</p>\n\n<p>Bu yazıda pandomimin nereden geldiğini, sessiz oyunculuğun temel tekniklerini, evde tek başına yapabileceğin egzersizleri ve konservatuvar hazırlığında pandomimin nasıl işine yarayacağını adım adım anlatıyoruz.</p>\n\n<h2>Pandomim kelimesi nereden geliyor?</h2>\n\n<p>Kelime Yunanca <em>pantómimos</em> sözünden gelir: <em>pan</em> \"her şey\" ve <em>mîmos</em> \"taklitçi\". Yani pandomimci, kelimenin tam anlamıyla \"her şeyi taklit eden\" kişidir. Kökenin ayrıntısını <a href=\"sozluk.html\">LSA Sözlük'teki pandomim maddesinde</a> okuyabilirsin; aynı aileden \"mimik\" kelimesi de orada.</p>\n\n<p>Roma döneminde <em>pantomimus</em>, maskeyle sahneye çıkıp bir mitolojik hikâyedeki bütün karakterleri tek başına, dans ve jestle canlandıran sanatçıydı. Bugün anladığımız beyaz yüzlü, siyah-beyaz giysili pandomim ise büyük ölçüde Fransız geleneğinden gelir. 19. yüzyılda Jean-Gaspard Deburau'nun Pierrot'su, 20. yüzyılda Étienne Decroux'nun \"bedensel mim\" çalışmaları ve onun öğrencisi Marcel Marceau'nun Bip karakteri bu geleneğin en çok bilinen adlarıdır.</p>\n\n<p>Bir not: İngilizcede \"pantomime\" ya da kısaca \"panto\", İngiltere'de yılbaşı döneminde oynanan, şarkılı ve sözlü aile gösterilerinin de adıdır. Türkçede \"pandomim\" dendiğinde ise sözsüz anlatım kastedilir.</p>\n\n<h2>Pandomim ile mimik, jest ve dans arasındaki fark</h2>\n\n<p>Bu kavramlar sık karıştırılır. Aradaki farkı bilmek, çalışırken neye odaklanacağını netleştirir.</p>\n\n<table>\n<tr><th>Kavram</th><th>Ne anlatır?</th><th>Örnek</th></tr>\n<tr><td>Mimik</td><td>Yüz kaslarıyla verilen ifade</td><td>Kaşları kaldırıp şaşırmak</td></tr>\n<tr><td>Jest</td><td>El, kol, baş gibi organlarla yapılan anlamlı hareket</td><td>\"Gel\" diye el sallamak</td></tr>\n<tr><td>Dans</td><td>Ritim ve müzikle biçimlenen hareket</td><td>Bir koreografiyi müziğe göre yapmak</td></tr>\n<tr><td>Pandomim</td><td>Mimik, jest ve beden hareketiyle kurulan bütün bir hikâye ve hayalî bir dünya</td><td>Görünmez bir kapıyı açıp rüzgârlı bir sokağa çıkmak</td></tr>\n</table>\n\n<p>Kısacası mimik ve jest pandomimin harfleridir; pandomim ise bu harflerle yazılmış cümledir. İyi bir pandomimde seyirci yalnız ne yaptığını değil, karakterin ne hissettiğini ve ne istediğini de görür.</p>\n\n<h2>Sessiz oyunculuğun 7 temel tekniği</h2>\n\n<p>Klasik pandomim eğitiminde öğretilen teknikler çok çeşitlidir; ama aşağıdaki yedi ilke, başlangıçta işinin büyük kısmını görür.</p>\n\n<h3>1. Sabit nokta</h3>\n<p>Hayalî bir nesneyi gerçek kılan şey, onun uzayda yerinden oynamamasıdır. Görünmez bir masaya elini koyduğunda vücudun hareket etse bile el aynı noktada kalmalıdır. Masa \"kayarsa\" seyircinin inancı da kayar. Sabit nokta, pandomimin en temel ve en zor kuralıdır.</p>\n\n<h3>2. Nesnenin ağırlığı ve dokusu</h3>\n<p>Boş bir bardakla dolu bir kova aynı biçimde kaldırılmaz. Ağır bir nesneyi kaldırırken önce bel ve dizler hazırlanır, nefes değişir, omuzlar gerilir. Islak bir sabun, sıcak bir çaydanlık ya da kırılgan bir yumurta da bedende farklı tepkiler yaratır. Nesneye değil, nesnenin sana yaptığına odaklan.</p>\n\n<h3>3. İzolasyon</h3>\n<p>Baş, göğüs, bel ve kalça gibi bölümleri birbirinden bağımsız hareket ettirebilmektir. Yalnız göğsü öne itip geri çekmek ya da omuzları kıpırdatmadan başı yana kaydırmak buna örnektir. İzolasyon, bedeni ince ayarlı bir anlatım aracına çevirir.</p>\n\n<h3>4. Hareketin net başı ve sonu</h3>\n<p>Pandomimde her hareketin net bir başlangıcı ve bitişi vardır. Bir duvara dokunduğun an küçük, kesin bir duruşla işaretlenir; el yüzeye \"çarpar\" ve orada durur. Hareketler birbirine bulanık biçimde akarsa anlatım okunmaz.</p>\n\n<h3>5. Bakışın yönü</h3>\n<p>Seyirci, oyuncunun baktığı yere bakar. Görünmez bir kuşun uçuşunu gözlerinle izlersen seyirci de kuşu görür. Bakış dağınıksa sahne de dağınık görünür.</p>\n\n<h3>6. Abartı ile sadelik arasındaki denge</h3>\n<p>Sahne pandomiminde hareketler gündelik hayattakinden biraz daha büyüktür ki arka sıradan da okunabilsin. Ama her hareketi büyütmek yorucu ve sahte görünür. Hikâyenin dönüm noktalarını büyüt, geri kalanı sade bırak.</p>\n\n<h3>7. Nefes ve iç ses</h3>\n<p>Ağzından tek kelime çıkmasa da karakterin bir iç konuşması olmalıdır. \"Kapı kilitli mi? Ya biri görürse?\" gibi cümleler içinden geçtikçe beden kendiliğinden doğru tepki verir. Nefes de bu iç sesi taşır: şaşkınlıkta kesilir, rahatlamada uzar. Bu konuda <a href=\"yazi-alt-metin-nedir-oyunculuk.html\">alt metin üzerine yazdığımız rehber</a> pandomim çalışmasına da doğrudan uygulanabilir.</p>\n\n<h2>Evde yapabileceğin 6 pandomim egzersizi</h2>\n\n<p>Bu egzersizler için bir ayna ve yaklaşık iki metrekarelik boş bir alan yeter. Her birini önce yavaş, sonra normal tempoda dene. Kendini telefonla kaydedip izlemek, nerede \"nesneyi kaybettiğini\" görmenin en kolay yoludur.</p>\n\n<ol>\n<li><strong>Görünmez duvar:</strong> İki elini açık avuçla önündeki hayalî bir yüzeye koy. Bir elini kaldırıp biraz yana yerleştir, sonra diğerini. Duvarın düz ve sabit kalmasına dikkat et. Ardından duvarın sonunu bul ve köşeyi dön.</li>\n<li><strong>İp çekme:</strong> Kalın bir halatı iki elinle kavra ve kendine doğru çek. Ellerin sırayla öne uzanıp halatı yeniden kavrasın. Sonra halatın öbür ucundaki birinin seni çektiğini hayal et; ağırlık merkezin öne kaysın.</li>\n<li><strong>Bavul:</strong> Boş sandığın bir bavulu kaldır ve çok ağır olduğunu fark et. Ardından tam tersini dene: ağır sandığın bavul tüy gibi hafif çıksın. Bu küçük şaşırma anı, komedinin de temelidir.</li>\n<li><strong>Merdiven ve rüzgâr:</strong> Yerinde durarak merdiven inip çık; dizlerin ve üst bedenin yükselip alçalsın. Sonra kapıyı açıp sert bir rüzgâra karşı yürü.</li>\n<li><strong>Bir nesne, üç duygu:</strong> Hayalî bir mektubu aç ve oku. Önce güzel bir haber, sonra kötü bir haber, sonra şaşırtıcı bir haber aldığını oyna. Mektup aynı, beden farklı.</li>\n<li><strong>Bir dakikalık hikâye:</strong> Başı, ortası ve sonu olan kısa bir sahne kur: Sabah uyan, kahve yap, kahveyi dök, kapı çalsın. Her olayın arasında bir an dur ve karakterin ne düşündüğünü göster.</li>\n</ol>\n\n<p>Bedenini ısıtmak için çalışmaya başlamadan önce boyun, omuz ve bel çevirmeleri yap. Daha kapsamlı bir hazırlık için <a href=\"yazi-oyunculuk-egzersizleri.html\">oyunculuk egzersizleri yazımıza</a> göz atabilirsin.</p>\n\n<h2>Konservatuvar sınavında pandomim ve beden çalışması</h2>\n\n<p>Konservatuvarların oyunculuk bölümlerinde beden, hareket ve doğaçlama değerlendirmesi pek çok sınavın parçasıdır. Bazı okullar adaylardan sözsüz bir doğaçlama, verilen bir durumu bedenle anlatma ya da hareket çalışması isteyebilir. Ancak bu bölümün biçimi okuldan okula ve yıldan yıla değişir; hangi aşamanın nasıl yapılacağını mutlaka okulun güncel sınav kılavuzundan öğren.</p>\n\n<p>Jüri böyle bir çalışmada çoğu zaman kusursuz teknik değil, şunları görmek ister:</p>\n\n<ul>\n<li>Bedenin rahat ve dinlenmiş mi, yoksa gergin mi?</li>\n<li>Hayalî nesne ve mekân tutarlı mı?</li>\n<li>Bir ihtiyaç, engel ve değişim var mı; yani küçük bir dramatik hikâye kurulabiliyor mu?</li>\n<li>Sessizliğe dayanabiliyor ve anı acele etmeden yaşayabiliyor musun?</li>\n</ul>\n\n<p>Derslerde en sık gördüğümüz hata, adayın hikâyeyi anlatmak için elleriyle \"işaret dili\" yapmaya başlamasıdır: kelimeleri tek tek kollarla çizmek. Pandomim tercüme değildir; karakterin o andaki eylemini ve duygusunu oynarsın. Ne olduğunu değil, ne yaşadığını göster.</p>\n\n<p>Pandomim çalışması tirat çalışmasına da güç katar. Tiradını hiç sesini kullanmadan, yalnız bedenle oynamayı dene: hangi cümlede ileri çıktığın, nerede durduğun, kime baktığın birden netleşir. Beden hazırlığına dair ayrıntılar için <a href=\"yazi-konservatuvar-sinavinda-beden-ve-hareket.html\">konservatuvar sınavında beden ve hareket yazımızı</a>, sınav sürecinin bütünü için de <a href=\"konservatuvar.html\">Konservatuvara Hazırlık eğitimimizi</a> inceleyebilirsin.</p>\n\n<h2>Pandomim diksiyona ve günlük iletişime ne katar?</h2>\n\n<p>Diksiyon yalnız doğru telaffuz değildir; kişinin duygusunu tanıması ve onu nefes, beden, artikülasyon, vurgu ve tonlamayla aktarmasıdır. Pandomim bu zincirin \"beden\" halkasını güçlendirir. Sesi geçici olarak elinden aldığında, bedenin ne kadar çok şey söylediğini fark edersin.</p>\n\n<ul>\n<li><strong>Sunumda:</strong> Ellerini rastgele sallamak yerine, anlattığın şeyi destekleyen sade jestler kullanmayı öğrenirsin. <a href=\"yazi-sunumda-beden-dili.html\">Sunumda beden dili</a> yazımızdaki öneriler bu çalışmayla birleşince daha kolay uygulanır.</li>\n<li><strong>Dinlerken:</strong> Karşındakinin bedenini okumaya başlarsın; söylenmeyeni daha iyi duyarsın.</li>\n<li><strong>Sahnede:</strong> Replik yokken de \"oyunda kalmayı\", yani dinleyen ve tepki veren bir beden olmayı öğrenirsin.</li>\n</ul>\n\n<p>Atölyede pandomim ve beden çalışmalarını <a href=\"oyunculuk.html\">Oyunculuk eğitimimizde</a> ve sözlü anlatımla birleştirerek <a href=\"diksiyon.html\">Diksiyon ve Konuşma derslerimizde</a> ele alıyoruz. Herkesin bedeni farklıdır; bu yüzden her öğrenciyle kendi alışkanlıkları üzerinden çalışıyoruz. Haftada bir ders ve aralarda günde birkaç dakikalık düzenli tekrar, en sağlıklı ilerleme yoludur.</p>\n\n<p>Pandomimin tarihi ve türleri hakkında genel bir başvuru kaynağı olarak <a href=\"https://www.britannica.com/art/pantomime\">Britannica'nın pandomim maddesine</a> bakabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Pandomim ile mim aynı şey mi?</h3>\n<p>Günlük dilde çoğu zaman eş anlamlı kullanılır. Sanat tarihinde \"mim\" daha geniş bir taklit ve sahne geleneğini, \"pandomim\" ise sözsüz, yalnız beden ve jestle kurulan anlatımı anlatmak için tercih edilir. Türkçede sözsüz gösteri için en yaygın kelime pandomimdir.</p>\n\n<h3>Pandomim yapmak için yüzü beyaza boyamak gerekir mi?</h3>\n<p>Hayır. Beyaz yüz boyası, yüz ifadesini uzaktan daha görünür kılan geleneksel bir tercihtir. Oyunculuk derslerinde ve sınavlarda pandomim gündelik görünümle, rahat kıyafetle yapılır.</p>\n\n<h3>Pandomim öğrenmek ne kadar sürer?</h3>\n<p>Temel ilkeleri birkaç haftalık düzenli çalışmayla kavrayabilirsin; sabit nokta ve izolasyon gibi teknikleri ustalıkla uygulamak ise uzun süreli pratik ister. Süre kişiden kişiye değişir; önemli olan düzenli ve kayıt alarak çalışmaktır.</p>\n\n<h3>Konservatuvar sınavında pandomim zorunlu mu?</h3>\n<p>Bu, okula ve yıla göre değişir. Bazı okullar sözsüz doğaçlama ya da beden çalışması isteyebilir, bazıları istemez. Kesin bilgi için başvurduğun okulun güncel sınav kılavuzunu incele.</p>\n\n<h3>Pandomim çalışmak diksiyonuma yardımcı olur mu?</h3>\n<p>Doğrudan telaffuzunu değiştirmez; ama beden farkındalığını, nefes ile duygu arasındaki bağı ve anlatımındaki netliği güçlendirir. Bu da konuşurken daha rahat ve daha ikna edici olmanı kolaylaştırır.</p>\n\n<h3>Pandomime nereden başlamalıyım?</h3>\n<p>Görünmez duvar ve ip çekme gibi tek nesneli egzersizlerle başla, ardından bir dakikalık kısa hikâyelere geç. Bir eğitmenin geri bildirimi, ayna ve video kaydıyla tek başına göremediğin alışkanlıkları fark etmeni sağlar. Derslerimize katılmak istersen <a href=\"kayit.html\">kayıt sayfamızdan</a> bize ulaşabilirsin.</p>\n",
+   "kapak": "gorsel/pandomim-nedir-sessiz-oyunculuk-teknikleri.jpg"
+  },
+  {
+   "slug": "buyuk-unlu-uyumu-nedir",
+   "title": "Büyük Ünlü Uyumu Nedir? Kural, İstisna ve Okunuş",
+   "anahtar": "büyük ünlü uyumu",
+   "excerpt": "Büyük ünlü uyumu nedir? Kalın ve ince ünlüler, uyuma uymayan kelimeler ve ekler, alıntı kelimelerde ek seçimi ve 5 dakikalık egzersiz.",
+   "body": "<p><strong>Büyük ünlü uyumu</strong>, Türkçe bir kelimenin ilk hecesindeki ünlü kalınsa sonraki hecelerdeki ünlülerin de kalın, inceyse ince olması kuralıdır; bu yüzden ona \"kalınlık-incelik uyumu\" da denir. \"Kapı-lar\" ve \"ev-ler\" bu kuralın en basit örnekleridir. Kural, eklerin hangi biçimle geleceğini belirlediği için doğru yazmanın olduğu kadar doğru ve akıcı konuşmanın da temelidir.</p>\n\n<p>Bu yazıda kuralı tablolarla açıklıyor, büyük ünlü uyumuna uymayan kelimeleri ve ekleri listeliyor, alıntı kelimelerde ekin nasıl seçildiğini gösteriyor ve diksiyon çalışmasında bu bilginin nasıl işine yarayacağını anlatıyoruz.</p>\n\n<h2>Kalın ve ince ünlüler: kuralın temeli</h2>\n\n<p>Türkçede sekiz ünlü vardır. Dilin ağız içindeki konumuna göre bunlar iki gruba ayrılır:</p>\n\n<table>\n<tr><th>Grup</th><th>Ünlüler</th><th>Dil nerede?</th></tr>\n<tr><td>Kalın (art) ünlüler</td><td>a, ı, o, u</td><td>Dil geride, ses ağzın arka bölümünde oluşur.</td></tr>\n<tr><td>İnce (ön) ünlüler</td><td>e, i, ö, ü</td><td>Dil önde, ses ağzın ön bölümünde oluşur.</td></tr>\n</table>\n\n<p>Bunu kendin de hissedebilirsin: Aynada \"a\" ile \"e\"yi, ardından \"u\" ile \"ü\"yü sırayla söyle. Dilinin öne ve arkaya kaydığını fark edeceksin. Büyük ünlü uyumu, aslında konuşurken dilin bir kelime boyunca aynı bölgede kalma eğilimidir. Bu yüzden uyumlu kelimeler ağızda daha rahat ve akıcı söylenir.</p>\n\n<h2>Büyük ünlü uyumu örnekleri</h2>\n\n<p>Kural en kolay örneklerle anlaşılır. Aşağıdaki kelimelerin hepsi Türkçe kökenlidir ve uyuma uyar:</p>\n\n<ul>\n<li><strong>Yalnız kalın ünlülü:</strong> kapı, yazar, oyuncu, kuzu, açık, sokak, avuç</li>\n<li><strong>Yalnız ince ünlülü:</strong> evler, çiçek, gözlük, yürek, dinlemek, köprü</li>\n</ul>\n\n<p>Ekler de kelimenin son hecesine uyar. Bu yüzden çoğu ekin iki ya da dört biçimi vardır:</p>\n\n<table>\n<tr><th>Ek</th><th>Kalın ünlülü kelimede</th><th>İnce ünlülü kelimede</th></tr>\n<tr><td>Çokluk eki -lar / -ler</td><td>çocuk<strong>lar</strong>, kapı<strong>lar</strong></td><td>ev<strong>ler</strong>, göz<strong>ler</strong></td></tr>\n<tr><td>Bulunma eki -da / -de</td><td>okul<strong>da</strong>, yol<strong>da</strong></td><td>ev<strong>de</strong>, köy<strong>de</strong></td></tr>\n<tr><td>Belirtme eki -ı / -i / -u / -ü</td><td>kapı<strong>yı</strong>, okul<strong>u</strong></td><td>ev<strong>i</strong>, göz<strong>ü</strong></td></tr>\n<tr><td>Soru eki mı / mi / mu / mü</td><td>Hazır <strong>mı</strong>? Okul <strong>mu</strong>?</td><td>Gelir <strong>mi</strong>? Güzel <strong>mi</strong>?</td></tr>\n</table>\n\n<p>Soru eki ayrı yazılır ama yine uyuma uyar. Bu ve benzeri yazım konularını <a href=\"yazi-de-da-ve-ki-baglaclari.html\">de/da ve ki bağlaçları yazımızda</a> ayrıntılı ele aldık.</p>\n\n<h3>Küçük ünlü uyumu ile farkı</h3>\n\n<p>Büyük ünlü uyumu kalınlık ve inceliğe bakar. <strong>Küçük ünlü uyumu</strong> ise düzlük ve yuvarlaklığa bakar: Düz ünlüden (a, e, ı, i) sonra düz ünlü gelir; yuvarlak ünlüden (o, ö, u, ü) sonra ya düz-geniş (a, e) ya da dar-yuvarlak (u, ü) ünlü gelir. \"Okul-u\", \"göz-ü\", \"kol-da\" bu uyumun örnekleridir. İki kural birlikte çalışır ve eklerin dört biçimli olmasını sağlar.</p>\n\n<h2>Büyük ünlü uyumuna uymayan kelimeler</h2>\n\n<p>Kural Türkçe kökenli kelimeler için geçerlidir. Uymayan kelimeler genellikle iki gruptan birine girer.</p>\n\n<h3>1. Türkçe olup zamanla uyumu bozulan kelimeler</h3>\n\n<p>Bazı Türkçe kelimeler eskiden uyumluyken zaman içinde ses değişikliğine uğramıştır. Okul kitaplarında en sık verilen örnekler şunlardır:</p>\n\n<ul>\n<li><strong>anne</strong> (eski biçimi <em>ana</em>)</li>\n<li><strong>elma</strong> (eski biçimi <em>alma</em>)</li>\n<li><strong>kardeş</strong> (eski biçimi <em>karındaş</em>, \"aynı karından doğan\")</li>\n<li><strong>hangi</strong> (eski biçimi <em>kangı</em>)</li>\n<li><strong>inanmak</strong> (eski biçimi <em>ınanmak</em>)</li>\n<li><strong>şişman</strong></li>\n</ul>\n\n<h3>2. Başka dillerden giren kelimeler</h3>\n\n<p>Arapça, Farsça, Fransızca, İtalyanca gibi dillerden gelen kelimelerin çoğu kendi dillerindeki ses düzenini korur: <strong>kitap, kalem, saat, ferah, insan, mikrop, otobüs, televizyon, kamera, piyano</strong>. Bu kelimeleri \"düzeltip\" uyuma sokmaya çalışmak gerekmez; yazılışları ve okunuşları <a href=\"https://sozluk.gov.tr/\">TDK Güncel Türkçe Sözlük</a>'te gösterildiği gibidir. Kelimelerin nereden geldiğini merak edersen <a href=\"sozluk.html\">LSA Sözlük</a>'te pek çoğunun köken hikâyesini bulabilirsin.</p>\n\n<h3>3. Birleşik kelimeler</h3>\n\n<p>İki kelimenin birleşmesiyle oluşan kelimelerde uyum aranmaz: <strong>bugün, hanımeli, Karabük, Kadıköy, açıkgöz</strong>. Her parça kendi ünlülerini korur.</p>\n\n<h2>Ünlü uyumuna uymayan ekler</h2>\n\n<p>Bazı ekler tek biçimlidir; kelime kalın da olsa ince de olsa aynı kalır. Bu ekler kelimeye eklendiğinde uyum bozulur ama bu bir yanlışlık değildir:</p>\n\n<table>\n<tr><th>Ek</th><th>Örnek</th></tr>\n<tr><td>-yor (şimdiki zaman)</td><td>gel<strong>iyor</strong>, bak<strong>ıyor</strong></td></tr>\n<tr><td>-ken (zarf-fiil)</td><td>okur<strong>ken</strong>, yazar<strong>ken</strong></td></tr>\n<tr><td>-ki (aitlik)</td><td>akşam<strong>ki</strong>, yarın<strong>ki</strong></td></tr>\n<tr><td>-leyin (zaman)</td><td>sabah<strong>leyin</strong>, akşam<strong>leyin</strong></td></tr>\n<tr><td>-gil (aile)</td><td>teyzem<strong>gil</strong>, dayım<strong>gil</strong></td></tr>\n<tr><td>-imtırak (renk benzerliği)</td><td>ekş<strong>imtırak</strong>, yeşil<strong>imtırak</strong></td></tr>\n</table>\n\n<p>\"-ki\" eki birkaç kelimede yuvarlaklaşır: <strong>bugünkü, dünkü, öbürkü</strong>. Bunlar da yerleşmiş istisnalardır.</p>\n\n<h2>Alıntı kelimelerde ek nasıl seçilir?</h2>\n\n<p>En çok yanlış yapılan nokta burasıdır. Ek, kelimenin <strong>son hecesine</strong> göre seçilir: \"kitap\" son hecesi kalın olduğu için \"kitaplar\", \"kalem\" son hecesi ince olduğu için \"kalemler\" olur.</p>\n\n<p>Ama bazı alıntı kelimelerin son hecesinde kalın ünlü olduğu hâlde ek ince gelir. Bunun nedeni son sesin <strong>ince okunan bir ünsüz</strong> olmasıdır. Özellikle Arapça ve Fransızca kökenli, sonu ince \"l\" ile biten kelimelerde bu açıkça duyulur:</p>\n\n<ul>\n<li>saat → saat<strong>ler</strong>, saat<strong>i</strong> (yanlış: saatlar)</li>\n<li>rol → rol<strong>ü</strong>, rol<strong>ler</strong> (yanlış: rolu, rollar)</li>\n<li>alkol → alkol<strong>ü</strong>, alkol<strong>lü</strong></li>\n<li>kalp → kalb<strong>i</strong>, kalp<strong>ler</strong></li>\n<li>dikkat → dikkat<strong>i</strong>, dikkat<strong>le</strong></li>\n<li>gol → gol<strong>ü</strong>, gol<strong>ler</strong></li>\n</ul>\n\n<p>Buradaki ince \"l\" sesini doğru çıkarmak, ekin de doğru duyulmasını sağlar. Bu sesi nasıl çalışacağını <a href=\"yazi-ince-l-nasil-okunur.html\">ince L nasıl okunur yazımızda</a> adım adım anlattık. Benzer bir durum özel adlarda da görülür: \"Hilal'e\", \"Kemal'i\", \"İclal'in\" gibi.</p>\n\n<h2>Diksiyonda büyük ünlü uyumu neden önemli?</h2>\n\n<p>Ünlü uyumu yalnız dil bilgisi sınavlarının konusu değildir. Konuşurken kulağın da bu uyumu bekler. Uyum bozulduğunda dinleyici, ne olduğunu adlandıramasa bile \"bir şeyin yanlış\" olduğunu hisseder. Derslerde en sık gördüğümüz durumlar şunlar:</p>\n\n<ul>\n<li><strong>Ek seçimindeki hatalar:</strong> \"saatlar\", \"rolu\", \"kalpta\" gibi kullanımlar, özellikle sunum ve sahnede dikkat çeker.</li>\n<li><strong>Ekin yutulması:</strong> Hızlı konuşan kişiler son heceyi ve eki yutar; \"geliyorum\" \"geliyom\"a, \"yapacağım\" \"yapcam\"a döner. Bu, uyumun değil artikülasyonun sorunudur ama sonuçta ek duyulmaz. <a href=\"yazi-artikulasyon-nedir.html\">Artikülasyon yazımız</a> bu konuda yardımcı olur.</li>\n<li><strong>Daralma ile karıştırmak:</strong> \"Başlıyor\" kelimesindeki a'nın ı'ya dönmesi ünlü uyumu değil, ünlü daralmasıdır. Ayrıntısı <a href=\"yazi-unlu-daralmasi-nedir.html\">ünlü daralması yazımızda</a>.</li>\n</ul>\n\n<h3>5 dakikalık kalın-ince ünlü egzersizi</h3>\n\n<ol>\n<li>Aynanın karşısında \"a-e, ı-i, o-ö, u-ü\" çiftlerini yavaşça, her birini iki saniye tutarak söyle. Dilinin öne-arkaya kaydığını izle.</li>\n<li>Aynı çiftleri bu kez tek nefeste, akıcı biçimde tekrarla: \"a-e-ı-i-o-ö-u-ü\".</li>\n<li>Şu kelime çiftlerini net bir son heceyle oku: kapılar / evler, okulda / köyde, saatler / atlar, roller / yollar, kalbi / kalpaklı.</li>\n<li>Son olarak şu cümleyi sesli oku ve kendini kaydet: \"Sabahleyin okurken saatlerce dikkatle çalıştım; akşamki provada rolümü kalbimle oynadım.\" Ekleri tek tek dinle.</li>\n<li>Kayıtta yuttuğun ya da yanlış duyulan ekleri işaretle ve yalnız o kelimeleri yavaşça tekrar et.</li>\n</ol>\n\n<p>Bu tür çalışmalar <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimizin</a> temel parçalarındandır. Kendi konuşmanı ölçmek istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> da deneyebilirsin. Ünlülerin ses bilgisi açısından ayrıntılı bir anlatımı için <a href=\"https://www.tdk.gov.tr/\">Türk Dil Kurumu</a>'nun yayınlarına başvurabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Büyük ünlü uyumu nedir, kısaca nasıl tanımlanır?</h3>\n<p>Türkçe bir kelimede ilk hece kalın ünlülüyse (a, ı, o, u) sonraki hecelerin de kalın, ince ünlülüyse (e, i, ö, ü) sonraki hecelerin de ince ünlülü olmasıdır. Kalınlık-incelik uyumu olarak da bilinir.</p>\n\n<h3>Büyük ünlü uyumuna uymayan Türkçe kelimeler hangileri?</h3>\n<p>En sık verilen örnekler anne, elma, kardeş, hangi, inanmak ve şişmandır. Bu kelimelerin bir kısmı eskiden uyumluydu, zamanla ses değişikliğine uğradı.</p>\n\n<h3>Büyük ünlü uyumuna uymayan ekler nelerdir?</h3>\n<p>-yor, -ken, -ki, -leyin, -gil ve -imtırak ekleri tek biçimlidir ve uyuma girmez. Bu eklerle kurulan \"geliyor, okurken, akşamki, sabahleyin\" gibi kelimeler doğrudur.</p>\n\n<h3>Neden \"saatler\" diyoruz da \"saatlar\" demiyoruz?</h3>\n<p>Çünkü \"saat\" kelimesinin sonundaki ses Arapçadaki özelliği nedeniyle ince okunur ve ek bu sese göre ince gelir. \"Rol-ü\", \"gol-ler\", \"kalb-i\" de aynı nedenle ince ek alır.</p>\n\n<h3>Birleşik kelimeler ünlü uyumuna uymak zorunda mı?</h3>\n<p>Hayır. \"Bugün\", \"hanımeli\", \"Kadıköy\" gibi birleşik kelimelerde her parça kendi ünlülerini korur; uyum aranmaz.</p>\n\n<h3>Ünlü uyumunu bilmek konuşmamı nasıl geliştirir?</h3>\n<p>Ekleri doğru seçmeni ve net söylemeni sağlar. Özellikle alıntı kelimelerde yapılan ek hataları sunumda ve sahnede hemen fark edilir. Bireysel bir çalışma planı için <a href=\"kayit.html\">kayıt sayfamızdan</a> bize ulaşabilirsin.</p>\n",
+   "kapak": "gorsel/buyuk-unlu-uyumu-nedir.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Antonius ve Kleopatra (Enobarbus)",
+   "karakter": "Enobarbus (Domitius Enobarbus)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Antony and Cleopatra (Antonius ve Kleopatra; yaklaşık 1606–1607 yazıldı, ilk basımı 1623 First Folio'dadır). Konuşma II. Perde 2. Sahne'nin sonundadır: Antonius ile Octavius Caesar'ın barışıp Antonius'un Octavia ile evlenmesine karar verilmesinin ardından, Enobarbus'un Agrippa ve Mecaenas'a Kleopatra'yı Kydnos (Cydnus) ırmağında ilk görüşünü anlattığı bölüm (“I will tell you. The barge she sat in, like a burnish'd throne” ile başlar). Agrippa'nın kısa araya girişleri ve Mecaenas'ın bir cümlesi sahne notu olarak verilmiş; aradaki iki kısa replik alışverişi (Agrippa'nın Caesar'a dair sözü ve Enobarbus'un kırk adım anısı) çıkarılmıştır. Çeviri İngilizce aslından yapılmış, metin MIT'nin The Complete Works of William Shakespeare basımıyla karşılaştırılmıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Kleopatra'nın konuşması da vardır; bu tirat farklı bir karakterindir.",
+   "baglam": "Antonius, Mısır'da Kleopatra'nın yanında geçirdiği aylardan sonra Roma'ya dönmüş ve Octavius Caesar'la arasını düzeltmek için onun kız kardeşi Octavia ile evlenmeyi kabul etmiştir. Komutanlar salondan çıkınca Antonius'un yakın arkadaşı ve askeri Enobarbus, Caesar'ın adamları Agrippa ve Mecaenas'la baş başa kalır. Romalılar Mısır'daki şölenleri ve kraliçeyi merakla sorar; Enobarbus da Antonius'un Kleopatra'yı ilk kez nasıl gördüğünü anlatmaya başlar. Seyirci, bu evliliğin Antonius'u Kleopatra'dan koparamayacağını bu konuşmadan anlar.",
+   "ipucu": "Enobarbus kaba, alaycı, sözünü sakınmayan bir askerdir; bu konuşmanın gücü de onun ağzından beklenmeyen bir şiirsellikle çıkmasından gelir. Anlatırken o günü yeniden gör: altın, mor, gümüş, flüt sesi, koku. Her imgeyi dinleyenlerin yüzünde bir etki bıraktığını hayal et; Agrippa'nın hayranlık nidaları, anlatma isteğini büyüten birer yakıttır. Uzun cümleleri dize sonlarında kesme, düşünceyi sonuna kadar taşı; nefesi noktalama işaretlerinde al. Antonius'un meydanda tek başına ıslık çaldığı yerde ve “on kez tıraş olup” dizesinde Enobarbus'un tatlı alayını duyur. Son bölüm konuşmanın kalbidir: “Asla; bırakmaz” sözünü kesin bir hükümle söyle, ardından “sonsuz çeşitliliğini” yavaş ve tartarak ver. Bu bir aşk ilanı değil, bir tanıklıktır; dinleyenleri ikna etmek, hatta biraz da korkutmak istiyorsun: Bu kadının karşısında hiçbir siyasi evlilik dayanamaz.",
+   "metin": "<p>Anlatayım.<br>Oturduğu kayık, cilalı bir taht gibi<br>suyun üstünde yanıyordu; kıçı dövme altındandı,<br>yelkenleri mor, öylesine kokulu ki<br>rüzgârlar onlara sevdalanmıştı; kürekler gümüştü,<br>flütlerin ezgisine uyup vuruyor,<br>dövdükleri suyu da peşlerinden daha hızlı koşturuyordu,<br>sanki vuruşlarına âşıkmış gibi. Kendisine gelince,<br>hiçbir tarif yetmezdi: Altın telli kumaştan<br>çadırının altında uzanmıştı,<br>hayal gücünün doğayı aştığı o Venüs resminden de güzel.<br>İki yanında gamzeli, güzel oğlanlar,<br>gülümseyen küçük Aşk tanrıları gibi, rengârenk yelpazelerle duruyordu;<br>yelpazelerin rüzgârı serinlettiği o narin yanakları<br>sanki kızartıyor, bozduğunu yeniden yapıyordu.</p><p><em>(Agrippa: “Ah, Antonius'un şansına!”)</em></p><p>Nedimeleri, deniz perileri gibi, sanki birer deniz kızı,<br>gözünün içine bakarak hizmet ediyor,<br>her eğilişlerini bir süse çeviriyordu. Dümende<br>deniz kızına benzeyen biri dümen tutuyordu; ipek halatlar<br>o çiçek yumuşaklığındaki ellerin dokunuşuyla kabarıyor,<br>işlerini çevikçe görüyordu. Kayıktan<br>tuhaf, görünmez bir koku yayılıp<br>yakındaki rıhtımları sarhoş ediyordu. Şehir<br>bütün halkını onun önüne döktü; Antonius ise<br>çarşı meydanındaki tahtında tek başına oturmuş,<br>havaya ıslık çalıyordu; boşluk yaratmayacak olsa<br>hava bile Kleopatra'yı seyre giderdi<br>ve doğada bir gedik açılırdı.</p><p><em>(Agrippa: “Eşsiz Mısırlı!”)</em></p><p>Karaya çıkınca Antonius ona haber gönderdi,<br>akşam yemeğine çağırdı; o ise<br>Antonius'un kendi konuğu olmasının daha iyi olacağını söyledi,<br>bunu rica etti de. Bizim nazik Antonius,<br>hiçbir kadının ağzından “hayır” sözünü duymamış olan,<br>on kez tıraş olup ziyafete gider<br>ve yalnız gözlerinin yediği yemeğin<br>hesabını yüreğiyle öder.</p><p><em>(Mecaenas, Antonius'un artık Kleopatra'yı bütünüyle bırakmak zorunda olduğunu söyler.)</em></p><p>Asla; bırakmaz.<br>Yaş onu solduramaz, alışkanlık bayatlatamaz<br>sonsuz çeşitliliğini. Başka kadınlar<br>besledikleri iştahı bıktırır; o ise<br>en çok doyurduğu yerde acıktırır. Çünkü en bayağı şeyler bile<br>onda kendine yakışık bulur; öyle ki kutsal rahipler<br>o şımardığında bile onu kutsar.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Bir Yaz Gecesi Rüyası (Hermia)",
+   "karakter": "Hermia",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, A Midsummer Night's Dream (Bir Yaz Gecesi Rüyası; yaklaşık 1595–1596 yazıldı, ilk basımı 1600 Quarto'su). Konuşma III. Perde 2. Sahne'dedir: Oberon ve Puck'ın gizlice izlediği, Hermia'nın ormanda Demetrius'u Lysander'ı öldürmekle suçladığı bölüm (“Now I but chide; but I should use thee worse” ile başlar, “Than thine, thou serpent, never adder stung” ile biter). Demetrius'un iki kısa araya girişi sahne notu olarak özetlenmiştir. Çeviri İngilizce aslından yapılmış, metin MIT'nin The Complete Works of William Shakespeare basımıyla karşılaştırılmıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Helena, Titania, Puck ve Bottom'ın konuşmaları da vardır.",
+   "baglam": "Hermia, babasının zorla evlendirmek istediği Demetrius'tan kaçmak için sevgilisi Lysander'la geceleyin ormana sığınmıştır. Yorgun düşüp uyurlar; Hermia uyandığında Lysander ortada yoktur. Hermia bilmez ama Puck'ın yanlışlıkla Lysander'ın gözlerine sürdüğü aşk iksiri yüzünden Lysander, Helena'ya âşık olup onun peşinden gitmiştir. Hermia'yı ormanda izleyen Demetrius karşısına çıkınca Hermia, sevgilisinin onu asla kendi isteğiyle bırakmayacağına inanır ve tek açıklamanın Demetrius'un onu öldürmüş olması olduğunu düşünür.",
+   "ipucu": "Hermia'yı yalnız tatlı bir genç âşık olarak oynama; bu konuşmada korku öfkeye, öfke de çaresizliğe dönüşür. İlk bölümde kendini tutmaya çalışıyorsun (“şimdilik yalnız azarlıyorum”); ama her cümleyle şüphen kesinliğe yaklaşır ve “Sen öldürdün onu” bir hüküm gibi çıkar. Ay ve güneş benzetmesi abartılı bir yemin gibidir: Lysander'ın sadakatine bu kadar emin olduğunu göster. “Nerede benim Lysander'ım?” dizesinde ani bir yumuşama, bir yalvarış dene; Demetrius'un cevabı bu umudu kırar ve son bölümdeki patlamayı başlatır. “Defol, köpek! Defol, it!” sesini zorlamadan, nefesi diyaframdan alarak yüksel. Shakespeare bu sahneyi uyaklı dizelerle yazmıştır; çeviride uyak korunmadı, ama cümleler kısa ve vurgulu: Ritmi hızlanan bir kalp atışı gibi düşün. Sınavda Demetrius'u karşında, belirli bir noktada gör ve onu hiç bırakma.",
+   "metin": "<p>Şimdilik yalnız azarlıyorum; ama sana daha kötüsünü yapmalıyım,<br>çünkü korkarım bana lanet etmem için sebep verdin.<br>Lysander'ı uykusunda öldürdüysen,<br>madem bileklerine kadar kana battın, iyice dal derine<br>ve öldür beni de.<br>Güneş bile gündüze, onun bana olduğu kadar<br>sadık değildi. Uyuyan Hermia'yı bırakıp<br>gizlice kaçar mıydı hiç? Buna inanmaktansa<br>şu koca yeryüzünün delinip de ayın<br>dünyanın ortasından süzülerek öbür yana geçtiğine,<br>kardeşinin, güneşin öğle vaktini bozduğuna inanırım.<br>Başka türlü olamaz: Sen öldürdün onu.<br>Bir katil ancak böyle bakar; böyle ölgün, böyle sert.</p><p><em>(Demetrius, asıl öldürülenin kendisi olduğunu, Hermia'nın acımasızlığıyla yüreğinden vurulduğunu söyler.)</em></p><p>Bundan bana ne? Nerede benim Lysander'ım?<br>Ah, iyi Demetrius, onu bana geri verir misin?</p><p><em>(Demetrius, onun ölüsünü köpeklerine atmayı yeğleyeceğini söyler.)</em></p><p>Defol, köpek! Defol, it! Bir genç kızın sabrının<br>sınırlarını aşırttın bana. Demek öldürdün onu?<br>Bundan sonra adın insanlar arasında anılmasın!<br>Ah, bir kez olsun doğruyu söyle, doğruyu, benim hatırım için!<br>O uyanıkken yüzüne bakmaya cesaret edebilir miydin?<br>Uyurken mi öldürdün onu? Ne yiğitlik ama!<br>Bir solucan, bir engerek de yapamaz mıydı bunu?<br>Bir engerek yaptı zaten; çünkü senden daha çatallı dille<br>hiçbir engerek sokmadı, seni yılan!</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Gizli Oturum (Inès)",
+   "karakter": "Inès Serrano",
+   "yazar": "Jean-Paul Sartre",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Jean-Paul Sartre, Huis clos (Gizli Oturum), tek perdelik oyun. İlk kez 27 Mayıs 1944'te Paris'te, Théâtre du Vieux-Colombier'de sahnelendi; Fransızca metni Gallimard yayınevince basılmıştır. Tirat, oyunun 5. sahnesinde, üç ölünün birbirine yeryüzünde ne yaptığını itiraf etmeye karar verdiği bölümde Inès'in, kuzeninin karısı Florence ile ilişkisini ve ikisinin nasıl öldüğünü anlattığı konuşmadır. Türkçede Oktay Akbal çevirisi “Gizli Oturum” adıyla bilinir (sitedeki Garcin künyesine bakın); çalışmadan önce kütüphaneden güncel basımı bul. Sartre 1980'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede aynı oyundan Garcin'in konuşması da vardır.",
+   "baglam": "Üç yabancı, Garcin, Inès ve Estelle, öldükten sonra penceresiz, aynasız, İkinci İmparatorluk döşemeli bir salona kapatılmıştır; işkence aletleri ya da cellat yoktur. Başta her biri neden orada olduğunu saklar ve kendini masum gösterir. Inès, birbirlerine yalan söylemenin anlamsız olduğunu, birbirlerinin cellatları olarak seçildiklerini ilk fark eden kişidir. Bu sahnede üçü sırayla gerçeği söylemeye karar verir; Inès, Garcin'den sonra ve Estelle'den önce kendi hikâyesini hiçbir pişmanlık süsü vermeden anlatır.",
+   "ipucu": "Inès oyunun en açık gözlü karakteridir: Kendini kandırmaz, başkalarının da kandırmasına izin vermez. Bu konuşmayı bir itiraf gibi değil, neredeyse soğukkanlı bir tutanak gibi oyna; duyguyu gizlemesi, duyguyu daha korkunç kılar. Dinleyenlerin, özellikle Estelle'in tepkisini izle; her cümleyi onların yüzündeki dehşeti görmek isteyen birinin keyfiyle söyle. Anlatının sonuna doğru, Florence'ın yaptığı son hareketi anlatırken tek bir anlık çatlak bırak: Inès başkalarına ihtiyaç duyduğunu kabul etmeyen ama ihtiyaç duyan biridir. Sesi yükseltme; tehdit, alçak ve net bir sesten gelsin. Kısa cümleleri ve ani durakları kullan. Basılı metinden çalış ve konuşmanın başlangıç ve bitiş noktasını kendi sınav süresine göre seç.",
+   "metin": "",
+   "_yazar_olum": 1980
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Sone 73 (Bende yılın o mevsimini görebilirsin)",
+   "sair": "William Shakespeare",
+   "yil": "1609 (ilk basım)",
+   "donem": "Dünya şiiri",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Sonnet 73 (“That time of year thou mayst in me behold” dizesiyle başlar). Shake-speares Sonnets adlı kitapta, 1609'da Thomas Thorpe tarafından yayımlandı. İngilizce metin MIT'nin The Complete Works of William Shakespeare basımındaki sone metniyle karşılaştırılmış, çeviri İngilizce aslından yapılmıştır; 14 dizelik biçim korunmuş, uyak korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı şairin 18, 29, 66, 116 ve 130. soneleri de vardır.",
+   "ipucu": "Sone üç imgeyle ilerler ve her biri bir öncekinden daha kısa bir zamanı anlatır: bir mevsim (sonbahar), bir gün (alacakaranlık), bir ateş (sönmekte olan köz). Bu daralmayı sesinle göster: İlk dörtlüğü geniş ve sakin, ikinciyi biraz daha karanlık, üçüncüyü yakın ve neredeyse fısıltıya yakın oku. Her dörtlük “Bende … görürsün” diye açılır; bu tekrarı her seferinde dinleyene doğrudan, gözlerinin içine bakar gibi söyle. Son iki dize bir dönüştür: Hüzün yerini sevgiye bırakır. “Bunu görüyorsun” dedikten sonra kısa bir durak ver, son dizeyi yumuşak ama kararlı bitir. Uzun dizelerde nefesi dize sonunda değil, virgüllerde al ki düşünce kopmasın.",
+   "sozluk": "koro yerleri = özgün metinde “choirs”: kiliselerde ilahi okunan bölüm; yapraksız dallar, kuşların artık ötmediği yıkık bir kiliseye benzetilir\nölümün ikizi = özgün metinde “Death's second self”: gece, ölüme benzeyen uyku",
+   "metin": "Bende yılın o mevsimini görebilirsin:\nsarı yaprakların, ya hiç ya da birkaç tanesinin\nsoğuğa karşı titreyen dallarda asılı kaldığı,\naz önce tatlı kuşların öttüğü çıplak, yıkık koro yerlerini.\nBende öyle bir günün alacakaranlığını görürsün,\ngüneş battıktan sonra batıda solan;\naz sonra kara gece onu alıp götürür,\nölümün ikizi, her şeyi mühürleyip uykuya yatıran.\nBende öyle bir ateşin parıltısını görürsün,\nkendi gençliğinin külleri üstünde yatan;\nson nefesini vereceği ölüm döşeği gibi,\nonu besleyen şeyle tükenip giden.\nBunu görüyorsun ve bu, aşkını güçlendiriyor:\nyakında bırakacağın şeyi daha çok sevmeye.",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Karıma Mektup",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "1933",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet, “Karıma Mektup”. Şiirin altında “11 Kasım 1933, Bursa Cezaevi” kaydı vardır. Bugün şairin bütün şiirlerini toplayan Yapı Kredi Yayınları basımlarında yer alır; şiir İngilizceye “Letter to My Wife” adıyla çevrilmiştir. Nâzım Hikmet 1963'te öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Şiir, idam ihtimaliyle yargılanan bir mahpusun, korkuyla mektup yazan karısına cevabıdır; bir mektup olduğu için kürsüden değil, karşındaki tek bir kişiye konuşur gibi oku. Ton sürekli değişir: önce teselli, sonra kendi ölümünü düşünürken açık sözlü bir yüzleşme, ardından yarım kalacak işlere duyulan hayıflanma, en sonda da karısını rahatlatmak için gündelik, neredeyse şakacı bir rica. Bu geçişleri abartmadan, bir insanın düşüncesinin akışı gibi ver; ağır bölümlerde sesini yükseltme, yavaşla. Serbest şiirde nefes yerlerini noktalama ve anlam belirler; satır sonlarında her seferinde durma. Sonu ağlamaklı değil, gülümseyerek ve dik bitir: Şiirin gücü, ölüm karşısında hayatı ve sevgiyi seçmesinden gelir. Basılı metinden çalış.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  },
+  {
+   "ad": "Bazıları Şiiri Sever (Niektórzy lubią poezję)",
+   "sair": "Wisława Szymborska",
+   "yil": "1993",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Mizahi",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Wisława Szymborska, “Niektórzy lubią poezję”. Şairin 1993'te yayımlanan Koniec i początek (Son ve Başlangıç) adlı şiir kitabında yer alır. Szymborska 1996 Nobel Edebiyat Ödülü'nü almıştır. Türkçe çevirisinin künyesini bu çalışmada doğrulayamadık; çalışmadan önce güvenilir bir basılı çeviri bul. Szymborska 2012'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin “Hiçbir Şey İki Kez Olmaz” ve “İlk Görüşte Aşk” şiirleri de vardır.",
+   "ipucu": "Kısa, ironik ve konuşur gibi bir şiir: Şair, şiiri sevenlerin aslında ne kadar az olduğunu sayar gibi, neredeyse bir istatistikçi ciddiyetiyle başlar, sonra şiirin ne olduğu sorusuna takılıp kalır. Bu yüzden şiirsel bir tonla değil, düz ve zeki bir sohbet sesiyle oku; mizah, ciddi söyleyişten çıkar. Sayma bölümünde her yeni grubu küçük bir düzeltme gibi söyle: Konuşan kişi düşünürken kendini düzeltir. Şiirin sonu bir itiraftır; burada tempo yavaşlar ve ironi yerini içtenliğe bırakır. Son imgeyi dinleyene bir sır verir gibi, alçak ama net söyle. Seçmelerde, ağır trajik bir parçanın karşısına hafif ve zeki bir okuma koymak için uygundur.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 2012
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "kalfa",
+   "h": "kal·fa",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "√χlf (birinin yerine geçmek, ardından gelmek)",
+   "aile": "√χlf",
+   "video": "",
+   "a": "Bir zanaatta çıraklığı bitirmiş, ustalığa yükselmeden önceki aşamada çalışan kişi; eskiden konaklarda hizmetçilerin başındaki kadın.",
+   "o": "Arapça χalīfa “birinin yerine geçen, vekil” kelimesinden gelir; “halife” ile aynı kelimenin farklı söylenişidir.",
+   "zincir": [
+    [
+     "Arapça",
+     "χalafa “birinin yerine geçmek, ardından gelmek”"
+    ],
+    [
+     "Arapça",
+     "χalīfa “yerine geçen, vekil; halife”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "χalīfe / kalfa"
+    ],
+    [
+     "Türkçe",
+     "kalfa “ustanın yardımcısı”"
+    ]
+   ],
+   "hikaye": "<p>Bir atölyede usta, kalfa ve çırak sırasını duymuşsundur. Peki ustanın hemen altındaki kişiye neden <strong>kalfa</strong> denir? Çünkü kalfa, kelimenin tam anlamıyla “ustanın yerine geçebilecek kişi”dir.</p><p>Kelime Arapça <em>χalīfa</em> sözünden gelir. Bu kelime “birinin ardından gelmek, yerine geçmek” anlamındaki <em>χalafa</em> fiilinden türemiştir ve “vekil, yerine geçen” demektir. İslam tarihinde Hz. Muhammed'in yerine geçen devlet başkanlarına da bu yüzden <em>halife</em> denmiştir.</p><p>Şaşırtıcı olan şu: <em>Halife</em> ile <em>kalfa</em> aslında aynı kelimedir. Nişanyan Sözlük'e göre kelimenin “halife” gibi özel ve yüce bir anlam kazanması, zanaat dünyasındaki kullanımın ayrı bir söylenişle, <em>kalfa</em> diye yaşamasına yol açmış olmalıdır. Türkçede bu biçimin bilinen ilk kaydı Meninski'nin 1680 tarihli sözlüğündedir.</p><p>Yani bir lonca atölyesindeki kalfa ile bir halife arasında, “yerine geçen” anlamında akrabalık vardır. Aynı kökten <em>halef</em> (birinin yerine geçen kişi) ve <em>muhalif</em> (karşı yönde duran) kelimeleri de gelir.</p>",
+   "d": "Üç yıl çıraklık yaptıktan sonra kalfa oldu. Kalfalık belgesini aldı.",
+   "yanlis": "",
+   "akraba": [
+    "halife",
+    "halef",
+    "muhalif",
+    "kalfalık"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kalfa” ve “halife” maddeleri (Ar. χalīfa < χalafa; ilk kayıt Meninski 1680)."
+  },
+  {
+   "k": "halife",
+   "h": "ha·li·fe",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√χlf (birinin yerine geçmek, ardından gelmek)",
+   "aile": "√χlf",
+   "video": "",
+   "a": "İslam tarihinde Hz. Muhammed'in yerine geçerek Müslümanların dinî ve siyasi önderliğini üstlenen kişi.",
+   "o": "Arapça χalīfa “birinin yerine geçen, vekil” kelimesinden gelir; kökünde “ardından gelmek” anlamındaki χalafa fiili vardır.",
+   "zincir": [
+    [
+     "Arapça",
+     "χalafa “ardından gelmek, yerine geçmek”"
+    ],
+    [
+     "Arapça",
+     "χalīfa “yerine geçen, vekil”"
+    ],
+    [
+     "Türkçe",
+     "halife"
+    ]
+   ],
+   "hikaye": "<p><strong>Halife</strong> kelimesi bugün çoğumuza tarih kitaplarını, sarayları ve büyük unvanları çağrıştırır. Oysa kelimenin ilk anlamı çok sadedir: “arkadan gelen, birinin yerine geçen.”</p><p>Kelime Arapça <em>χalafa</em> fiilinden türemiştir. Nişanyan Sözlük, bu fiilin Aramice ve Süryanicedeki “yerine” anlamlı <em>ḥalaph</em> ile akraba olduğunu not eder. <em>Χalīfa</em> da bu fiilden yapılmış bir sıfat-isimdir ve “vekil” demektir. Hz. Muhammed'in ölümünden sonra onun yerine geçen Ebubekir'e “Allah elçisinin halifesi”, yani “onun yerine geçen” denmesi, unvanın kaynağıdır.</p><p>Aynı kelime Türkçede ikinci bir yol daha izlemiştir: Zanaat atölyelerinde ustanın yerine geçebilecek kişiye <em>kalfa</em> denir ve bu da aynı <em>χalīfa</em>'dır. Sözlükte iki kelimeye birlikte bakınca, bir unvanın yüceliği ile bir atölyenin mütevazı merdiveninin aynı kökten geldiğini görürsün. Aynı aileden <em>halef</em> “birinin yerine geçen kişi” kelimesinde de bu fikir sürer.</p>",
+   "d": "Emevi halifeleri Şam'da otururdu. Unvan 1924'te kaldırıldı.",
+   "yanlis": "",
+   "akraba": [
+    "kalfa",
+    "halef",
+    "muhalif",
+    "hilafet"
+   ],
+   "kaynak": "Nişanyan Sözlük, “halife” maddesi (Ar. χalīfa, χalafa fiilinin faʿīla biçimi; Aram./Süryanice ḥalaph ile akraba)."
+  },
+  {
+   "k": "usta",
+   "h": "us·ta",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "ustād (Fa. bilgi ve hüner sahibi, öğretmen)",
+   "aile": "ustād",
+   "video": "",
+   "a": "Bir zanaatı ya da işi çok iyi bilen, öğretebilecek düzeyde olan kişi; işini ustalıkla yapan.",
+   "o": "Farsça ustā “usta” kelimesinden gelir; bu da “üstat” kelimesinin kaynağı olan Farsça ustād sözünün kısalmış biçimidir.",
+   "zincir": [
+    [
+     "Avestaca",
+     "ava-stāta “başta duran, önder”"
+    ],
+    [
+     "Orta Farsça",
+     "avestād"
+    ],
+    [
+     "Farsça",
+     "ustād “bilgi ve hüner sahibi; öğretmen” → ustā"
+    ],
+    [
+     "Türkçe",
+     "usta"
+    ]
+   ],
+   "hikaye": "<p>Bir marangoza da, bir aşçıya da, bir sahne ustasına da <strong>usta</strong> deriz. Kelime o kadar Türkçe gelir ki başka bir dilden geldiğini düşünmeyiz bile.</p><p>Oysa <em>usta</em>, Farsça <em>ustā</em> sözünden gelir; bu da Farsça <em>ustād</em> kelimesinin kısalmış biçimidir. <em>Ustād</em> Türkçeye ayrıca <strong>üstat</strong> olarak girmiştir. Yani usta ile üstat aynı kelimenin iki farklı yoldan gelen biçimidir: Biri atölyede kaldı, öbürü edebiyatta ve ilimde saygı unvanı oldu.</p><p>Nişanyan Sözlük kelimeyi daha da geriye götürür: Orta Farsçada <em>avestād</em>, Avestacada <em>ava-stāta</em> “başta duran, önder, koruyucu” anlamındadır. Bu da Hint-Avrupa dillerindeki “durmak” kökünden türemiş bir yapıdır. Kısacası usta, işin başında duran kişidir.</p><p>Türkçede bu ikili, anlam olarak da güzelce ayrışmıştır: Bir ustaya iş yaptırırsın, bir üstattan ders alırsın.</p>",
+   "d": "Kaportayı mahallenin en iyi ustasına götürdük. Rolü bir usta gibi oynadı.",
+   "yanlis": "",
+   "akraba": [
+    "üstat",
+    "ustalık",
+    "ustaca"
+   ],
+   "kaynak": "Nişanyan Sözlük, “usta” ve “üstat” maddeleri (Fa. ustā < ustād < Orta Fa. avestād; Avestaca ava-stāta)."
+  },
+  {
+   "k": "üstat",
+   "h": "üs·tat",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "ustād (Fa. bilgi ve hüner sahibi, öğretmen)",
+   "aile": "ustād",
+   "video": "",
+   "a": "Bir bilim ya da sanat dalında çok bilgili ve saygın kişi; hoca. Hitap olarak saygı ve bazen şaka yollu kullanılır.",
+   "o": "Farsça ustād “bilgi ve hüner sahibi; öğretmen; sanatkâr” kelimesinden gelir; “usta” ile aynı kelimedir.",
+   "zincir": [
+    [
+     "Avestaca",
+     "ava-stāta “başta duran, önder”"
+    ],
+    [
+     "Orta Farsça",
+     "avestād"
+    ],
+    [
+     "Farsça",
+     "ustād “bilgi ve hüner sahibi; öğretmen”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "ustād (1300)"
+    ],
+    [
+     "Türkçe",
+     "üstat"
+    ]
+   ],
+   "hikaye": "<p>Edebiyat çevrelerinde büyük şairlere, sanat dünyasında yılların emektarlarına <strong>üstat</strong> denir; arkadaşlar arasında da yarı şaka “Ne diyorsun üstat?” diye seslenilir.</p><p>Kelime Farsça <em>ustād</em> sözünden gelir. Nişanyan Sözlük'e göre anlamı “bilgi ve hüner sahibi; öğretmen; sanatkâr”dır ve Türkçedeki ilk kayıtları 1300 dolaylarına, <em>Mukaddimetü'l-Edeb</em> çevirisine ve Aşık Paşa'nın <em>Garib-name</em>'sine uzanır.</p><p>Şaşırtıcı bağlantı şu: Gündelik dildeki <strong>usta</strong> da aynı kelimedir. Farsçada <em>ustād</em> zamanla <em>ustā</em> diye kısalmış ve Türkçeye bu biçimiyle de girmiştir. Böylece tek bir Farsça kelime Türkçede iki ayrı yol tutmuş: Biri tezgâhın başında, öbürü kürsüde.</p><p>Yazımına dikkat: Kelime sonundaki <em>d</em>, Türkçede <em>t</em> olur ve “üstat” yazılır; ünlüyle başlayan bir ek alınca yeniden <em>d</em>'ye döner: üstadı, üstadım.</p>",
+   "d": "Genç şair, üstadının şiirlerini ezbere bilirdi. “Üstadım, bir sorum var.”",
+   "yanlis": "Çoğu zaman “üstad” diye yazılır; doğrusu “üstat”, ek alınca “üstadı”.",
+   "akraba": [
+    "usta",
+    "üstatlık"
+   ],
+   "kaynak": "Nişanyan Sözlük, “üstat” maddesi (Fa. ustād; ilk kayıt Mukaddimetü'l-Edeb çevirisi, 1300). TDK yazımı: üstat, -dı."
+  },
+  {
+   "k": "lokum",
+   "h": "lo·kum",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Yeme içme",
+   "kok": "rāḥatu'l-ḥulqūm (Ar. gırtlak rahatlığı)",
+   "aile": "",
+   "video": "",
+   "a": "Nişasta ve şekerle yapılan, çoğunlukla gül, fıstık ya da fındıkla tatlandırılan, küp biçiminde kesilen yumuşak tatlı.",
+   "o": "Arapça rāḥatu'l-ḥulqūm “gırtlak rahatlığı” adından, Türkçede latilokum biçimi üzerinden kısalarak gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "rāḥatu'l-ḥulqūm “gırtlak rahatlığı, boğaz keyfi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "rahatü'l-hulkum"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "lātiloḳum"
+    ],
+    [
+     "Türkçe",
+     "lokum"
+    ]
+   ],
+   "hikaye": "<p>Bayram ikramlarının vazgeçilmezi <strong>lokum</strong>, adını boğazdan rahatça kayıp gitmesine borçlu olabilir.</p><p>Nişanyan Sözlük'e göre kelime, Arapça <em>rāḥatu'l-ḥulqūm</em> adından gelir: <em>rāḥa</em> “rahatlık, ferahlık”, <em>ḥulqūm</em> ise “boğaz, gırtlak” demektir. Yani tatlının uzun adı “gırtlak rahatlığı”dır. Bu uzun ad Türkçede <em>latilokum</em> biçimine dönüşmüş, sonra da bugünkü kısa haline inmiştir.</p><p>Hikâyenin şaşırtıcı bir kıvrımı daha var. Nişanyan'a göre <em>lokum</em> adı önce bugün <em>lokma</em> dediğimiz kızartılmış hamur tatlısı için kullanılıyordu. 17. yüzyıldan beri bilinen nişastalı <em>rahatü'l-hulkum</em> tatlısı ise bu adı, iki kelimenin ses benzerliği yüzünden, <em>latilokum</em> aracılığıyla almış olmalıdır. Kelimenin Türkçedeki ilk kaydı Evliya Çelebi'nin <em>Seyahatname</em>'sindedir.</p><p>Bu tatlı dünyaya da Türk adıyla yayılmıştır; pek çok dilde hâlâ “Türk lokumu” diye anılır.</p>",
+   "d": "Kahvenin yanında bir lokum ikram etti. Güllü lokum mu, fıstıklı mı?",
+   "yanlis": "",
+   "akraba": [
+    "lokma",
+    "latilokum"
+   ],
+   "kaynak": "Nişanyan Sözlük, “lokum” maddesi (Ar. rāḥatu'l-ḥulqūm; latilokum; ilk kayıt Evliya Çelebi 1665)."
+  },
+  {
+   "k": "sahip",
+   "h": "sa·hip",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√ṣḥb (arkadaş olmak, eşlik etmek)",
+   "aile": "√ṣḥb",
+   "video": "",
+   "a": "Bir şeyi elinde bulunduran, ona malik olan kişi; bir şeyi koruyup kollayan.",
+   "o": "Arapça ṣāḥib “arkadaş, yoldaş; efendi, malik” kelimesinden gelir; kökünde “dost olmak, eşlik etmek” anlamındaki √ṣḥb vardır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṣaḥiba “dost oldu, eşlik etti”"
+    ],
+    [
+     "Arapça",
+     "ṣāḥib “arkadaş, yoldaş; efendi, malik”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "ṣāḥib (1317)"
+    ],
+    [
+     "Türkçe",
+     "sahip"
+    ]
+   ],
+   "hikaye": "<p>“Bu evin sahibi kim?” dediğimizde mülkiyeti sorarız. Oysa <strong>sahip</strong> kelimesinin ilk anlamı mülk değil, dostluktur.</p><p>Kelime Arapça <em>ṣāḥib</em> sözünden gelir. Nişanyan Sözlük'e göre bu, “dost idi, arkadaşlık etti” anlamındaki <em>ṣaḥiba</em> fiilinin etken ortacıdır ve önce “yâr, arkadaş, yoldaş” demektir. “Bir şeyle birlikte olan, ona eşlik eden” anlamından zamanla “bir şeyi elinde tutan, efendisi olan” anlamı gelişmiştir. Türkçedeki ilk kaydı Gülşehri'nin 1317 tarihli <em>Mantıku't-Tayr</em>'ındadır.</p><p>Aynı kökten gelen kelimelere bakınca bu ilk anlam hemen ortaya çıkar: <em>sohbet</em> “birlikte olmak, arkadaşlık”, <em>musahip</em> “yakın arkadaş”, <em>sahabe</em> ve <em>ashap</em> “Peygamber'in arkadaşları”. “Sahip çıkmak” deyimi de “birine ya da bir şeye yoldaş olup onu korumak” anlamıyla bu iki anlamın arasında durur.</p>",
+   "d": "Kitabın sahibi adını ilk sayfaya yazmış. Bu çocuğa kim sahip çıkacak?",
+   "yanlis": "Ek alınca son ses yumuşar: “sahibi”, “sahibim”; “sahipi” yanlıştır.",
+   "akraba": [
+    "sohbet",
+    "musahip",
+    "musahabe",
+    "sahabe",
+    "ashap"
+   ],
+   "kaynak": "Nişanyan Sözlük, “sahip” maddesi (Ar. ṣāḥib < √ṣḥb; ilk kayıt Gülşehri 1317; aynı kökten ashap, sahabe, sohbet, musahabe)."
+  },
+  {
+   "k": "sohbet",
+   "h": "soh·bet",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√ṣḥb (arkadaş olmak, eşlik etmek)",
+   "aile": "√ṣḥb",
+   "video": "",
+   "a": "Dostça, içten ve rahat bir ortamda yapılan konuşma, söyleşi.",
+   "o": "Arapça ṣuḥba(t) “arkadaşlık, birlikte bulunma” kelimesinden gelir; “sahip” ile aynı kökten, √ṣḥb'den türemiştir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṣaḥiba “dost oldu, eşlik etti”"
+    ],
+    [
+     "Arapça",
+     "ṣuḥba(t) “arkadaşlık, birlikte bulunma”"
+    ],
+    [
+     "Türkçe",
+     "sohbet “dostça konuşma”"
+    ]
+   ],
+   "hikaye": "<p>Bir çay bahçesinde saatlerce süren konuşmaya <strong>sohbet</strong> deriz. Ama kelimenin asıl anlamı konuşmak değil, <em>birlikte olmak</em>tır.</p><p>Kelime Arapça <em>ṣuḥba</em> sözünden gelir ve “arkadaşlık, eşlik, birlikte bulunma” demektir. Kökü, “dost olmak, arkadaşlık etmek” anlamındaki <em>√ṣḥb</em>'dir; Nişanyan Sözlük <em>sahip</em>, <em>musahip</em>, <em>musahabe</em>, <em>sahabe</em> ve <em>ashap</em> kelimelerini de bu köke bağlar.</p><p>Türkçede kelimenin anlamı yavaşça değişmiştir: Önce “bir arada bulunma, dostluk meclisi”, sonra o mecliste yapılan şey, yani dostça konuşma. Bu yüzden sohbet, toplantı ya da tartışmadan farklıdır; amacı bir karara varmak değil, bir arada olmanın tadını çıkarmaktır. Tasavvuf geleneğinde bir hocanın öğrencileriyle buluşmasına da sohbet denmesi bu eski anlamı yaşatır.</p><p>Diksiyon açısından da sohbet ayrı bir ustalık ister: Dinlemek, sözü karşındakine bırakmak ve konuşmayı bir yarışa çevirmemek.</p>",
+   "d": "Akşam yemeğinden sonra uzun bir sohbete daldık. Sohbeti tatlı biridir.",
+   "yanlis": "",
+   "akraba": [
+    "sahip",
+    "musahip",
+    "musahabe",
+    "sahabe",
+    "ashap"
+   ],
+   "kaynak": "Nişanyan Sözlük, “sahip” ve “musahabe” maddeleri (√ṣḥb kökü; aynı kökten sohbet); Wiktionary, “sohbet” (Ar. ṣuḥba)."
+  },
+  {
+   "k": "musahip",
+   "h": "mu·sa·hip",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√ṣḥb (arkadaş olmak, eşlik etmek)",
+   "aile": "√ṣḥb",
+   "video": "",
+   "a": "Eskiden saraylarda ve konaklarda büyüklerin yanında bulunup onlarla sohbet eden, onları eğlendiren yakın kişi; genel olarak yakın arkadaş.",
+   "o": "Arapça muṣāḥib “yakın kişi, arkadaş” kelimesinden gelir; “sahip” ve “sohbet” ile aynı kökten, √ṣḥb'den türemiştir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṣaḥiba “dost oldu, eşlik etti”"
+    ],
+    [
+     "Arapça",
+     "muṣāḥib “yakın kişi, karşılıklı dostluk eden”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "muṣāḥib (1341)"
+    ],
+    [
+     "Türkçe",
+     "musahip"
+    ]
+   ],
+   "hikaye": "<p>Osmanlı sarayında padişahın yanında bulunan, onunla sohbet eden ve onu eğlendiren kişilere <strong>musahip</strong> denirdi. Bu görevdekiler bazen siyasette de söz sahibi olurdu.</p><p>Kelime Arapça <em>muṣāḥib</em> sözünden gelir. Nişanyan Sözlük'e göre bu, “dost oldu” anlamındaki <em>ṣaḥiba</em> fiilinin karşılıklılık bildiren III. kalıbından yapılmış etken ortaçtır: “karşılıklı dostluk eden, yakın kişi.” Türkçede bilinen ilk kaydı 1341 tarihli bir <em>Tezkiretü'l-Evliya</em> çevirisindedir.</p><p>Musahip kelimesini <em>sohbet</em> ile yan yana koyunca görev tanımı kendiliğinden ortaya çıkar: Musahip, sohbet arkadaşıdır. Aynı kalıptan gelen <em>musahabe</em> de “karşılıklı sohbet” anlamına gelir. Anadolu'nun bazı inanç geleneklerinde kardeşlik bağıyla birbirine bağlanan iki aileye “musahip” denmesi de kelimenin “yakın dost” anlamını sürdürür.</p>",
+   "d": "Sultanın musahibi, sohbetiyle ünlüydü. Musahipler sarayın en gözde kişileri arasındaydı.",
+   "yanlis": "",
+   "akraba": [
+    "sahip",
+    "sohbet",
+    "musahabe",
+    "sahabe"
+   ],
+   "kaynak": "Nişanyan Sözlük, “musahip” maddesi (Ar. muṣāḥib, ṣaḥiba fiilinin III. kalıp etken ortacı; ilk kayıt 1341)."
+  },
+  {
+   "k": "musahabe",
+   "h": "mu·sa·ha·be",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√ṣḥb (arkadaş olmak, eşlik etmek)",
+   "aile": "√ṣḥb",
+   "video": "",
+   "a": "Sohbet, söyleşi; edebiyatta bir konuyu konuşur gibi, samimi bir dille işleyen kısa yazı türü.",
+   "o": "Arapça muṣāḥaba(t) “karşılıklı dostluk etme, sohbet” kelimesinden gelir; sohbet ve sahip ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṣaḥiba “dost oldu, eşlik etti”"
+    ],
+    [
+     "Arapça",
+     "muṣāḥaba(t) “karşılıklı dostluk etme, sohbet”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "muṣāḥabe (1482)"
+    ],
+    [
+     "Türkçe",
+     "musahabe"
+    ]
+   ],
+   "hikaye": "<p><strong>Musahabe</strong> kelimesine bugün en çok edebiyat derslerinde rastlarsın: örneğin Ahmet Rasim'in sohbet havasındaki gazete yazıları için kullanılır. Kelimenin kendisi de zaten “sohbet” demektir.</p><p>Kelime Arapça <em>muṣāḥaba</em> sözünden gelir. Nişanyan Sözlük'e göre bu, “dost oldu” anlamındaki <em>ṣaḥiba</em> fiilinin karşılıklılık bildiren III. kalıbının mastarıdır: “karşılıklı dostluk etme, sohbet etme.” Türkçede bilinen ilk kaydı Sinan Paşa'nın 1482 tarihli <em>Tazarru'nâme</em>'sindedir.</p><p>Aynı kalıptan gelen <em>musahip</em> “sohbet arkadaşı”, aynı kökten gelen <em>sohbet</em> “arkadaşlık, birlikte olmak” ve <em>sahip</em> “yoldaş” demektir. Kısacası musahabe, iki dostun karşılıklı konuşmasıdır. Bir yazının musahabe sayılması için okuruyla böyle bir dostluk kurması, onunla karşısında oturuyormuş gibi konuşması gerekir.</p>",
+   "d": "Yazar, gazetedeki musahabelerinde İstanbul'un gündelik hayatını anlatırdı.",
+   "yanlis": "",
+   "akraba": [
+    "sohbet",
+    "sahip",
+    "musahip",
+    "sahabe"
+   ],
+   "kaynak": "Nişanyan Sözlük, “musahabe” maddesi (Ar. muṣāḥaba(t), III. kalıp mastar; ilk kayıt Sinan Paşa 1482)."
+  },
+  {
+   "k": "senaryo",
+   "h": "se·nar·yo",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "skēnḗ (Yun. çadır, gölgelik; sahne)",
+   "aile": "",
+   "video": "",
+   "a": "Bir filmin ya da dizinin sahnelerini, diyaloglarını ve olaylarını sırasıyla anlatan metin; mecazen önceden tasarlanmış olay akışı.",
+   "o": "Fransızca scénario yoluyla İtalyanca scenario kelimesinden gelir; kökünde Yunanca “çadır, gölgelik” anlamındaki skēnḗ vardır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "skēnḗ “çadır, gölgelik; tiyatroda sahne binası”"
+    ],
+    [
+     "Latince",
+     "scaena “sahne”"
+    ],
+    [
+     "İtalyanca",
+     "scena → scenario “sahnelerin sırası”"
+    ],
+    [
+     "Fransızca",
+     "scénario"
+    ],
+    [
+     "Türkçe",
+     "senaryo (1930)"
+    ]
+   ],
+   "hikaye": "<p>Bir film setinde her şeyin başladığı metin <strong>senaryo</strong>dur. Kelimenin içinde ise bir çadır saklıdır.</p><p>Nişanyan Sözlük'e göre <em>senaryo</em>, Fransızca <em>scénario</em> aracılığıyla İtalyanca <em>scenario</em> kelimesinden gelir. Bu da İtalyanca <em>scena</em> “sahne” sözünden türemiştir ve en dipte Yunanca <em>skēnḗ</em> vardır. <em>Skēnḗ</em>'nin ilk anlamı “çadır, çardak, gölgelik”tir.</p><p>Çadırdan sahneye nasıl gelindi? Antik Yunan tiyatrosunda oyuncuların kostüm değiştirdiği, sahnenin arkasındaki küçük yapıya <em>skēnḗ</em> deniyordu; ilk zamanlarda bu basit bir çadır ya da barakaydı. Zamanla bu yapı oyunun arka fonuna, sonra da oyunun oynandığı yerin tamamına adını verdi. İtalyancada <em>scenario</em>, bir oyunun sahnelerinin sırasını gösteren taslak anlamında kullanıldı; sinemanın doğuşuyla kelime film metnine geçti.</p><p>Türkçede ilk kaydı 1930 tarihli bir <em>Cumhuriyet</em> gazetesindedir. <em>Senarist</em> ve <em>senaryolaştırmak</em> da aynı kelimeden türemiştir.</p>",
+   "d": "Romanın senaryosunu yazarın kendisi yazdı. Her şey senaryoya göre ilerledi.",
+   "yanlis": "",
+   "akraba": [
+    "senarist",
+    "senaryolaştırmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “senaryo” maddesi (Fr. scénario < İt. scenario < scena < Yun. skēnḗ “çadır, gölgelik; sahne”; ilk kayıt Cumhuriyet 1930)."
+  },
+  {
+   "k": "prömiyer",
+   "h": "prö·mi·yer",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "primus (Lat. birinci)",
+   "aile": "",
+   "video": "",
+   "a": "Bir filmin ya da oyunun seyirciye ilk kez gösterildiği gösterim; ilk gösterim, gala.",
+   "o": "Fransızca première “birinci, ilk (gösterim)” kelimesinden gelir; kökünde Latince primus “birinci” vardır.",
+   "zincir": [
+    [
+     "Latince",
+     "primus “birinci”"
+    ],
+    [
+     "Geç Latince",
+     "primarius “birinci sırada olan”"
+    ],
+    [
+     "Fransızca",
+     "premier / première “ilk, birinci”"
+    ],
+    [
+     "Türkçe",
+     "prömiye / prömiyer"
+    ]
+   ],
+   "hikaye": "<p>Bir filmin ya da oyunun ilk gösterimine <strong>prömiyer</strong> deriz; o akşam salonda oyuncular, yönetmen ve davetliler olur. Kelimenin anlamı ise çok yalındır: “ilk.”</p><p>Nişanyan Sözlük'e göre kelime Fransızca <em>premier</em>, dişil biçimiyle <em>première</em> “ilk, birinci” sözünden gelir. Bu da Geç Latince <em>primarius</em> kelimesinden, onun da arkasında Latince <em>primus</em> “birinci” vardır. Fransızca tiyatro dilinde <em>la première</em>, “ilk temsil” demektir.</p><p>İlginç bir ayrıntı: Nişanyan kelimeyi asıl başlık olarak <em>prömiye</em> diye verir; <em>prömiyer</em> onun bir değişkesidir. Eski tiyatro dilindeki <em>jön prömiye</em>, yani “birinci jön”, bir topluluğun baş genç erkek oyuncusunu anlatır; burada kelime “ilk gösterim” değil, “birinci” anlamındadır.</p><p>Aynı Latin kökten <em>prima</em> ve <em>primadonna</em> (operanın baş kadın şarkıcısı) da gelir. Kısacası bir prömiyerde her şey ilk kez olur; heyecanın kaynağı da budur.</p>",
+   "d": "Oyunun prömiyeri cuma akşamı yapılacak. Prömiyere bütün ekip katıldı.",
+   "yanlis": "",
+   "akraba": [
+    "prömiye",
+    "jön prömiye",
+    "prima",
+    "primadonna"
+   ],
+   "kaynak": "Nişanyan Sözlük, “prömiye” maddesi (prömiyer değişkesi; Fr. premier / première < Geç Lat. primarius < Lat. primus)."
+  },
+  {
+   "k": "simit",
+   "h": "si·mit",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Yeme içme",
+   "kok": "samādu (Akad. öğütmek)",
+   "aile": "",
+   "video": "",
+   "a": "Halka biçiminde, üstüne susam serpilerek pekmezli suya batırılıp fırında pişirilen ekmek; denizde kullanılan halka biçimli can kurtaran.",
+   "o": "Arapça samīd “ince öğütülmüş un, irmik” kelimesinden gelir; kelimenin kökü Aramice üzerinden Akadcaya, “öğütmek” fiiline uzanır.",
+   "zincir": [
+    [
+     "Akadca",
+     "samādu “öğütmek” → samīdu “ince un”"
+    ],
+    [
+     "Aramice-Süryanice",
+     "samīdā “un”"
+    ],
+    [
+     "Arapça",
+     "samīd “ince öğütülmüş un, irmik”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "simit (1665)"
+    ],
+    [
+     "Türkçe",
+     "simit “halka ekmek”"
+    ]
+   ],
+   "hikaye": "<p>Sabah vapurunda çayın yanında yediğimiz <strong>simit</strong>, adını şeklinden değil, unundan alır.</p><p>Nişanyan Sözlük'e göre kelime Arapça <em>samīd</em> “ince öğütülmüş un, irmik” sözünden gelir. Bu da Aramice-Süryanice <em>samīdā</em> “un” kelimesinden, onun da arkasında Akadca <em>samīdu</em>, yani “öğütmek” anlamındaki <em>samādu</em> fiilinden türemiş bir sözcük vardır. Yani simit kelimesinin kökü, Mezopotamya'nın binlerce yıllık değirmenlerine kadar uzanır.</p><p>Şaşırtıcı olan, anlamın kayışıdır: Kelime önce yalnız “ince un” demekti. Halka biçimli ekmek anlamı, Nişanyan'a göre en geç 17. yüzyılda İstanbul'da ortaya çıkmıştır; Evliya Çelebi'nin <em>Seyahatname</em>'si ilk kayıtlar arasındadır. Güneydoğu Anadolu ağızlarında <em>simit</em> kelimesinin bugün hâlâ “ince bulgur” anlamında kullanılması, eski anlamın yaşayan bir izidir.</p><p>Denizde kullanılan halka biçimli <em>can simidi</em> de adını, şekli simide benzediği için almıştır.</p>",
+   "d": "Sabah bir simit, bir çay. Çocuğa can simidi taktılar.",
+   "yanlis": "Ek alınca son ses yumuşar: “simidi”, “simidim”.",
+   "akraba": [
+    "can simidi",
+    "kandil simidi",
+    "simitçi"
+   ],
+   "kaynak": "Nişanyan Sözlük, “simit” maddesi (Ar. samīd < Aram./Süryanice samīdā < Akad. samīdu < samādu “öğütmek”; ilk kayıt Evliya Çelebi 1665)."
+  },
+  {
+   "k": "turşu",
+   "h": "tur·şu",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Yeme içme",
+   "kok": "turş (Fa. ekşi)",
+   "aile": "",
+   "video": "",
+   "a": "Sebze ya da meyvelerin tuzlu su, sirke veya limonla bir süre bekletilerek ekşitilmesiyle yapılan yiyecek.",
+   "o": "Farsça turşī “ekşilik; salamura sebze” kelimesinden gelir; bu da turş “ekşi” sözünden türemiştir.",
+   "zincir": [
+    [
+     "Hint-Avrupa ana dili",
+     "*ters- “kurumak”"
+    ],
+    [
+     "Orta Farsça",
+     "tru(f)ş “ekşi”"
+    ],
+    [
+     "Farsça",
+     "turş “ekşi” → turşī “ekşilik; salamura sebze”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "turşı (1400'den önce)"
+    ],
+    [
+     "Türkçe",
+     "turşu"
+    ]
+   ],
+   "hikaye": "<p>Kışlık turşular kurulurken kavanozlara dolan şey, adını tadından alır: <strong>turşu</strong>, “ekşilik” demektir.</p><p>Nişanyan Sözlük'e göre kelime Farsça <em>turşī</em> “ekşilik; salamura sebze” sözünden gelir. <em>Turş</em> Farsçada “ekşi, tuzlu” demektir ve Orta Farsçadaki <em>tru(f)ş</em> biçimine dayanır. Türkçede bilinen ilk kaydı, 1400'den önce yazılmış <em>Müntehab-ı Şifa</em> adlı tıp kitabındadır.</p><p>Asıl şaşırtıcı bağlantı daha derindedir. Nişanyan, Farsçadaki bu kelimeyi Avestaca <em>tarşna-</em> “kurumak, susamak” sözüne ve Hint-Avrupa ana dilindeki <em>*ters-</em> “kurumak” köküne bağlar. Aynı kökten Latince <em>terra</em> “toprak” (aslında “kuru yer”) ve İngilizce <em>thirst</em> “susuzluk” da gelir. Yani bir kavanoz turşu, toprak ve susuzlukla aynı kök ailesindendir; ekşi tat, ağzı “kurutan” tat olarak adlandırılmış olabilir.</p><p>Türkçede kelime deyimlere de girmiştir: “turşusu çıkmak” aşırı yorulmak ya da bozulmak, “turşu kurmak” bir şeyi kullanmadan bekletmek demektir.</p>",
+   "d": "Annem her güz lahana turşusu kurar. Yolda turşumuz çıktı.",
+   "yanlis": "",
+   "akraba": [
+    "turşucu",
+    "turşusu çıkmak",
+    "turşu kurmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “turşu” maddesi (Fa. turşī < turş “ekşi” < Orta Fa. tru(f)ş; Avestaca tarşna-, Hint-Avrupa *ters- “kurumak”; ilk kayıt Müntehab-ı Şifa, 1400 öncesi)."
+  },
+  {
+   "k": "ıskarta",
+   "h": "ıs·kar·ta",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "scartare (İt. uzaklaştırmak; iskambilde kâğıt atmak)",
+   "aile": "",
+   "video": "",
+   "a": "Kullanılmayacak durumda olduğu için ayrılıp bir kenara atılan şey; iskambilde oyuncunun elinden attığı kâğıt.",
+   "o": "İtalyanca scarto “atılmış, elenmiş” kelimesinden gelir; bu da iskambilde “kâğıt atmak” anlamındaki scartare fiilinden türemiştir.",
+   "zincir": [
+    [
+     "İtalyanca",
+     "scartare “uzaklaştırmak; iskambilde kâğıt atmak”"
+    ],
+    [
+     "İtalyanca",
+     "scarto “atılmış, elenmiş şey”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "ıskarta (1898)"
+    ],
+    [
+     "Türkçe",
+     "ıskarta"
+    ]
+   ],
+   "hikaye": "<p>Eskiyen bir eşyayı “ıskartaya çıkardık” deriz. Bu söz, bir masa başında, iskambil oynanırken doğmuştur.</p><p>Nişanyan Sözlük'e göre <strong>ıskarta</strong>, İtalyanca <em>scarto</em> “atılmış, elenmiş” sözünden gelir. Bu da <em>scartare</em> fiilinden türemiştir; fiilin anlamı “uzaklaştırmak” ve özellikle iskambilde “elindeki kâğıdı atmak”tır. Kelimenin içinde İtalyanca <em>carta</em> “kâğıt, iskambil kâğıdı” sözü de saklıdır.</p><p>Türkçede bilinen ilk kaydı Ahmed Rasim'in 1898 tarihli <em>Şehir Mektupları</em>'ndadır. İstanbul'un kahvehanelerinde ve kulüplerinde oynanan kâğıt oyunlarının dili, kelimeyi gündelik hayata taşımış; böylece “oyunda işe yaramayan kâğıt”, “hayatta işe yaramayan şey” anlamına genişlemiştir.</p><p>Türkçede başına bir ünlü eklenmesi de ilginçtir: Türkçe kelimeler “sk-” gibi iki ünsüzle başlamadığı için <em>scarto</em>, <em>ıskarta</em> olmuştur. “İstasyon” ve “iskele” gibi kelimelerdeki baştaki ünlü de aynı ses alışkanlığından gelir.</p>",
+   "d": "Kırık sandalyeleri ıskartaya çıkardık. Elindeki ası ıskartaya attı.",
+   "yanlis": "Kelime “ıskarta” ve “iskarta” diye iki türlü yazılır; ölçünlü yazımda “ıskarta” tercih edilir.",
+   "akraba": [
+    "iskarta",
+    "ekarte"
+   ],
+   "kaynak": "Nişanyan Sözlük, “ıskarta” maddesi (İt. scarto < scartare; ilk kayıt Ahmed Rasim, Şehir Mektupları 1898; “iskarta” değişkesi)."
+  },
+  {
+   "k": "afiş",
+   "h": "a·fiş",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "ficher (Fr. çakmak, tutturmak)",
+   "aile": "",
+   "video": "",
+   "a": "Bir gösteriyi, filmi ya da etkinliği duyurmak için duvara ya da panoya asılan resimli büyük ilan, poster.",
+   "o": "Fransızca affiche “duvara yapıştırılan kâğıt, ilan” kelimesinden gelir; bu da afficher “asmak, tutturmak” fiilinden türemiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "figere “çakmak, sabitlemek”"
+    ],
+    [
+     "Fransızca",
+     "ficher “çakmak, tutturmak”"
+    ],
+    [
+     "Fransızca",
+     "afficher “asmak, ilan etmek” → affiche “ilan, poster”"
+    ],
+    [
+     "Türkçe",
+     "afiş"
+    ]
+   ],
+   "hikaye": "<p>Bir tiyatro oyununun ilk duyurusu çoğu zaman <strong>afiş</strong>idir. Kelime de tam olarak bunu anlatır: duvara “çakılan” kâğıt.</p><p>Nişanyan Sözlük kelimeyi Fransızca <em>affiche</em> “duvara yapıştırılan kâğıt, poster” sözüne bağlar. <em>Affiche</em>, “asmak, herkesin göreceği yere tutturmak” anlamındaki <em>afficher</em> fiilinden türemiştir; bu fiil de “çakmak, saplamak” anlamındaki <em>ficher</em>'den gelir. Fransızcada <em>fiche</em> bugün “fiş, kart” demektir; Türkçedeki <em>fiş</em> kelimesi de bu aileden gelir.</p><p>Sahne dünyasında kelime ayrı bir deyimle de yaşar: Bir oyunun “afişte kalması”, uzun süre oynanması, yani başarılı olması demektir. “Afişe olmak” ise, bir şeyin herkesin önünde açığa çıkması, rezil olmak anlamında kullanılır. İkisi de afişin ortak özelliğinden, herkesin görebileceği bir yerde durmasından doğar.</p><p>Diksiyon notu: Kelime iki hecelidir ve vurgu son hecededir: a·<strong>fiş</strong>.</p>",
+   "d": "Oyunun afişleri bütün şehre asıldı. Gösteri üç sezondur afişte.",
+   "yanlis": "",
+   "akraba": [
+    "afişe olmak",
+    "afişçi",
+    "fiş"
+   ],
+   "kaynak": "Nişanyan Sözlük, “afiş” maddesi (Fr. affiche); TLFi/CNRTL, “afficher” (ficher’den)."
+  },
+  {
+   "k": "şantaj",
+   "h": "şan·taj",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "chanter (Fr. şarkı söylemek)",
+   "aile": "",
+   "video": "",
+   "a": "Birini, gizli tuttuğu bir şeyi açığa vurmakla tehdit ederek çıkar sağlamaya çalışma.",
+   "o": "Fransızca chantage kelimesinden gelir; bu da “şarkı söyletmek” anlamındaki faire chanter deyiminden türemiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "cantare “şarkı söylemek”"
+    ],
+    [
+     "Fransızca",
+     "chanter “şarkı söylemek”; faire chanter “şarkı söyletmek, ötmeye zorlamak”"
+    ],
+    [
+     "Fransızca",
+     "chantage (1836)"
+    ],
+    [
+     "Türkçe",
+     "şantaj"
+    ]
+   ],
+   "hikaye": "<p>Polisiye filmlerin vazgeçilmez suçu <strong>şantaj</strong>, adını şaşırtıcı biçimde bir şarkıdan alır.</p><p>Kelime Fransızca <em>chantage</em> sözünden gelir. Fransızca sözlüklerin başvuru kaynağı TLFi'ye (CNRTL) göre kelime, <em>[faire] chanter</em> “şarkı söyletmek” deyimine <em>-age</em> ekinin getirilmesiyle yapılmıştır. Bilinen ilk kullanımı 1836'da, ünlü suçlu-polis Vidocq'un yazılarında; 1839'da da Balzac'ta görülür.</p><p>Peki şarkı söyletmekle tehdit arasındaki bağ nedir? Fransız argosunda birini “şarkı söyletmek”, onu korkutup “ötmeye”, yani ya konuşmaya ya da para ödemeye zorlamak demekti. Türkçede de sorguda konuşan birine “öttü” denir; iki dilin argosu aynı benzetmeyi bulmuş.</p><p>Kelimenin kökündeki <em>chanter</em> fiili Latince <em>cantare</em> “şarkı söylemek” sözünden gelir. Yani <em>şantaj</em>, <em>kantat</em> ve <em>şanson</em> ile uzaktan akrabadır; ama şantajcının söylettiği şarkının kimseye keyif vermediği kesin.</p>",
+   "d": "Fotoğrafları yaymakla tehdit ederek şantaj yaptı. Duygusal şantaja boyun eğme.",
+   "yanlis": "",
+   "akraba": [
+    "şantajcı",
+    "şanson",
+    "kantat"
+   ],
+   "kaynak": "TLFi/CNRTL, “chantage” etimolojisi ([faire] chanter + -age; ilk kullanım 1836 Vidocq, 1839 Balzac); Wiktionary, “chantage”."
+  }
+ ]
+}

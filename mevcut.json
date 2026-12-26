@@ -744,6 +744,14 @@
   {
    "slug": "fransizca-kokenli-kelimeler",
    "baslik": "Fransızca Kökenli Kelimeler Nasıl Okunur? 40 Örnek"
+  },
+  {
+   "slug": "pandomim-nedir-sessiz-oyunculuk-teknikleri",
+   "baslik": "Pandomim Nedir? Sessiz Oyunculuğun 7 Temel Tekniği"
+  },
+  {
+   "slug": "buyuk-unlu-uyumu-nedir",
+   "baslik": "Büyük Ünlü Uyumu Nedir? Kural, İstisna ve Okunuş"
   }
  ],
  "tiratlar": [
@@ -753,6 +761,7 @@
   "Andromak (Hermione) | Hermione | Jean Racine",
   "Antigone (Anouilh) | Antigone | Jean Anouilh",
   "Antigone | Antigone | Sophokles",
+  "Antonius ve Kleopatra (Enobarbus) | Enobarbus (Domitius Enobarbus) | William Shakespeare",
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
@@ -765,6 +774,7 @@
   "Bir Adam Yaratmak (Hüsrev) | Hüsrev | Necip Fazıl Kısakürek",
   "Bir Evlenme Teklifi | Anton Çehov",
   "Bir Yaz Gecesi Rüyası (Bottom) | Bottom | William Shakespeare",
+  "Bir Yaz Gecesi Rüyası (Hermia) | Hermia | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Puck) | Puck | William Shakespeare",
   "Bir Yaz Gecesi Rüyası (Titania) | Titania | William Shakespeare",
   "Biraz Gelir misiniz? | Aziz Nesin",
@@ -798,6 +808,7 @@
   "Geyikler Lanetler | Murathan Mungan",
   "Geçen Yaz Birdenbire (Catharine) | Catharine Holly | Tennessee Williams",
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
+  "Gizli Oturum (Inès) | Inès Serrano | Jean-Paul Sartre",
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
@@ -958,6 +969,7 @@
   "Barbarları Beklerken (Περιμένοντας τους βαρβάρους) | Konstantinos Kavafis",
   "Barış (Ειρήνη) | Yannis Ritsos",
   "Bayrak | Arif Nihat Asya",
+  "Bazıları Şiiri Sever (Niektórzy lubią poezję) | Wisława Szymborska",
   "Bedava | Orhan Veli Kanık",
   "Beklenen | Necip Fazıl Kısakürek",
   "Ben Hiç Kimseyim! Ya Sen Kimsin? | Emily Dickinson",
@@ -1011,6 +1023,7 @@
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
   "Karadut | Bedri Rahmi Eyüboğlu",
+  "Karıma Mektup | Nâzım Hikmet Ran",
   "Kerem Gibi | Nâzım Hikmet Ran",
   "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
@@ -1059,6 +1072,7 @@
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
+  "Sone 73 (Bende yılın o mevsimini görebilirsin) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Söz Ola Kese Savaşı | Yunus Emre",
@@ -1120,6 +1134,7 @@
   "abajur",
   "abur cubur",
   "acayip",
+  "afiş",
   "ahbap",
   "ahkâm",
   "ajitasyon",
@@ -1278,6 +1293,7 @@
   "hakem",
   "hakikaten",
   "halat",
+  "halife",
   "halis",
   "harita",
   "hasbihâl",
@@ -1327,6 +1343,7 @@
   "kahve",
   "kalamar",
   "kalem",
+  "kalfa",
   "kamara",
   "kamera",
   "kanepe",
@@ -1424,6 +1441,7 @@
   "loca",
   "lodos",
   "lokanta",
+  "lokum",
   "lonca",
   "lümpen",
   "maalesef",
@@ -1488,6 +1506,8 @@
   "muhtar",
   "mumya",
   "murdar",
+  "musahabe",
+  "musahip",
   "mutabık",
   "muzaffer",
   "muzır",
@@ -1562,6 +1582,7 @@
   "prolog",
   "prova",
   "prozodi",
+  "prömiyer",
   "puding",
   "pusula",
   "pırasa",
@@ -1582,6 +1603,7 @@
   "sabır",
   "safir",
   "safsata",
+  "sahip",
   "sahne",
   "sakarin",
   "saksafon",
@@ -1596,6 +1618,7 @@
   "saniye",
   "sarhoş",
   "saye",
+  "senaryo",
   "senfoni",
   "serbest",
   "serlevha",
@@ -1607,8 +1630,10 @@
   "sevecen",
   "seyran",
   "silüet",
+  "simit",
   "sirk",
   "skeç",
+  "sohbet",
   "sos",
   "soyka",
   "standart",
@@ -1663,6 +1688,7 @@
   "tren",
   "trup",
   "tsunami",
+  "turşu",
   "tuğra",
   "tülbent",
   "türban",
@@ -1673,6 +1699,7 @@
   "ukde",
   "ukulele",
   "ulema",
+  "usta",
   "uşak",
   "varoş",
   "velet",
@@ -1728,13 +1755,16 @@
   "ülke",
   "ünlem",
   "ünlü",
+  "üstat",
   "İzmir",
+  "ıskarta",
   "ıspanak",
   "ıstırap",
   "şahit",
   "şair",
   "şampiyon",
   "şampuan",
+  "şantaj",
   "şecere",
   "şef",
   "şeker",
@@ -1752,6 +1782,7 @@
   "antigone-anouilh",
   "antigone-kreon",
   "antonius-ve-kleopatra",
+  "antonius-ve-kleopatra-enobarbus-enobarbus-domitius-enobarbus",
   "arzu-tramvayi-blanche",
   "atinali-timon",
   "ayak-bacak-fabrikasi-vatandas-1-vatandas",
@@ -1766,6 +1797,7 @@
   "bir-evlenme-teklifi-lomov",
   "bir-yaz-gecesi-ruyasi-bottom",
   "bir-yaz-gecesi-ruyasi-helena",
+  "bir-yaz-gecesi-ruyasi-hermia",
   "bir-yaz-gecesi-ruyasi-puck",
   "bir-yaz-gecesi-ruyasi-titania",
   "biraz-gelir-misiniz-mateh",
@@ -1807,6 +1839,7 @@
   "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
   "gizli-oturum-garcin",
+  "gizli-oturum-ines-ines-serrano",
   "godot-yu-beklerken-lucky",
   "godot-yu-beklerken-vladimir",
   "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
@@ -3322,6 +3355,29 @@
     "rekor",
     "konkordato"
    ]
+  },
+  "√χlf": {
+   "kok": "√χlf (birinin yerine geçmek, ardından gelmek)",
+   "kelimeler": [
+    "kalfa",
+    "halife"
+   ]
+  },
+  "ustād": {
+   "kok": "ustād (Fa. bilgi ve hüner sahibi, öğretmen)",
+   "kelimeler": [
+    "usta",
+    "üstat"
+   ]
+  },
+  "√ṣḥb": {
+   "kok": "√ṣḥb (arkadaş olmak, eşlik etmek)",
+   "kelimeler": [
+    "sahip",
+    "sohbet",
+    "musahip",
+    "musahabe"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3333,6 +3389,7 @@
   "artikülasyon nedir",
   "aruz ölçüsü nasıl okunur",
   "asansör konuşması",
+  "büyük ünlü uyumu",
   "dolgu kelimeleri",
   "dördüncü duvar nedir",
   "epik tiyatro nedir",
@@ -3357,6 +3414,7 @@
   "münazara nasıl yapılır",
   "oyuncular nasıl ağlar",
   "oyunculuk egzersizleri",
+  "pandomim nedir",
   "psikolojik jest",
   "sayılar nasıl okunur",
   "ses projeksiyonu",
