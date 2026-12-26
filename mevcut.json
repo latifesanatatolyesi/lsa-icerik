@@ -740,6 +740,10 @@
   {
    "slug": "yer-adlarinda-vurgu",
    "baslik": "Yer Adlarında Vurgu: Ankara, Ordu, Bebek Nasıl Okunur?"
+  },
+  {
+   "slug": "fransizca-kokenli-kelimeler",
+   "baslik": "Fransızca Kökenli Kelimeler Nasıl Okunur? 40 Örnek"
   }
  ],
  "tiratlar": [
@@ -792,6 +796,7 @@
   "Galileo'nun Yaşamı (Galileo) | Galileo Galilei | Bertolt Brecht",
   "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
   "Geyikler Lanetler | Murathan Mungan",
+  "Geçen Yaz Birdenbire (Catharine) | Catharine Holly | Tennessee Williams",
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
@@ -800,6 +805,7 @@
   "Hamlet (Kralın Duası) | Claudius | William Shakespeare",
   "Hamlet (Ophelia’nın Ölümü) | Gertrude | William Shakespeare",
   "Hamlet (Oyuncular) | Hamlet | William Shakespeare",
+  "Hamlet (Polonius'un Öğütleri) | Polonius | William Shakespeare",
   "Hastalık Hastası (Argan) | Argan | Molière",
   "Hayvanat Bahçesi Masalı (Jerry) | Jerry | Edward Albee",
   "Helena (Bir Yaz Gecesi Rüyası) | W. Shakespeare",
@@ -960,6 +966,7 @@
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
   "Bir Kuşun Resmini Yapmak İçin (Pour faire le portrait d’un oiseau) | Jacques Prévert",
   "Bir Ladin Ağacı Yalnız Durur (Ein Fichtenbaum steht einsam) | Heinrich Heine",
+  "Bir Yüreğin Kırılmasını Önleyebilirsem (If I can stop one heart from breaking) | Emily Dickinson",
   "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
@@ -1013,6 +1020,7 @@
   "Masa da Masaymış Ha | Edip Cansever",
   "Masalların Masalı | Nâzım Hikmet Ran",
   "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
+  "Memleket İsterim | Cahit Sıtkı Tarancı",
   "Mendilimde Kan Sesleri | Edip Cansever",
   "Merdiven | Ahmet Haşim",
   "Mona Roza | Sezai Karakoç",
@@ -1042,6 +1050,7 @@
   "Sizi Sevdim | Aleksandr Puşkin",
   "Sizin Hiç Babanız Öldü mü? | Cemal Süreya",
   "Son Buluşmanın Şarkısı (Песня последней встречи) | Anna Ahmatova",
+  "Sonbahar (Herbst) | Rainer Maria Rilke",
   "Sonbahar Günü | Rainer Maria Rilke",
   "Sonbahar Şarkısı | Paul Verlaine",
   "Sone 116 (Gerçek iki ruhun birleşmesine) | William Shakespeare",
@@ -1215,6 +1224,7 @@
   "enayi",
   "endaze",
   "enfes",
+  "epilog",
   "erkete",
   "espri",
   "estağfurullah",
@@ -1254,6 +1264,7 @@
   "geyşa",
   "gezegen",
   "goygoy",
+  "gramofon",
   "gurbet",
   "gömlek",
   "gönder",
@@ -1278,6 +1289,7 @@
   "hergele",
   "herkes",
   "hesap",
+  "hikmet",
   "hile-i hud'a",
   "hindi",
   "his",
@@ -1293,6 +1305,7 @@
   "hısım",
   "ifade",
   "ihtiyar",
+  "iktidar",
   "inkılap",
   "insanoğlu çiğ süt emmiş",
   "internet",
@@ -1329,6 +1342,7 @@
   "kart",
   "karton",
   "karın",
+  "katalog",
   "katil",
   "kavat",
   "kavuk",
@@ -1356,6 +1370,7 @@
   "konak",
   "kondüktör",
   "kongre",
+  "konkordato",
   "konkur",
   "konuk",
   "koreografi",
@@ -1378,6 +1393,7 @@
   "kumbara",
   "kumpanya",
   "kuple",
+  "kurs",
   "kurye",
   "kuzen",
   "kâtip",
@@ -1464,6 +1480,7 @@
   "muallim",
   "muhabbet",
   "muhabere",
+  "muhakeme",
   "muharebe",
   "muhasebe",
   "muhatap",
@@ -1498,6 +1515,7 @@
   "narsist",
   "nebat",
   "nefes",
+  "nefis",
   "nezdinde",
   "nokta",
   "nutuk",
@@ -1540,7 +1558,9 @@
   "portmanto",
   "portre",
   "poyraz",
+  "prolog",
   "prova",
+  "prozodi",
   "puding",
   "pusula",
   "pırasa",
@@ -1563,6 +1583,7 @@
   "safsata",
   "sahne",
   "sakarin",
+  "saksafon",
   "sakız",
   "salam",
   "salamura",
@@ -1606,6 +1627,7 @@
   "tahin",
   "takdir",
   "talaz",
+  "talimat",
   "tamah",
   "tansiyon",
   "tantana",
@@ -1621,7 +1643,9 @@
   "telefon",
   "tellak",
   "teneffüs",
+  "tente",
   "tenzih",
+  "teori",
   "terlik",
   "terzi",
   "tesadüf",
@@ -1634,6 +1658,7 @@
   "toksik",
   "torun",
   "trajedi",
+  "traktör",
   "tren",
   "trup",
   "tsunami",
@@ -1646,6 +1671,7 @@
   "uhde",
   "ukde",
   "ukulele",
+  "ulema",
   "uşak",
   "varoş",
   "velet",
@@ -1676,6 +1702,7 @@
   "zırnık",
   "zıvana",
   "âlem",
+  "âlim",
   "çapkın",
   "çapulcu",
   "çarşamba",
@@ -1775,6 +1802,7 @@
   "fizikciler-mobius",
   "ful-yapraklari-richard",
   "galileo-nun-yasami-galileo-galileo-galilei",
+  "gecen-yaz-birdenbire-catharine-catharine-holly",
   "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
   "gizli-oturum-garcin",
@@ -1789,6 +1817,7 @@
   "hamlet-ophelia",
   "hamlet-ophelia-nin-olumu-gertrude",
   "hamlet-oyuncular",
+  "hamlet-polonius-un-ogutleri",
   "hastalik-hastasi-argan",
   "hayvanat-bahcesi-masali-jerry",
   "herkesin-bildigi-sirlar-kadin",
@@ -2072,7 +2101,8 @@
   "theáomai": {
    "kok": "theáomai (seyretmek)",
    "kelimeler": [
-    "tiyatro"
+    "tiyatro",
+    "teori"
    ]
   },
   "trahere": {
@@ -2080,7 +2110,8 @@
    "kelimeler": [
     "tirat",
     "tren",
-    "portre"
+    "portre",
+    "traktör"
    ]
   },
   "tuğ": {
@@ -2130,7 +2161,8 @@
     "komedi",
     "parodi",
     "melodi",
-    "rapsodi"
+    "rapsodi",
+    "prozodi"
    ]
   },
   "√fyd": {
@@ -2173,7 +2205,8 @@
    "kelimeler": [
     "takdir",
     "kader",
-    "kudret"
+    "kudret",
+    "iktidar"
    ]
   },
   "√rʾy": {
@@ -2316,7 +2349,9 @@
     "telefon",
     "fonetik",
     "mikrofon",
-    "senfoni"
+    "senfoni",
+    "saksafon",
+    "gramofon"
    ]
   },
   "bas-": {
@@ -2453,7 +2488,10 @@
     "âlem",
     "alâmet",
     "muallim",
-    "allame"
+    "allame",
+    "ulema",
+    "âlim",
+    "talimat"
    ]
   },
   "√qtl": {
@@ -2625,7 +2663,9 @@
     "hekim",
     "hakem",
     "mahkeme",
-    "hükûmet"
+    "hükûmet",
+    "hikmet",
+    "muhakeme"
    ]
   },
   "bastan": {
@@ -2938,7 +2978,8 @@
    "kok": "tendere (germek)",
    "kelimeler": [
     "standart",
-    "tansiyon"
+    "tansiyon",
+    "tente"
    ]
   },
   "tāb": {
@@ -2966,7 +3007,8 @@
     "korsan",
     "kurye",
     "konkur",
-    "koridor"
+    "koridor",
+    "kurs"
    ]
   },
   "yarat-": {
@@ -3204,7 +3246,10 @@
    "kok": "lógos (söz) < légō (söylemek)",
    "kelimeler": [
     "monolog",
-    "diyalog"
+    "diyalog",
+    "prolog",
+    "epilog",
+    "katalog"
    ]
   },
   "√mzḥ": {
@@ -3250,7 +3295,8 @@
    "kelimeler": [
     "nefes",
     "teneffüs",
-    "enfes"
+    "enfes",
+    "nefis"
    ]
   },
   "√ṣrf": {
@@ -3271,11 +3317,13 @@
    "kok": "cor (kalp)",
    "kelimeler": [
     "akort",
-    "rekor"
+    "rekor",
+    "konkordato"
    ]
   }
  },
  "yazi_anahtarlari": [
+  "Fransızca kökenli kelimeler",
   "Laban tekniği",
   "Meisner tekniği",
   "Shakespeare tiratları",
