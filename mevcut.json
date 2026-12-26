@@ -732,6 +732,14 @@
   {
    "slug": "istiklal-marsi-nasil-okunur",
    "baslik": "İstiklal Marşı Nasıl Okunur? Vurgu, Nefes ve 7 Adım"
+  },
+  {
+   "slug": "sunuculuk-nasil-yapilir",
+   "baslik": "Sunuculuk Nasıl Yapılır? Tören ve Etkinlik İçin 9 Adım"
+  },
+  {
+   "slug": "yer-adlarinda-vurgu",
+   "baslik": "Yer Adlarında Vurgu: Ankara, Ordu, Bebek Nasıl Okunur?"
   }
  ],
  "tiratlar": [
@@ -744,6 +752,7 @@
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
+  "Bağdat Hatun | Bağdat Hatun | Güngör Dilmen",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
@@ -784,6 +793,7 @@
   "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
   "Geyikler Lanetler | Murathan Mungan",
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
+  "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
   "Halk Düşmanı | Doktor Stockmann | Henrik İbsen",
@@ -854,6 +864,7 @@
   "Nemrut | Gülşah Banda",
   "On İkinci Gece (Malvolio) | Malvolio | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
+  "Orléans Bakiresi (Johanna) | Johanna (Jeanne d'Arc) | Friedrich Schiller",
   "Othello (Desdemona) | Desdemona | William Shakespeare",
   "Othello (Emilia) | Emilia | William Shakespeare",
   "Othello | Othello | William Shakespeare",
@@ -909,6 +920,7 @@
   "Ölçüye Ölçü (Claudio) | Claudio | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
   "Üç Kuruşluk Opera (Peachum) | Jonathan Jeremiah Peachum | Bertolt Brecht",
+  "Üç Kız Kardeş (Andrey) | Andrey Sergeyeviç Prozorov | Anton Çehov",
   "Üç Kız Kardeş (Maşa) | Maşa | Anton Çehov",
   "Üç Kız Kardeş (Olga) | Olga | Anton Çehov",
   "Üç Kız Kardeş (İrina) | İrina | Anton Çehov",
@@ -963,6 +975,7 @@
   "Düşman (L'Ennemi) | Charles Baudelaire",
   "Elif (İncecikten Bir Kar Yağar) | Karacaoğlan",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
+  "Ey Melek-Sîmâ (Sana redifli gazel) | Fuzûlî",
   "Eğer | Rudyard Kipling",
   "Fahriye Abla | Ahmet Muhip Dıranas",
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
@@ -1004,6 +1017,7 @@
   "Merdiven | Ahmet Haşim",
   "Mona Roza | Sezai Karakoç",
   "Mutlu Aşk Yoktur | Louis Aragon",
+  "Ne Hayıflanıyorum, Ne Çağırıyorum, Ne Ağlıyorum (Не жалею, не зову, не плачу…) | Sergey Yesenin",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
   "O Belde | Ahmet Haşim",
@@ -1015,6 +1029,7 @@
   "Otuz Üç Kurşun | Ahmed Arif",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
+  "Requiem (Реквием) | Anna Ahmatova",
   "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
@@ -1055,6 +1070,7 @@
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
   "Çağırayım Mevlâm Seni | Yunus Emre",
+  "Çile | Necip Fazıl Kısakürek",
   "Çocuklar Üzerine (On Children) | Halil Cibran",
   "Ölüm İçin Duramadığımdan | Emily Dickinson",
   "Üvercinka | Cemal Süreya",
@@ -1071,6 +1087,7 @@
   "Alparslan",
   "Antalya",
   "Ayrılık Çeşmesi",
+  "Ayşe",
   "Balıkesir",
   "Berk",
   "CV",
@@ -1097,6 +1114,7 @@
   "ahkâm",
   "ajitasyon",
   "ak",
+  "akort",
   "akrobat",
   "aktör",
   "alabanda",
@@ -1196,6 +1214,7 @@
   "emoji",
   "enayi",
   "endaze",
+  "enfes",
   "erkete",
   "espri",
   "estağfurullah",
@@ -1278,6 +1297,7 @@
   "insanoğlu çiğ süt emmiş",
   "internet",
   "iskele",
+  "israf",
   "istisna",
   "itibarıyla",
   "jenerik",
@@ -1372,6 +1392,8 @@
   "küsur",
   "kütüphane",
   "kıyafet",
+  "laf",
+  "lafız",
   "lahana",
   "lamı cimi yok",
   "latife",
@@ -1389,6 +1411,7 @@
   "lümpen",
   "maalesef",
   "maarif",
+  "maaş",
   "madrabaz",
   "magazin",
   "mahal",
@@ -1398,11 +1421,14 @@
   "mahsur",
   "mahsus",
   "mahzun",
+  "maklube",
   "makyaj",
   "malum",
   "mandıra",
+  "mantık",
   "manyak",
   "marifet",
+  "masraf",
   "matine",
   "maval",
   "maydanoz",
@@ -1471,8 +1497,10 @@
   "nargile",
   "narsist",
   "nebat",
+  "nefes",
   "nezdinde",
   "nokta",
+  "nutuk",
   "nâkil",
   "nüans",
   "nükte",
@@ -1488,6 +1516,7 @@
   "panik",
   "pankart",
   "pansuman",
+  "pantolon",
   "pantufla",
   "papatya",
   "papyon",
@@ -1509,6 +1538,7 @@
   "ponçik",
   "portakal",
   "portmanto",
+  "portre",
   "poyraz",
   "prova",
   "puding",
@@ -1521,6 +1551,7 @@
   "regaip",
   "rejisör",
   "reklam",
+  "rekor",
   "repertuvar",
   "replik",
   "restoran",
@@ -1550,6 +1581,7 @@
   "serzeniş",
   "serüven",
   "setre",
+  "sevda",
   "sevecen",
   "seyran",
   "silüet",
@@ -1580,12 +1612,15 @@
   "tarif",
   "tarife",
   "tarçın",
+  "tasarruf",
   "tavla",
   "tavlamak",
   "tazyik",
   "taşra",
+  "telaffuz",
   "telefon",
   "tellak",
+  "teneffüs",
   "tenzih",
   "terlik",
   "terzi",
@@ -1599,6 +1634,7 @@
   "toksik",
   "torun",
   "trajedi",
+  "tren",
   "trup",
   "tsunami",
   "tuğra",
@@ -1692,6 +1728,7 @@
   "atinali-timon",
   "ayak-bacak-fabrikasi-vatandas-1-vatandas",
   "ayi-smirnov",
+  "bagdat-hatun",
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
   "ben-anadolu-anna-komnena",
@@ -1741,6 +1778,7 @@
   "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
   "gizli-oturum-garcin",
+  "godot-yu-beklerken-lucky",
   "godot-yu-beklerken-vladimir",
   "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
   "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
@@ -1834,6 +1872,7 @@
   "olum-ve-kiz-paulina",
   "on-ikinci-gece-malvolio",
   "on-ikinci-gece-viola",
+  "orleans-bakiresi-johanna-johanna-jeanne-d-arc",
   "othello",
   "othello-desdemona",
   "othello-emilia",
@@ -1866,6 +1905,7 @@
   "taziye-heja",
   "troilus-ve-cressida-cressida",
   "tut-elimden-rovni",
+  "uc-kiz-kardes-andrey-andrey-sergeyevic-prozorov",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
   "uc-kiz-kardes-olga",
@@ -2038,7 +2078,9 @@
   "trahere": {
    "kok": "tirer (çekmek)",
    "kelimeler": [
-    "tirat"
+    "tirat",
+    "tren",
+    "portre"
    ]
   },
   "tuğ": {
@@ -2572,7 +2614,8 @@
   "√qlb": {
    "kok": "√qlb (çevirmek, ters döndürmek)",
    "kelimeler": [
-    "inkılap"
+    "inkılap",
+    "maklube"
    ]
   },
   "√ḥkm": {
@@ -3187,6 +3230,49 @@
    "kelimeler": [
     "dolar"
    ]
+  },
+  "√nṭq": {
+   "kok": "√nṭq (konuşmak)",
+   "kelimeler": [
+    "mantık",
+    "nutuk"
+   ]
+  },
+  "√lfẓ": {
+   "kok": "√lfẓ (ağızdan atmak)",
+   "kelimeler": [
+    "telaffuz",
+    "lafız"
+   ]
+  },
+  "√nfs": {
+   "kok": "√nfs (nefes, can)",
+   "kelimeler": [
+    "nefes",
+    "teneffüs",
+    "enfes"
+   ]
+  },
+  "√ṣrf": {
+   "kok": "√ṣrf (çevirmek, döndürmek)",
+   "kelimeler": [
+    "tasarruf",
+    "masraf"
+   ]
+  },
+  "√ʿyş": {
+   "kok": "√ʿyş (yaşamak)",
+   "kelimeler": [
+    "maaş",
+    "Ayşe"
+   ]
+  },
+  "cor": {
+   "kok": "cor (kalp)",
+   "kelimeler": [
+    "akort",
+    "rekor"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3228,6 +3314,7 @@
   "ses ısıtma egzersizleri",
   "seslendirme nasıl yapılır",
   "spiker gibi konuşmak",
+  "sunuculuk nasıl yapılır",
   "sunum nasıl bitirilir",
   "sunuma nasıl başlanır",
   "sunumda soru cevap",
@@ -3236,6 +3323,7 @@
   "tok ses",
   "ulama nedir",
   "yabancı isimler nasıl okunur",
+  "yer adlarında vurgu",
   "yoksul tiyatro nedir",
   "ünlü daralması",
   "İnce L nasıl okunur",
