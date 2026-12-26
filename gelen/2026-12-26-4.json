@@ -1,0 +1,26 @@
+{
+ "tarih": "2026-12-26",
+ "ozet": "Günün son tiradı: Shakespeare'in Macbeth'inden Kapıcı'nın II. Perde 3. Sahne'nin açılışındaki komik konuşması (tam metin, LSA çevirisi, İngilizce aslından). Sitede Macbeth'ten yalnız Macbeth ve Lady Macbeth var; Kapıcı yeni karakter. Sahne yeri MIT Shakespeare ve Folger metinleriyle karşılaştırıldı. Bugün Türk tiyatrosundan yalnız bir tirat (Bağdat Hatun) eklenebildi; Türk adaylarında tek kişilik konuşmanın yeri doğrulanamadığı için bu kez Shakespeare seçildi. Bu paketle bugünkü hedef (5 yazı, 10 tirat, 10 şiir, 50 kelime) tamamlandı.",
+ "bildirimler": [],
+ "yazilar": [],
+ "tiratlar": [
+  {
+   "ad": "Macbeth (Kapıcı)",
+   "karakter": "Kapıcı",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Komik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Macbeth (yaklaşık 1606 yazıldı; ilk ve tek erken basımı 1623 First Folio'dadır). Konuşma II. Perde 3. Sahne'nin açılışındadır: Macbeth'in Kral Duncan'ı öldürdüğü gecenin sabahı, şatonun kapısı çalınırken sarhoş Kapıcı'nın düzyazı konuşması (“Here's a knocking indeed!” ile başlar, “I pray you, remember the porter” ile biter; ardından Macduff ve Lennox girer). Çeviri İngilizce aslından yapılmış, metin MIT'nin The Complete Works of William Shakespeare ve Folger Shakespeare Library basımlarıyla karşılaştırılmıştır. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Macbeth, karısının kışkırtmasıyla şatosunda konuk olan Kral Duncan'ı uykusunda öldürmüştür; karı koca kanlı elleriyle odalarına çekilirken kapı ısrarla çalınmaya başlar. Önceki gece içki âleminde sabahlamış olan Kapıcı, sendeleyerek kapıya gelir. Kapıyı hemen açmak yerine kendini cehennem kapısının bekçisi sanar ve hayalî günahkârları tek tek içeri alır. Seyirci bu şakaların arkasında, şatonun gerçekten bir cehenneme dönüştüğünü bilir.",
+   "ipucu": "Bu, Shakespeare'in en karanlık tragedyasındaki tek güldürü anıdır; gücü, az önce işlenen cinayetin gölgesinde oynanmasından gelir. Sarhoşluğu sendeleme ve peltek konuşmayla abartma; düşüncesi bulanık ama oyunu kurmaktan keyif alan biri olsun. Her “Tak, tak!” yeni bir sahneciktir: Kapıya dön, hayalî konuğu karşında gör, kim olduğunu bulduğun anda sevin. İngilizcedeki iki kelime oyunu çeviride açıklama ister: “laf cambazı” (equivocator), yeminli ifadede iki anlama çekilebilen sözlerle yalan söyleyen kişidir, 1606'daki Barut Komplosu davasının bir sanığına gönderme olarak okunur; terzinin “ütüsü” ise İngilizcede hem terzi ütüsü hem kaz anlamına gelen goose kelimesidir. “Burası cehennem için fazla soğuk” cümlesinde oyunu bırak, sabah ayazını gerçekten hisset. Son cümlede seyirciye dönüp bahşiş ister gibi elini uzatabilirsin; sınavda tek kişi oynarken kapı vuruşlarını kendin ayakla ya da elinle ver.",
+   "metin": "<p><em>(İçeride kapı çalınır.)</em></p><p>Amma da çalıyorlar! Bir adam cehennem kapısının kapıcısı olsa, anahtar çevirmekten başını kaşıyamazdı. <em>(Kapı çalınır.)</em> Tak, tak, tak! Kim o, Beelzebub adına? Bolluk olacak diye bekleyip kendini asan bir çiftçi: Tam vaktinde geldin; yanına bol mendil al, burada bunun terini dökeceksin. <em>(Kapı çalınır.)</em> Tak, tak! Kim o, öbür şeytanın adına? Vallahi bu da bir laf cambazı: Terazinin iki kefesine de, hangisine karşı olursa olsun, yemin edebilen biri; Tanrı aşkına bir yığın ihanet etmiş, ama göğe karşı lafı eğip bükememiş. Gir içeri, laf cambazı. <em>(Kapı çalınır.)</em> Tak, tak, tak! Kim o? Vallahi bu da Fransız pantolonundan kumaş çaldığı için buraya düşmüş bir İngiliz terzi: Gir içeri terzi; burada ütünü bol bol kızdırırsın. <em>(Kapı çalınır.)</em> Tak, tak; bir dakika rahat yok! Sen de kimsin? Ama burası cehennem için fazla soğuk. Daha fazla şeytan kapıcılığı yapmam: Her meslekten birkaçını içeri alırım diye düşünmüştüm, çuha çiçekli yoldan sonsuz ateşe gidenlerden. <em>(Kapı çalınır.)</em> Geldim, geldim! Rica ederim, kapıcıyı unutmayın. <em>(Kapıyı açar.)</em></p>",
+   "_yazar_olum": 1616
+  }
+ ],
+ "siirler": [],
+ "kelimeler": []
+}
