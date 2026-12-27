@@ -1,0 +1,249 @@
+{
+  "tarih": "2026-12-27",
+  "incelenen": [
+    "dürzü",
+    "berbat",
+    "acemi",
+    "aferin",
+    "barbar",
+    "gazete",
+    "jandarma",
+    "karanfil",
+    "ahtapot",
+    "kafa",
+    "keko",
+    "tulumba",
+    "trompet",
+    "zurna",
+    "selam",
+    "Müslüman",
+    "tembel",
+    "tespih",
+    "sandalye",
+    "sandal",
+    "şemsiye",
+    "hala",
+    "lahmacun",
+    "melankoli",
+    "malihülya",
+    "hülya",
+    "tuvalet",
+    "peşkir",
+    "heves",
+    "kâr",
+    "şarkı",
+    "nostalji",
+    "provokasyon",
+    "macera",
+    "kalfa",
+    "halife",
+    "usta",
+    "üstat",
+    "lokum",
+    "sahip",
+    "sohbet",
+    "musahip",
+    "musahabe",
+    "senaryo",
+    "prömiyer",
+    "simit",
+    "turşu",
+    "ıskarta",
+    "afiş",
+    "şantaj"
+  ],
+  "bulgular": [
+    {
+      "kelime": "selam",
+      "adres": "selam",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Zincir ve hikâye, Arapça salām'ı Aramice ve Akadca yoluyla Sümerce silim'e dayanan bir ödünç zinciri gibi gösteriyor. Oysa Arapça salām, Aramice šəlām, İbranice šālōm ve Akadca šalāmu, Ana Sami *š-l-m kökünden ayrı ayrı miras kalmış kardeş biçimlerdir; Arapça kelime Akadcadan ya da Aramiceden alınmamıştır. Sümerce silim ile ilişki ancak bir benzerlik olarak anılabilir; yönü (Sümerceden Samiceye mi, tersine mi) kesin değildir. 'İki yüzden fazla metin' sayısı da doğrulanamadı.",
+      "oneri": "Zinciri Ana Sami kökünden başlat; Akadca ve Aramiceyi aktarım halkası değil kardeş biçim olarak an; Sümerce silim'i yalnız benzerlik olarak belirt ve doğrulanamayan metin sayısını çıkar.",
+      "kaynaklar": [
+        "Wikipedia, “Š-L-M” maddesi: Arapça salām, İbranice šālōm, Süryanice šlāmā vb. Ana Sami *šalām- biçiminden türer: https://en.wikipedia.org/wiki/%C5%A0-L-M",
+        "Wiktionary, 𒁲 (silim) maddesi: Akadcadaki SILIM logogramı Sümerceden yazım ödüncüdür; kelimenin kökeni için yön verilmez: https://en.wiktionary.com/wiki/%F0%92%81%B2"
+      ],
+      "alanlar": {
+        "o": "Arapça salām “esenlik, barış; selam” kelimesinden gelir; kelime Ana Sami √slm kökündendir ve İbranice şalom, Aramice şelam, Akadca šalāmu ile kardeştir.",
+        "zincir": [
+          [
+            "Ana Sami (yeniden kurulmuş)",
+            "*š-l-m “esen, bütün, sağ salim olmak”"
+          ],
+          [
+            "Akadca · Aramice (kardeş biçimler)",
+            "šalāmu “esen olmak” · šəlām “esenlik, barış”"
+          ],
+          [
+            "Arapça",
+            "salām “esenlik, barış; selam”"
+          ],
+          [
+            "Karahanlı Türkçesi",
+            "selam (Kutadgu Bilig, 1069)"
+          ]
+        ],
+        "hikaye": "<p>Sabah komşuna “Selam!” dediğinde, belki de dünyanın en yaşlı kelimelerinden birini kullanıyorsun.</p><p><strong>Selam</strong>, Arapça <em>salām</em> kelimesinden gelir. Kelime √slm kökünden türemiştir ve “sağ salim olmak, esen olmak” fikrini taşır; “esenlik, barış, güvenlik” ve “selamlama” anlamlarına gelir. İbranicedeki <em>şalom</em> da aynı ailedendir.</p><p>Asıl şaşırtıcı olan yolculuğun ne kadar geriye gittiği. √slm, Sami dillerinin ortak mirasıdır: Arapça <em>salām</em>, İbranice <em>şalom</em>, Aramice <em>şelam</em> ve Akadca <em>šalāmu</em> “esen olmak” aynı Ana Sami kökünün kardeş biçimleridir. Akadca, bu kökün çivi yazılı tabletlerde, Mezopotamya'da binlerce yıl önce yazıya geçirilmiş en eski tanıklarındandır; Sümercede de “esen, sağlam olmak” anlamında <em>silim</em> diye benzer bir kelime vardır. Yani “selam” dediğinde, Mezopotamya'daki bir kâtibin kil tablete yazdığı dileğin akrabasını söylüyorsun.</p><p>Türkçede kelimenin bilinen ilk kaydı 1069 tarihli <em>Kutadgu Bilig</em>’dedir. Aynı kökten <em>selamet</em>, <em>salim</em>, <em>teslim</em>, <em>İslam</em> ve <em>Müslüman</em> da gelir.</p><p>Bir diksiyon notu: “Selam”ı yutarak “slm” gibi söyleme; iki heceyi de duyur, vurguyu son heceye koy: se-<strong>LAM</strong>.</p>"
+      }
+    },
+    {
+      "kelime": "provokasyon",
+      "adres": "provokasyon",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Zincirde ve hikâyede Latince provocatio'nun hukuk anlamı “birinin lehine hak talep etme; suçlunun hafifletici neden ileri sürmesi” diye veriliyor. Lewis & Short'a göre provocatio'nun klasik ve sık hukuk anlamı “daha yüksek bir mahkemeye ya da halka başvuru, temyiz”dir (provocatio ad populum); öbür anlamları “teke tek dövüşe çağırma” ve Geç Latincede “teşvik, kışkırtma”dır. Verilen anlam kaynaklarda doğrulanamadı.",
+      "oneri": "provocatio'nun hukuk anlamını “halka ya da üst makama başvuru, temyiz” olarak düzelt; “meydan okuma” ve Geç Latince “kışkırtma” anlamlarını ekle.",
+      "kaynaklar": [
+        "Lewis & Short, “provocatio” maddesi (I. teke tek dövüşe çağırma; II. Geç Lat. teşvik, kışkırtma; III. üst mahkemeye ya da halka başvuru, temyiz): https://lsj.gr/wiki/provocatio"
+      ],
+      "alanlar": {
+        "zincir": [
+          [
+            "Latince",
+            "vocare “çağırmak, seslenmek, talep etmek” (vox “ses”)"
+          ],
+          [
+            "Latince",
+            "provocare “öne çağırmak, meydan okumak”"
+          ],
+          [
+            "Latince",
+            "provocatio “meydan okuma; halka ya da üst makama başvuru, temyiz”; Geç Latincede “kışkırtma”"
+          ],
+          [
+            "Fransızca",
+            "provocation “kışkırtma”"
+          ],
+          [
+            "Türkçe",
+            "provokasyon"
+          ]
+        ],
+        "hikaye": "<p>Bir toplantıda ortalığı karıştırmaya çalışan birine “provokasyon yapıyor” deriz. Kelimenin içinde ise sahnede de çok önemli bir şey saklıdır: <em>ses</em>.</p><p>Nişanyan Sözlük'e göre <strong>provokasyon</strong> Fransızca <em>provocation</em>'dan, o da Latince <em>provocatio</em>'dan gelir. Latince kelime, <em>pro-</em> “öne, ileri” ön ekiyle <em>vocare</em> “çağırmak, seslenmek, talep etmek” fiilinden kurulmuştur. Etymonline da Latince <em>provocare</em> için “öne çağırmak, meydan okumak” anlamını verir ve <em>vocare</em>'yi <em>vox</em> “ses” kelimesine bağlar.</p><p>Şaşırtıcı olan, kelimenin ilk alanıdır. Latince <em>provocatio</em>, Roma hukukunun önemli terimlerinden biriydi: bir Roma yurttaşının, bir yargıcın verdiği cezaya karşı halka ya da daha yüksek bir makama başvurması, yani bugünkü dille “itiraz, temyiz” (<em>provocatio ad populum</em>). Kelimenin öbür anlamı “teke tek dövüşe çağırma, meydan okuma” idi; “kışkırtma, teşvik” anlamı ise Geç Latincede belirginleşir. Bugünkü provokasyon bu “meydan okuma, kışkırtma” çizgisinden gelir.</p><p>Aynı <em>vocare</em> kökü, sitede yer alan <em>avukat</em> kelimesinde de vardır: Avukat, Latincede “yardıma çağrılan” kişidir. Yani provokatör de avukat da kökeninde birini “çağıran” ya da “çağrılan”dır.</p>"
+      }
+    },
+    {
+      "kelime": "karanfil",
+      "adres": "karanfil",
+      "tur": "hata",
+      "onem": "orta",
+      "aciklama": "Sanskritçe kaṭuka-phala “keskin tatlı meyve” diye çevrilmiş; kaṭuka “keskin, yakıcı, acı”, phala “meyve” demektir, “tatlı” anlamı yoktur (o alanında da “keskin tatlı, acı meyve” çelişkisi var). Ayrıca bu Sanskritçe söz, kimliği belirsiz bir bitkinin adı olarak geçer ve ḳaranful/karyóphyllon ile bağlantısı yalnız bir varsayımdır; köken kesinmiş gibi sunulmuş. Arapça kelimenin akrabası olan Yunanca karyóphyllon ara halka olarak hiç anılmamış.",
+      "oneri": "Anlamı “keskin (acı) meyve” yap; Sanskritçe bağlantıyı “öne sürülür, kesin değil” diye ver; Yunanca karyóphyllon'u ekle.",
+      "kaynaklar": [
+        "Gernot Katzer's Spice Pages, “Clove (Syzygium aromaticum)”: Yun. karyophyllon muhtemelen bir Hint dilindeki adın bozulması; Skt. katuka phala “pungent fruit” kimliği belirsiz bir bitkinin adı: https://gernot-katzers-spice-pages.com/engl/Syzy_aro.html",
+        "Wiktionary, قرنفل maddesi (Hindistan'dan alıntı; Eski Yunanca καρυόφυλλον ile aynı kaynaktan)"
+      ],
+      "alanlar": {
+        "o": "Arapça ve Farsça ḳaranful'den gelir; Yunanca karyóphyllon ile aynı, büyük olasılıkla Hindistan kökenli bir addır. Sanskritçe kaṭuka-phala “keskin (acı) meyve” ile bağlantısı öne sürülür ama kesin değildir.",
+        "zincir": [
+          [
+            "Bir Hint dili (kesin değil; Skt. kaṭuka-phala “keskin meyve” öne sürülür)",
+            "baharat adı"
+          ],
+          [
+            "Eski Yunanca · Arapça/Farsça",
+            "karyóphyllon · ḳaranful “karanfil baharatı”"
+          ],
+          [
+            "Türkçe",
+            "karanfil “baharat; çiçek”"
+          ]
+        ],
+        "kok": "kaṭuka-phala (Skt. keskin, acı meyve; bağlantı kesin değil)",
+        "hikaye": "<p>Vazodaki <strong>karanfil</strong> ile mutfak dolabındaki karanfil aynı adı taşır. Hangisi önce gelmiş dersin? Cevap şaşırtıcı: baharat.</p><p>Kelime Türkçeye Arapça ve Farsça <em>ḳaranful</em> yoluyla gelmiştir. Aynı ad Eski Yunancada <em>karyóphyllon</em> biçiminde görülür; Yunanlar onu “ceviz yaprağı” diye kendi dillerine uydurmuşlardır. Asıl kaynağın Hindistan'da konuşulan bir dil olduğu düşünülür ve Sanskritçe <em>kaṭuka-phala</em> “keskin (acı) meyve” sözüyle bağlantısı öne sürülür; ama bu bağlantı kesin değildir. Uzak yolları aşan bir baharat, adını da beraberinde Hindistan'dan Arap ve Fars dünyasına, oradan Türkçeye taşımıştır.</p><p>Peki çiçek? Nişanyan'ın verdiği ikinci anlam bunu açıklar: Karanfil çiçeği, kokusu ve biçimi baharatı andırdığı için bu adla anılmıştır. Gerçekten de karanfil çiçeğini kokladığında baharatı hatırlatan o keskin, sıcak kokuyu alırsın.</p><p>Başka dillerde de baharatın biçimi ön plandadır: İngilizce <em>clove</em>, Latince <em>clavus</em> “çivi” kelimesinden gelir, çünkü kurutulmuş tomurcuk küçük bir çiviye benzer. Biz tadına, onlar şekline bakarak ad vermişiz.</p>"
+      }
+    },
+    {
+      "kelime": "terzi",
+      "adres": "terzi",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Dünkü dürzü kaydı “darzī” ailesini açtı ve hikâyesinde terzinin aynı Farsça darzī'den geldiğini söylüyor. Sitede zaten olan terzi kaydının (2026-12-23) ailesi ise boş; iki kelime birbirine bağlanmıyor.",
+      "oneri": "terzi kaydının aile alanını “darzī” yap; dürzü'nün akrabaları zaten terziyi içeriyor.",
+      "kaynaklar": [
+        "Nişanyan Sözlük, “terzi” maddesi (Fa. darzī) ve “dürzü” maddesi (Ar. durzī < ed-Derezî < Fa. darzī)"
+      ],
+      "alanlar": {
+        "aile": "darzī"
+      }
+    },
+    {
+      "kelime": "alarm",
+      "adres": "alarm",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "Dünkü jandarma kaydı “arma” ailesini açtı ve hikâyesinde alarmı aynı “silah” kelimesinin akrabası olarak anıyor. Sitedeki alarm kaydının (2026-12-18) kökü “arma (silah)” olduğu hâlde ailesi boş.",
+      "oneri": "alarm kaydının aile alanını “arma” yap; akrabalarına jandarma'yı ekle.",
+      "kaynaklar": [
+        "Etymonline, “alarm” maddesi (It. all'arme “silah başına!”)",
+        "Nişanyan Sözlük, “jandarma” maddesi (Fr. gendarme < gens d'armes)"
+      ],
+      "alanlar": {
+        "aile": "arma",
+        "akraba": [
+          "arma",
+          "alarmist",
+          "jandarma"
+        ]
+      }
+    },
+    {
+      "kelime": "ıskarta",
+      "adres": "iskarta",
+      "tur": "aile",
+      "onem": "orta",
+      "aciklama": "İtalyanca scartare, s- ön eki ile carta “kâğıt” kelimesinden yapılmıştır (hikâye de bunu söylüyor); carta, Latince charta yoluyla Yunanca khártēs'ten gelir. Sitede bu kökün “khártēs” ailesi var (kart, karton, harita, pankart), ama ıskartanın ailesi boş bırakılmış.",
+      "oneri": "ıskarta'nın aile alanını “khártēs” yap ve akrabalarına kart'ı ekle.",
+      "kaynaklar": [
+        "Nişanyan Sözlük, “ıskarta” maddesi (İt. scarto < scartare)",
+        "Treccani, “scartare” (s- + carta)",
+        "mevcut.json → aileler → khártēs"
+      ],
+      "alanlar": {
+        "aile": "khártēs",
+        "akraba": [
+          "iskarta",
+          "kart",
+          "karton",
+          "harita"
+        ]
+      }
+    },
+    {
+      "kelime": "aferin",
+      "adres": "aferin",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "Akraba listesinde “aferist” var. Aferist (çıkarcı, düzenbaz, dolandırıcı) Fransızca affairiste'ten (affaire “iş”) gelir; Farsça āfarīn ile bir ilgisi yoktur, yalnız ses benzerliği vardır.",
+      "oneri": "Akraba listesinden “aferist”i çıkar.",
+      "kaynaklar": [
+        "TDK Güncel Türkçe Sözlük, “aferist” maddesi (Fr. affairiste)",
+        "Wiktionary, “affairiste” (Rusça аферист gibi ödünçlemeler bu Fransızca kelimeden)"
+      ],
+      "alanlar": {
+        "akraba": []
+      }
+    },
+    {
+      "kelime": "kafa",
+      "adres": "kafa",
+      "tur": "hata",
+      "onem": "düşük",
+      "aciklama": "Akraba listesinde “kafa tası” ayrı yazılmış; TDK yazımı bitişiktir: “kafatası”.",
+      "oneri": "“kafa tası”nı “kafatası” olarak düzelt.",
+      "kaynaklar": [
+        "TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu, “kafatası”"
+      ],
+      "alanlar": {
+        "akraba": [
+          "kafadar",
+          "kafa dengi",
+          "kafasız",
+          "kafatası"
+        ]
+      }
+    }
+  ],
+  "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-27.json"
+}
