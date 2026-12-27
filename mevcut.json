@@ -764,6 +764,14 @@
   {
    "slug": "konusurken-nefes-kontrolu",
    "baslik": "Konuşurken Nefes Kontrolü Nasıl Sağlanır? 7 Adım"
+  },
+  {
+   "slug": "katarsis-nedir",
+   "baslik": "Katarsis Nedir? Tiyatroda Arınma ve 5 Oyuncu Notu"
+  },
+  {
+   "slug": "kelime-dagarcigi-nasil-gelistirilir",
+   "baslik": "Kelime Dağarcığı Nasıl Geliştirilir? 7 Adım"
   }
  ],
  "tiratlar": [
@@ -772,6 +780,7 @@
   "Adiller (Dora) | Dora Dulebov | Albert Camus",
   "Andromak (Andromakhe) | Andromakhe (Andromaque) | Jean Racine",
   "Andromak (Hermione) | Hermione | Jean Racine",
+  "Anna Christie (Anna) | Anna Christopherson (Anna Christie) | Eugene O'Neill",
   "Antigone (Anouilh) | Antigone | Jean Anouilh",
   "Antigone | Antigone | Sophokles",
   "Antonius ve Kleopatra (Enobarbus) | Enobarbus (Domitius Enobarbus) | William Shakespeare",
@@ -872,6 +881,7 @@
   "Kurban | Güngör Dilmen",
   "Kuru Gürültü (Beatrice) | Beatrice | William Shakespeare",
   "Kuru Gürültü (Benedick) | Benedick | William Shakespeare",
+  "Kökler (Beatie) | Beatie Bryant | Arnold Wesker",
   "Köprüden Görünüş (Alfieri) | Alfieri | Arthur Miller",
   "Köprüden Görünüş (Beatrice) | Beatrice Carbone | Arthur Miller",
   "Kösem Sultan | Kösem | A. Turan Oflazoğlu",
@@ -896,6 +906,7 @@
   "Misantrop | Alceste | Molière",
   "Mutlu Günler (Winnie) | Winnie | Samuel Beckett",
   "Müfettiş (Belediye Başkanı) | Belediye Başkanı | Nikolay Gogol",
+  "Müfettiş (Hlestakov) | İvan Aleksandroviç Hlestakov | Nikolay Gogol",
   "Nemrut | Gülşah Banda",
   "On İkinci Gece (Malvolio) | Malvolio | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
@@ -979,6 +990,7 @@
   "Anneme (إلى أمي) | Mahmud Derviş",
   "Anneme Mektup (Письмо матери) | Sergey Yesenin",
   "Atlının Şarkısı | Federico García Lorca",
+  "Ay Romansı, Ay (Romance de la luna, luna) | Federico García Lorca",
   "Ayrılış | Orhan Veli Kanık",
   "Aysel Git Başımdan | Attilâ İlhan",
   "Açsam Rüzgâra | Orhan Veli Kanık",
@@ -1008,6 +1020,7 @@
   "Bu Şehr-i Sitanbul (İstanbul kasidesinden seçme beyitler) | Nedîm",
   "Bugün Pazar | Nâzım Hikmet Ran",
   "Bursa'da Zaman | Ahmet Hamdi Tanpınar",
+  "Cebbaroğlu Mehemmed | Attilâ İlhan",
   "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
   "Ceviz Ağacı | Nâzım Hikmet Ran",
   "Cımbızlı Şiir | Orhan Veli Kanık",
@@ -1047,6 +1060,7 @@
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
   "Karadut | Bedri Rahmi Eyüboğlu",
+  "Karanfil | Ahmet Haşim",
   "Karıma Mektup | Nâzım Hikmet Ran",
   "Kerem Gibi | Nâzım Hikmet Ran",
   "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
@@ -1082,6 +1096,7 @@
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
   "Sakarya Türküsü | Necip Fazıl Kısakürek",
   "Salkımsöğüt | Nâzım Hikmet Ran",
+  "Saman Sarısı | Nâzım Hikmet Ran",
   "Sarhoş Olun | Charles Baudelaire",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sevgi Duvarı | Can Yücel",
@@ -1208,6 +1223,7 @@
   "berbat",
   "berber",
   "beynelmilel",
+  "biber",
   "bilge",
   "bilgi",
   "bilim",
@@ -1292,6 +1308,7 @@
   "feyiz",
   "figüran",
   "filinta",
+  "fincan",
   "firuze",
   "fitil",
   "fiyasko",
@@ -1348,6 +1365,7 @@
   "his",
   "hissikablelvuku",
   "hoparlör",
+  "hostes",
   "hoşaf",
   "hoşbeş",
   "huni",
@@ -1386,6 +1404,7 @@
   "kamara",
   "kamera",
   "kanepe",
+  "kanun",
   "kapora",
   "kaptan",
   "kara",
@@ -1467,7 +1486,9 @@
   "kürdan",
   "küsur",
   "kütüphane",
+  "kırmızı",
   "kıyafet",
+  "lacivert",
   "laf",
   "lafız",
   "lahana",
@@ -1479,6 +1500,7 @@
   "lağvetmek",
   "liman",
   "linç",
+  "lira",
   "lobi",
   "lobut",
   "loca",
@@ -1511,6 +1533,7 @@
   "masraf",
   "matine",
   "maval",
+  "mavi",
   "maydanoz",
   "mayhoş",
   "maymun",
@@ -1536,6 +1559,7 @@
   "mikrofon",
   "milat",
   "mimik",
+  "misal",
   "mizah",
   "mizansen",
   "mizaç",
@@ -1594,10 +1618,12 @@
   "orkestra",
   "orkide",
   "ortopedik",
+  "otel",
   "pabucu dama atılmak",
   "pabuç",
   "palavra",
   "palyaço",
+  "pamuk",
   "pandomim",
   "panik",
   "pankart",
@@ -1615,6 +1641,8 @@
   "patlıcan",
   "pavyon",
   "pazartesi",
+  "pehlivan",
+  "pembe",
   "perde",
   "perva",
   "peydah",
@@ -1680,6 +1708,7 @@
   "setre",
   "sevda",
   "sevecen",
+  "seyahat",
   "seyran",
   "silüet",
   "simit",
@@ -1721,6 +1750,7 @@
   "telefon",
   "tellak",
   "tembel",
+  "temsil",
   "teneffüs",
   "tente",
   "tenzih",
@@ -1733,6 +1763,7 @@
   "tevafuk",
   "tezkere",
   "teşekkür",
+  "timsal",
   "tirat",
   "tiyatro",
   "toksik",
@@ -1770,6 +1801,7 @@
   "yat",
   "yazı",
   "yemin",
+  "yeşil",
   "yoğurt",
   "yuhalamak",
   "yurt",
@@ -1778,6 +1810,7 @@
   "zanaat",
   "zede",
   "zembil",
+  "zencefil",
   "ziyaret",
   "zurna",
   "zürafa",
@@ -1791,6 +1824,7 @@
   "âlim",
   "çapkın",
   "çapulcu",
+  "çarşaf",
   "çarşamba",
   "çarşı",
   "çay",
@@ -1826,6 +1860,7 @@
   "şarkı",
   "şecere",
   "şef",
+  "şeftali",
   "şeker",
   "şemsiye",
   "şerbet",
@@ -1839,6 +1874,7 @@
   "alti-kisi-yazarini-ariyor-uvey-kiz",
   "andromak-andromakhe-andromakhe-andromaque",
   "andromak-hermione",
+  "anna-christie-anna-anna-christopherson-anna-christie",
   "antigone",
   "antigone-anouilh",
   "antigone-kreon",
@@ -1958,6 +1994,7 @@
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
   "kizgin-damdaki-kedi-maggie",
+  "kokler-beatie-beatie-bryant",
   "kopruden-gorunus-alfieri",
   "kopruden-gorunus-beatrice-beatrice-carbone",
   "kosem-sultan",
@@ -1991,6 +2028,7 @@
   "mikado-nun-copleri-kadin",
   "misantrop-alceste",
   "mufettis-belediye-baskani",
+  "mufettis-hlestakov-ivan-aleksandrovic-hlestakov",
   "mufettis-osip",
   "mutlu-gunler-winnie",
   "nemrut",
@@ -3577,6 +3615,58 @@
    "kelimeler": [
     "macera"
    ]
+  },
+  "panba": {
+   "kok": "panba (pamuk)",
+   "kelimeler": [
+    "pembe",
+    "pamuk"
+   ]
+  },
+  "hospes": {
+   "kok": "hospes, hospitis (Lat. konuk; konuk ağırlayan)",
+   "kelimeler": [
+    "otel",
+    "hostes"
+   ]
+  },
+  "kanṓn": {
+   "kok": "kanṓn (Yun. düz çubuk, cetvel; kural)",
+   "kelimeler": [
+    "kanun"
+   ]
+  },
+  "libra": {
+   "kok": "libra (Lat. terazi; ağırlık birimi)",
+   "kelimeler": [
+    "lira"
+   ]
+  },
+  "Parθava": {
+   "kok": "Parθava (Eski Fars. Partya, Part ülkesi)",
+   "kelimeler": [
+    "pehlivan"
+   ]
+  },
+  "čādar": {
+   "kok": "čādar (Fa. örtü) + şab (Fa. gece)",
+   "kelimeler": [
+    "çarşaf"
+   ]
+  },
+  "√mṯl": {
+   "kok": "√mṯl (benzemek)",
+   "kelimeler": [
+    "temsil",
+    "misal",
+    "timsal"
+   ]
+  },
+  "√syḥ": {
+   "kok": "√syḥ (dolaşmak; suyun yeryüzünde akması)",
+   "kelimeler": [
+    "seyahat"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3599,7 +3689,9 @@
   "hitabet nedir",
   "kadın tiratları",
   "kalem egzersizi",
+  "katarsis nedir",
   "kayıtta sesim neden farklı",
+  "kelime dağarcığı nasıl geliştirilir",
   "kelime kökeni",
   "kendini tanıtma",
   "komik tiratlar",
