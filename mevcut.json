@@ -760,6 +760,10 @@
   {
    "slug": "mezuniyet-konusmasi-nasil-yazilir",
    "baslik": "Mezuniyet Konuşması: Açılıştan Kapanışa 7 Adım"
+  },
+  {
+   "slug": "konusurken-nefes-kontrolu",
+   "baslik": "Konuşurken Nefes Kontrolü Nasıl Sağlanır? 7 Adım"
   }
  ],
  "tiratlar": [
@@ -846,6 +850,7 @@
   "IV. Henry, 1. Bölüm (Hotspur) | Hotspur (Henry Percy) | William Shakespeare",
   "IV. Henry, 1. Bölüm (Prens Hal) | Prens Hal (Henry, Galler Prensi) | William Shakespeare",
   "IV. Henry, 2. Bölüm (Lady Percy) | Lady Percy | William Shakespeare",
+  "Iphigénie (Klytaimnestra) | Klytaimnestra (Clytemnestre) | Jean Racine",
   "Jan Dark | Jeanne d'Arc | George Bernard Shaw",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
@@ -856,6 +861,7 @@
   "Kanlı Düğün (Ana) | Ana (La Madre) | Federico García Lorca",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
+  "Kim Korkar Virginia Woolf'tan? (George) | George | Edward Albee",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
   "Kral John (Faulconbridge) | Philip Faulconbridge (Piç) | William Shakespeare",
   "Kral John | Constance | William Shakespeare",
@@ -989,6 +995,7 @@
   "Ben Hiç Kimseyim! Ya Sen Kimsin? | Emily Dickinson",
   "Ben Ruhi Bey Nasılım | Edip Cansever",
   "Ben Sana Mecburum | Attila İlhan",
+  "Ben İçeri Düştüğümden Beri | Nâzım Hikmet Ran",
   "Beni Candan Usandırdı | Fuzûlî",
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
   "Bir Kuşun Resmini Yapmak İçin (Pour faire le portrait d’un oiseau) | Jacques Prévert",
@@ -997,6 +1004,7 @@
   "Bohem Hayatım (Ma Bohème) | Arthur Rimbaud",
   "Bu Aşk (Cet amour) | Jacques Prévert",
   "Bu Gece En Hüzünlü Dizeleri Yazabilirim (20. Şiir) | Pablo Neruda",
+  "Bu Şehr-i Sitanbul (İstanbul kasidesinden seçme beyitler) | Nedîm",
   "Bugün Pazar | Nâzım Hikmet Ran",
   "Bursa'da Zaman | Ahmet Hamdi Tanpınar",
   "Cenaze Blues'u (Funeral Blues) | W. H. Auden",
@@ -1067,6 +1075,7 @@
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
   "Paris Geceleri (Paris at night) | Jacques Prévert",
+  "Peygamber (Пророк) | Aleksandr Puşkin",
   "Requiem (Реквием) | Anna Ahmatova",
   "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
@@ -1316,6 +1325,7 @@
   "gıdı",
   "hakem",
   "hakikaten",
+  "hala",
   "halat",
   "halife",
   "halis",
@@ -1330,6 +1340,7 @@
   "hergele",
   "herkes",
   "hesap",
+  "heves",
   "hikmet",
   "hile-i hud'a",
   "hindi",
@@ -1343,6 +1354,7 @@
   "husus",
   "hususi",
   "hükûmet",
+  "hülya",
   "hısım",
   "ifade",
   "ihtiyar",
@@ -1442,6 +1454,7 @@
   "kurs",
   "kurye",
   "kuzen",
+  "kâr",
   "kâtip",
   "kâğıt",
   "köftehor",
@@ -1457,6 +1470,7 @@
   "laf",
   "lafız",
   "lahana",
+  "lahmacun",
   "lamı cimi yok",
   "latife",
   "lavabo",
@@ -1475,6 +1489,7 @@
   "maalesef",
   "maarif",
   "maaş",
+  "macera",
   "madrabaz",
   "magazin",
   "mahal",
@@ -1486,6 +1501,7 @@
   "mahzun",
   "maklube",
   "makyaj",
+  "malihülya",
   "malum",
   "mandıra",
   "mantık",
@@ -1504,6 +1520,7 @@
   "medrese",
   "mektep",
   "mektup",
+  "melankoli",
   "melodi",
   "mendil",
   "mendirek",
@@ -1567,6 +1584,7 @@
   "nefis",
   "nezdinde",
   "nokta",
+  "nostalji",
   "nutuk",
   "nâkil",
   "nüans",
@@ -1600,6 +1618,7 @@
   "perva",
   "peydah",
   "peyderpey",
+  "peşkir",
   "pijama",
   "plankton",
   "ponçik",
@@ -1609,6 +1628,7 @@
   "poyraz",
   "prolog",
   "prova",
+  "provokasyon",
   "prozodi",
   "prömiyer",
   "puding",
@@ -1724,6 +1744,7 @@
   "tsunami",
   "tulumba",
   "turşu",
+  "tuvalet",
   "tuğra",
   "tülbent",
   "türban",
@@ -1801,9 +1822,11 @@
   "şampiyon",
   "şampuan",
   "şantaj",
+  "şarkı",
   "şecere",
   "şef",
   "şeker",
+  "şemsiye",
   "şerbet",
   "şifre",
   "şok",
@@ -1906,6 +1929,7 @@
   "iii-richard-clarence-in-dusu",
   "iii-richard-kralice-margaret",
   "iii-richard-lady-anne",
+  "iphigenie-klytaimnestra-klytaimnestra-clytemnestre",
   "iv-henry-1-bolum-falstaff",
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
   "iv-henry-1-bolum-prens-hal-prens-hal-henry-galler-prensi",
@@ -1926,6 +1950,7 @@
   "kesanli-ali-destani-ali",
   "kesanli-ali-destani-izmarit-nuri",
   "kesanli-ali-destani-zilha",
+  "kim-korkar-virginia-woolf-tan-george",
   "kim-korkar-virginia-woolf-tan-martha",
   "kis-masali-hermione",
   "kis-masali-paulina",
@@ -2466,7 +2491,8 @@
   "vocare": {
    "kok": "vocare (çağırmak, seslenmek)",
    "kelimeler": [
-    "avukat"
+    "avukat",
+    "provokasyon"
    ]
   },
   "kéras": {
@@ -3499,6 +3525,56 @@
     "sandalye",
     "sandal"
    ]
+  },
+  "√şms": {
+   "kok": "√şms (güneş)",
+   "kelimeler": [
+    "şemsiye"
+   ]
+  },
+  "√χwl": {
+   "kok": "√χwl",
+   "kelimeler": [
+    "hala"
+   ]
+  },
+  "√ʿcn": {
+   "kok": "laḥm (et) + ʿacīn (hamur), √ʿcn",
+   "kelimeler": [
+    "lahmacun"
+   ]
+  },
+  "kholḗ": {
+   "kok": "kholḗ (safra) + mélas (kara)",
+   "kelimeler": [
+    "melankoli",
+    "malihülya",
+    "hülya"
+   ]
+  },
+  "√hws": {
+   "kok": "√hws (şaşkın olmak, delirmek)",
+   "kelimeler": [
+    "heves"
+   ]
+  },
+  "kār": {
+   "kok": "kār < kardan (yapmak)",
+   "kelimeler": [
+    "kâr"
+   ]
+  },
+  "√şrq": {
+   "kok": "√şrq (doğu)",
+   "kelimeler": [
+    "şarkı"
+   ]
+  },
+  "√cry": {
+   "kok": "√cry (akmak, cereyan etmek)",
+   "kelimeler": [
+    "macera"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3528,6 +3604,7 @@
   "konservatuvar sınavına ne giyilir",
   "konservatuvar sınavında sorulan sorular",
   "konuşma metni nasıl yazılır",
+  "konuşurken nefes kontrolü",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
   "mezuniyet konuşması",
