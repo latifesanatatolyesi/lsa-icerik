@@ -752,6 +752,14 @@
   {
    "slug": "buyuk-unlu-uyumu-nedir",
    "baslik": "Büyük Ünlü Uyumu Nedir? Kural, İstisna ve Okunuş"
+  },
+  {
+   "slug": "siir-dinletisi-nasil-hazirlanir",
+   "baslik": "Şiir Dinletisi Nasıl Hazırlanır? 8 Adımda Rehber"
+  },
+  {
+   "slug": "mezuniyet-konusmasi-nasil-yazilir",
+   "baslik": "Mezuniyet Konuşması: Açılıştan Kapanışa 7 Adım"
   }
  ],
  "tiratlar": [
@@ -844,6 +852,7 @@
   "Julius Caesar (Portia) | Portia | William Shakespeare",
   "Julius Caesar | W. Shakespeare",
   "Kadınlar | Dario Fo",
+  "Kahvede Şenlik Var (Garson) | Garson | Sabahattin Kudret Aksal",
   "Kanlı Düğün (Ana) | Ana (La Madre) | Federico García Lorca",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
@@ -869,6 +878,7 @@
   "Macbeth | Macbeth | W. Shakespeare",
   "Mahmud ile Yezida (Mahmud) | Mahmud | Murathan Mungan",
   "Mahmud ile Yezida (Yezida) | Yezida | Murathan Mungan",
+  "Maria Stuart (Maria) | Maria Stuart, İskoçya Kraliçesi | Friedrich Schiller",
   "Martı (Arkadina) | Arkadina | Anton Çehov",
   "Martı (Treplev) | Treplev | Anton Çehov",
   "Martı (Trigorin) | Trigorin | Anton Çehov",
@@ -902,6 +912,7 @@
   "Sersem Kocanın Kurnaz Karısı | Tomas Fasülyeciyan | Haldun Taner",
   "Sevgili Doktor | Anton Çehov",
   "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
+  "Simavnalı Şeyh Bedreddin (Bedreddin) | Şeyh Bedreddin | Orhan Asena",
   "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
   "Size Nasıl Geliyorsa (Phebe) | Phebe | William Shakespeare",
   "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
@@ -913,6 +924,7 @@
   "Taziye (Heja) | Heja | Murathan Mungan",
   "Troilus ve Cressida (Cressida) | Cressida | William Shakespeare",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
+  "Tütünün Zararları Üzerine (Nyuhin) | İvan İvanoviç Nyuhin | Anton Çehov",
   "V. Henry (Hostes Quickly) | Hostes Quickly | William Shakespeare",
   "V. Henry | Kral Henry | William Shakespeare",
   "VI. Henry, 1. Bölüm (Jeanne) | Jeanne (Joan La Pucelle) | William Shakespeare",
@@ -947,6 +959,7 @@
  ],
  "siirler": [
   "15. Şiir (Me gustas cuando callas) | Pablo Neruda",
+  "Abbas | Cahit Sıtkı Tarancı",
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
   "Akşam Erken İner Mahpushaneye | Ahmed Arif",
@@ -963,6 +976,7 @@
   "Aysel Git Başımdan | Attilâ İlhan",
   "Açsam Rüzgâra | Orhan Veli Kanık",
   "Açık Deniz | Yahya Kemal Beyatlı",
+  "Aşk Şarkısı (Liebes-Lied) | Rainer Maria Rilke",
   "Balıkçılar | Tevfik Fikret",
   "Bana Seni Gerek Seni | Yunus Emre",
   "Barbara | Jacques Prévert",
@@ -998,6 +1012,7 @@
   "Ey Melek-Sîmâ (Sana redifli gazel) | Fuzûlî",
   "Eğer | Rudyard Kipling",
   "Fahriye Abla | Ahmet Muhip Dıranas",
+  "Ferman Padişahın, Dağlar Bizimdir (Kalktı Göç Eyledi Avşar Elleri) | Dadaloğlu",
   "Gel Gör Beni Aşk Neyledi | Yunus Emre",
   "Generalim, Tankınız Ne Güçlü | Bertolt Brecht",
   "Geyikli Gece | Turgut Uyar",
@@ -1051,6 +1066,7 @@
   "Otuz Üç Kurşun | Ahmed Arif",
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
+  "Paris Geceleri (Paris at night) | Jacques Prévert",
   "Requiem (Реквием) | Anna Ahmatova",
   "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
   "Sabah Kahvaltısı (Déjeuner du matin) | Jacques Prévert",
@@ -1122,6 +1138,7 @@
   "Malatya",
   "Mağrip",
   "Medine",
+  "Müslüman",
   "Noel",
   "POS",
   "Sivas",
@@ -1134,9 +1151,12 @@
   "abajur",
   "abur cubur",
   "acayip",
+  "acemi",
+  "aferin",
   "afiş",
   "ahbap",
   "ahkâm",
+  "ahtapot",
   "ajitasyon",
   "ak",
   "akort",
@@ -1167,6 +1187,7 @@
   "baldız",
   "balkon",
   "banal",
+  "barbar",
   "barbunya",
   "baskül",
   "bayrak",
@@ -1174,6 +1195,7 @@
   "başın sağ olsun",
   "bendeniz",
   "benzin",
+  "berbat",
   "berber",
   "beynelmilel",
   "bilge",
@@ -1224,6 +1246,7 @@
   "dumur",
   "dâhi",
   "dümen",
+  "dürzü",
   "düstur",
   "düş",
   "düşünmek",
@@ -1272,6 +1295,7 @@
   "fırtına",
   "galat-ı meşhur",
   "gassal",
+  "gazete",
   "gazoz",
   "gebe",
   "gebermek",
@@ -1330,6 +1354,7 @@
   "israf",
   "istisna",
   "itibarıyla",
+  "jandarma",
   "jenerik",
   "jest",
   "jilet",
@@ -1338,6 +1363,7 @@
   "kabzımal",
   "kader",
   "kadın",
+  "kafa",
   "kahkaha",
   "kahvaltı",
   "kahve",
@@ -1352,6 +1378,7 @@
   "kara",
   "karakter",
   "karaltı",
+  "karanfil",
   "karantina",
   "karat",
   "karavan",
@@ -1369,6 +1396,7 @@
   "kaşkol",
   "kaşkorse",
   "kedi",
+  "keko",
   "kel",
   "kelime",
   "kerata",
@@ -1614,10 +1642,13 @@
   "salep",
   "salça",
   "sanat",
+  "sandal",
+  "sandalye",
   "sandviç",
   "saniye",
   "sarhoş",
   "saye",
+  "selam",
   "senaryo",
   "senfoni",
   "serbest",
@@ -1668,6 +1699,7 @@
   "telaffuz",
   "telefon",
   "tellak",
+  "tembel",
   "teneffüs",
   "tente",
   "tenzih",
@@ -1675,6 +1707,7 @@
   "terlik",
   "terzi",
   "tesadüf",
+  "tespih",
   "tetkik",
   "tevafuk",
   "tezkere",
@@ -1686,8 +1719,10 @@
   "trajedi",
   "traktör",
   "tren",
+  "trompet",
   "trup",
   "tsunami",
+  "tulumba",
   "turşu",
   "tuğra",
   "tülbent",
@@ -1722,6 +1757,7 @@
   "zede",
   "zembil",
   "ziyaret",
+  "zurna",
   "zürafa",
   "zürefa",
   "züğürt",
@@ -1884,6 +1920,7 @@
   "kadin-oyunlari-ulrike",
   "kadinciklar-parlak",
   "kadinlar-kadin",
+  "kahvede-senlik-var-garson",
   "kanli-dugun-ana-ana-la-madre",
   "kanli-dugun-gelin",
   "kesanli-ali-destani-ali",
@@ -1913,6 +1950,7 @@
   "macbeth-lady-macbeth",
   "mahmud-ile-yezida-mahmud",
   "mahmud-ile-yezida-yezida",
+  "maria-stuart-maria-maria-stuart-iskocya-kralicesi",
   "marti-arkadina",
   "marti-nina",
   "marti-treplev",
@@ -1958,6 +1996,7 @@
   "sersem-kocanin-kurnaz-karisi-tomas-fasulyeciyan",
   "sevgili-doktor-anlatici-aksirik",
   "sezuan-in-iyi-insani-shen-te",
+  "simavnali-seyh-bedreddin-bedreddin",
   "sirca-hayvan-koleksiyonu-amanda",
   "sirca-hayvan-koleksiyonu-tom",
   "size-nasil-geliyorsa-jaques",
@@ -1969,6 +2008,7 @@
   "taziye-heja",
   "troilus-ve-cressida-cressida",
   "tut-elimden-rovni",
+  "tutunun-zararlari-uzerine-nyuhin-ivan-ivanovic-nyuhin",
   "uc-kiz-kardes-andrey-andrey-sergeyevic-prozorov",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
@@ -3378,6 +3418,87 @@
     "musahip",
     "musahabe"
    ]
+  },
+  "darzī": {
+   "kok": "darzī (Fa. terzi)",
+   "kelimeler": [
+    "dürzü"
+   ]
+  },
+  "bar+": {
+   "kok": "bar (üzerine) + bād (rüzgâr)",
+   "kelimeler": [
+    "berbat"
+   ]
+  },
+  "√ʿcm": {
+   "kok": "√ʿcm (dili tutuk olmak, Arapça bilmemek)",
+   "kelimeler": [
+    "acemi"
+   ]
+  },
+  "āfrīn-": {
+   "kok": "āfrīn- (yaratmak; övmek, kutsamak)",
+   "kelimeler": [
+    "aferin"
+   ]
+  },
+  "bárbaros": {
+   "kok": "bárbaros (yansıma: “bar bar” konuşan)",
+   "kelimeler": [
+    "barbar"
+   ]
+  },
+  "gáza": {
+   "kok": "gáza (hazine, büyük para)",
+   "kelimeler": [
+    "gazete"
+   ]
+  },
+  "arma": {
+   "kok": "gens (halk, soy) + arme (silah)",
+   "kelimeler": [
+    "jandarma"
+   ]
+  },
+  "kaṭuka-phala": {
+   "kok": "kaṭuka-phala (Skt. keskin tatlı meyve)",
+   "kelimeler": [
+    "karanfil"
+   ]
+  },
+  "pódi": {
+   "kok": "októ (sekiz) + pódi (ayak)",
+   "kelimeler": [
+    "ahtapot"
+   ]
+  },
+  "√qfw": {
+   "kok": "√qfw (ense; ardından gitmek)",
+   "kelimeler": [
+    "kafa"
+   ]
+  },
+  "tromba": {
+   "kok": "tromba (İt. boru)",
+   "kelimeler": [
+    "tulumba",
+    "trompet"
+   ]
+  },
+  "√slm": {
+   "kok": "√slm (esen olmak, sağ salim olmak)",
+   "kelimeler": [
+    "selam",
+    "Müslüman"
+   ]
+  },
+  "sándalon": {
+   "kok": "sándalon (Yun. ahşap taban, sandal)",
+   "kelimeler": [
+    "sandalye",
+    "sandal"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3409,6 +3530,7 @@
   "konuşma metni nasıl yazılır",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
+  "mezuniyet konuşması",
   "mizansen nedir",
   "monoton konuşma",
   "münazara nasıl yapılır",
@@ -3437,6 +3559,7 @@
   "İnce L nasıl okunur",
   "İstiklal Marşı nasıl okunur",
   "şapkalı harfler",
+  "şiir dinletisi",
   "şiir nasıl okunur"
  ]
 }
