@@ -772,6 +772,14 @@
   {
    "slug": "kelime-dagarcigi-nasil-gelistirilir",
    "baslik": "Kelime Dağarcığı Nasıl Geliştirilir? 7 Adım"
+  },
+  {
+   "slug": "kelimeleri-yutarak-konusmak",
+   "baslik": "Kelimeleri Yutarak Konuşmak: Nasıl Düzelir? 7 Adım"
+  },
+  {
+   "slug": "sunum-nasil-hazirlanir",
+   "baslik": "Sunum Nasıl Hazırlanır? İlk Fikirden Provaya 8 Adım"
   }
  ],
  "tiratlar": [
@@ -887,6 +895,7 @@
   "Kösem Sultan | Kösem | A. Turan Oflazoğlu",
   "Küçük Burjuvalar | Maksim Gorki",
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
+  "Kış Masalı (Leontes) | Leontes, Sicilya Kralı | William Shakespeare",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
   "Kış Masalı | Hermione | William Shakespeare",
   "Lysistrata | Aristophanes",
@@ -941,6 +950,7 @@
   "Tartuffe | Orgon | Molière",
   "Taziye (Heja) | Heja | Murathan Mungan",
   "Troilus ve Cressida (Cressida) | Cressida | William Shakespeare",
+  "Troyalı Kadınlar (Andromakhe) | Andromakhe | Euripides",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
   "Tütünün Zararları Üzerine (Nyuhin) | İvan İvanoviç Nyuhin | Anton Çehov",
   "V. Henry (Hostes Quickly) | Hostes Quickly | William Shakespeare",
@@ -980,6 +990,7 @@
   "Abbas | Cahit Sıtkı Tarancı",
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
+  "Akıncı | Yahya Kemal Beyatlı",
   "Akşam Erken İner Mahpushaneye | Ahmed Arif",
   "Albatros | Charles Baudelaire",
   "Aldırma Gönül (Hapishane Şarkısı V) | Sabahattin Ali",
@@ -1113,6 +1124,7 @@
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
+  "Sone 71 (Ben öldüğümde benim için yas tutma artık) | William Shakespeare",
   "Sone 73 (Bende yılın o mevsimini görebilirsin) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
@@ -1128,6 +1140,7 @@
   "Yaşamaya Dair | Nâzım Hikmet Ran",
   "Yaşlandığında (When You Are Old) | W. B. Yeats",
   "Yelken | Mihail Lermontov",
+  "Yenilmez (Invictus) | William Ernest Henley",
   "Yine de Yükselirim (Still I Rise) | Maya Angelou",
   "Yola Çıkıyorum Yapayalnız (Выхожу один я на дорогу…) | Mihail Lermontov",
   "Yolcu, Yol Yoktur (Caminante, no hay camino) | Antonio Machado",
@@ -1186,6 +1199,7 @@
   "ak",
   "akort",
   "akrobat",
+  "aksan",
   "aktör",
   "alabanda",
   "alarm",
@@ -1260,14 +1274,19 @@
   "dezenformasyon",
   "dikkat",
   "diksiyon",
+  "dinlemek",
+  "dinlenmek",
+  "dinç",
   "diploma",
   "dirayet",
   "diva",
   "divan",
   "diyalog",
+  "doktor",
   "dolap",
   "dolar",
   "domates",
+  "doçent",
   "drama",
   "dumur",
   "dâhi",
@@ -1347,9 +1366,12 @@
   "halat",
   "halife",
   "halis",
+  "hamile",
+  "hamle",
   "harita",
   "hasbihâl",
   "hasım",
+  "hatip",
   "hayal",
   "hayâ",
   "hazine",
@@ -1364,6 +1386,7 @@
   "hindi",
   "his",
   "hissikablelvuku",
+  "hitap",
   "hoparlör",
   "hostes",
   "hoşaf",
@@ -1376,6 +1399,7 @@
   "hülya",
   "hısım",
   "ifade",
+  "ihtimal",
   "ihtiyar",
   "iktidar",
   "inkılap",
@@ -1404,6 +1428,7 @@
   "kamara",
   "kamera",
   "kanepe",
+  "kanto",
   "kanun",
   "kapora",
   "kaptan",
@@ -1451,6 +1476,7 @@
   "konkordato",
   "konkur",
   "konuk",
+  "konuşmak",
   "koreografi",
   "koridor",
   "korna",
@@ -1615,6 +1641,7 @@
   "nüans",
   "nükte",
   "nüktedan",
+  "opera",
   "orkestra",
   "orkide",
   "ortopedik",
@@ -1649,6 +1676,7 @@
   "peyderpey",
   "peşkir",
   "pijama",
+  "pişekâr",
   "plankton",
   "ponçik",
   "portakal",
@@ -1734,6 +1762,7 @@
   "tahin",
   "takdir",
   "talaz",
+  "talih",
   "talimat",
   "tamah",
   "tansiyon",
@@ -1774,6 +1803,7 @@
   "trompet",
   "trup",
   "tsunami",
+  "tuluat",
   "tulumba",
   "turşu",
   "tuvalet",
@@ -1796,6 +1826,7 @@
   "yakamoz",
   "yalan",
   "yalnız",
+  "yanlış",
   "yaradılış",
   "yaratılış",
   "yat",
@@ -1857,6 +1888,7 @@
   "şampiyon",
   "şampuan",
   "şantaj",
+  "şantöz",
   "şarkı",
   "şecere",
   "şef",
@@ -1865,6 +1897,7 @@
   "şemsiye",
   "şerbet",
   "şifre",
+  "şoför",
   "şok",
   "şıllık"
  ],
@@ -1991,6 +2024,7 @@
   "kim-korkar-virginia-woolf-tan-george",
   "kim-korkar-virginia-woolf-tan-martha",
   "kis-masali-hermione",
+  "kis-masali-leontes-leontes-sicilya-krali",
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
   "kizgin-damdaki-kedi-maggie",
@@ -2072,6 +2106,7 @@
   "tartuffe-dorine",
   "taziye-heja",
   "troilus-ve-cressida-cressida",
+  "troyali-kadinlar-andromakhe",
   "tut-elimden-rovni",
   "tutunun-zararlari-uzerine-nyuhin-ivan-ivanovic-nyuhin",
   "uc-kiz-kardes-andrey-andrey-sergeyevic-prozorov",
@@ -2191,7 +2226,8 @@
    "kok": "kon- (durmak, gecelemek)",
    "kelimeler": [
     "konuk",
-    "konak"
+    "konak",
+    "konuşmak"
    ]
   },
   "köŋül": {
@@ -3601,7 +3637,8 @@
   "kār": {
    "kok": "kār < kardan (yapmak)",
    "kelimeler": [
-    "kâr"
+    "kâr",
+    "pişekâr"
    ]
   },
   "√şrq": {
@@ -3667,6 +3704,51 @@
    "kelimeler": [
     "seyahat"
    ]
+  },
+  "canere": {
+   "kok": "canere (şarkı söylemek)",
+   "kelimeler": [
+    "aksan",
+    "kanto",
+    "şantöz"
+   ]
+  },
+  "docere": {
+   "kok": "docere (öğretmek)",
+   "kelimeler": [
+    "doktor",
+    "doçent"
+   ]
+  },
+  "tın-": {
+   "kok": "tın- (nefes almak)",
+   "kelimeler": [
+    "dinlemek",
+    "dinlenmek",
+    "dinç"
+   ]
+  },
+  "√χṭb": {
+   "kok": "√χṭb (topluluğa konuşmak)",
+   "kelimeler": [
+    "hitap",
+    "hatip"
+   ]
+  },
+  "√ḥml": {
+   "kok": "√ḥml (taşımak)",
+   "kelimeler": [
+    "hamile",
+    "hamle",
+    "ihtimal"
+   ]
+  },
+  "√ṭlʿ": {
+   "kok": "√ṭlʿ (doğmak, yükselmek)",
+   "kelimeler": [
+    "tuluat",
+    "talih"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3693,6 +3775,7 @@
   "kayıtta sesim neden farklı",
   "kelime dağarcığı nasıl geliştirilir",
   "kelime kökeni",
+  "kelimeleri yutarak konuşmak",
   "kendini tanıtma",
   "komik tiratlar",
   "konservatuvar sınavına ne giyilir",
@@ -3717,6 +3800,7 @@
   "spiker gibi konuşmak",
   "sunuculuk nasıl yapılır",
   "sunum nasıl bitirilir",
+  "sunum nasıl hazırlanır",
   "sunuma nasıl başlanır",
   "sunumda soru cevap",
   "telefonda etkili konuşma",
