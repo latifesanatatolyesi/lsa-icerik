@@ -1,0 +1,212 @@
+{
+ "tarih": "2026-12-28",
+ "incelenen": [
+  "aksan",
+  "kanto",
+  "şantöz",
+  "opera",
+  "doktor",
+  "doçent",
+  "şoför",
+  "dinlemek",
+  "dinlenmek",
+  "dinç",
+  "hitap",
+  "hatip",
+  "hamile",
+  "hamle",
+  "ihtimal",
+  "tuluat",
+  "talih",
+  "konuşmak",
+  "pişekâr",
+  "yanlış",
+  "belagat",
+  "mübalağa",
+  "tebliğ",
+  "meddah",
+  "methiye",
+  "hitabet",
+  "tenor",
+  "alto",
+  "kontralto",
+  "soprano",
+  "kırmızı",
+  "mavi",
+  "yeşil",
+  "pembe",
+  "pamuk",
+  "lacivert",
+  "şeftali",
+  "biber",
+  "zencefil",
+  "fincan",
+  "otel",
+  "hostes",
+  "kanun",
+  "lira",
+  "pehlivan",
+  "çarşaf",
+  "temsil",
+  "misal",
+  "timsal",
+  "seyahat"
+ ],
+ "bulgular": [
+  {
+   "kelime": "mavi",
+   "adres": "mavi",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "Hikâye ve akraba listesi, mayi “sıvı” kelimesini mavi ile aynı kökten (māˀ “su”) gösteriyor. Oysa mayi, Arapça māʔiʿ “akan, sıvı” kelimesinden gelir; kelime ʿayn sesiyle biter ve “akmak, erimek” anlamındaki ayrı bir kökün (m-y-ʿ) etken ortacıdır. māˀ “su” (hamzalı, m-w-h kökü) ile yalnız ses benzerliği vardır; bu bir halk etimolojisi tuzağıdır.",
+   "oneri": "mayi'yi akraba listesinden çıkar; hikâyenin son cümlesini ikisinin karıştırılmaması gerektiğini anlatan bir uyarıyla değiştir.",
+   "kaynaklar": [
+    "Wiktionary/Kaikki, Türkçe “mayi” maddesi: Osm. مایع < Ar. مَائِع (māʔiʿ): https://kaikki.org/dictionary/Turkish/meaning/m/ma/mayi.html",
+    "Nişanyan Sözlük, “mavi” maddesi (Ar. māˀī < māˀ, √mwh) ve “mayi” maddesi"
+   ],
+   "alanlar": {
+    "akraba": [
+     "masmavi",
+     "mavimtırak",
+     "mavileşmek",
+     "mavili"
+    ],
+    "hikaye": "<p>Mavi deyince çoğumuzun aklına önce gökyüzü gelir. Oysa kelimenin kendisi gökten değil, sudan söz eder. Nişanyan Sözlük'e göre <strong>mavi</strong>, Arapça <em>māˀī</em> ya da <em>māwī</em> kelimesinden alıntıdır ve anlamı “su gibi, su rengi”dir. Kökünde Arapça <em>māˀ</em> “su” kelimesi vardır; sona eklenen <em>-ī</em> ise “-e ait, -e benzer” anlamı katan ilgi ekidir.</p><p>Daha da şaşırtıcısı, bu kelimenin Türkçede o kadar da eski olmamasıdır. Türkçedeki ilk kaydı 1533 tarihli bir İtalyanca-Türkçe dil kılavuzundadır. Nişanyan, kelimenin ancak 18. yüzyıl civarında yaygınlaştığını not eder. Ondan önce bu renk için Türkçe <em>gök</em> ve <em>gökçe</em>, Farsça <em>kebud</em> ve Arapça <em>ezrak</em> kullanılıyordu.</p><p>Eski kelime bugün de aramızda: “gök mavisi” derken aslında aynı rengi iki kez, bir kez Türkçe bir kez Arapça kökenli kelimeyle söyleriz. Dikkat: Kulağa benzese de <em>mayi</em> “sıvı” bu aileden değildir; o, Arapça <em>māʔiʿ</em> “akan, sıvı” kelimesinden gelir ve “su” kelimesiyle akraba değildir.</p>"
+   }
+  },
+  {
+   "kelime": "hitap",
+   "adres": "hitap",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "yanlis alanı “Ünlüyle başlayan ek aldığında “hitabı, hitabet” olur” diyor. hitabı doğru bir ekli biçimdir, ama hitabet bir ek almış hitap değildir; Arapça ayrı bir kelimeden (ḫiṭāba) gelen, sözlükte ayrı maddesi olan bir kelimedir. Cümle okura hitabet'in hitap + ek olduğunu düşündürüyor.",
+   "oneri": "Örneği yalnız gerçek ekli biçimlerle ver.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “hitap” ve “hitabet” maddeleri (χiṭāb ve χiṭāba ayrı Arapça kelimeler)",
+    "TDK Güncel Türkçe Sözlük, “hitap” (hitabı) ve “hitabet” maddeleri"
+   ],
+   "alanlar": {
+    "yanlis": "Ünlüyle başlayan ek aldığında sondaki p, b'ye döner: hitabı, hitabın; “hitapı” yanlıştır."
+   }
+  },
+  {
+   "kelime": "aksan",
+   "adres": "aksan",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincir Eski Yunanca prosōidía'yı accentus'un atası gibi ilk halka olarak gösteriyor. Etymonline'a göre Latince accentus, prosōidía'nın çeviri yoluyla yapılmış karşılığıdır (loan-translation); ses ya da biçim olarak ondan türememiştir, kökü Latince canere'dir. Hikâye bunu doğru anlatıyor ama zincir yanıltıcı. Aynı nedenle akrabalardaki prozodi aynı kökten değil, sitede ayrı “ōidḗ” ailesindedir.",
+   "oneri": "Zincirin ilk halkasını “çeviri modeli” olarak etiketle; prozodi akrabalarda kalacaksa bunun kök değil anlam akrabalığı olduğu hikâyede zaten açık.",
+   "kaynaklar": [
+    "Etymonline, “accent” maddesi (Lat. accentus, loan-translation of Greek prosōidía): https://www.etymonline.com/word/accent",
+    "mevcut.json → aileler → ōidḗ (prozodi)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Eski Yunanca (Latincenin örnek aldığı model)",
+      "prosōidía “söze eşlik eden ezgi, vurgu” (pros “-e” + ōidḗ “şarkı”)"
+     ],
+     [
+      "Latince (çeviri yoluyla)",
+      "accentus “söze eklenen ezgi” (ad + cantus “şarkı” < canere)"
+     ],
+     [
+      "Fransızca",
+      "accent “vurgu, söyleyiş”"
+     ],
+     [
+      "Türkçe",
+      "aksan"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "şoför",
+   "adres": "sofor",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "şoför kaydının kökü “calefacere (ısıtmak)” yazılmış ama ailesi boş. Sitedeki eşofman (2026-12-13) da aynı Latince ısıtma fiilinden (échauffer < excalfacere, calefacere'nin ex- önekli biçimi) gelir ve onun da ailesi boş. İki kaydın hikâyeleri birbirini anıyor, ama sitede birbirine bağlanmıyorlar.",
+   "oneri": "şoför ve eşofman kayıtlarının aile alanını aynı ada getir: “calefacere”.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “şoför” maddesi (Fr. chauffeur < chauffer < Geç Lat. calefacere; şofben ve eşofman maddelerinin bu maddeye bağlanması)",
+    "Etymonline, “chafe” maddesi (Fr. chauffer < Lat. calefacere)"
+   ],
+   "alanlar": {
+    "aile": "calefacere"
+   }
+  },
+  {
+   "kelime": "eşofman",
+   "adres": "esofman",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "eşofman (2026-12-13) Fransızca échauffement < échauffer “ısıtmak” < Lat. excalfacere kelimesinden gelir; dünkü şoför kaydıyla aynı kökü taşır, ama iki kaydın da ailesi boş.",
+   "oneri": "eşofman'ın aile alanını “calefacere” yap (şoför ile birlikte).",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “şoför” ve “eşofman” maddeleri",
+    "Etymonline, “chafe” maddesi"
+   ],
+   "alanlar": {
+    "aile": "calefacere",
+    "kok": "calefacere (ısıtmak)"
+   }
+  },
+  {
+   "kelime": "muhatap",
+   "adres": "muhatap",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "Dünkü hitap, hatip ve hitabet kayıtları “√χṭb” ailesini açtı ve hitap'ın hikâyesi muhatap'ı “sözlüğümüzde yer alan” akraba olarak anıyor. Sitedeki muhatap kaydının (2026-12-18) kökü de √χṭb olduğu hâlde ailesi boş; dört kelime birbirine bağlanmıyor.",
+   "oneri": "muhatap kaydının aile alanını “√χṭb” yap.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “muhatap” maddesi (Ar. muχāṭab < √χṭb) ve “hitap” maddesi (muhatap maddesinin bağlanması)",
+    "mevcut.json → aileler → √χṭb"
+   ],
+   "alanlar": {
+    "aile": "√χṭb"
+   }
+  },
+  {
+   "kelime": "konuşmak",
+   "adres": "konusmak",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Akraba listesinde danışmak var. danışmak kon- kökünden değil, Eski Türkçe tanı- “tanımak” fiilinden gelir (tanışmak ile ikizdir); hikâye de onu yalnız konuşmak'ın yerini aldığı eski fiil olarak anıyor. Listede durması ikisinin aynı kökten olduğunu düşündürüyor.",
+   "oneri": "danışmak'ı akrabalardan çıkar.",
+   "kaynaklar": [
+    "Wiktionary, “danışmak” maddesi (Osm. طانشمق < Ana Türkçe *tanu- “tanımak”; tanışmak ile ikiz)",
+    "Nişanyan Sözlük, “konuş-” ve “danış-” maddeleri"
+   ],
+   "alanlar": {
+    "akraba": [
+     "konuk",
+     "konak",
+     "konuşma",
+     "konuşkan",
+     "konuşmacı"
+    ]
+   }
+  },
+  {
+   "kelime": "hamile",
+   "adres": "hamile",
+   "tur": "aile",
+   "onem": "düşük",
+   "aciklama": "Akraba listesinde gebe var. gebe √ḥml kökünden değil, eş anlamlı ayrı bir kelimedir; hikâye de onu doğru biçimde “karşılık” olarak anıyor. Akraba listesi aynı kökten kelimeler içindir.",
+   "oneri": "gebe'yi akrabalardan çıkar (hikâyedeki eş anlamlı göndermesi kalabilir).",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “hamile” (Ar. ḥāmila < √ḥml) ve “gebe” maddeleri"
+   ],
+   "alanlar": {
+    "akraba": [
+     "hamil",
+     "hamilelik",
+     "hamle",
+     "ihtimal"
+    ]
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-28.json"
+}
