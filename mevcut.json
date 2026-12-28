@@ -780,12 +780,17 @@
   {
    "slug": "sunum-nasil-hazirlanir",
    "baslik": "Sunum Nasıl Hazırlanır? İlk Fikirden Provaya 8 Adım"
+  },
+  {
+   "slug": "siir-nasil-ezberlenir",
+   "baslik": "Şiir Nasıl Ezberlenir? Kalıcı Ezber İçin 8 Adım"
   }
  ],
  "tiratlar": [
   "6 Kişi Yazarını Arıyor | L. Pirandello",
   "Ada | Athol Fugard",
   "Adiller (Dora) | Dora Dulebov | Albert Camus",
+  "Amadeus (Salieri) | Antonio Salieri | Peter Shaffer",
   "Andromak (Andromakhe) | Andromakhe (Andromaque) | Jean Racine",
   "Andromak (Hermione) | Hermione | Jean Racine",
   "Anna Christie (Anna) | Anna Christopherson (Anna Christie) | Eugene O'Neill",
@@ -918,6 +923,7 @@
   "Müfettiş (Hlestakov) | İvan Aleksandroviç Hlestakov | Nikolay Gogol",
   "Nemrut | Gülşah Banda",
   "On İkinci Gece (Malvolio) | Malvolio | William Shakespeare",
+  "On İkinci Gece (Orsino) | Orsino, İllirya Dükü | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
   "Orléans Bakiresi (Johanna) | Johanna (Jeanne d'Arc) | Friedrich Schiller",
   "Othello (Desdemona) | Desdemona | William Shakespeare",
@@ -925,6 +931,7 @@
   "Othello | Othello | William Shakespeare",
   "Peer Gynt (Soğan) | Peer Gynt | Henrik İbsen",
   "Phaidra | Phèdre | Jean Racine",
+  "Pygmalion (Eliza) | Eliza Doolittle | George Bernard Shaw",
   "Reis Bey | Reis Bey | Necip Fazıl Kısakürek",
   "Roberto Zucco | B.-M. Koltès",
   "Romeo ve Juliet (Balkon) | Juliet | William Shakespeare",
@@ -1083,6 +1090,7 @@
   "Masa da Masaymış Ha | Edip Cansever",
   "Masalların Masalı | Nâzım Hikmet Ran",
   "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
+  "Mehlika Sultan | Yahya Kemal Beyatlı",
   "Memleket İsterim | Cahit Sıtkı Tarancı",
   "Mendilimde Kan Sesleri | Edip Cansever",
   "Merdiven | Ahmet Haşim",
@@ -1101,6 +1109,7 @@
   "Ozymandias | Percy Bysshe Shelley",
   "Panter | Rainer Maria Rilke",
   "Paris Geceleri (Paris at night) | Jacques Prévert",
+  "Parlak Yıldız (Bright Star) | John Keats",
   "Peygamber (Пророк) | Aleksandr Puşkin",
   "Requiem (Реквием) | Anna Ahmatova",
   "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
@@ -1207,6 +1216,7 @@
   "alkış",
   "allame",
   "altmış",
+  "alto",
   "alâmet",
   "amatör",
   "aptal",
@@ -1232,6 +1242,7 @@
   "bayrak",
   "bayram",
   "başın sağ olsun",
+  "belagat",
   "bendeniz",
   "benzin",
   "berbat",
@@ -1386,6 +1397,7 @@
   "hindi",
   "his",
   "hissikablelvuku",
+  "hitabet",
   "hitap",
   "hoparlör",
   "hostes",
@@ -1475,6 +1487,7 @@
   "kongre",
   "konkordato",
   "konkur",
+  "kontralto",
   "konuk",
   "konuşmak",
   "koreografi",
@@ -1566,6 +1579,7 @@
   "mayna",
   "mağaza",
   "meclis",
+  "meddah",
   "medeni",
   "medrese",
   "mektep",
@@ -1577,6 +1591,7 @@
   "meret",
   "merhaba",
   "mest",
+  "methiye",
   "metres",
   "meyhane",
   "meymenet",
@@ -1607,6 +1622,7 @@
   "mutabık",
   "muzaffer",
   "muzır",
+  "mübalağa",
   "mücrim",
   "müddet",
   "müderris",
@@ -1743,6 +1759,7 @@
   "sirk",
   "skeç",
   "sohbet",
+  "soprano",
   "sos",
   "soyka",
   "standart",
@@ -1775,12 +1792,14 @@
   "tavlamak",
   "tazyik",
   "taşra",
+  "tebliğ",
   "telaffuz",
   "telefon",
   "tellak",
   "tembel",
   "temsil",
   "teneffüs",
+  "tenor",
   "tente",
   "tenzih",
   "teori",
@@ -1905,6 +1924,7 @@
   "ada-winston",
   "adiller-dora-dora-dulebov",
   "alti-kisi-yazarini-ariyor-uvey-kiz",
+  "amadeus-salieri-antonio-salieri",
   "andromak-andromakhe-andromakhe-andromaque",
   "andromak-hermione",
   "anna-christie-anna-anna-christopherson-anna-christie",
@@ -2072,6 +2092,7 @@
   "olcuye-olcu-isabella",
   "olum-ve-kiz-paulina",
   "on-ikinci-gece-malvolio",
+  "on-ikinci-gece-orsino-orsino-illirya-duku",
   "on-ikinci-gece-viola",
   "orleans-bakiresi-johanna-johanna-jeanne-d-arc",
   "othello",
@@ -2080,6 +2101,7 @@
   "othello-iago",
   "peer-gynt-sogan",
   "phaidra-ph-dre",
+  "pygmalion-eliza-eliza-doolittle",
   "reis-bey",
   "roberto-zucco",
   "romeo-ve-juliet",
@@ -3732,7 +3754,8 @@
    "kok": "√χṭb (topluluğa konuşmak)",
    "kelimeler": [
     "hitap",
-    "hatip"
+    "hatip",
+    "hitabet"
    ]
   },
   "√ḥml": {
@@ -3748,6 +3771,40 @@
    "kelimeler": [
     "tuluat",
     "talih"
+   ]
+  },
+  "√blġ": {
+   "kok": "√blġ (ulaşmak, varmak)",
+   "kelimeler": [
+    "belagat",
+    "mübalağa",
+    "tebliğ"
+   ]
+  },
+  "√mdḥ": {
+   "kok": "√mdḥ (övmek)",
+   "kelimeler": [
+    "meddah",
+    "methiye"
+   ]
+  },
+  "tenere": {
+   "kok": "tenere (tutmak)",
+   "kelimeler": [
+    "tenor"
+   ]
+  },
+  "altus": {
+   "kok": "altus (yüksek)",
+   "kelimeler": [
+    "alto",
+    "kontralto"
+   ]
+  },
+  "supra": {
+   "kok": "supra (üstte)",
+   "kelimeler": [
+    "soprano"
    ]
   }
  },
@@ -3815,6 +3872,7 @@
   "İstiklal Marşı nasıl okunur",
   "şapkalı harfler",
   "şiir dinletisi",
+  "şiir nasıl ezberlenir",
   "şiir nasıl okunur"
  ]
 }
