@@ -784,6 +784,14 @@
   {
    "slug": "siir-nasil-ezberlenir",
    "baslik": "Şiir Nasıl Ezberlenir? Kalıcı Ezber İçin 8 Adım"
+  },
+  {
+   "slug": "commedia-dell-arte-nedir",
+   "baslik": "Commedia dell'arte Nedir? Karakterleri ve 6 Egzersiz"
+  },
+  {
+   "slug": "mi-soru-eki-nasil-yazilir-okunur",
+   "baslik": "Mi Soru Eki: Yazımı, Vurgusu ve Tonlaması"
   }
  ],
  "tiratlar": [
@@ -800,6 +808,7 @@
   "Antonius ve Kleopatra | Kleopatra | William Shakespeare",
   "Arzu Tramvayı | T. Williams",
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
+  "Ayaktakımı Arasında (Satin) | Satin | Maksim Gorki",
   "Bağdat Hatun | Bağdat Hatun | Güngör Dilmen",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
@@ -835,6 +844,7 @@
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
   "Ferhad ile Şirin (Mehmene Banu) | Mehmene Banu | Nâzım Hikmet",
   "Figaro'nun Düğünü (Figaro) | Figaro | Pierre-Augustin Caron de Beaumarchais",
+  "Fizikçiler (Mathilde von Zahnd) | Doktor Mathilde von Zahnd | Friedrich Dürrenmatt",
   "Fizikçiler | F. Dürrenmatt",
   "Fırtına (Caliban) | Caliban | William Shakespeare",
   "Fırtına (Prospero) | Prospero | William Shakespeare",
@@ -899,6 +909,7 @@
   "Köprüden Görünüş (Beatrice) | Beatrice Carbone | Arthur Miller",
   "Kösem Sultan | Kösem | A. Turan Oflazoğlu",
   "Küçük Burjuvalar | Maksim Gorki",
+  "Kızgın Damdaki Kedi (Big Daddy) | Big Daddy Pollitt | Tennessee Williams",
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
   "Kış Masalı (Leontes) | Leontes, Sicilya Kralı | William Shakespeare",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
@@ -978,6 +989,7 @@
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
+  "Windsor'un Şen Kadınları (Bayan Page) | Bayan Page (Mistress Page) | William Shakespeare",
   "Yanlışlık (Martha) | Martha | Albert Camus",
   "Yanlışlıklar Komedyası | Adriana | William Shakespeare",
   "Yaşlı Kadının Ziyareti | Claire Zachanassian | Friedrich Dürrenmatt",
@@ -1007,6 +1019,7 @@
   "Angina Pektoris | Nâzım Hikmet Ran",
   "Anlatamıyorum | Orhan Veli Kanık",
   "Annabel Lee | Edgar Allan Poe",
+  "Anneden Oğula (Mother to Son) | Langston Hughes",
   "Anneme (إلى أمي) | Mahmud Derviş",
   "Anneme Mektup (Письмо матери) | Sergey Yesenin",
   "Atlının Şarkısı | Federico García Lorca",
@@ -1069,6 +1082,7 @@
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
+  "Hatırla (Remember) | Christina Rossetti",
   "Hayatta Ben En Çok Babamı Sevdim | Can Yücel",
   "Hem Canım Sıkılıyor Hem Hüzünlüyüm (И скучно и грустно) | Mihail Lermontov",
   "Hiçbir Şey İki Kez Olmaz | Wisława Szymborska",
@@ -1157,6 +1171,7 @@
   "Yola Çıkıyorum Yapayalnız (Выхожу один я на дорогу…) | Mihail Lermontov",
   "Yolcu, Yol Yoktur (Caminante, no hay camino) | Antonio Machado",
   "Yüreğimde Ağlıyor (Il pleure dans mon cœur) | Paul Verlaine",
+  "Zehirli Ağaç (A Poison Tree) | William Blake",
   "Zihnin Korkusuz Olduğu Yer (Gitanjali 35) | Rabindranath Tagore",
   "Çanakkale Şehitlerine (son bölüm) | Mehmet Âkif Ersoy",
   "Çağırayım Mevlâm Seni | Yunus Emre",
@@ -1169,6 +1184,7 @@
   "İstanbul'u Dinliyorum | Orhan Veli Kanık",
   "İstiklâl Marşı | Mehmet Âkif Ersoy",
   "İthaka | Konstantinos Kavafis",
+  "İçerde | Ahmed Arif",
   "Şehir (Η Πόλις) | Konstantinos Kavafis"
  ],
  "kelimeler": [
@@ -1250,6 +1266,7 @@
   "benzin",
   "berbat",
   "berber",
+  "beyit",
   "beynelmilel",
   "biber",
   "bilge",
@@ -1352,9 +1369,11 @@
   "fuaye",
   "füniküler",
   "füze",
+  "fıkra",
   "fırtına",
   "galat-ı meşhur",
   "gassal",
+  "gazel",
   "gazete",
   "gazoz",
   "gebe",
@@ -1390,12 +1409,16 @@
   "hayâ",
   "hazine",
   "haziran",
+  "hece",
   "hekim",
   "hergele",
   "herkes",
   "hesap",
   "heves",
+  "hicap",
+  "hiciv",
   "hikmet",
+  "hikâye",
   "hile-i hud'a",
   "hindi",
   "his",
@@ -1434,6 +1457,7 @@
   "kader",
   "kadın",
   "kafa",
+  "kafiye",
   "kahkaha",
   "kahvaltı",
   "kahve",
@@ -1442,6 +1466,7 @@
   "kalfa",
   "kamara",
   "kamera",
+  "kamus",
   "kanepe",
   "kanto",
   "kanun",
@@ -1459,6 +1484,7 @@
   "kart",
   "karton",
   "karın",
+  "kaside",
   "katalog",
   "katil",
   "kavat",
@@ -1529,6 +1555,7 @@
   "küsur",
   "kütüphane",
   "kırmızı",
+  "kısmet",
   "kıyafet",
   "lacivert",
   "laf",
@@ -1560,6 +1587,7 @@
   "mahal",
   "mahalle",
   "mahbup",
+  "mahcup",
   "mahkeme",
   "mahsur",
   "mahsus",
@@ -1572,6 +1600,7 @@
   "mantık",
   "manyak",
   "marifet",
+  "masal",
   "masraf",
   "matine",
   "maval",
@@ -1605,6 +1634,7 @@
   "mimik",
   "misal",
   "mizah",
+  "mizan",
   "mizansen",
   "mizaç",
   "monolog",
@@ -1638,10 +1668,12 @@
   "müsamaha",
   "müteakip",
   "müteferriç",
+  "müteradif",
   "mütevazı",
   "müthiş",
   "müşahit",
   "mıh",
+  "mısra",
   "mısır",
   "mızıkçı",
   "nahif",
@@ -1713,6 +1745,7 @@
   "pırlanta",
   "rage bait",
   "rapsodi",
+  "redif",
   "referans",
   "regaip",
   "rejisör",
@@ -1781,6 +1814,7 @@
   "tablo",
   "tahin",
   "takdir",
+  "taksim",
   "talaz",
   "talih",
   "talimat",
@@ -1845,6 +1879,7 @@
   "velet",
   "velvele",
   "vernik",
+  "vezin",
   "yakamoz",
   "yalan",
   "yalnız",
@@ -1909,6 +1944,7 @@
   "şair",
   "şampiyon",
   "şampuan",
+  "şans",
   "şantaj",
   "şantöz",
   "şarkı",
@@ -1939,6 +1975,7 @@
   "arzu-tramvayi-blanche",
   "atinali-timon",
   "ayak-bacak-fabrikasi-vatandas-1-vatandas",
+  "ayaktakimi-arasinda-satin",
   "ayi-smirnov",
   "bagdat-hatun",
   "bebek-evi-nora",
@@ -1985,6 +2022,7 @@
   "firtina-ostrovski-katerina",
   "firtina-prospero",
   "firtina-shakespeare-ariel",
+  "fizikciler-mathilde-von-zahnd-doktor-mathilde-von-zahnd",
   "fizikciler-mobius",
   "ful-yapraklari-richard",
   "galileo-nun-yasami-galileo-galileo-galilei",
@@ -2050,6 +2088,7 @@
   "kis-masali-leontes-leontes-sicilya-krali",
   "kis-masali-paulina",
   "kiz-kurusu-gul-hanim",
+  "kizgin-damdaki-kedi-big-daddy-big-daddy-pollitt",
   "kizgin-damdaki-kedi-maggie",
   "kokler-beatie-beatie-bryant",
   "kopruden-gorunus-alfieri",
@@ -2158,6 +2197,7 @@
   "visne-bahcesi-lopahin",
   "visne-bahcesi-ranevskaya",
   "visne-bahcesi-trofimov",
+  "windsor-un-sen-kadinlari-bayan-page-bayan-page-mistress-page",
   "woyzeck",
   "yangin-yerinde-orkideler-nuri",
   "yanlislik-martha",
@@ -3605,7 +3645,8 @@
   "√qfw": {
    "kok": "√qfw (ense; ardından gitmek)",
    "kelimeler": [
-    "kafa"
+    "kafa",
+    "kafiye"
    ]
   },
   "tromba": {
@@ -3723,7 +3764,8 @@
    "kelimeler": [
     "temsil",
     "misal",
-    "timsal"
+    "timsal",
+    "masal"
    ]
   },
   "√syḥ": {
@@ -3811,6 +3853,47 @@
    "kelimeler": [
     "soprano"
    ]
+  },
+  "√byt": {
+   "kok": "√byt (gecelemek, ev)",
+   "kelimeler": [
+    "beyit"
+   ]
+  },
+  "√rdf": {
+   "kok": "√rdf (arkaya binmek, izlemek)",
+   "kelimeler": [
+    "redif",
+    "müteradif"
+   ]
+  },
+  "√wzn": {
+   "kok": "√wzn (tartmak)",
+   "kelimeler": [
+    "vezin",
+    "mizan"
+   ]
+  },
+  "√hjw": {
+   "kok": "√hjw (harfleri tek tek söylemek; yermek)",
+   "kelimeler": [
+    "hece",
+    "hiciv"
+   ]
+  },
+  "√ḥjb": {
+   "kok": "√ḥjb (örtmek, perdelemek)",
+   "kelimeler": [
+    "mahcup",
+    "hicap"
+   ]
+  },
+  "√qsm": {
+   "kok": "√qsm (bölmek, paylaştırmak)",
+   "kelimeler": [
+    "kısmet",
+    "taksim"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3823,6 +3906,7 @@
   "aruz ölçüsü nasıl okunur",
   "asansör konuşması",
   "büyük ünlü uyumu",
+  "commedia dell'arte nedir",
   "dolgu kelimeleri",
   "dördüncü duvar nedir",
   "epik tiyatro nedir",
@@ -3847,6 +3931,7 @@
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
   "mezuniyet konuşması",
+  "mi soru eki",
   "mizansen nedir",
   "monoton konuşma",
   "münazara nasıl yapılır",

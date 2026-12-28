@@ -1,0 +1,953 @@
+{
+ "tarih": "2026-12-29",
+ "ozet": "29 Aralık ilk paketi (2 yazı, 4 tirat, 4 şiir, 20 kelime). Yazılar: 'Commedia dell'arte Nedir? Karakterleri ve 6 Egzersiz' (oyunculuk teknikleri; adın anlamı, 1545 Padova topluluğu, senaryo-doğaçlama-lazzi, karakter tablosu, maske çalışması, 6 egzersiz; sınav kuralları için okulun güncel kılavuzuna yönlendirme; dış kaynak Metropolitan Sanat Müzesi yazısı) ve 'Mi Soru Eki: Yazımı, Vurgusu ve Tonlaması' (Türkçe ve telaffuz; rakip sayfalar yalnız yazımı anlatıyor, bu yazı ünlü uyumu tablosu, kişi ekleri, vurgunun ekten önceki heceye düşmesi, ekin yerine göre soru odağı tablosu, soru dışı kullanımlar, soru işareti ve tonlama, okuma çalışması veriyor; dış kaynak tdk.gov.tr). Tiratlar: Gorki, Ayaktakımı Arasında / Satin (IV. Perde, 'İn-san! Bu kelime gururla çınlıyor' konuşması; Rusça aslından LSA çevirisi, RusDraCor TEI metniyle karşılaştırıldı) ve Shakespeare, Windsor'un Şen Kadınları / Bayan Page (II.1 açılışı, Falstaff'ın mektubu; MIT Shakespeare metninden LSA çevirisi) tam metin; Dürrenmatt, Fizikçiler / Mathilde von Zahnd (II. Perde sonu) ve Tennessee Williams, Kızgın Damdaki Kedi / Big Daddy (II. Perde) yalnız künye; Fizikçiler'in Türkçe basım künyesi doğrulanamadı. Elenen adaylar: Molière'in Cimri'si (Harpagon) ve Euripides'in Medea'sı sitede zaten var (cimri-harpagon, medea-euripides); Aziz Nesin'in Yaşar Ne Yaşar Ne Yaşamaz'ı için oyun metnindeki tiradın yeri doğrulanamadı. Bu pakette de Türk tiyatrosundan tirat yok (denetim aracı denge uyarısı verdi); telifli Türk oyunlarında perde/sahne bilgisi bu ortamdan doğrulanamıyor. Şiirler: Christina Rossetti 'Hatırla (Remember)' ve William Blake 'Zehirli Ağaç (A Poison Tree)' İngilizce aslından LSA çevirisiyle tam metin; Langston Hughes 'Anneden Oğula (Mother to Son)' (The Crisis 1922, The Weary Blues 1926) ve Ahmed Arif 'İçerde' (Hasretinden Prangalar Eskittim, Bilgi Yayınevi 1968; içerik bilgisi Adnan Binyazar'ın Cumhuriyet yazısından) yalnız künye. Telifsiz Türk şiiri, tam metni iki güvenilir kaynakla karşılaştırılamadığı için eklenmedi; Özdemir Asaf'ın 'Yalnızlık Paylaşılmaz'ı, şiirin aynı adlı kitapta (Cem, 1978) yer aldığı doğrulanamadığı için alınmadı. Kelimeler (şiir ve söz terimleri ağırlıklı; TDV İslâm Ansiklopedisi, Küre Ansiklopedi, Etymonline, Lane ve Nişanyan): beyit (yeni '√byt'), mısra (TDV: 'kapı kanadı'), kafiye (mevcut '√qfw' ailesine, kafa ile), redif ve müteradif (yeni '√rdf'), gazel (ceylan söylencesi ayrı belirtildi), kaside, vezin ve mizan (yeni '√wzn'; mizansen/mizanpaj ile ilgisizliği not edildi), hece ve hiciv (yeni '√hjw'), masal (mevcut '√mṯl' ailesine), hikâye, fıkra ('omur' anlamı), kamus, mahcup ve hicap (yeni '√ḥjb'), kısmet ve taksim (yeni '√qsm'), şans (Lat. cadere). Instagram listesinde sözlükte olmayan kelimeler önceki çalışmalarda kökeni belirsiz bulunduğu için bu pakette listeden kelime yok. Not: nisanyansozluk.com bu ortamdan açılamadı; Nişanyan atıflarının etimoloji denetiminde karşılaştırılması önerilir.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "commedia-dell-arte-nedir",
+   "title": "Commedia dell'arte Nedir? Karakterleri ve 6 Egzersiz",
+   "anahtar": "commedia dell'arte nedir",
+   "excerpt": "Commedia dell'arte nedir, karakterleri kimlerdir? Maske, doğaçlama ve lazzi mantığını öğren; evde 6 oyunculuk egzersiziyle bedenini çalıştır.",
+   "body": "<p>Commedia dell'arte nedir? Kısaca: 16. yüzyıl İtalya'sında doğan, yazılı bir metin yerine kısa bir olay örgüsü üzerinden doğaçlamayla oynanan, maskeli ve kalıp karakterlere dayanan profesyonel bir halk komedisi geleneğidir. Bugün hâlâ oyuncu eğitiminde beden, ritim, doğaçlama ve seyirciyle temas çalışmak için kullanılır; bu yazıda karakterlerini, çalışma mantığını ve evde deneyebileceğin altı egzersizi bulacaksın.</p>\n\n<h2>Commedia dell'arte ne demek? Adın ve geleneğin kısa tarihi</h2>\n<p>İtalyanca <em>commedia dell'arte</em>, kelimesi kelimesine \"zanaatın komedisi\" demektir. Buradaki <em>arte</em>, \"sanat\"tan çok \"meslek, lonca, zanaat\" anlamındadır: Bu oyunları saray soyluları ya da amatör akademiler değil, geçimini sahneden sağlayan profesyonel oyuncu toplulukları oynuyordu. Gelenek için kullanılan başka adlar da vardır: <em>commedia all'improvviso</em> (doğaçlama komedi) ve <em>commedia degli zanni</em> (zanni'lerin, yani uşakların komedisi).</p>\n<p>Belgelerde bilinen en eski profesyonel topluluk 1545'te Padova'da sözleşmeyle kurulmuştur. 16. yüzyılın sonu ve 17. yüzyılın başında Gelosi, Confidenti ve Fedeli gibi topluluklar bütün Avrupa'da ün kazandı; özellikle Fransız sarayında çok sevildiler. Gelosi topluluğunun yıldızı Isabella Andreini, kadınların sahneye çıkmasının henüz olağan olmadığı bir dönemde şiirleri ve oyunculuğuyla tanınan bir sanatçıydı.</p>\n<p>Commedia dell'arte'nin izleri sonraki yüzyılların tiyatrosunda açıkça görülür. Molière, Paris'te aynı salonu bir İtalyan topluluğuyla paylaşmış ve uşak tiplerinden çok şey almıştır; sitedeki <a href=\"tiratlar.html\">tirat arşivinde</a> bulunan <em>Scapin'in Dolapları</em> bunun en tanıdık örneğidir. 18. yüzyılda Carlo Goldoni, oyuncuların doğaçlamasını yazılı metne bağlayarak geleneği \"reform\" etti; <em>İki Efendinin Uşağı</em> bu geçişin ürünüdür.</p>\n\n<h2>Commedia dell'arte nasıl oynanır? Senaryo, doğaçlama ve lazzi</h2>\n<p>Commedia dell'arte'yi öteki tiyatro biçimlerinden ayıran şey, oyuncunun elinde ezberlenecek bir metin olmamasıdır. Topluluk, kulise asılan kısa bir senaryoya (<em>canovaccio</em> ya da <em>scenario</em>) bakar: Kim girer, kiminle karşılaşır, sahnede ne olur, kim kaçar, kim kimi kandırır. Sözler oyun sırasında doğar.</p>\n<p>Bu doğaçlama boşlukta yapılmaz. Her oyuncu yıllarca tek bir karakteri oynar ve o karaktere ait bir \"dağarcık\" biriktirir: hazır tekerlemeler, nutuklar, aşk sözleri, küfürleşmeler, şarkılar. Bunlara ek olarak <strong>lazzi</strong> denen, önceden çalışılmış komik numaralar vardır: sinek yakalama, merdivenden düşme, görünmez yemeği yeme, iki kişinin aynı anda birbirinden saklanması gibi. Oyuncu, sahnede tıkandığında ya da seyircinin enerjisi düştüğünde bir lazzo'ya geçer.</p>\n<p>Bu yapı, bugünkü <a href=\"yazi-dogaclama-sinavina-hazirlik.html\">doğaçlama sınavına hazırlık</a> için de iyi bir modeldir: Doğaçlama, \"aklına geleni söylemek\" değil, karakterin ihtiyacını ve sahnenin iskeletini bilerek o an içinde karar vermektir.</p>\n\n<h2>Commedia dell'arte karakterleri: Kim kimdir?</h2>\n<p>Karakterler, üç büyük aileye ayrılır: yaşlılar (<em>vecchi</em>), uşaklar (<em>zanni</em>) ve âşıklar (<em>innamorati</em>). Bunlara kendini beğenmiş asker Capitano ve uşak kızlar eklenir. Âşıklar ve bazı uşak kızlar dışında herkes yarım maske takar.</p>\n<table>\n<tr><th>Karakter</th><th>Ailesi</th><th>Temel özelliği</th><th>Bedende ipucu</th></tr>\n<tr><td>Pantalone</td><td>Yaşlı</td><td>Venedikli, cimri, genç kızlara göz koyan tüccar</td><td>Öne eğik gövde, dizler bükük, eller sürekli kesede</td></tr>\n<tr><td>Il Dottore</td><td>Yaşlı</td><td>Bolonyalı, her şeyi bildiğini sanan, Latince karıştırarak durmadan konuşan bilgiç</td><td>Göbek önde, geniş jestler, kelimelerle dolu bir ağız</td></tr>\n<tr><td>Arlecchino</td><td>Uşak</td><td>Saf ama çevik, aç, aklı anlık, sözünü unutan ama yolunu bulan uşak</td><td>Hafif sıçrayan adımlar, yaylanan dizler, hızlı yön değiştirme</td></tr>\n<tr><td>Brighella</td><td>Uşak</td><td>Kurnaz, entrikacı, işini bilen uşak</td><td>Ağır ve kedi gibi adımlar, yan bakışlar</td></tr>\n<tr><td>Pulcinella</td><td>Uşak</td><td>Napolili, kambur, hem aptal hem kurnaz, sesiyle tanınan tip</td><td>Kambur sırt, tavuk gibi ileri geri giden kafa</td></tr>\n<tr><td>Il Capitano</td><td>Asker</td><td>Savaş kahramanlıkları anlatan ama ilk tehlikede kaçan palavracı</td><td>Şişirilmiş göğüs, geniş adım, tehlikede ani çöküş</td></tr>\n<tr><td>Innamorati</td><td>Âşıklar</td><td>Şiirli konuşan, aşk acısıyla kendinden geçen gençler</td><td>Maskesiz, dik ve zarif, kollar hep sevgiliye uzanır</td></tr>\n<tr><td>Colombina</td><td>Uşak kız</td><td>Akıllı, dili sivri, âşıklara yardım eden hizmetçi</td><td>Hızlı, net, kendinden emin hareketler</td></tr>\n</table>\n<p>Bu karakterler tek tek ele alınabilir ama asıl güçleri çatışmalarındadır: Cimri yaşlı ile aç uşak, palavracı asker ile dili sivri hizmetçi, kavuşamayan âşıklar ile onları ayıran babalar. Bir oyunun dramatik motoru, bu ihtiyaçların çarpışmasıdır.</p>\n\n<h3>Maskenin oyuncuya öğrettiği</h3>\n<p>Yarım maske, yüzün üst yarısını kapatır. Oyuncu kaşıyla, gözüyle \"oynayamaz\"; bütün duyguyu bedene, sese ve ritme taşımak zorundadır. Bu yüzden maske çalışması, yalnız yüzüyle oynayan oyuncunun bedenini uyandırır. Derslerde en sık gördüğümüz şey, maskeyi takan öğrencinin önce \"kaybolduğu\", sonra bedeninin bütün olarak konuşmaya başladığıdır. Bu bakımdan commedia, <a href=\"yazi-pandomim-nedir-sessiz-oyunculuk-teknikleri.html\">pandomim ve sessiz oyunculuk</a> çalışmalarının yakın akrabasıdır.</p>\n\n<h2>Oyuncu eğitiminde commedia dell'arte: Ne kazandırır?</h2>\n<p>Commedia dell'arte bir müze geleneği değildir; birçok tiyatro okulunda beden ve doğaçlama derslerinin parçasıdır. Jacques Lecoq'un okulundaki maske ve komedi çalışmaları, Dario Fo'nun oyunları ve gösterileri, geleneğin 20. yüzyılda nasıl yeniden yorumlandığını gösterir. Oyuncu için kazanımlar şöyle özetlenebilir:</p>\n<ul>\n<li><strong>Beden netliği:</strong> Karakterin bir ağırlık merkezi, bir yürüyüşü, bir ritmi olur. Bu, <a href=\"yazi-laban-teknigi-nedir-sekiz-temel-eylem.html\">Laban tekniğindeki temel eylemlerle</a> birlikte çalışıldığında çok verimlidir.</li>\n<li><strong>Dramatik ihtiyaç:</strong> Her karakterin tek ve güçlü bir isteği vardır: para, yemek, aşk, şan. İstek net olunca doğaçlama kendiliğinden akar.</li>\n<li><strong>Ritim ve zamanlama:</strong> Komedinin büyük bölümü zamanlamadır. Lazzi çalışmak, susmanın ve beklemenin değerini öğretir.</li>\n<li><strong>Seyirciyle temas:</strong> Commedia oyuncusu dördüncü duvarın arkasına saklanmaz; seyirciye döner, onu suç ortağı yapar.</li>\n<li><strong>Ses ve konuşma:</strong> Il Dottore'nin kelime seli, Capitano'nun şişkin nutukları, âşıkların şiirli sözleri; hepsi diksiyon, nefes ve tempo için harika malzemedir.</li>\n</ul>\n\n<h2>Evde deneyebileceğin 6 commedia dell'arte egzersizi</h2>\n<p>Bu çalışmalar için maske şart değildir; maskenin etkisini, yüz kaslarını gevşek ve nötr tutarak da arayabilirsin. Her egzersize 5–10 dakika ayır, mümkünse kendini videoya çek.</p>\n<ol>\n<li><strong>Ağırlık merkezini bulma.</strong> Odada yürü. Önce ağırlığı burnuna, sonra göğsüne, sonra göbeğine, sonra dizlerine taşı. Her merkezde yürüyüşün, nefesin ve ruh hâlinin nasıl değiştiğini gözle. Burun önde: Pantalone'nin meraklı açgözlülüğü; göğüs önde: Capitano'nun kibri; göbek önde: Dottore'nin kendinden memnunluğu.</li>\n<li><strong>Tek istekle doğaçlama.</strong> Bir karakter seç ve ona tek bir istek ver: \"Bugün mutlaka yemek bulacağım.\" Bir dakika boyunca odadaki her nesneyi bu istekle değerlendir. Konuşabilirsin ama isteğin değişmesin.</li>\n<li><strong>Dottore nutku.</strong> Basit bir konu seç (örneğin \"çayın faydaları\") ve hiç durmadan, kendinden emin bir tavırla, uydurma bilgiler ve süslü kelimelerle iki dakika konuş. Amaç saçmalamak değil, tempoyu düşürmeden net artikülasyonla konuşmaktır. Bu egzersiz, <a href=\"yazi-hazirliksiz-konusma-nasil-yapilir.html\">hazırlıksız konuşma</a> becerisini de geliştirir.</li>\n<li><strong>Capitano'nun çöküşü.</strong> Büyük bir zaferini anlat, sesini ve bedenini doruğa çıkar. Tam en yüksek noktada bir ses duymuş gibi dur ve bir anda korkudan küçül. Geçişin keskinliği, komedinin kalbidir.</li>\n<li><strong>Bir lazzo kur.</strong> Görünmez bir sineği yakalamaya çalış. Başı, gelişmesi ve \"patlaması\" olan, 30 saniyelik bir numara kur. Aynı numarayı üç kez, her seferinde biraz daha net tekrarla; lazzi'nin gücü tekrarlanabilirliğindedir.</li>\n<li><strong>Âşığın şiiri.</strong> <a href=\"siir-bul.html\">Şiir arşivinden</a> kısa bir aşk şiiri seç ve onu, karşısında sevgilisi varmış gibi abartılı bir âşık olarak oku. Sonra aynı şiiri sade, iç sesle oku. İki okuma arasındaki farkı fark etmek, üslup bilincini güçlendirir.</li>\n</ol>\n\n<h2>Konservatuvar sınavında commedia dell'arte'nin yeri</h2>\n<p>Bazı okulların beden ve doğaçlama aşamalarında kalıp karakterler, maske ya da güldürü çalışmaları istenebilir; ancak her okulun uygulaması farklıdır ve yıldan yıla değişebilir. Bu yüzden başvurduğun okulun güncel kılavuzuna mutlaka bak.</p>\n<p>Commedia çalışmasının sınava asıl katkısı dolaylıdır: Bedenini daha net kullanan, ritmi duyan ve seyirciyle temas kurmaktan korkmayan bir aday olursun. <a href=\"yazi-komik-tiratlar-sinav-icin-oneriler.html\">Komik tirat</a> seçtiysen, Scapin, Figaro ya da Shakespeare'in palyaço tipleri gibi commedia'dan beslenen karakterlerde bu çalışmanın etkisini hemen hissedersin. Abartı ile netlik arasındaki çizgiyi korumak gerekir: Jüri bir karikatür değil, ihtiyacı olan bir insan görmek ister.</p>\n<p>Latife Sanat Atölyesi'nin <a href=\"oyunculuk.html\">oyunculuk eğitimlerinde</a> ve <a href=\"konservatuvar.html\">konservatuvara hazırlık</a> programında beden, doğaçlama ve komedi çalışmaları her öğrencinin ihtiyacına göre planlanır. Kendi yolunu birlikte çizmek istersen <a href=\"kayit.html\">ön kayıt formunu</a> doldurabilirsin.</p>\n<p>Geleneğin görsel tarihine ve kalıp karakterlerin resim sanatındaki izlerine bakmak istersen, Metropolitan Sanat Müzesi'nin <a href=\"https://www.metmuseum.org/essays/commedia-dellarte\">commedia dell'arte üzerine yazısı</a> iyi bir başlangıçtır.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Commedia dell'arte nasıl okunur?</h3>\n<p>İtalyanca okunuşu yaklaşık olarak \"komedya dellarte\"dir. \"dell'arte\" tek bir söyleyiş gibi bağlanır ve vurgu \"ar\" hecesine düşer.</p>\n<h3>Commedia dell'arte'nin en önemli özelliği nedir?</h3>\n<p>Yazılı metin yerine kısa bir olay örgüsü üzerine kurulan doğaçlama, yarım maskeler ve her oyuncunun yıllarca oynadığı kalıp karakterlerdir. Önceden çalışılmış komik numaralar (lazzi) doğaçlamayı destekler.</p>\n<h3>Commedia dell'arte karakterleri nelerdir?</h3>\n<p>Başlıcaları Pantalone, Il Dottore, Arlecchino, Brighella, Pulcinella, Il Capitano, Colombina ve âşıklardır (innamorati). Karakterler yaşlılar, uşaklar ve âşıklar olarak üç aileye ayrılır.</p>\n<h3>Commedia dell'arte ile orta oyunu benzer mi?</h3>\n<p>İkisi de kalıp karakterlere, doğaçlamaya ve seyirciyle doğrudan ilişkiye dayanır; bu yüzden sık sık karşılaştırılır. Ancak farklı kültürlerde, farklı biçimlerde gelişmiş iki ayrı gelenektir; birinin ötekinden doğduğunu söylemek doğru olmaz.</p>\n<h3>Commedia dell'arte oyunculuk eğitiminde neden kullanılır?</h3>\n<p>Maske, oyuncuyu yüzünden çok bedeniyle oynamaya zorlar; kalıp karakterler ise net bir istek, ağırlık merkezi ve ritim öğretir. Bu çalışmalar doğaçlama, komedi zamanlaması ve seyirciyle temas için güçlü bir temel oluşturur.</p>",
+   "kapak": "gorsel/commedia-dell-arte-nedir.jpg"
+  },
+  {
+   "slug": "mi-soru-eki-nasil-yazilir-okunur",
+   "title": "Mi Soru Eki: Yazımı, Vurgusu ve Tonlaması",
+   "anahtar": "mi soru eki",
+   "excerpt": "Mi soru eki ayrı mı yazılır, vurgu nereye düşer? Yazım kuralını, kişi ekleriyle kullanımı ve soru cümlesinde doğru tonlamayı örneklerle öğren.",
+   "body": "<p>Mi soru eki her zaman kendinden önceki kelimeden ayrı yazılır, ama ünlü uyumuna göre o kelimeye uyar: \"Geldin mi?\", \"Okul mu?\", \"Güzel mi?\". Okurken ise mi soru eki vurgusuzdur; vurgu, ekten hemen önceki heceye düşer ve sorunun asıl sorulan yeri orası olur. Bu yazıda yazım kuralını, ekin aldığı kişi ekleriyle birlikte yazılışını ve en önemlisi, cümlede yeri değiştikçe anlamın ve tonlamanın nasıl değiştiğini örneklerle göreceksin.</p>\n\n<h2>Mi soru eki nasıl yazılır? Temel kural</h2>\n<p>Türkçede soru eki <strong>mı, mi, mu, mü</strong> biçimlerinde dört şekilde görünür. Hangisinin seçileceğini, ekin geldiği kelimenin son ünlüsü belirler; yani ek, <a href=\"yazi-buyuk-unlu-uyumu-nedir.html\">büyük ünlü uyumuna</a> uyar ama yazıda ayrı durur.</p>\n<table>\n<tr><th>Son ünlü</th><th>Ek</th><th>Örnek</th></tr>\n<tr><td>a, ı</td><td>mı</td><td>Kapı açık mı? Sınav yarın mı?</td></tr>\n<tr><td>e, i</td><td>mi</td><td>Geldin mi? Ders bitti mi?</td></tr>\n<tr><td>o, u</td><td>mu</td><td>Okul uzak mu? Bu doğru mu?</td></tr>\n<tr><td>ö, ü</td><td>mü</td><td>Gördün mü? Tiyatro bugün mü?</td></tr>\n</table>\n<p>Kural basittir ama yazışmalarda en sık yapılan hatalardan biri bu eki bitişik yazmaktır: \"geldinmi\", \"doğrumu\", \"bilmiyormusun\" gibi. Doğrusu her zaman ayrıdır: \"geldin mi\", \"doğru mu\", \"bilmiyor musun\". Bu kural Türk Dil Kurumunun <a href=\"https://tdk.gov.tr/\">yazım kurallarında</a> da açıkça yer alır.</p>\n\n<h3>Kendinden sonra gelen eklerle yazılışı</h3>\n<p>Soru ekinden sonra gelen ekler, kelimeye değil soru ekine bitişir. Kişi ekleri, ek fiiller ve zaman ekleri bu kurala uyar:</p>\n<ul>\n<li>Geliyor <strong>musun</strong>? Hazır <strong>mıyız</strong>? Yorgun <strong>musunuz</strong>?</li>\n<li>Sınav dün <strong>müydü</strong>? Orada <strong>mıymış</strong>?</li>\n<li>Gelecek <strong>miydi</strong>? Bunu biliyor <strong>muydunuz</strong>?</li>\n<li>Doğru <strong>mudur</strong>? Kolay <strong>mıdır</strong>?</li>\n</ul>\n<p>Burada dikkat edilecek bir nokta var: Bazı fiil çekimlerinde kişi eki soru ekinden önce gelir. \"Geldin mi?\", \"Gördünüz mü?\", \"Gelsem mi?\" örneklerinde kişi eki fiildedir, soru eki yalnız kalır. \"Geliyor musun?\", \"Gelecek misin?\" örneklerinde ise kişi eki soru ekine geçer. İkisi de doğrudur; hangisinin kullanılacağını çekimin türü belirler.</p>\n\n<h2>Mi soru eki nasıl okunur? Vurgu her şeyi değiştirir</h2>\n<p>Soru eki yazıda ayrı dursa da okunuşta önceki kelimeye yaslanır ve kendisi <strong>vurgu almaz</strong>. Vurgu, ekten hemen önceki heceye düşer. \"Geldin mi?\" cümlesinde vurgu \"din\" hecesindedir; \"mi\" alçak ve kısa söylenir.</p>\n<p>Derslerde en sık duyduğumuz hata, soru ekinin üzerine basmaktır: \"Geldin <em>Mİ</em>?\" Bu söyleyiş kulağa sitemli, sabırsız ya da yapay gelir. Sesli okumada ve sahnede soruyu doğal duyurmanın yolu, vurguyu ekten önceki kelimeye bırakmaktır. Bu konuyu genel çerçevesiyle <a href=\"yazi-vurgu-nedir-kelime-ve-cumle-vurgusu.html\">kelime ve cümle vurgusu</a> yazısında daha ayrıntılı anlattık.</p>\n\n<h3>Soru ekinin yeri, sorunun hedefini gösterir</h3>\n<p>Türkçenin en güzel özelliklerinden biri, soru ekini cümlede istediğin öğeye getirerek neyi sorduğunu belirleyebilmendir. Aynı kelimelerle kurulmuş şu dört soruya bak:</p>\n<table>\n<tr><th>Soru</th><th>Asıl sorulan</th><th>Olası cevap</th></tr>\n<tr><td><strong>Sen mi</strong> yarın İzmir'e gidiyorsun?</td><td>Kişi</td><td>Hayır, kardeşim gidiyor.</td></tr>\n<tr><td>Sen <strong>yarın mı</strong> İzmir'e gidiyorsun?</td><td>Zaman</td><td>Hayır, haftaya.</td></tr>\n<tr><td>Sen yarın <strong>İzmir'e mi</strong> gidiyorsun?</td><td>Yer</td><td>Hayır, Ankara'ya.</td></tr>\n<tr><td>Sen yarın İzmir'e <strong>gidiyor musun</strong>?</td><td>Eylemin kendisi</td><td>Evet, gidiyorum.</td></tr>\n</table>\n<p>Okurken vurgu, her seferinde soru ekinden önceki kelimeye kayar. Bu yüzden soru ekinin yeri, aslında cümlenin vurgusunun yeridir. Bir metni sesli okumadan önce soru ekinin hangi kelimeye bağlandığını işaretlersen, vurguyu kendiliğinden doğru yere koyarsın.</p>\n\n<h2>Soru eki her zaman soru sormaz</h2>\n<p>\"mi\" ekinin soru anlamı dışında da kullanıldığı yerler vardır. Yazımı yine ayrıdır ama okunuşu ve tonlaması farklılaşır:</p>\n<ul>\n<li><strong>Pekiştirme:</strong> \"Güzel mi güzel bir gün.\" \"Akıllı mı akıllı bir çocuk.\" Burada soru yoktur; anlam \"çok güzel\" demektir. Vurgu ilk kelimede kalır, cümle düşen tonla biter.</li>\n<li><strong>Zaman ve koşul:</strong> \"Eve geldi mi hemen uyur.\" \"Bir başladı mı durmaz.\" Anlam \"gelince, başlayınca\" olur.</li>\n<li><strong>Seçenek sunma:</strong> \"Çay mı içersin, kahve mi?\" İki seçenek arasında ton önce yükselir, sonra düşer.</li>\n<li><strong>Şaşkınlık ve sitem:</strong> \"Bu mu senin dostluğun?\" Cevap beklenmez; ton, sorunun değil duygunun tonudur.</li>\n<li><strong>Kararsızlık:</strong> \"Gitsem mi, gitmesem mi?\" Kişi kendine sorar; söyleyiş içe dönüktür.</li>\n</ul>\n<p>Oyuncular için bu ayrım önemlidir. Bir tiratta karakterin sorduğu soru gerçekten cevap mı bekliyor, yoksa bir sitem mi, bir kendi kendine konuşma mı? Bu kararı vermek, <a href=\"yazi-tonlama-ayni-cumle-bes-anlam.html\">tonlamanın anlamı nasıl değiştirdiğini</a> fark etmekle başlar. <a href=\"tiratlar.html\">Tirat arşivindeki</a> yalnızlık konuşmaları bu tür soru cümleleriyle doludur.</p>\n\n<h2>Soru cümlesinde tonlama nasıl olmalı?</h2>\n<p>Türkçede \"mi\" ekli evet-hayır sorularında ton, genellikle soru ekinden önceki vurgulu hecede yükselir, ardından ekte hafifçe düşer ya da düz kalır. Soru kelimesiyle kurulan sorularda ise (\"Ne zaman geliyorsun?\", \"Kim aradı?\") soru eki kullanılmaz ve vurgu soru kelimesinin üzerindedir.</p>\n<p>Sık yapılan bir hata, iki soru türünü karıştırıp soru kelimesiyle kurulmuş bir cümleye de \"mi\" eklemektir: \"Ne zaman mı geliyorsun?\" Bu yapı yalnız bir soruyu tekrar ederken doğaldır: \"Ne zaman mı geliyorum? Yarın!\" Burada konuşan, karşısındakinin sorusunu yineleyip cevaplar.</p>\n<h3>Kısa bir okuma çalışması</h3>\n<ol>\n<li>Aşağıdaki cümleleri önce yalnız yaz, soru ekini hangi kelimeye bağladığını işaretle.</li>\n<li>Ekten önceki heceyi altını çizerek belirle; vurgu orada olacak.</li>\n<li>Her cümleyi önce gerçek bir soru olarak, sonra sitem olarak oku.</li>\n<li>Kaydını dinle: \"mi\" ekini vurgulayıp vurgulamadığını kontrol et.</li>\n</ol>\n<blockquote>Bugün de mi geç kaldın?<br>Bu kadar mı zordu bir telefon açmak?<br>Beni gerçekten dinliyor musun?<br>Yoksa yine mi aynı şeyi konuşacağız?</blockquote>\n<p>Bu tür cümleler, diksiyon derslerinde hem artikülasyon hem de duyguyu tonlamayla aktarma çalışması için kullandığımız malzemelerdendir.</p>\n\n<h2>Soru eki ve soru işareti: Her \"mi\" soru işareti ister mi?</h2>\n<p>Soru eki bir soru soruyorsa cümle soru işaretiyle biter: \"Yarın geliyor musun?\" Ancak \"mi\" ekinin soru bildirmediği cümlelerde soru işareti konmaz. Pekiştirme ve zaman anlamı taşıyan örneklere bak:</p>\n<ul>\n<li>Güzel mi güzel bir gündü<strong>.</strong></li>\n<li>Eve geldi mi hemen uyur<strong>.</strong></li>\n<li>Bir başladı mı susmak bilmez<strong>.</strong></li>\n</ul>\n<p>Dolaylı sorularda da soru işareti kullanılmaz, çünkü cümle bir soruyu aktarır ama kendisi soru sormaz: \"Bana yarın gelip gelmeyeceğimi sordu.\" Bu cümlede soru eki de yoktur; soru anlamı fiilin içinde taşınır.</p>\n<p>Sesli okumada bu ayrım çok işe yarar. Metinde bir \"mi\" görüp soru işareti göremiyorsan, sesini soru tonuna yükseltme; cümleyi düz ya da düşen bir tonla bitir. Tersine, sonunda soru işareti olan ama içinde soru eki ya da soru kelimesi bulunmayan cümleler de vardır: \"Yarın geliyorsun?\" Bu tür sorularda bütün yük tonlamaya biner ve ses cümlenin sonunda belirgin biçimde yükselir. Konuşma dilinde sık duyulan bu yapı, şaşkınlık ya da doğrulama isteği taşır.</p>\n\n<h2>Sık yapılan hatalar ve doğruları</h2>\n<table>\n<tr><th>Yanlış</th><th>Doğru</th><th>Not</th></tr>\n<tr><td>Biliyormusun?</td><td>Biliyor musun?</td><td>Ek ayrı, kişi eki ekin üzerinde</td></tr>\n<tr><td>Gelecekmisin?</td><td>Gelecek misin?</td><td>Ek ayrı</td></tr>\n<tr><td>Doğrumu?</td><td>Doğru mu?</td><td>Ek ayrı, \"u\" ile uyumlu</td></tr>\n<tr><td>Geldin mi sin?</td><td>Geldin mi?</td><td>Kişi eki zaten fiilde</td></tr>\n<tr><td>Güzel mi, güzel bir gün.</td><td>Güzel mi güzel bir gün.</td><td>Pekiştirmede virgül yok</td></tr>\n</table>\n<p>\"de/da\" ve \"ki\" ile birlikte bu üç ek, yazışmalardaki hataların büyük bölümünü oluşturur. Onların kurallarını ve okunuşunu <a href=\"yazi-de-da-ve-ki-baglaclari.html\">\"de/da\" ve \"ki\" yazısında</a> bulabilirsin.</p>\n<p>Yazımda doğru olan çoğu zaman okumada da doğruyu gösterir. Latife Sanat Atölyesi'nin <a href=\"diksiyon.html\">diksiyon eğitimlerinde</a> vurgu, tonlama ve sesli okuma bireysel olarak çalışılır; kendi konuşmanı ölçmek için <a href=\"konusma-analizi.html\">konuşma analizi aracını</a> da deneyebilirsin. Derse başlamak istersen <a href=\"kayit.html\">kayıt sayfasından</a> bize ulaşabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Mi soru eki ayrı mı yazılır, bitişik mi?</h3>\n<p>Her zaman ayrı yazılır: \"geldin mi\", \"doğru mu\". Ancak kendisinden sonra gelen ekler soru ekine bitişir: \"geliyor musun\", \"hazır mıyız\", \"orada mıydı\".</p>\n<h3>Mi eki hangi durumda \"mı, mu, mü\" olur?</h3>\n<p>Ek, kendinden önceki kelimenin son ünlüsüne uyar: a ve ı'dan sonra \"mı\", e ve i'den sonra \"mi\", o ve u'dan sonra \"mu\", ö ve ü'den sonra \"mü\" gelir.</p>\n<h3>Soru eki vurgulu mu okunur?</h3>\n<p>Hayır. Soru eki vurgusuzdur; vurgu ekten hemen önceki heceye düşer. \"Geldin mi?\" cümlesinde vurgulu hece \"din\"dir.</p>\n<h3>\"Güzel mi güzel\" gibi kullanımlarda soru eki ayrı mı yazılır?</h3>\n<p>Evet. Pekiştirme anlamı taşıdığında da \"mi\" ayrı yazılır ve iki kelime arasına virgül konmaz: \"güzel mi güzel\", \"akıllı mı akıllı\".</p>\n<h3>Soru eki cümlenin neresine gelir?</h3>\n<p>Sorulmak istenen öğenin hemen arkasına gelir. \"Sen mi gittin?\" kişiyi, \"Yarın mı gidiyorsun?\" zamanı, \"Gidiyor musun?\" eylemin kendisini sorar.</p>",
+   "kapak": "gorsel/mi-soru-eki-nasil-yazilir-okunur.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Ayaktakımı Arasında (Satin)",
+   "karakter": "Satin",
+   "yazar": "Maksim Gorki",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Maksim Gorki, На дне / Ayaktakımı Arasında (Türkçede “Ayak Takımı”, “Gece Barınağı” adlarıyla da bilinir), dört perdelik oyun; ilk kez 18 (eski takvimle) Aralık 1902'de Moskova Sanat Tiyatrosu'nda Stanislavski ve Nemiroviç-Dançenko'nun yönetiminde sahnelendi. Tirat IV. Perde'dedir: Satin'in, Tatar'ın dua ettiğini gören Baron'a cevap olarak “Когда я пьян... мне все нравится” (Sarhoşken her şey hoşuma gider) cümlesiyle başlayıp “Человек – выше сытости!” (İnsan tokluktan yücedir!) cümlesiyle biten kesintisiz konuşmasıdır; oyunun en çok bilinen “İn-san! Bu kelime gururla çınlıyor!” sözü bu konuşmanın içindedir. Rusça metin, DraCor projesinin Rus tiyatrosu derlemesindeki (RusDraCor, GitHub'daki TEI dosyası) metinle cümle cümle karşılaştırılmıştır; hiçbir cümle atlanmamış, yalnız sahne notları parantez içinde Türkçeleştirilmiştir. “Magomet” Türkçede alışılmış biçimiyle “Muhammed” diye çevrilmiştir. Gorki 1936'da öldüğü için metin telifsizdir.",
+   "baglam": "Oyun, Kostılyov'un bodrumdaki ucuz pansiyonunda geçer: Hırsızlar, düşkünler, işsizler ve eski soylular aynı loş barınakta yaşar. Gezgin ihtiyar Luka bir süre onlara teselli edici yalanlar söyleyip umut aşılamış, sonra ortadan kaybolmuştur; ardında hayal kırıklığı ve bir cinayet kalmıştır. Son perdede barınaktakiler gece içki masasında Luka'yı tartışır. Kumarbaz ve eski hükümlü Satin, ilk kez sarhoş ve tuhaf biçimde iyi kalplidir; köşede namaz kılan Tatar'ı gören Baron'un alaycı sözüne bu konuşmayla karşılık verir.",
+   "ipucu": "Satin sarhoştur ama konuşması sarhoş saçmalaması değil, hayatında belki ilk kez dile getirdiği bir inançtır. Sarhoşluğu sendelemeyle değil, düşüncenin ani sıçramalarıyla ve kendi sözlerine şaşıran bir coşkuyla oyna. Konuşmanın merkezinde “İn-san” kelimesi vardır; Gorki onu hecelere ayırarak yazmıştır, sen de onu her seferinde yeniden keşfeder gibi, hecelerin her birine ağırlık vererek söyle. Parmağınla havada bir insan çizdiğin an tiradın dönüm noktasıdır: Orada dur, çizdiğin şeye bak, sonra devam et. “Ben bir hükümlüyüm, bir katil” sözlerinde ton birden kişiselleşir; büyük fikirden kendi utancına inersin, bunu acındırmadan, meydan okuyarak söyle. “Çalışmak mı? Ne için?” sorusunu ve ardından gelen kahkahayı gerçek bir karşı çıkış olarak kur. Son iki cümleyi Baron'a değil, bütün barınağa, hatta seyirciye söyle; ama bağırarak değil, inanarak. Rusçadaki sık üç noktalar Satin'in düşünürken durduğu yerlerdir, onları nefes ve düşünce molası olarak kullan.",
+   "metin": "<p><em>(Tatar'ın dua ettiğini gösteren Baron'a)</em></p><p>Sarhoşken... her şey hoşuma gider. Hı-hı... Dua mı ediyor? Harika! İnsan inanabilir de, inanmayabilir de... bu onun bileceği iş! İnsan özgürdür... her şeyin bedelini kendisi öder: inancın, inançsızlığın, sevginin, aklın bedelini; insan her şeyin bedelini kendisi öder, bu yüzden de özgürdür!.. İnsan, işte gerçek budur! İnsan nedir?.. Sen değil, ben değil, onlar değil... hayır! Sen, ben, onlar, ihtiyar, Napolyon, Muhammed... hepsi bir arada! <em>(Parmağıyla havada bir insan şekli çizer.)</em> Anlıyor musun? Bu, muazzam bir şey! Bütün başlangıçlar da bütün sonlar da bunun içinde... Her şey insanda, her şey insan için! Var olan yalnız insandır, geri kalan her şey onun ellerinin ve beyninin eseridir! İn-san! Bu muhteşem! Bu kelime... gururla çınlıyor! İn-san! İnsana saygı duymak gerek! Ona acımamalı... acıyarak onu küçültmemeli... saygı duymalı! İnsanın şerefine içelim, Baron! <em>(Ayağa kalkar.)</em> Ne güzel şey bu... kendini insan gibi hissetmek!..</p><p>Ben bir hükümlüyüm, bir katil, hileci bir kumarbaz... eh, evet! Sokakta yürürken insanlar bana bir dolandırıcıya bakar gibi bakar... yolumdan çekilir, dönüp dönüp bakarlar... ve çoğu zaman bana “Alçak! Şarlatan! Çalış!” derler. Çalışmak mı? Ne için? Karnımı doyurmak için mi? <em>(Kahkaha atar.)</em> Ben, karınlarını doyurmayı fazlasıyla dert edinen insanları hep küçümsemişimdir... Mesele bu değil, Baron! Mesele bu değil! İnsan daha yücedir! İnsan tokluktan yücedir!..</p>",
+   "_yazar_olum": 1936
+  },
+  {
+   "ad": "Windsor'un Şen Kadınları (Bayan Page)",
+   "karakter": "Bayan Page (Mistress Page)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Komik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Merry Wives of Windsor / Windsor'un Şen Kadınları (yaklaşık 1597–1601; ilk basım 1602 Quarto, tam metin 1623 First Folio). Tirat II. Perde 1. Sahne'nin açılışıdır (Page'in evinin önü): Bayan Page'in elinde bir mektupla girip yalnız konuştuğu, mektubu yüksek sesle okuduğu ve Bayan Ford gelene dek süren konuşmadır; “What, have I scaped love-letters in the holiday-time of my beauty” cümlesiyle başlar, “as sure as his guts are made of puddings” sözleriyle biter. İngilizce metin MIT Shakespeare baskısının (The Complete Works of William Shakespeare, GitHub'daki kopyası) II.1 sayfasıyla cümle cümle karşılaştırılmıştır; hiçbir cümle atlanmamıştır. Mektubun sonundaki uyaklı imza dizeleri uyaklı olarak çevrilmiştir; “Herod of Jewry” (Yahudiye'nin Herodes'i), dönemin dinî oyunlarında bağıra çağıra konuşan zorba kral tipine gönderme olduğu için korunmuş, “puddings” sözü Türkçede aynı komik etkiyi verecek biçimde “sucuk” diye karşılanmıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede bu oyundan ilk kayıttır.",
+   "baglam": "Yaşlı, şişman ve beş parasız şövalye Sir John Falstaff, Windsor'da varlıklı iki evli kadına, Bayan Page ile Bayan Ford'a kur yaparak kocalarının parasına ulaşmayı planlar ve ikisine de kelimesi kelimesine aynı aşk mektubunu gönderir. Bayan Page, mektubu aldıktan sonra evinin önüne çıkar ve onu okur. Henüz arkadaşı Bayan Ford'un da aynı mektubu aldığını bilmez; birazdan öğrenecek ve iki kadın Falstaff'tan öç almak için bütün oyuna yayılan şakalar kuracaklardır.",
+   "ipucu": "Bu kısa tiratta üç ayrı ses vardır: Bayan Page'in şaşkınlığı, Falstaff'ın mektubu ve Bayan Page'in öfkeyle karışık eğlencesi. Mektubu okurken Falstaff'ı taklit etmeye kalkma; onu Bayan Page'in gözünden oku, yani her cümlede biraz daha inanamayarak, “yakınlık” kelimesinin her tekrarında yüzüne gelen gülümsemeyi saklayamadan. Uyaklı imza dizeleri mektubun en gülünç yeridir: Onları gittikçe hızlanan ve yükselen bir şarkı gibi oku, sonra “John Falstaff” adında dur. Mektup bittiğinde ritim değişir; kısa, kesik sorular gelir, öfke yükselir. Yine de bu karakter yaralanmış değil, kışkırtılmıştır: Dikkat et, tirat bir yakınma olarak değil, bir öç planının doğuşu olarak bitsin. “Erkeklerin ortadan kaldırılması için meclise yasa önerisi” cümlesini abartmadan, bir anda bulunmuş parlak bir fikir gibi söyle; son cümledeki “sucuk” benzetmesi ise seyirciye göz kırpan, sonuna kadar zevkle söylenmiş bir kapanış olsun.",
+   "metin": "<p>Ne? Güzelliğimin bayram çağında aşk mektuplarından kurtulmuşum da şimdi mi onlara konu oldum? Bir bakalım.</p><p><em>(Okur.)</em> “Seni neden sevdiğimi sorma bana; çünkü Aşk, Akıl'ı hekim olarak kullansa da onu danışman olarak kabul etmez. Sen genç değilsin, ben de değilim; öyleyse işte, aramızda bir yakınlık var. Sen neşelisin, ben de öyle; ha ha! Demek ki daha da fazla yakınlık var. Sen şarabı seversin, ben de; bundan iyi yakınlık mı istersin? Bir askerin aşkı sana yetebilirse, şu kadarı yetsin, Bayan Page: Seni seviyorum. “Acı bana” demeyeceğim, bu bir askere yakışacak söz değil; ama “Sev beni” diyorum.<br>Senin sadık şövalyen,<br>Gece ve gündüz,<br>Her ışıkta dümdüz,<br>Bütün gücüyle hazır,<br>Senin için savaşır:<br>John Falstaff.”</p><p>Bu ne biçim bir Yahudiye Herodes'i! Ah, kötü dünya! Yaşlılıktan neredeyse dökülmek üzere olan biri, kendini genç bir çapkın gibi göstermeye kalkıyor! Şeytan aşkına, bu Flaman ayyaşı benim konuşmalarımdan hangi düşüncesiz davranışı çekip çıkarmış da bana böyle yanaşmaya cüret ediyor? Daha benimle üç kez bile bir arada bulunmadı! Ona ne demeliyim? O zaman neşemi bile esirgiyordum, Tanrı beni affetsin! Bakın, erkeklerin ortadan kaldırılması için meclise bir yasa önerisi vereceğim. Ondan nasıl öç alacağım? Çünkü öç alacağım, bağırsaklarının sucuktan yapıldığı ne kadar kesinse o kadar kesin!</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Fizikçiler (Mathilde von Zahnd)",
+   "karakter": "Doktor Mathilde von Zahnd",
+   "yazar": "Friedrich Dürrenmatt",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Türkçe çeviri ve basım bilgisi bu çalışmada doğrulanamadı; oyunun Türkçe çevirisini yayınevi kataloğundan ya da kütüphaneden bul ve metni kendi baskından çalış.",
+   "kaynak": "Friedrich Dürrenmatt, Die Physiker. Eine Komödie in zwei Akten / Fizikçiler, iki perdelik komedi (1962; ilk sahneleme 21 Şubat 1962, Schauspielhaus Zürich). Tirat II. Perde'nin sonundadır: Üç fizikçinin, Möbius'un buluşlarını dünyadan saklamak için tımarhanede kalmaya karar vermesinin hemen ardından, başhekim Mathilde von Zahnd'ın içeri girip asıl planını açıkladığı uzun konuşma. Oyunun yayın bilgisi Göttingen Üniversitesi'nin Die Physiker sayfasından (Verlag der Arche ve Diogenes basımları) doğrulanmıştır. Dürrenmatt 1990'da öldüğü için oyun telifli; metinden alıntı yapılmamıştır. Sitede bu oyundan Möbius'un tiradı da vardır.",
+   "baglam": "Olay, kambur ve yaşlı bir soylu kadın olan Doktor Mathilde von Zahnd'ın yönettiği özel bir akıl hastanesinde geçer. Kendini Newton ve Einstein sanan iki hasta ile Kral Süleyman'ın kendisine göründüğünü söyleyen fizikçi Möbius, kısa aralıklarla üç hemşireyi öldürmüştür. Son perdede gerçek ortaya çıkar: Möbius, buluşlarının insanlığı yok edebileceğini anlayıp deli rolüne sığınmıştır; öteki ikisi ise onun sırrının peşindeki iki rakip gizli servisin ajanlarıdır. Üçü, dünyayı korumak için ömür boyu tımarhanede kalmaya and içer. Tam o sırada başhekim girer.",
+   "ipucu": "Mathilde von Zahnd'ın konuşması oyunun ters köşesidir: Seyirci onu iki perde boyunca biraz tuhaf ama şefkatli bir doktor olarak tanımıştır; bu tiratta delirmiş, soğukkanlı ve her şeyi yıllardır planlamış biri olduğu ortaya çıkar. Bu yüzden konuşmayı bir kötü karakter gösterisine çevirme. Gücü sakinliğindedir: Sesini yükseltmeden, kibar bir ev sahibesi gibi, her şeyin çoktan olup bittiğini bilen birinin rahatlığıyla konuş. Karşında üç kişi vardır ve her birine onun yenildiğini teker teker göstermelisin; bakışını sırayla dolaştır. Kral Süleyman'dan söz ettiğin yerlerde inancın gerçek olsun; o, kendini bir göreve seçilmiş sanır. Tiradın içinde kendi soyuna ve yalnızlığına dokunan anlar vardır; orada çok kısa bir kırılma göster, sonra yeniden buz gibi ol. Dürrenmatt bu oyunu “komedi” diye adlandırır: Dehşet, ses tonundaki bu kibar sıradanlıktan doğar. Metni kendi baskından al ve 2–3 dakikalık bir bölüm seç.",
+   "metin": "",
+   "_yazar_olum": 1990
+  },
+  {
+   "ad": "Kızgın Damdaki Kedi (Big Daddy)",
+   "karakter": "Big Daddy Pollitt",
+   "yazar": "Tennessee Williams",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Uzun",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Türkçesi: Tennessee Williams, Toplu Oyunları 1: Kızgın Damdaki Kedi / Gökyüzüne Bir Merdiven (Mitos Boyut Yayınları, 2014). Çevirmen ve güncel baskı bilgisi için yayınevi kataloğuna bak.",
+   "kaynak": "Tennessee Williams, Cat on a Hot Tin Roof / Kızgın Damdaki Kedi (ilk sahneleniş Morosco Tiyatrosu, New York, 1955; aynı yıl Pulitzer Tiyatro Ödülü). Tirat II. Perde'dedir: Big Daddy'nin doğum günü akşamı, oğlu Brick'le yatak odasında baş başa kaldığı uzun konuşmanın, ölümden kurtulduğunu sandığı için yeniden yaşama iştahını ve karısıyla yaptığı Avrupa gezisinde gördüklerini anlattığı bölümü. Konuşma Brick'in kısa araya girişleriyle bölünür; sınav için bu araya girişler çıkarılarak kesintisiz bir bölüm hazırlanır. Türkçe basım bilgisi sitedeki Maggie kaydıyla aynıdır. Williams 1983'te öldüğü için oyun telifli; metinden alıntı yapılmamıştır. Sitede bu oyundan Maggie'nin tiradı da vardır.",
+   "baglam": "Mississippi'deki büyük pamuk çiftliğinin sahibi Big Daddy, altmış beşinci doğum gününü kutlamaktadır. Aile, kendisinden ve karısından, kanser olduğunu ve ölümün yakın olduğunu saklamış; ona yalnız bağırsaklarında önemsiz bir rahatsızlık bulunduğunu söylemiştir. Kurtulduğuna inanan Big Daddy, sevdiği ama anlayamadığı, içkiye vurmuş oğlu Brick'i yatak odasında konuşmaya zorlar. Önce kendi hayatını, yoksulluktan nasıl yükseldiğini, servetini ve yaşadığı ölüm korkusunu anlatır.",
+   "ipucu": "Big Daddy büyük bir adamdır: sesi, bedeni, öfkesi ve sevgisi büyüktür. Ama bu tiratta asıl oynanan şey, ölümün eşiğinden döndüğünü sanan bir adamın rahatlamasıdır; coşkusunun altında hâlâ az önceki korkunun titremesi vardır. Konuşmayı Brick'e ulaşma çabası olarak kur: Oğlun sana bakmıyor, cevap vermiyor, içki bardağını bırakmıyor; sen her yeni hikâyeyle onu yakalamaya çalışıyorsun. Kaba ve güldürücü cümleleri utanmadan söyle, bu adam kibar değildir; ama gördüğü yoksulluğu anlattığı yerde sesini alçalt, orada kendi geçmişiyle yüzleşir. Ağır bir aksan taklidine girme; Güneyli kırsal sertliği ritimde ve rahat oturuşta göster. Uzun bir konuşma olduğu için kendi baskından tek bir hikâyeyi, başı ve sonu olan 2–3 dakikalık bir bölümü seç.",
+   "metin": "",
+   "_yazar_olum": 1983
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Hatırla (Remember)",
+   "_yazar_olum": 1894,
+   "sair": "Christina Rossetti",
+   "yil": "1849 (Goblin Market and Other Poems, 1862)",
+   "donem": "Dünya şiiri",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Hüzünlü",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "Christina Rossetti, “Remember” (“Remember me when I am gone away” dizesiyle başlar). Şair bu soneyi 1849'da yazmış, şiir ilk kez Goblin Market and Other Poems (Cambridge: Macmillan, 1862) kitabında yayımlanmıştır. Toronto Üniversitesi Representative Poetry Online (RPO) künyesine göre metin şairin Poems (1890) baskısına dayanır; uyak düzeni abbaabba cddece olan 14 dizelik bir Petrarca sonesidir. Çeviri İngilizce aslından yapılmış, 14 dizelik yapı ve sekizlik ile altılık arasındaki dönüş korunmuş, ölçü ve uyak korunmamıştır. Rossetti 1894'te öldüğü için metin telifsizdir. Sitede şairin ilk şiiridir.",
+   "ipucu": "Bu bir ölüm şiiri ama karanlık değil; konuşan kişi kendi ölümünü düşünürken bile sevdiğini korumaya çalışır. Sonenin iki yüzü vardır. İlk sekiz dize “Hatırla beni” ricasıyla örülür; bu ricayı her tekrarda biraz farklı söyle: ilki yumuşak bir istek, ikincisi bir anı, üçüncüsü (“Yalnızca hatırla beni”) neredeyse bir yalvarış. Dokuzuncu dizedeki “Ama” şiirin dönüm noktasıdır; orada dur, nefes al ve sesini değiştir. Son altı dizede konuşan kişi ricasından vazgeçer, sevdiğine unutma izni verir; bu fedakârlığı acıklı değil, sakin ve şefkatli bir gülümsemeyle söyle. Son iki dizeyi, “unutup gülümse” ile “hatırlayıp hüzünlen” karşıtlığını duyurarak, ağırlaştırmadan ama yavaşlatarak bitir. Uzun cümleler dize sonlarında bitmez; nefesi noktalama işaretlerinde al, dize sonunda değil.",
+   "sozluk": "",
+   "metin": "Hatırla beni, gittiğimde uzaklara,\nUzaklara, o sessiz ülkeye gittiğimde;\nArtık tutamadığında elimi elinde,\nNe de ben gitmeye yarı dönüp, dönmüşken kaldığımda.\nHatırla beni, artık gün be gün bana\nKurduğun geleceği anlatmadığında;\nYalnızca hatırla beni; anlarsın ya,\nGeç olacak o zaman öğüde de duaya.\nAma bir süre unutur da beni\nSonra yeniden hatırlarsan, yas tutma:\nÇünkü karanlık ve çürüme bırakırsa ardında\nBir zamanlar taşıdığım düşüncelerden bir iz,\nÇok daha iyidir unutup gülümsemen\nHatırlayıp hüzünlenmenden."
+  },
+  {
+   "ad": "Zehirli Ağaç (A Poison Tree)",
+   "_yazar_olum": 1827,
+   "sair": "William Blake",
+   "yil": "1794 (Songs of Experience)",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Oyunculuk seçmesi, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Blake, “A Poison Tree” (“I was angry with my friend” dizesiyle başlar), Songs of Innocence and of Experience (1794) kitabının Songs of Experience bölümünde yer alır; Blake kitabı kendi kabartma baskı tekniğiyle, resimleriyle birlikte basmıştır. Dört dizelik dört bentten oluşur; dizeler çiftler hâlinde uyaklıdır. Çeviri İngilizce aslından yapılmış, bent ve dize düzeni korunmuş, uyak yer yer korunmuştur. Blake 1827'de öldüğü için metin telifsizdir. Sitede şairin “Kaplan” şiiri de vardır.",
+   "ipucu": "Şiir küçük bir masal gibi başlar ama bir cinayet itirafıyla biter; bütün etkisi bu yavaş kaymadadır. İlk bendi neredeyse düz, açık bir ders gibi oku: Dosta söylenen öfke biter, düşmana söylenmeyen öfke büyür. İkinci bentte konuşan kişi öfkesini bir bahçıvan gibi büyütür; “suladım”, “güneşledim” fiillerini sevgiyle, özenle söyle, çünkü korkunç olan bu özendir. Üçüncü bentte elmanın parıltısını gerçekten gör ve sesinde bir gurur duyulsun. Son bentte tempo düşer; “gece” dizesini gizli ve alçak sesle, son iki dizeyi ise tuhaf bir sevinçle oku. “Sabah sevinçle görüyorum” sözünde sesinde hiçbir pişmanlık olmasın; dinleyiciyi asıl ürperten budur. Kısa dizelerde nefesi her iki dizede bir al ve uyakları vurgulayıp şarkıya çevirme.",
+   "sozluk": "",
+   "metin": "Kızgındım dostuma;\nSöyledim öfkemi, öfkem bitti orada.\nKızgındım düşmanıma:\nSöylemedim, öfkem büyüdü de büyüdü.\n\nVe suladım onu korkularla,\nGece sabah gözyaşlarımla;\nVe güneşledim gülümsemelerle,\nYumuşak, aldatıcı hilelerle.\n\nVe büyüdü gece gündüz,\nParlak bir elma verene dek.\nDüşmanım gördü parıldadığını,\nVe bildi onun benim olduğunu.\n\nVe süzüldü bahçeme gizlice,\nGece göğün kutbunu örttüğünde;\nSabah sevinçle görüyorum:\nDüşmanım ağacın altında boylu boyunca uzanmış."
+  },
+  {
+   "ad": "Anneden Oğula (Mother to Son)",
+   "_yazar_olum": 1967,
+   "sair": "Langston Hughes",
+   "yil": "1922 (The Crisis; The Weary Blues, 1926)",
+   "donem": "Dünya şiiri",
+   "tema": "Umut ve direnç",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Oyunculuk seçmesi, Diksiyon çalışması, Konservatuvar sınavı",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Langston Hughes, “Mother to Son”. Şiir ilk kez Aralık 1922'de NAACP'nin dergisi The Crisis'te yayımlanmış, ardından şairin ilk kitabı The Weary Blues'a (New York: Alfred A. Knopf, 1926) girmiştir (Lehigh Üniversitesi African American Poetry: A Digital Anthology künyesi). Serbest ölçülü, yaklaşık yirmi dizelik bir dramatik monologdur: Konuşan, oğluna seslenen bir annedir ve şiir onun gündelik konuşma diliyle yazılmıştır. Hughes 1967'de öldüğü için şiir telifli; metinden alıntı yapılmamıştır. Türkçe çevirisini bir antolojiden ya da şairin Türkçe seçkilerinden bul.",
+   "ipucu": "Bu şiir bir şiirden çok bir sahnedir: Bir anne, yorgun ve cesareti kırılmış oğluna kendi hayatını tek bir imgeyle, çivili, kırık tahtalı, halısız, karanlık bir merdivenle anlatır ve ondan vazgeçmemesini ister. Onu bir oyuncu gibi oku, karşında oğlunu gör. Şiirin dili kitap dili değil, sokak ve mutfak dilidir; Türkçesini okurken de cümleleri süslemeden, konuşur gibi söyle. Annenin anlattığı zorlukları ağlamaklı bir sesle değil, alışılmış, neredeyse sıradan bir şeymiş gibi say; dinleyiciyi asıl etkileyen bu yalınlıktır. Şiirin ortasında anne anlatmayı bırakıp oğluna döner ve ona öğüt verir; bu dönüşte bedenini ve bakışını değiştir. Son dizelerde ses yükselmez, kararlılaşır: Bu bir yalvarış değil, ondan güç alınacak bir örnektir.",
+   "sozluk": "",
+   "metin": ""
+  },
+  {
+   "ad": "İçerde",
+   "_yazar_olum": 1991,
+   "sair": "Ahmed Arif",
+   "yil": "Hasretinden Prangalar Eskittim (1968)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Umut ve direnç",
+   "ton": "Hüzünlü",
+   "sure": "Kısa",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Ahmed Arif, “İçerde”. Şairin tek şiir kitabı olan Hasretinden Prangalar Eskittim'de (Bilgi Yayınevi, 1968) yer alır; kitap ve yayınevi bilgisi Cumhuriyet gazetesinde Adnan Binyazar'ın Ahmed Arif'in şiiri üzerine yazısından, kitabın yılı Kültür ve Turizm Bakanlığı'nın şair sayfasından doğrulanmıştır. Binyazar'ın yazısına göre şiir bir hücrede geçer; konuşan, taş duvara seslenir ve demir kapı, kör pencere, ranza, zincir gibi nesnelerle hapishanenin acısını somut imgelere dönüştürür. Ahmed Arif 1991'de öldüğü için şiir telifli; metinden alıntı yapılmamıştır. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Şiirin sahnesi küçük ve kapalıdır: Bir hücre, bir duvar ve onunla konuşan yalnız bir insan. Duvara seslenmek, konuşacak kimsesi kalmamış birinin hâlidir; bu yüzden ilk dizeleri kimseye değil, gerçekten karşındaki taşa söyle, bakışını bir noktaya sabitle. Ahmed Arif'in dili halk türküsüne yakın ve yöre sözcükleriyle doludur; kelimeleri kendi baskından tek tek kontrol et, anlamını bilmediğin sözcük kalmasın. Hapishane nesnelerini sayarken her birine kısa bir ağırlık ver: Bunlar dekor değil, konuşanın bedenine dokunan şeylerdir. Acıyı bağırarak değil, dişlerini sıkarak taşı; sesin yer yer kısılabilir ama yakınmaya dönmemeli. Şairin bütün mapushane şiirlerinde olduğu gibi burada da acının altında boyun eğmeyen bir onur vardır; şiirin sonunda bu onuru duyur.",
+   "sozluk": "",
+   "metin": ""
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "beyit",
+   "h": "be·yit",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√byt (gecelemek, ev)",
+   "aile": "√byt",
+   "video": "",
+   "a": "Divan ve halk şiirinde anlamca bütünlük taşıyan iki dizelik birim.",
+   "o": "Arapça bayt “ev, çadır, oda” kelimesinden gelir; iki dizelik şiir birimine “ev” denmesi, Arap şiir geleneğinin çadır benzetmesine dayanır.",
+   "zincir": [
+    [
+     "Arapça",
+     "bayt “ev, çadır; gecelenen yer” (√byt “geceyi geçirmek”)"
+    ],
+    [
+     "Arapça (şiir terimi)",
+     "bayt “iki mısralık şiir birimi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "beyt"
+    ],
+    [
+     "Türkçe",
+     "beyit"
+    ]
+   ],
+   "hikaye": "<p>Bir divan şiiri okurken aslında bir mahalle dolaşıyorsun: Her <strong>beyit</strong> bir evdir. Kelime, Arapça <em>bayt</em> “ev, çadır, oda” sözünden gelir; kökündeki <em>b-y-t</em> “geceyi bir yerde geçirmek” anlamındadır. Yani ev, ilk anlamıyla “gecelenen yer”dir.</p><p>TDV İslâm Ansiklopedisi'nin “Beyit” maddesi bu benzetmeyi açıklar: Bir çadırın kapısı iki kanatlıdır ve kapı ancak iki kanat yerine oturunca tamamlanır. Şiirde de iki mısra birleşince beyit kurulur. Bu yüzden <em>mısra</em> kelimesinin ilk anlamı da “kapı kanadı”dır. Göçebe Arapların çadırından çıkan bu benzetme, yüzyıllar sonra İstanbul'daki divan şairlerinin terimi olmuştur.</p><p>Aynı kökten gelen tanıdık bir söz daha var: <em>beytülmal</em>, yani “malın evi”, devlet hazinesi. Mekke'deki Kâbe'ye de <em>Beytullah</em> “Allah'ın evi” denir. Şiir okurken her beytin bir ev olduğunu, içinde tamamlanmış bir düşünce barındırdığını bilmek, okuyuşu da değiştirir: Beytin sonunda düşünce kapanır, ses de oraya göre durur.</p>",
+   "d": "Gazelin ilk beytine matla, son beytine makta denir. Bu beyitte şair sevgilinin kaşını yaya benzetir. Okurken her beytin sonunda kısa bir durak ver.",
+   "yanlis": "“Beyt” biçimi eski yazımdır; bugünkü yazım “beyit”tir. Ünlüyle başlayan ek alınca ünlü düşer: “beyti” (beyit + i); “beyiti” yanlıştır.",
+   "akraba": [
+    "mısra",
+    "beytülmal",
+    "Beytullah"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Beyit” maddesi (Ar. beyt “ev, çadır, oda”; iki kanatlı çadır kapısı benzetmesi); Nişanyan Sözlük, “beyit” maddesi (Ar. bayt, √byt)."
+  },
+  {
+   "k": "mısra",
+   "h": "mıs·ra",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√ṣrʿ (yere çalmak; kapı kanadı)",
+   "aile": "",
+   "video": "",
+   "a": "Şiirde bir dize; özellikle divan şiirinde beyti oluşturan iki satırdan her biri.",
+   "o": "Arapça miṣrāʿ “çadır kapısının iki kanadından biri” kelimesinden gelir; iki kanat bir kapıyı, iki mısra bir beyti oluşturur.",
+   "zincir": [
+    [
+     "Arapça",
+     "miṣrāʿ “çadır kapısının kanadı, kapının iki yanından biri”"
+    ],
+    [
+     "Arapça (şiir terimi)",
+     "miṣrāʿ “beytin yarısı”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mısrâʿ"
+    ],
+    [
+     "Türkçe",
+     "mısra"
+    ]
+   ],
+   "hikaye": "<p>Şiirin bir satırına <strong>mısra</strong> dediğinde, farkında olmadan bir kapıdan söz ediyorsun. TDV İslâm Ansiklopedisi'ne göre Arapça <em>miṣrāʿ</em> kelimesinin gerçek anlamı “çadır kapısının iki yanı, kapı kanadı ve pervazı”dır.</p><p>Bu benzetme, “ev” anlamındaki <em>beyit</em> kelimesiyle birlikte düşünülünce anlam kazanır: Bir çadırın kapısı iki kanattan oluşur, kapı ancak iki kanat yerine oturunca kapanır. Şiirde de iki mısra yan yana gelince beyit tamamlanır. Arap şiirinde beytin iki mısraı gerçekten de yan yana, iki kanat gibi yazılırdı; bugün divanların eski baskılarında bu düzeni hâlâ görebilirsin.</p><p>Ansiklopedi kelimenin kökünü “yıkıp yere çalmak” anlamındaki <em>ṣ-r-ʿ</em> köküne bağlar; Arapçada güreşte rakibini yere serene <em>ṣāriʿ</em> denir. Türkçede ise mısra, artık yalnız divan şiiri için değil, her türlü şiirin dizesi için kullanılır. TDK'nin önerdiği Türkçe karşılık “dize”dir; ikisi de doğrudur.</p>",
+   "d": "Şiirin ilk mısraını ezberden okudu. Bu mısrada iç uyak var. Hece ölçülü şiirde her mısranın hece sayısı eşittir.",
+   "yanlis": "“Mısra” kelimesi ek alınca “mısraı” olur: “şiirin ilk mısraı”. “Mısrası” biçimi yaygın olsa da yazı dilinde “mısraı” tercih edilir.",
+   "akraba": [
+    "beyit",
+    "dize",
+    "musarra"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Mısra” ve “Beyit” maddeleri (Ar. misrâ' “çadır kapısının iki yanı, kapı kanadı ve pervazı”; kök sar' “yıkıp yere çalmak”, Kāmus Tercümesi'ne dayanarak); Nişanyan Sözlük, “mısra” maddesi."
+  },
+  {
+   "k": "kafiye",
+   "h": "ka·fi·ye",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√qfw (ense; ardından gitmek)",
+   "aile": "√qfw",
+   "video": "",
+   "a": "Dize sonlarındaki ses benzerliği, uyak.",
+   "o": "Arapça qāfiya “arkadan gelen, izleyen” kelimesinden gelir; kökü “ense” anlamındaki qafā ile aynıdır.",
+   "zincir": [
+    [
+     "Arapça",
+     "qafā “ense”; qafā- “birinin ardından gitmek, izlemek”"
+    ],
+    [
+     "Arapça",
+     "qāfiya “arkadan gelen; dize sonu, uyak”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kâfiye"
+    ],
+    [
+     "Türkçe",
+     "kafiye"
+    ]
+   ],
+   "hikaye": "<p><strong>Kafiye</strong> ile <em>kafa</em> aynı aileden gelir; şaşırtıcı ama doğru. Arapçada <em>qafā</em> “ense, başın arkası” demektir. Aynı kökten türeyen fiil “birinin ensesinde olmak, ardından gitmek, izini sürmek” anlamını taşır. Türkçedeki <em>kafa</em> kelimesi de bu <em>qafā</em>dan gelir; Türkçede anlamı “ense”den “baş”a genişlemiştir.</p><p><em>Qāfiya</em> ise “ardından gelen, peşi sıra izleyen” demektir. Arap şiir bilgisinde bu ad, dizenin sonundaki ses kümesine verilmiştir; çünkü uyak, her dizenin sonunda bir öncekinin ardından gelir, onu izler. </p><p>Bugün Türkçede kafiye yerine “uyak” da kullanılır. Divan edebiyatında kafiyeden sonra tekrarlanan ek ya da kelimeye <em>redif</em> denir; o kelimenin ilk anlamı da “arkada oturan”dır. Böylece şiirin sonu bir yolculuğa benzer: Önce izleyen kafiye, onun da ardından terkiye binen redif gelir.</p>",
+   "d": "Bu şiirde kafiyeler çok zorlama. Halk şiirinde yarım kafiye sık kullanılır. Kafiyeyi okurken bastırma, anlama göre vurgula.",
+   "yanlis": "Kelime üç hecelidir: ka·fi·ye; “kafye” diye okunmaz.",
+   "akraba": [
+    "kafa",
+    "redif",
+    "uyak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kafiye” ve “kafa” maddeleri (Ar. qāfiya “ardından gelen”, qafā “ense”, √qfw); Redhouse, “kafiye” maddesi; Lane, Arabic-English Lexicon, q-f-w kökü."
+  },
+  {
+   "k": "redif",
+   "h": "re·dif",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√rdf (arkaya binmek, izlemek)",
+   "aile": "√rdf",
+   "video": "",
+   "a": "Şiirde kafiyeden sonra aynen tekrarlanan ek, kelime ya da kelime grubu; eskiden yedek asker.",
+   "o": "Arapça radīf “terkiye binen, arkada oturan” kelimesinden gelir; şiirde kafiyenin arkasından gelen tekrara bu ad verilmiştir.",
+   "zincir": [
+    [
+     "Arapça",
+     "radifa “birinin arkasından gelmek, terkiye binmek”"
+    ],
+    [
+     "Arapça",
+     "radīf “terkide oturan, arkadan gelen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "redîf “şiirde kafiyeden sonraki tekrar; yedek asker”"
+    ],
+    [
+     "Türkçe",
+     "redif"
+    ]
+   ],
+   "hikaye": "<p>Bir atın üstünde iki kişi düşün: Biri dizginleri tutar, öteki arkasında, terkide oturur. Arapçada arkadaki kişiye <em>radīf</em> denir. Divan şiirinde de kafiyeden sonra gelen ve her beyitte aynen tekrarlanan söze bu ad verilmiştir: Kafiye önde atı sürer, <strong>redif</strong> terkide oturur.</p><p>Örneğin Fuzûlî'nin bir gazelinde her beyit “...sana” diye biterse, “sana” rediftir; ondan önceki değişen ses kümesi kafiyedir. Redif şiire ezgi ve ısrar katar; aynı söz her beyitte geri döndükçe dinleyici onu beklemeye başlar.</p><p>Osmanlı ordusunda “redif” bir de yedek askerlik sınıfının adıydı: Asıl birliğin arkasından gelen, gerektiğinde çağrılan kuvvet. Aynı kökten gelen <em>müteradif</em> ise “birbirini izleyen” demektir ve dilbilgisinde eş anlamlı kelimeler için kullanılır; anlamı birbirine yaslanan, yan yana yürüyen kelimeler. Sahnede bir şiir okurken rediflere dikkat et: Her tekrar aynı tonla söylenirse şiir tekdüzeleşir, her seferinde küçük bir renk değişikliği redifi canlı tutar.</p>",
+   "d": "Bu gazelin redifi “gel” kelimesidir. Redifli şiirlerde son sözler her beyitte tekrarlanır. Dedesi redif askeri olarak çağrılmış.",
+   "yanlis": "",
+   "akraba": [
+    "kafiye",
+    "müteradif"
+   ],
+   "kaynak": "Nişanyan Sözlük, “redif” ve “müteradif” maddeleri (Ar. radīf “terkide binen”, √rdf); TDV İslâm Ansiklopedisi, “Redif” maddesi (edebiyat ve askerlik); Redhouse, “redif” maddesi."
+  },
+  {
+   "k": "müteradif",
+   "h": "mü·te·ra·dif",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Sık karıştırılanlar",
+   "kok": "√rdf (arkaya binmek, izlemek)",
+   "aile": "√rdf",
+   "video": "",
+   "a": "Eş anlamlı (kelime); birbirini izleyen.",
+   "o": "Arapça mutarādif “birbirinin arkasından gelen, birbirini izleyen” kelimesinden gelir; redif ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "radifa “arkasından gelmek, terkiye binmek”"
+    ],
+    [
+     "Arapça",
+     "tarādafa “birbirini izlemek”; mutarādif “birbirini izleyen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "müterâdif “eş anlamlı”"
+    ],
+    [
+     "Türkçe",
+     "müteradif"
+    ]
+   ],
+   "hikaye": "<p>Bugün okul kitaplarında “eş anlamlı” denen kelimelere eskiden <strong>müteradif</strong> denirdi. Kelime, <em>redif</em> ile aynı aileden gelir. Arapça <em>r-d-f</em> kökü “birinin arkasına binmek, onu izlemek” demektir; <em>mutarādif</em> ise bu eylemin karşılıklı biçimidir: “birbirinin arkasından gelen, birbirini izleyen”.</p><p>Bu adı akılda tutmanın güzel bir yolu, eş anlamlı kelimeleri aynı atın sırtında arka arkaya oturan iki yolcu gibi düşünmektir: İki kelime aynı anlamı taşır, biri ötekinin “terkisinde” oturur ve birbirini izler.</p><p>Diksiyon ve yazı çalışmasında müteradif kelimeleri tanımak işe yarar: “Hasret, özlem”, “cesaret, yüreklilik”, “kelime, sözcük” gibi çiftler aynı anlamı taşısa da ses, ton ve çağrışımda farklıdır. Bir metinde aynı kelimeyi üst üste tekrarlamak yerine müteradifini kullanmak anlatıma renk katar. Ama dikkat: Tam anlamıyla aynı iki kelime çok azdır; çoğu zaman biri daha resmî, öteki daha samimidir. Doğru seçim, konuştuğun kişiye ve duruma göre yapılır.</p>",
+   "d": "“Ak” ile “beyaz” müteradif kelimelerdir. Eski dilbilgisi kitaplarında eş anlamlılar müteradif diye geçer.",
+   "yanlis": "",
+   "akraba": [
+    "redif",
+    "eş anlamlı"
+   ],
+   "kaynak": "Nişanyan Sözlük, “müteradif” maddesi (Ar. mutarādif, √rdf); Kubbealtı Lugatı, “müterâdif” maddesi; TDK Güncel Türkçe Sözlük, “müteradif”."
+  },
+  {
+   "k": "gazel",
+   "h": "ga·zel",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√ġzl (kadınla aşk sohbeti)",
+   "aile": "",
+   "video": "",
+   "a": "Divan şiirinde çoğunlukla aşkı, güzelliği ve şarabı işleyen, genellikle 5–15 beyitlik nazım biçimi; makamla okunan bir tür doğaçlama ses gösterisi.",
+   "o": "Arapça ġazal “kadınlarla sevgi üzerine konuşmak, söyleşmek” kelimesinden gelir; ceylan anlamındaki ġazāl ile ilişkilendirilmesi yaygın bir açıklamadır, türün adı ise “aşk sohbeti”nden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ġazal “kadınla sevgi üzerine söyleşme, aşk sözü”"
+    ],
+    [
+     "Arapça (şiir terimi)",
+     "ġazal “aşk şiiri; kasidenin aşk girişi”"
+    ],
+    [
+     "Farsça ve Osmanlı Türkçesi",
+     "ġazel “bağımsız aşk şiiri biçimi”"
+    ],
+    [
+     "Türkçe",
+     "gazel"
+    ]
+   ],
+   "hikaye": "<p><strong>Gazel</strong> kelimesini duyunca çoğu kişinin aklına ceylan gelir; Arapçada ceylana <em>ġazāl</em> dendiği için bu bağlantı çok yaygındır. Yaygın bir söylenceye göre gazel, avcıların kıstırdığı bir ceylanın son, yanık çığlığına benzediği için bu adı almıştır. Hoş bir hikâye, ama türün adının asıl açıklaması başkadır.</p><p>TDV İslâm Ansiklopedisi'ne göre gazel kelimesi sözlükte “kadınlarla sevgi üzerine konuşmak, söyleşmek” anlamına gelir. Arap şiirinde önce uzun kasidelerin aşkla ilgili giriş bölümüne bu ad verildi. Sonra Fars şiirinde bu bölüm kasideden ayrılıp kendi başına bir şiir biçimi oldu ve Osmanlı şairleri onu Farsçadan aldı. Fuzûlî, Bâkî, Nedîm gibi şairlerin en sevilen şiirleri gazeldir.</p><p>Türk musikisinde gazel bir de ses ustalığının adıdır: Hafız ya da okuyucu, bir beyti makam içinde serbestçe, ritme bağlanmadan doğaçlar. Yani gazel hem okunacak hem söylenecek bir türdür; iki anlamda da merkezinde sevgiliyle söyleşme vardır.</p>",
+   "d": "Fuzûlî'nin bu gazeli aşk acısını anlatır. Gazelin ilk beytine matla denir. Fasılda bir gazel okudu.",
+   "yanlis": "“Gazel” (şiir) ile “gazel” (yaprak) sesteştir: Sonbaharda dökülen kuru yaprağa da “gazel” denir, ama bu ikinci kelimenin kökeni ayrıdır.",
+   "akraba": [
+    "kaside",
+    "matla",
+    "makta"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Gazel (edebiyat)” maddesi (“kadınlarla sevgi üzerine konuşmak, söyleşmek”); TDV İslâm Ansiklopedisi, “Gazel (musiki)” maddesi; Nişanyan Sözlük, “gazel” maddesi."
+  },
+  {
+   "k": "kaside",
+   "h": "ka·si·de",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√qṣd (yönelmek, amaçlamak)",
+   "aile": "",
+   "video": "",
+   "a": "Divan şiirinde bir kişiyi övmek, din büyüklerini anmak ya da bir olayı anlatmak için yazılan uzun nazım biçimi.",
+   "o": "Arapça qaṣīda “amaçlanmış, belli bir hedefe yöneltilmiş (şiir)” kelimesinden gelir; kökü “yönelmek, kastetmek” anlamındaki q-ṣ-d'dir.",
+   "zincir": [
+    [
+     "Arapça",
+     "qaṣada “bir yere yönelmek, bir şeyi amaçlamak”"
+    ],
+    [
+     "Arapça",
+     "qaṣīda “amaçlı, kasıtlı söylenmiş şiir”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kasîde"
+    ],
+    [
+     "Türkçe",
+     "kaside"
+    ]
+   ],
+   "hikaye": "<p>Divan şairinin padişaha, vezire ya da bir din büyüğüne yazdığı uzun övgü şiirine <strong>kaside</strong> denir. Kelimenin içinde bu şiirin ne işe yaradığı saklıdır. Arapça <em>q-ṣ-d</em> kökü “bir yere yönelmek, bir şeyi amaçlamak” demektir; <em>qaṣīda</em> da “amaçla söylenmiş, belli bir hedefe yöneltilmiş şiir” anlamına gelir.</p><p>Eski Arap şiirinde kaside, şairin bir hedefe varmak için kurduğu yolculuktur: Önce terk edilmiş bir obanın izleri başında sevgili anılır, sonra çölde yolculuk anlatılır ve şiir asıl amacına, övülen kişiye ulaşır. Şair bu kişiden bir karşılık, bir ödül “kasteder”. Osmanlı şiirinde de kasidenin bölümleri bu düzeni sürdürür: Giriş, asıl konuya geçiş, övgü ve dua.</p><p>Aynı kökten gelen kelimeler Türkçede çok yaygındır: <em>kasıt</em> “niyet, amaç”, <em>maksat</em> “ulaşılmak istenen hedef”, <em>kasten</em> “bile bile” ve şaşırtıcı biçimde <em>iktisat</em>. İktisadın ilk anlamı “orta yolu amaçlamak, ölçülü olmak”tır; ekonomiye bu yüzden “tutumluluk” anlamından geçilmiştir.</p>",
+   "d": "Nedîm'in İstanbul kasidesi çok ünlüdür. Kasidenin övgü bölümüne methiye denir. Fuzûlî'nin “Su Kasidesi” okul gösterilerinde sık okunur.",
+   "yanlis": "",
+   "akraba": [
+    "kasıt",
+    "maksat",
+    "kasten",
+    "iktisat"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kaside” ve “kasıt” maddeleri (Ar. qaṣīda, √qṣd); TDV İslâm Ansiklopedisi, “Kaside” maddesi; Redhouse, “kasîde” maddesi."
+  },
+  {
+   "k": "vezin",
+   "h": "ve·zin",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√wzn (tartmak)",
+   "aile": "√wzn",
+   "video": "",
+   "a": "Şiirde ölçü; dizelerin hece sayısı ya da uzun-kısa hece düzeni.",
+   "o": "Arapça wazn “tartma, ağırlık” kelimesinden gelir; şiirin ölçüsü, hecelerin tartılmasına benzetilmiştir.",
+   "zincir": [
+    [
+     "Arapça",
+     "wazana “tartmak”"
+    ],
+    [
+     "Arapça",
+     "wazn “tartı, ağırlık; şiirin ölçüsü”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "vezn"
+    ],
+    [
+     "Türkçe",
+     "vezin"
+    ]
+   ],
+   "hikaye": "<p>Eskiden şiire “vezinli” ya da “vezinsiz” denirdi. <strong>Vezin</strong> kelimesinin ilk anlamı “tartı, ağırlık”tır; Arapça <em>wazana</em> “tartmak” fiilinden gelir. Şiirin ölçüsüne bu adı vermek, uzun ve kısa heceleri bir terazinin kefelerine konan ağırlıklar gibi düşünmektir.</p><p>Aynı kökten gelen kelimeler bu teraziyi Türkçeye taşımıştır: <em>mizan</em> “terazi”, <em>tevazün</em> ve <em>muvazene</em> “denge”, <em>mevzun</em> “ölçülü, düzgün”. Halk ağzında “mevzun” bugün de “biçimli, endamlı” anlamında yaşar.</p><p>Arapça dilbilgisinde <em>wazn</em> bir de kelime kalıbının adıdır: “kâtip” kelimesi “fâil” veznindedir, yani aynı kalıbı taşır. Şiir okurken vezni bilmek, kelimeleri doğru hecelere yüklemeyi sağlar. Aruzlu bir beyitte bir uzun heceyi kısa okumak, terazinin bir kefesinden ağırlık almak gibidir; dize dengesini kaybeder.</p>",
+   "d": "Bu şiir aruz vezniyle yazılmıştır. Hece vezninde durak önemlidir. Veznini bozmamak için kelimeyi uzatarak okudu.",
+   "yanlis": "Kelime ek alınca ünlü düşer: “vezni” (vezin + i), “vezne” değil.",
+   "akraba": [
+    "mizan",
+    "mevzun",
+    "tevazün",
+    "muvazene"
+   ],
+   "kaynak": "Nişanyan Sözlük, “vezin” ve “mizan” maddeleri (Ar. wazn “tartı”, mīzān “terazi”, √wzn); TDV İslâm Ansiklopedisi, “Vezin” maddesi; Redhouse."
+  },
+  {
+   "k": "mizan",
+   "h": "mi·zan",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√wzn (tartmak)",
+   "aile": "√wzn",
+   "video": "",
+   "a": "Terazi; ölçü, denge; muhasebede hesap dengesi (mizan cetveli).",
+   "o": "Arapça mīzān “terazi, tartı aleti” kelimesinden gelir; vezin ile aynı “tartmak” kökündendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "wazana “tartmak”"
+    ],
+    [
+     "Arapça",
+     "mīzān “terazi, tartı aleti” (alet adı kalıbı)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mîzân"
+    ],
+    [
+     "Türkçe",
+     "mizan"
+    ]
+   ],
+   "hikaye": "<p><strong>Mizan</strong> bugün daha çok muhasebecilerin dilinde yaşar: Bir dönemin bütün borç ve alacak hesaplarının toplandığı cetvele “mizan” denir. Bu ad tesadüf değildir, çünkü kelimenin anlamı “terazi”dir. Arapça <em>wazana</em> “tartmak” fiilinden, alet adı yapan <em>mi-</em> kalıbıyla türemiştir: “tartmaya yarayan şey”.</p><p>Muhasebedeki mizan da bir terazidir: Borç kefesiyle alacak kefesi eşit gelmelidir. Eski dinî metinlerde “mizan” kıyamet günü amellerin tartıldığı ilahî terazinin adıdır. Burçlar arasında Terazi burcuna da eskiden Burc-ı Mizan denirdi.</p><p>Burada sık karıştırılan bir nokta var: Tiyatroda kullandığımız <em>mizansen</em> ve matbaacılıktaki <em>mizanpaj</em> kelimeleri bu aileden değildir. Onlar Fransızca <em>mise en scène</em> “sahneye koyma” ve <em>mise en page</em> “sayfaya koyma” sözlerinden gelir; “mizan” ile benzerlikleri yalnız sestedir. Yani mizan teraziyi, mizansen sahneyi düzenler; biri Arapçadan, öteki Fransızcadan gelir.</p>",
+   "d": "Ay sonunda mizan çıkarıldı. Adaletin mizanı bozulmasın. Muhasebede mizanın tutması gerekir.",
+   "yanlis": "“Mizan” ile “mizansen, mizanpaj” aynı kökten sanılır; değildir, son ikisi Fransızcadır.",
+   "akraba": [
+    "vezin",
+    "mevzun",
+    "tevazün",
+    "muvazene"
+   ],
+   "kaynak": "Nişanyan Sözlük, “mizan” maddesi (Ar. mīzān, √wzn) ve “mizansen” maddesi (Fr. mise en scène); TDK Güncel Türkçe Sözlük, “mizan”."
+  },
+  {
+   "k": "hece",
+   "h": "he·ce",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√hjw (harfleri tek tek söylemek; yermek)",
+   "aile": "√hjw",
+   "video": "",
+   "a": "Ağzın bir açılışta çıkardığı ses ya da ses birliği; şiirde ölçü birimi.",
+   "o": "Arapça hijāʾ “harfleri tek tek söyleme, heceleme; alfabe” kelimesinden gelir; aynı kök “yermek, hicvetmek” anlamını da taşır.",
+   "zincir": [
+    [
+     "Arapça",
+     "hajā “harfleri tek tek söylemek; birini yermek”"
+    ],
+    [
+     "Arapça",
+     "hijāʾ “heceleme, alfabe; yergi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hecâ"
+    ],
+    [
+     "Türkçe",
+     "hece"
+    ]
+   ],
+   "hikaye": "<p>Türkçede bu kadar temel bir kavramın Arapçadan geldiğini bilmek şaşırtabilir: <strong>Hece</strong>, Arapça <em>hijāʾ</em> kelimesinden alınmıştır. Küre Ansiklopedi kelimeyi Arapça <em>h-j-w</em> köküne bağlar. Arapçada <em>hijāʾ</em> “harfleri tek tek söyleme, heceleme” demektir; Arap alfabesine de <em>ḥurūf al-hijāʾ</em> “heceleme harfleri” denir.</p><p>Asıl sürpriz bu kökün öteki anlamındadır: Aynı <em>h-j-w</em> kökü “birini şiirle yermek, taşlamak” anlamını da taşır ve Türkçedeki <em>hiciv</em> kelimesi de buradan gelir. Yani hece ile hiciv kardeştir. Bu iki anlamın nasıl yan yana geldiği kesin olarak bilinmez; akılda tutmak için şöyle düşünebilirsin: Biri harfleri birbirinden ayırarak tek tek söylemeyi, öteki birinin kusurlarını tek tek saymayı anlatır.</p><p>Türk şiirinin millî ölçüsüne “hece ölçüsü” denir; Arapça bir kelimeyle anılan bu ölçü, Arap şiirinin aruzundan bütünüyle farklı, hece sayısına dayalı bir ölçüdür. Diksiyonda heceyi doğru bölmek, “yutulan” sesleri önlemenin ilk adımıdır.</p>",
+   "d": "“Öğretmen” kelimesi üç hecelidir. Kelimeyi hece hece söyle. Bu şiir on bir heceli hece ölçüsüyle yazılmıştır.",
+   "yanlis": "Heceleme yapılırken satır sonunda kelime hece sınırından bölünür: “öğ-ret-men”, “öğr-et-men” değil.",
+   "akraba": [
+    "hiciv",
+    "hecelemek",
+    "heca"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Hece” maddesi (Ar. hicāˀ, hcw kökü); TDK Güncel Türkçe Sözlük, “hece”; Lane, Arabic-English Lexicon, h-j-w kökü (heceleme ve yerme)."
+  },
+  {
+   "k": "hiciv",
+   "h": "hi·civ",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√hjw (harfleri tek tek söylemek; yermek)",
+   "aile": "√hjw",
+   "video": "",
+   "a": "Bir kişiyi, kurumu ya da toplumun aksaklıklarını alaycı bir dille eleştiren söz ya da yazı; yergi, taşlama.",
+   "o": "Arapça hajw “yerme, şiirle taşlama” kelimesinden gelir; hece ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "hajā “birini şiirle yermek; harfleri tek tek söylemek”"
+    ],
+    [
+     "Arapça",
+     "hajw “yergi, taşlama şiiri”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hicv"
+    ],
+    [
+     "Türkçe",
+     "hiciv"
+    ]
+   ],
+   "hikaye": "<p><strong>Hiciv</strong>, birini güldürerek yaralamanın sanatıdır. Kelime Arapça <em>hajw</em> “yerme, şiirle taşlama” sözünden gelir. Eski Arap toplumunda hiciv şiiri küçümsenecek bir şey değildi: Bir kabilenin şairi rakip kabileyi yerdiğinde bu, savaş kadar ciddi sayılırdı; bazı kaynaklar şairin yergisini bir tür söz silahı olarak anlatır.</p><p>Şaşırtıcı olan, bu kelimenin <em>hece</em> ile aynı kökten gelmesidir. Arapça <em>h-j-w</em> kökü hem “harfleri tek tek söylemek, hecelemek” hem de “yermek” anlamını taşır. İki anlamın nasıl birleştiği kesin bilinmese de akılda tutmak kolaydır: Hecelemede harfler, hicivde kusurlar tek tek sayılır.</p><p>Türk edebiyatında Nef'î'nin “Sihâm-ı Kazâ” (Kaza Okları) adlı hicviyeleri ünlüdür. Modern dönemde Aziz Nesin'in öyküleri ve Haldun Taner'in oyunları hicvin güçlü örnekleridir. Sahnede hicvi oynarken alay eden karakterin öfkesini değil zekâsını öne çıkarmak gerekir; seyirci, kızgın birine değil, haklı ve keskin birine güler.</p>",
+   "d": "Aziz Nesin, bürokrasiyi hicvetmiştir. Nef'î'nin hicivleri onun başını yaktı. Bu oyun keskin bir toplum hicvidir.",
+   "yanlis": "Ek alınca ünlü düşer: “hicvi” (hiciv + i), “hicivi” değil. Fiili “hicvetmek” bitişik yazılır.",
+   "akraba": [
+    "hece",
+    "hicviye",
+    "hicvetmek"
+   ],
+   "kaynak": "Nişanyan Sözlük, “hiciv” maddesi (Ar. hajw, √hjw); Küre Ansiklopedi, “Hiciv” maddesi; TDV İslâm Ansiklopedisi, “Hiciv” maddesi; Lane, Arabic-English Lexicon, h-j-w kökü."
+  },
+  {
+   "k": "masal",
+   "h": "ma·sal",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√mṯl (benzemek)",
+   "aile": "√mṯl",
+   "video": "",
+   "a": "Çoğunlukla olağanüstü olayları anlatan, ağızdan ağza dolaşan kısa hikâye; inanılmayacak, uydurma söz.",
+   "o": "Arapça maṯal “benzer, örnek; ders veren söz, atasözü” kelimesinden gelir; temsil, misal ve timsal ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "maṯala “benzemek”"
+    ],
+    [
+     "Arapça",
+     "maṯal “benzer; örnek; ders veren kıssa, atasözü”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mesel “atasözü, kıssa” ve halk ağzında masal"
+    ],
+    [
+     "Türkçe",
+     "masal"
+    ]
+   ],
+   "hikaye": "<p>“Bir varmış bir yokmuş” diye başlayan <strong>masal</strong>, adını Türkçeden değil, Arapça <em>maṯal</em> kelimesinden alır. <em>Maṯal</em> “benzer, örnek” demektir; oradan “bir durumu başka bir duruma benzeterek ders veren söz, kıssa, atasözü” anlamına geçmiştir. Kuran'da ve klasik Arap edebiyatında <em>maṯal</em> çoğu zaman “ibret verici örnek, mesel” anlamındadır.</p><p>Osmanlı Türkçesinde kelime iki biçimde yaşadı: Okumuşların dilindeki <em>mesel</em> “atasözü, kıssa” ve halkın ağzındaki <em>masal</em>. Arapçadaki peltek “ṯ” sesi Türkçede “s” olmuştur. Zamanla masal, ders vermekten çok eğlendirmek için anlatılan olağanüstü hikâyenin adı oldu; “masal okumak” deyimi ise “uydurma söylemek” anlamını kazandı.</p><p>Sözlüğümüzdeki <em>temsil</em>, <em>misal</em> ve <em>timsal</em> kelimeleri de aynı ailedendir. Hepsinde “benzetme” fikri vardır: Misal bir durumu örnekle anlatır, temsil bir şeyi sahnede canlandırır, masal ise gerçek hayatı olağanüstü bir hikâyeye benzeterek anlatır.</p>",
+   "d": "Ninem bize her gece masal anlatırdı. Bana masal okuma, gerçeği söyle. Keloğlan masalları okul gösterilerinde sık sahnelenir.",
+   "yanlis": "",
+   "akraba": [
+    "temsil",
+    "misal",
+    "timsal",
+    "mesel"
+   ],
+   "kaynak": "Nişanyan Sözlük, “masal” ve “mesel” maddeleri (Ar. maṯal, √mṯl); TDK Güncel Türkçe Sözlük, “masal”; Redhouse, “mesel” maddesi."
+  },
+  {
+   "k": "hikâye",
+   "h": "hi·kâ·ye",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√ḥky (taklit etmek, anlatmak)",
+   "aile": "",
+   "video": "",
+   "a": "Gerçek ya da hayalî bir olayı anlatan kısa anlatı, öykü; olayların anlatımı.",
+   "o": "Arapça ḥikāya “taklit etme; bir sözü ya da olayı aynen aktarma” kelimesinden gelir; ilk anlamı anlatmaktan çok taklittir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ḥakā “taklit etmek, benzer biçimde yapmak; bir sözü aktarmak”"
+    ],
+    [
+     "Arapça",
+     "ḥikāya “taklit; aktarma, anlatma”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hikâyet, hikâye"
+    ],
+    [
+     "Türkçe",
+     "hikâye"
+    ]
+   ],
+   "hikaye": "<p>Bir <strong>hikâye</strong> anlatırken aslında bir oyun oynuyorsun. Kelime, Arapça <em>ḥakā</em> fiilinden gelir ve bu fiilin ilk anlamı “taklit etmek, birinin yaptığını aynen yapmak”tır. Oradan “birinin sözünü aynen aktarmak” anlamına, sonra da “olayı anlatmak” anlamına geçmiştir.</p><p>Osmanlı'nın kahvehane anlatıcısı meddah da bu iki anlamı birleştiriyordu: Meddah hikâyeyi anlatırken sesini, aksanını, yürüyüşünü değiştirerek kahramanlarını canlandırırdı; yani anlatı ile taklit hiç ayrılmamıştı.</p><p>Bu kökeni bilmek, iyi bir anlatıcının neden aynı zamanda iyi bir oyuncu olduğunu da açıklar. Bir hikâyeyi canlı kılan şey yalnız olaylar değil, karakterlerin sesini ve tavrını “taklit edebilmek”tir. Türkçede “kâ” hecesindeki k ince söylenir: hi-kâ-ye. Edebiyatta bugün “öykü” de aynı anlamda kullanılır.</p>",
+   "d": "Bize çocukluğunun hikâyesini anlattı. Sait Faik'in hikâyeleri sesli okuma için çok uygundur. Hikâye anlatıcılığı bir sahne sanatıdır.",
+   "yanlis": "Kelime düzeltme işaretiyle yazılır: “hikâye”. düzeltme işareti “k” sesinin ince okunduğunu gösterir; “hikaye” yazımı yaygın ama TDK yazımı “hikâye”dir.",
+   "akraba": [
+    "hikâyeci",
+    "meddah",
+    "öykü"
+   ],
+   "kaynak": "Nişanyan Sözlük, “hikâye” maddesi (Ar. ḥikāya “taklit, aktarma”, √ḥky); Lane, Arabic-English Lexicon, ḥ-k-y kökü (“he imitated; he related”); TDK Güncel Türkçe Sözlük, “hikâye”."
+  },
+  {
+   "k": "fıkra",
+   "h": "fık·ra",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√fqr (omur, belkemiği)",
+   "aile": "",
+   "video": "",
+   "a": "Kısa, nükteli, güldürücü hikâyecik; gazete köşe yazısı; bir yazının ya da yasa maddesinin bölümü; anatomide omur.",
+   "o": "Arapça fiqra “omurga kemiklerinden her biri, omur” kelimesinden gelir; bir bütünü oluşturan parça anlamıyla yazının bölümüne, oradan kısa hikâyeye geçmiştir.",
+   "zincir": [
+    [
+     "Arapça",
+     "fiqra “belkemiğindeki omurlardan her biri”"
+    ],
+    [
+     "Arapça",
+     "fiqra “bir sözün, metnin bölümü, paragraf”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "fıkra “paragraf; kısa yazı; kısa hikâye”"
+    ],
+    [
+     "Türkçe",
+     "fıkra"
+    ]
+   ],
+   "hikaye": "<p>Bir Nasreddin Hoca <strong>fıkrası</strong> ile belkemiğimiz arasında bir bağ olduğunu kim düşünürdü? Arapça <em>fiqra</em>, belkemiğini oluşturan omurlardan her birinin adıdır. Omurlar tek tek küçük kemiklerdir, ama art arda dizildiklerinde bütün bedeni taşıyan bir sütun oluştururlar.</p><p>Arap dilciler bu benzetmeyi yazıya taşımışlardır: Bir metnin, bir sözün bütünü oluşturan her bir parçasına da <em>fiqra</em> demişlerdir; bugünkü “paragraf” gibi. Türkçede kelime bu anlamla hukuka girdi: Yasa maddelerinin alt bölümlerine hâlâ “fıkra” denir. Gazetelerdeki kısa köşe yazılarına da fıkra adı verildi ve bunları yazana “fıkra yazarı” dendi.</p><p>En sonunda kelime, kısa, nükteli ve güldürücü hikâyeciklerin adı oldu. Küre Ansiklopedi'nin saydığı anlamlar arasında “omur” anlamı hâlâ durur. Bir fıkrayı iyi anlatmak da bir omurga kurmak gibidir: Kısa bir giriş, merak uyandıran gelişme ve bütün yükü taşıyan son cümle. Son cümleden önceki küçük bir es, fıkrayı güldüren şeydir.</p>",
+   "d": "Temel fıkraları çok sevilir. Kanunun üçüncü maddesinin ikinci fıkrası. Gazetede her gün bir fıkra yazıyor.",
+   "yanlis": "Kelime iki hecelidir ve “ı” ile yazılır: fık·ra. “Fıkara” (yoksullar) ile karıştırılmamalıdır.",
+   "akraba": [
+    "fıkra yazarı",
+    "paragraf"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Fıkra” maddesi (Ar. fiḳra; “omur” anlamı dâhil); Nişanyan Sözlük, “fıkra” maddesi; Lane, Arabic-English Lexicon, f-q-r kökü (fiqra/faqra “omur”)."
+  },
+  {
+   "k": "kamus",
+   "h": "ka·mus",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "qāmūs (okyanus)",
+   "aile": "",
+   "video": "",
+   "a": "Büyük sözlük; mecaz olarak geniş bilgi kaynağı.",
+   "o": "Arapça qāmūs “deniz, denizin en derin yeri, okyanus” kelimesinden gelir; Fîrûzâbâdî'nin ünlü sözlüğünün adı yüzünden “sözlük” anlamını kazanmıştır.",
+   "zincir": [
+    [
+     "Arapça",
+     "qāmūs “deniz, okyanus, denizin en derin yeri”"
+    ],
+    [
+     "Arapça (15. yy)",
+     "al-Qāmūs al-Muḥīṭ “Kuşatan Okyanus” (Fîrûzâbâdî'nin sözlüğü)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kāmûs “büyük sözlük”"
+    ],
+    [
+     "Türkçe",
+     "kamus"
+    ]
+   ],
+   "hikaye": "<p><strong>Kamus</strong> kelimesinin ilk anlamı “sözlük” değil, “okyanus”tur. Küre Ansiklopedi'ye göre Arapça <em>qāmūs</em> “deniz, denizin en derin yeri, derya, okyanus” demektir. Kelimenin bugünkü anlamı tek bir kitabın şöhretinden doğmuştur.</p><p>15. yüzyılın başında ölen Arap dilcisi Fîrûzâbâdî, büyük Arapça sözlüğüne <em>el-Kāmûsü'l-muhît</em>, yani “Her Şeyi Kuşatan Okyanus” adını verdi. Kitap o kadar ünlendi ki İslam dünyasında insanlar herhangi bir sözlüğe “kamus” demeye başladı. Osmanlıda bu eser Âsım Efendi tarafından Türkçeye çevrildi ve “Kāmus Tercümesi” diye bilinen çeviri yüzyıllarca başvuru kitabı oldu.</p><p>Türkçede de Şemseddin Sâmi'nin 1899–1900'de yayımlanan <em>Kāmûs-ı Türkî</em>'si bu geleneğin parçasıdır. Bazı dilciler Arapça <em>qāmūs</em>'un Yunanca <em>ōkeanós</em> “okyanus” kelimesinden geldiğini düşünür, ama bu görüş kesinleşmiş değildir. Kesin olan şu: Bir sözlüğe kamus demek, kelimeleri dibi görünmeyen bir denize benzetmektir.</p>",
+   "d": "Kāmûs-ı Türkî, Türkçenin önemli sözlüklerinden biridir. O adam yürüyen bir kamus gibi. Eski kamuslarda bu kelimenin üç anlamı var.",
+   "yanlis": "",
+   "akraba": [
+    "lügat",
+    "sözlük",
+    "okyanus"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Kamus (Sözlük)” maddesi (Ar. ḳāmūs “deniz, denizin en derin yeri, okyanus”; Fîrûzâbâdî'nin eseri yüzünden “sözlük” anlamı); TDV İslâm Ansiklopedisi, “el-Kāmûsü'l-Muhît” maddesi; Wiktionary, “قاموس” (Yunanca kökene dair görüş)."
+  },
+  {
+   "k": "mahcup",
+   "h": "mah·cup",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√ḥjb (örtmek, perdelemek)",
+   "aile": "√ḥjb",
+   "video": "",
+   "a": "Utanmış, utangaç; yaptığı ya da başına gelen bir şeyden dolayı yüzü kızaran.",
+   "o": "Arapça maḥjūb “perdelenmiş, örtülmüş, gizlenmiş” kelimesinden gelir; utanan kişinin yüzünü saklaması, perdelenmesi fikrine dayanır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ḥajaba “örtmek, perdelemek, gizlemek”"
+    ],
+    [
+     "Arapça",
+     "maḥjūb “perdelenmiş, örtülü; engellenmiş”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mahcûb “utanmış”"
+    ],
+    [
+     "Türkçe",
+     "mahcup"
+    ]
+   ],
+   "hikaye": "<p>Utandığında elinle yüzünü kapattığını, başını öne eğdiğini düşün. <strong>Mahcup</strong> kelimesi tam olarak bu hareketi anlatır. Arapça <em>ḥajaba</em> “örtmek, perdelemek, gizlemek” fiilinden gelen <em>maḥjūb</em>, “perdelenmiş, örtülmüş” demektir. Türkçede anlam “perdenin arkasına çekilmiş” bir hâlden “utanmış, yüzü kızarmış” hâle geçmiştir.</p><p>Aynı kökten gelen kelimeler bir perde ailesi oluşturur: <em>hicap</em> “perde, örtü” ve Türkçede “utanma, utanç”; <em>hacip</em> “perdeci, kapıcı”, yani saraylarda hükümdarın huzuruna girecekleri denetleyen görevli. Arapça <em>ḥijāb</em> kelimesi de buradandır. Tasavvufta “hicap” Allah ile kul arasındaki perdedir.</p><p>Arapçada <em>maḥjūb</em> miras hukukunda da kullanılır: Daha yakın bir mirasçı yüzünden mirastan “perdelenen”, payı engellenen kişi. Türkçede ise kelime yalnız duygu anlamında yaşar. Sahnede mahcup bir karakteri oynarken de bu kökü hatırla: Utanç, bedenin kendini örtmeye, saklanmaya çalışmasıyla görünür.</p>",
+   "d": "Herkesin önünde övülünce mahcup oldu. Sizi bekletip mahcup ettim. Mahcup bir gülümsemeyle teşekkür etti.",
+   "yanlis": "“Mahçup” ya da “mahçub” yazımları yanlıştır; doğrusu “mahcup”tur. Ek alınca “mahcubum, mahcubiyet” olur.",
+   "akraba": [
+    "hicap",
+    "hacip",
+    "mahcubiyet",
+    "hicab"
+   ],
+   "kaynak": "Nişanyan Sözlük, “mahcup” ve “hicap” maddeleri (Ar. maḥjūb, ḥijāb, √ḥjb); TDK Güncel Türkçe Sözlük, “mahcup”, “hicap”; Redhouse, “mahcûb” maddesi."
+  },
+  {
+   "k": "hicap",
+   "h": "hi·cap",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√ḥjb (örtmek, perdelemek)",
+   "aile": "√ḥjb",
+   "video": "",
+   "a": "Utanma, utanç; eski dilde perde, örtü.",
+   "o": "Arapça ḥijāb “perde, örtü, engel” kelimesinden gelir; Türkçede “utanma” anlamı, utanan kişinin yüzüne bir perde inmesi fikrine dayanır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ḥajaba “örtmek, perdelemek”"
+    ],
+    [
+     "Arapça",
+     "ḥijāb “perde, örtü, engel”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hicâb “perde; utanma, haya”"
+    ],
+    [
+     "Türkçe",
+     "hicap"
+    ]
+   ],
+   "hikaye": "<p>“Hicaptan yerin dibine girdim” cümlesindeki <strong>hicap</strong>, aslında bir perdedir. Arapça <em>ḥijāb</em> “perde, örtü, iki şey arasındaki engel” demektir. Osmanlı Türkçesinde kelime iki anlamı birlikte taşıdı: Hem gerçek bir perde, hem de insanın yüzüne inen görünmez perde, yani utanma duygusu.</p><p>Kelime, aynı kökten gelen <em>mahcup</em> ile kardeştir: Hicap duyan kişi mahcup olur. Divan şiirinde sevgilinin yüzündeki “hicap” hem peçe hem de utangaçlık anlamında kullanılır ve şairler bu iki anlamla oynamayı sever. Tasavvufta ise hicap, insanı gerçeği görmekten alıkoyan perdedir; bencillik ve dünya sevgisi birer hicap sayılır.</p><p>Bugün “hicap” eski ve edebî bir kelime sayılır; günlük dilde yerini çoğu zaman “utanç” ve “mahcubiyet” almıştır. Ama şiir ve tirat okurken karşına sık çıkar. “Hicabımdan” gibi ek aldığında “p” sesi “b”ye döner.</p>",
+   "d": "Yaptığı hatadan büyük hicap duydu. Hicabından başını kaldıramadı. Bu kelime eski metinlerde “perde” anlamında da geçer.",
+   "yanlis": "Ek alınca sondaki ünsüz yumuşar: “hicabım, hicabından”. “Hicapım” yazımı yanlıştır.",
+   "akraba": [
+    "mahcup",
+    "hacip",
+    "mahcubiyet"
+   ],
+   "kaynak": "Nişanyan Sözlük, “hicap” maddesi (Ar. ḥijāb, √ḥjb); TDK Güncel Türkçe Sözlük, “hicap” (“utanma, utanç”); Kubbealtı Lugatı, “hicâb”."
+  },
+  {
+   "k": "kısmet",
+   "h": "kıs·met",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√qsm (bölmek, paylaştırmak)",
+   "aile": "√qsm",
+   "video": "",
+   "a": "Birinin payına düşen şey, nasip; talih, şans; halk dilinde evlenme fırsatı.",
+   "o": "Arapça qisma “pay, bölüşüm, insana ayrılan hisse” kelimesinden gelir; kökü “bölmek, paylaştırmak”tır.",
+   "zincir": [
+    [
+     "Arapça",
+     "qasama “bölmek, paylaştırmak”"
+    ],
+    [
+     "Arapça",
+     "qisma “bölüşüm; paylaştırılan hisse”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kısmet “nasip, kadere düşen pay”"
+    ],
+    [
+     "Türkçe",
+     "kısmet"
+    ]
+   ],
+   "hikaye": "<p>“Kısmetse olur” dediğinde bir pasta dilimini düşünebilirsin. <strong>Kısmet</strong>, Arapça <em>qisma</em> kelimesinden gelir ve ilk anlamı “bölüşüm, paylaştırılan hisse”dir. Kökü olan <em>q-s-m</em> “bölmek, paylaştırmak” demektir. Bu inanca göre hayatta herkesin payına bir şey ayrılmıştır; kısmet, sana düşen dilimdir.</p><p>Aynı kökten gelen kelimeler Türkçede her yerde: <em>kısım</em> “bölüm”, <em>taksim</em> “bölme, paylaştırma”, <em>mukassem</em> “bölünmüş”. Matematik derslerindeki “taksim” işareti de bu aileden gelir. İstanbul'daki Taksim Meydanı'nın adı da şehre gelen suyun mahallelere paylaştırıldığı “maksem” yapısından gelir.</p><p>Kelime İngilizceye de <em>kismet</em> biçiminde, Türkçeden geçmiştir ve “kader” anlamında kullanılır. Türkçede ise anlam zamanla daraldı: Halk dilinde “kızın kısmeti açıldı” denince evlenme fırsatı anlaşılır. Hem kader hem pay hem de fırsat anlamını taşıyan bu tek kelime, bir payı bölüştüren eski bir fiilden doğmuştur.</p>",
+   "d": "Kısmetimizde bugün buluşmak varmış. Bu işin kısmeti yokmuş. Kısmetse seneye görüşürüz.",
+   "yanlis": "Kısmet kelimesi “ı” ile yazılır; “kismet” biçimi İngilizce yazımdır. Ek alınca “kısmeti, kısmetimiz” olur.",
+   "akraba": [
+    "taksim",
+    "kısım",
+    "maksem",
+    "mukassem"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kısmet”, “taksim” ve “kısım” maddeleri (Ar. qisma, taqsīm, √qsm); Etymonline, “kismet” maddesi (Türkçe kısmet < Ar. qisma); TDK Güncel Türkçe Sözlük."
+  },
+  {
+   "k": "taksim",
+   "h": "tak·sim",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "√qsm (bölmek, paylaştırmak)",
+   "aile": "√qsm",
+   "video": "",
+   "a": "Bölme, paylaştırma; bölme işlemi; Türk musikisinde bir çalgıyla makamı serbestçe gezinerek yapılan doğaçlama.",
+   "o": "Arapça taqsīm “bölme, paylaştırma” kelimesinden gelir; kısmet ve kısım ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "qasama “bölmek”"
+    ],
+    [
+     "Arapça",
+     "taqsīm “bölme, paylaştırma, dağıtma”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "taksîm “bölme; suyun dağıtılması; çalgı doğaçlaması”"
+    ],
+    [
+     "Türkçe",
+     "taksim"
+    ]
+   ],
+   "hikaye": "<p><strong>Taksim</strong> kelimesi bugün Türkçede üç ayrı dünyada yaşar: Matematik derslerinde “bölme”, İstanbul'da bir meydanın adı, musikide ise bir doğaçlama türü. Üçünün de kökü aynıdır: Arapça <em>taqsīm</em> “bölme, paylaştırma”.</p><p>Taksim Meydanı adını, şehre Belgrad Ormanı'ndan gelen suyun mahallelere bölüştürüldüğü taş yapıdan, 18. yüzyılda yapılan Taksim Maksemi'nden alır. “Maksem” de aynı kökten “bölüştürme yeri” demektir. Yapı bugün de meydanın bir köşesinde durur.</p><p>Musikideki taksimde ise ney, ud ya da kanun gibi bir çalgı, eserden önce ya da eser aralarında makamın seslerini serbestçe dolaşır. Bu adın nereden geldiği kaynaklarda kesin biçimde açıklanmaz; çalıcının makamın seslerini parça parça sergilemesiyle ilişkilendirilir. Hangi anlamda kullanılırsa kullanılsın kelime, bir bütünü parçalara ayırıp dağıtma fikrini taşır. Aynı aileden <em>kısmet</em> insana düşen payı, <em>kısım</em> bütünün bir parçasını anlatır.</p>",
+   "d": "Yüzü beşe taksim et. Konserin başında ney taksimi dinledik. Mirası kardeşler arasında taksim ettiler.",
+   "yanlis": "“Taksim” ile “taksit” karıştırılmamalıdır; taksit Arapça q-s-ṭ kökünden gelir ve “pay, bölüm hâlinde ödeme” demektir.",
+   "akraba": [
+    "kısmet",
+    "kısım",
+    "maksem",
+    "mukassem"
+   ],
+   "kaynak": "Nişanyan Sözlük, “taksim” ve “maksem” maddeleri (Ar. taqsīm, maqsam, √qsm)."
+  },
+  {
+   "k": "şans",
+   "h": "şans",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Duygu ve karakter",
+   "kok": "cadere (düşmek)",
+   "aile": "",
+   "video": "",
+   "a": "Talih, baht; bir şeyin gerçekleşme olasılığı; fırsat.",
+   "o": "Fransızca chance kelimesinden alıntıdır; bu da Halk Latincesindeki cadentia “düşen şey, zarın düşüşü” sözünden ve Latince cadere “düşmek” fiilinden gelir.",
+   "zincir": [
+    [
+     "Latince",
+     "cadere “düşmek”"
+    ],
+    [
+     "Halk Latincesi",
+     "*cadentia “düşen şey; zarın düşüşü”"
+    ],
+    [
+     "Eski Fransızca",
+     "cheance “kaza, talih, zarın düşüşü”"
+    ],
+    [
+     "Fransızca",
+     "chance “şans, talih”"
+    ],
+    [
+     "Türkçe",
+     "şans"
+    ]
+   ],
+   "hikaye": "<p>“Şansım yaver gitti” derken aslında bir zar atıyorsun. <strong>Şans</strong>, Fransızca <em>chance</em> kelimesinden gelir. Etymonline'a göre Eski Fransızca <em>cheance</em> “kaza, talih, durum” ve özellikle “zarların düşüşü” demekti. Kelime, Halk Latincesindeki <em>cadentia</em> “düşen şey” sözüne, o da Latince <em>cadere</em> “düşmek” fiiline dayanır.</p><p>Yani şans, ilk anlamıyla “zar nasıl düşerse”dir. Zarı attığında sonucu sen belirlemezsin; zar düşer ve payına ne düşerse o olur. Türkçedeki “payına düşmek” deyimiyle ne kadar benzer bir düşünce!</p><p>Aynı Latince fiilden müzik ve sahne dünyasına giren bir kelime daha var: <em>kadans</em>. Müzikte cümlenin “düşüşü”, yani kapanışı, konuşmada da sesin cümle sonunda inişi anlamına gelir. Diksiyon derslerinde cümle sonlarında sesin doğal biçimde düşmesine dikkat ederiz; bu iniş, tıpkı zar gibi, yerine oturduğunda cümle tamamlanmış duyulur. Şans ile kadans, düşüşün iki ayrı hikâyesidir.</p>",
+   "d": "Sınavda şansı yaver gitti. Bu işin tutma şansı yüksek. Bir şans daha ver.",
+   "yanlis": "",
+   "akraba": [
+    "kadans",
+    "şanslı",
+    "şanssız"
+   ],
+   "kaynak": "Etymonline, “chance” maddesi (Eski Fr. cheance “the falling of dice” < Halk Lat. *cadentia < Lat. cadere); Nişanyan Sözlük, “şans” maddesi (Fr. chance); TDK Güncel Türkçe Sözlük."
+  }
+ ]
+}
