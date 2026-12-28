@@ -1,0 +1,61 @@
+{
+ "tarih": "2026-12-28",
+ "ozet": "28 Aralık dördüncü paketi (2 tirat, 1 şiir); bugün toplam 5 yazı, 10 tirat, 10 şiir, 50 kelime olur ve günlük hedef tamamlanır. Tiratlar: Oscar Wilde, Lady Windermere'in Yelpazesi III. Perde açılışı, Lady Windermere'in Lord Darlington'ın odasındaki yalnızlık konuşması (Standard Ebooks metniyle cümle cümle karşılaştırıldı) LSA çevirisiyle tam metin; Eugene O'Neill, Long Day's Journey into Night IV. Perde, Edmund'un deniz anıları konuşması yalnız künye. O'Neill 1953'te öldüğü için denetim aracı uyarı verebilir; oyun ölümünden sonra 1956'da yayımlandığından (FSEK'te ölümden sonra alenileşen eserler için ayrı süre) temkinli davranılıp künye olarak eklendi; telif durumu panelden gözden geçirilebilir. Şiir: Boris Pasternak, 'Kış Gecesi' (Зимняя ночь, 1946; Yuri Jivago'nun Şiirleri) yalnız künye. Bu pakette de Türk tiyatrosundan tirat yok: Namık Kemal'in Vatan yahut Silistre'si için güvenilir tam metne bu ortamdan erişilemedi; Orhan Asena'nın Tanrılar ve İnsanlar'ı, Cevat Fehmi Başkut'un Paydos'u (baş kişi Murtaza) ve Vasıf Öngören'in Asiye Nasıl Kurtulur'u (Asiye'nin öne çıkan anları türkü) için tiradın perde ve sahnesi doğrulanamadığından alınmadı. Çehov'un Martı'sındaki Nina tiradı (IV. Perde) Rusça metne erişilemediği için alınmadı. Not: Türkçe tiyatro metinlerine erişim bu ortamda sınırlı; Türk tiyatrosundan tirat eklemek için atölyenin elindeki basılı oyun kitaplarından künye bilgisi (perde/sahne) sağlanması işe yarar.",
+ "bildirimler": [],
+ "yazilar": [],
+ "tiratlar": [
+  {
+   "ad": "Lady Windermere'in Yelpazesi (Lady Windermere)",
+   "karakter": "Lady Margaret Windermere",
+   "yazar": "Oscar Wilde",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "Oscar Wilde, Lady Windermere’s Fan (Lady Windermere'in Yelpazesi), dört perdelik oyun; ilk sahneleme 1892, St James’s Theatre, Londra; ilk kitap basımı 1893. Tirat, III. Perde'nin açılışıdır: Sahne Lord Darlington'ın odalarıdır ve Lady Windermere, Mrs. Erlynne içeri girene kadar sahnede yalnızdır. İngilizce metin Standard Ebooks basımıyla (Project Gutenberg metnine dayanır) cümle cümle karşılaştırılmıştır; sahne yönergeleri ayraç içinde ve italik olarak çevrilmiştir. Wilde 1900'de öldüğü için metin telifsizdir.",
+   "baglam": "Genç ve katı ahlak anlayışlı Lady Windermere, kocası Lord Windermere'in toplumda adı çıkmış Mrs. Erlynne'e gizlice para verdiğini öğrenmiş ve aralarında bir ilişki olduğuna inanmıştır. Kocası, onun bütün karşı çıkmasına rağmen Mrs. Erlynne'i doğum günü balosuna davet eder. Balonun sonunda aşağılanmış hisseden Lady Windermere, kendisine aşkını açan ve birlikte kaçmayı öneren Lord Darlington'ın evine gider; kocasına onu terk ettiğini bildiren bir mektup bırakmıştır. Gece yarısı, Darlington'ın boş odasında tek başına onu beklemektedir.",
+   "ipucu": "Bu tirat bir karar verme konuşmasıdır ve karar üç kez değişir: kalmak, gitmek, yine kalmak, sonra yine gitmek. Her dönüşü yeni bir düşünceyle başlat; bir öncekini bitirmeden ötekine geçme. Açılıştaki sorular sabırsızlık değil, korkudur: Kulağın sürekli kapıda olsun. 'Biz erkekleri tanrı yerine koyarız' cümlesi Wilde'ın keskin aforizmalarındandır, ama burada bir espri değil, acı bir keşif gibi söylenmeli. 'Ona ne götürüyorum ki?' bölümünde sesi küçült ve yavaşla; sayılan şeyler (dudaklar, gözler, eller, yürek) kendi bedenini yoklayan birinin sözleri gibi tek tek gelsin. Oturup kalktığın sahne yönergesi tiradın ortasındaki tek eylemdir; bunu bir es olarak kullan. Son bölümde ayak sesini duyduğun anda tempo hızlanır, nefes kısalır; son 'Ah!' bir çığlık değil, yakalanmışlığın bastırılmış sesidir. Kostüm dönemine kapılıp yapay bir 'salon' konuşmasına düşmemeye dikkat et: Bu, kendi hayatını tek gecede yakmak üzere olan genç bir kadındır.",
+   "metin": "<p><em>(Lord Darlington'ın evi, gece. Lady Windermere şöminenin yanında ayakta durmaktadır.)</em></p>\n<p>Neden gelmiyor? Bu bekleyiş korkunç. Burada olması gerekirdi. Neden burada değil; ateşli sözleriyle içimde bir kıvılcım uyandırmak için neden burada değil? Üşüyorum… sevgisiz bir şey gibi üşüyorum. Arthur mektubumu çoktan okumuş olmalı. Beni umursasaydı ardımdan gelirdi, beni zorla geri götürürdü. Ama umursamıyor. O kadının ağına dolanmış; onun büyüsüne kapılmış, onun boyunduruğuna girmiş. Bir kadın bir erkeği elinde tutmak istiyorsa, onun en kötü yanına seslenmesi yeter. Biz erkekleri tanrı yerine koyarız, onlar da bizi bırakıp gider. Başkaları onları hayvana çevirir; onlar da yaltaklanır, sadık kalır. Hayat ne iğrenç!… Ah, buraya gelmek delilikti, korkunç bir delilik. Ama yine de merak ediyorum, hangisi daha kötü: insanı seven bir erkeğin insafına kalmak mı, yoksa insanı kendi evinde onursuz bırakan bir erkeğin karısı olmak mı? Hangi kadın bilir bunu? Koca dünyada hangi kadın? Peki, o beni hep sevecek mi, hayatımı verdiğim bu adam? Ona ne götürüyorum ki? Neşenin sesini yitirmiş dudaklar, gözyaşlarından kör olmuş gözler, soğuk eller ve buz kesmiş bir yürek. Ona hiçbir şey götürmüyorum. Geri dönmeliyim… Hayır, geri dönemem; mektubum beni onların eline düşürdü… Arthur beni geri almaz! O uğursuz mektup! Hayır! Lord Darlington yarın İngiltere'den ayrılıyor. Onunla gideceğim… Başka seçeneğim yok.</p>\n<p><em>(Birkaç an oturur. Sonra birden ayağa fırlar ve pelerinini giyer.)</em></p>\n<p>Hayır, hayır! Geri döneceğim; Arthur bana ne isterse yapsın. Burada bekleyemem. Buraya gelmem delilikti. Hemen gitmeliyim. Lord Darlington'a gelince… Ah! İşte geliyor! Ne yapacağım? Ona ne diyeceğim? Gitmeme izin verecek mi ki? Erkeklerin acımasız, korkunç olduğunu duydum… Ah!</p>\n<p><em>(Yüzünü elleriyle kapar.)</em></p>",
+   "_yazar_olum": 1900
+  },
+  {
+   "ad": "Long Day's Journey into Night (Edmund)",
+   "karakter": "Edmund Tyrone",
+   "yazar": "Eugene O'Neill",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Lirik",
+   "sure": "Uzun",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Eugene O'Neill, Long Day’s Journey into Night (dört perdelik oyun; 1939–1941 arasında yazıldı). Yazar 1953'te öldü; oyun ölümünden sonra, 1956'da Yale University Press tarafından yayımlandı ve aynı yıl Stockholm'deki Kraliyet Dram Tiyatrosu'nda (Dramaten) ilk kez sahnelendi; O'Neill'a ölümünden sonra Pulitzer Ödülü kazandırdı. Tirat, IV. Perde'de, gece yarısına doğru Edmund'un babası James Tyrone'la konuştuğu uzun sahnenin içindedir: Babasının kendi gençliğini ve yoksulluk korkusunu anlattığı itirafın ardından Edmund, denizde geçen anılarını anlatır. Yazar 70 yıldan önce ölmüş olsa da eser ölümünden sonra yayımlandığı ve Fikir ve Sanat Eserleri Kanunu ölümden sonra alenileşen eserler için ayrı bir koruma süresi öngördüğü için bu kayıt temkinli davranılarak yalnız künye olarak eklenmiştir. Oyun Türkçede farklı adlarla çevrilip sahnelenmiştir; basılı bir Türkçe çevirinin künyesi bu çalışmada doğrulanamadı, bu yüzden kütüphaneden bir çeviri bulunmalı ya da İngilizce özgün metinle çalışılmalıdır.",
+   "baglam": "Ağustos 1912, New London'daki Tyrone ailesinin yazlık evi. Oyun tek bir günü anlatır ve bu gece yarısına doğru aile dağılmanın eşiğindedir: Anne Mary morfin bağımlılığına geri dönmüştür, Edmund'a verem teşhisi konmuştur ve cimriliğiyle bilinen baba James, oğlunu ucuz bir sanatoryuma göndermeyi düşünmektedir. Baba oğul içki eşliğinde birbirlerini suçlarken James, yoksul çocukluğunu ve parası için harcadığı oyunculuk yeteneğini itiraf eder. Edmund buna kendi itirafıyla karşılık verir.",
+   "ipucu": "Bu konuşma bir kavga sahnesinin ortasında açılan bir penceredir: Edmund babasıyla savaşmayı bırakır ve ona ilk kez kalbini gösterir. Bu yüzden tiradı saldırganlıkla değil, sarhoşluğun getirdiği bir yumuşaklık ve açıklıkla başlat. Edmund deniz anılarını anlatırken o anları yeniden yaşar; her anıyı ayrı bir görüntü olarak gör ve izleyiciye o görüntüyü göster. Konuşmanın ortasındaki coşku, hayatın bir anlığına anlam kazandığı duygusudur; sesi açabilir ve tempoyu yükseltebilirsin. Ama hemen ardından gelen düşüş tiradın asıl yüküdür: Edmund o anın kaybolduğunu ve kendisinin bu dünyaya ait olmadığını kabul eder. Bu kabulü acındırmadan, kendine gülen bir ironiyle söyle. Uzun bir tirat olduğu için sınavda kısaltmak gerekebilir; kısaltırken coşku ile düşüş arasındaki geçişi mutlaka koru.",
+   "metin": "",
+   "_yazar_olum": 1953
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Kış Gecesi (Зимняя ночь)",
+   "sair": "Boris Pasternak",
+   "yil": "1946 (ilk kitap yayımı 1957, Doktor Jivago romanının son bölümünde)",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Boris Pasternak, “Зимняя ночь” (Kış Gecesi), 1946. Şiir, Doktor Jivago romanının son bölümünü oluşturan ve romanın kahramanı Yuri Jivago'ya atfedilen 25 şiirlik “Yuri Jivago'nun Şiirleri” dizisinin içindedir; dizi ilk kez romanın 1957 İtalyanca baskısında yayımlanmıştır. Dörder dizelik sekiz kıtadan oluşur ve bir mum imgesine bağlanan nakaratı şiir boyunca geri döner. Romanda bu şiirin kaynağı, Yuri'nin bir kış gecesi kızakla geçerken bir pencerede yanan mumu görmesidir; mumu yakan, henüz tanımadığı Lara'dır. Pasternak 1960'ta öldüğü için şiir telif koruması altındadır; buraya şiirden tek dize alınmamıştır. Türkçe okumak için Doktor Jivago'nun romanın sonundaki şiirleri de içeren bir Türkçe basımına bakılabilir; çevirmen ve yayınevi bilgisi bu çalışmada doğrulanamadı.",
+   "ipucu": "Şiir dışarıdaki tipiyle içerideki mumun karşıtlığı üzerine kuruludur: Kıtaları okurken bu iki dünya arasında gidip gel. Tipi bölümlerinde ses daha geniş ve akışkan olabilir, oda ve mum bölümlerinde ise sesi daralt, yaklaştır, neredeyse fısıldar gibi ol. Geri dönen nakarat her seferinde aynı söylenmemeli: İlkinde bir gözlem, ortada bir sığınak, sonda bir yazgı gibi duyulsun. Şiirin ritmi tekdüze bir sallantıya kaçmaya çok yatkındır; vurguyu ölçüye değil anlama ver ve nakarattan önce kısa bir es bırak. Romanı biliyorsan, mumu dışarıdan gören birinin hayranlığını ve içeride yaşananı tahmin etmenin mahremiyetini birlikte taşı; bilmiyorsan, şiiri bir kış gecesi bir pencereye bakan ve o ışıkta kendi hayatını gören birinin sesi olarak çalış.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1960
+  }
+ ],
+ "kelimeler": []
+}
