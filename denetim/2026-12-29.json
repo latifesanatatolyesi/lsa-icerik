@@ -1,0 +1,161 @@
+{
+ "tarih": "2026-12-29",
+ "incelenen": [
+  "pazar",
+  "bezirgân",
+  "tezgâh",
+  "kaldırım",
+  "kalorifer",
+  "konferans",
+  "kibrit",
+  "gazino",
+  "fatura",
+  "konfeti",
+  "karnaval",
+  "faiz",
+  "nüfus",
+  "kampanya",
+  "kamp",
+  "kampüs",
+  "şampanya",
+  "para",
+  "parça",
+  "peçete",
+  "kontrol",
+  "rulo",
+  "rota",
+  "rutin",
+  "tur",
+  "turne",
+  "tornavida",
+  "bale",
+  "balo",
+  "vantrilok",
+  "beyit",
+  "mısra",
+  "kafiye",
+  "redif",
+  "müteradif",
+  "gazel",
+  "kaside",
+  "vezin",
+  "mizan",
+  "hece",
+  "hiciv",
+  "masal",
+  "hikâye",
+  "fıkra",
+  "kamus",
+  "mahcup",
+  "hicap",
+  "kısmet",
+  "taksim",
+  "şans"
+ ],
+ "bulgular": [
+  {
+   "kelime": "konferans",
+   "adres": "konferans",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "yanlis alanı kelimenin “üç hecede değil, dört hecede söylenir: kon·fe·rans” dediğini yazıyor. Oysa kon·fe·rans üç hecedir (kaydın kendi h alanı da öyle). Yanlış söyleniş “konfrans” iki hecelidir; asıl uyarı ünlünün yutulmamasıdır.",
+   "oneri": "Hece sayısını düzelt: kelime üç hecedir, “konfrans” söylenişinde ortadaki e yutulur.",
+   "kaynaklar": [
+    "TDK Güncel Türkçe Sözlük ve Yazım Kılavuzu, “konferans” (kon·fe·rans)",
+    "Kaydın h alanı: kon·fe·rans"
+   ],
+   "alanlar": {
+    "yanlis": "“Konfrans” ya da “konferas” söylenişleri yanlıştır; kelime üç hecede, ortadaki e yutulmadan söylenir: kon·fe·rans."
+   }
+  },
+  {
+   "kelime": "gazino",
+   "adres": "gazino",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâyenin son cümlesi “kumarhane için ise kelimenin özgün biçimi kumarhane … kullanılır; yani aynı İtalyanca kelime Türkçede iki ayrı anlam ve iki ayrı söyleyişle yaşar” diyor. Kumarhane, casino'nun özgün biçimi değildir; Arapça kumar ile Farsça hâne'den kurulmuş ayrı bir Türkçe birleşiktir. Cümle okura kumarhane'nin İtalyanca kelimenin bir biçimi olduğunu düşündürüyor.",
+   "oneri": "Son cümleyi kumarhane'yi ayrı bir kelime olarak anan bir cümleyle değiştir.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “kumar” (Ar. qimār) ve “hane” (Fa. χāna) maddeleri",
+    "Etymonline, “casino” maddesi (İt. casino < casa)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Türk müziğinin efsanevi <strong>gazino</strong> sahneleri, adını aslında mütevazı bir kelimeden alır: “küçük ev.” Kelime İtalyanca <em>casino</em> sözünden gelir. Online Etymology Dictionary'ye göre <em>casino</em>, <em>casa</em> “ev” kelimesinin küçültme biçimidir; Latince <em>casa</em> da “kulübe, kır evi” anlamındadır.</p><p>Etymonline'ın kaydettiğine göre kelime 1744'te “müzik ya da dans için halka açık salon” anlamında görülür. “Aristokratların kumar oynadığı bina” anlamı ise 1820'lere doğru, önce İtalyan bağlamında ortaya çıkar. Kumarhane anlamı Batı dillerinde ağır basarken Türkçede kelime başka bir yöne gitti.</p><p>Türkçede <em>gazino</em>, canlı müziğin, sahne sanatçılarının ve yemekli eğlencenin adı oldu; kumar bu anlamın merkezinde değildir. Kelimenin başındaki <em>k</em> sesi de Türkçede <em>g</em>'ye dönmüştür. Kumar oynanan yer için Türkçede ayrı bir kelime, Arapça ve Farsça kökenli <em>kumarhane</em> kullanılır; böylece İtalyanca <em>casino</em>, Türkçeye kumardan arınmış bir eğlence yeri olarak yerleşmiştir.</p>"
+   }
+  },
+  {
+   "kelime": "hikâye",
+   "adres": "hikaye",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "yanlis alanında nokta sonrası yeni cümle küçük harfle başlıyor: “…“hikâye”. düzeltme işareti…”. TDK yazım kuralına göre cümle büyük harfle başlar.",
+   "oneri": "İkinci cümleyi büyük harfle başlat.",
+   "kaynaklar": [
+    "TDK Yazım Kılavuzu, Büyük harflerin kullanıldığı yerler (cümle başı)"
+   ],
+   "alanlar": {
+    "yanlis": "Kelime düzeltme işaretiyle yazılır: “hikâye”. Düzeltme işareti “k” sesinin ince okunduğunu gösterir; “hikaye” yazımı yaygın ama TDK yazımı “hikâye”dir."
+   }
+  },
+  {
+   "kelime": "fıkra",
+   "adres": "fikra",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "fıkra ile fakir/fıkara aynı Arapça f-q-r kökündendir ve bağ şaşırtıcıdır: Lane, faqīr için önce “belkemiğinin omurları kırık” anlamını verir, “yoksul” anlamını “sanki beli kırılmış” diye bundan türetir; fiqra/faqra ise omurdur. Kaydın yanlis alanı fıkra'yı fıkara ile karıştırmamayı öğütlüyor; uyarı yazım için doğru, ama iki kelimenin akraba olduğu söylenmeye değer.",
+   "oneri": "Hikâyeye fakir/fıkara akrabalığını bir cümleyle ekle; akraba listesine fakir ve fıkara'yı yaz; yanlis uyarısını koru, akrabalığı belirt.",
+   "kaynaklar": [
+    "Lane, Arabic-English Lexicon, f-q-r kökü (faqīr “having the vertebrae of the back broken … Hence … poor”; fiqra, faqra = faqāra “vertebra”): https://lexicon.quranic-research.net/data/20_f/163_fqr.html",
+    "Wiktionary/Kaikki, Osmanlıca “فقره” ve “فقر” maddeleri"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Bir Nasreddin Hoca <strong>fıkrası</strong> ile belkemiğimiz arasında bir bağ olduğunu kim düşünürdü? Arapça <em>fiqra</em>, belkemiğini oluşturan omurlardan her birinin adıdır. Omurlar tek tek küçük kemiklerdir, ama art arda dizildiklerinde bütün bedeni taşıyan bir sütun oluştururlar.</p><p>Arap dilciler bu benzetmeyi yazıya taşımışlardır: Bir metnin, bir sözün bütünü oluşturan her bir parçasına da <em>fiqra</em> demişlerdir; bugünkü “paragraf” gibi. Türkçede kelime bu anlamla hukuka girdi: Yasa maddelerinin alt bölümlerine hâlâ “fıkra” denir. Gazetelerdeki kısa köşe yazılarına da fıkra adı verildi ve bunları yazana “fıkra yazarı” dendi.</p><p>En sonunda kelime, kısa, nükteli ve güldürücü hikâyeciklerin adı oldu. Küre Ansiklopedi'nin saydığı anlamlar arasında “omur” anlamı hâlâ durur. Şaşırtıcı bir akraba daha var: <em>fakir</em> ve onun çoğulu <em>fıkara</em> da aynı f-q-r kökündendir. Lane'in Arapça sözlüğüne göre Arap sözlükçüler <em>faqīr</em> kelimesini önce “belkemiğinin omurları kırık” diye açıklar, “yoksul” anlamını da buradan, “sanki beli kırılmış kişi” benzetmesinden türetir. Bir fıkrayı iyi anlatmak da bir omurga kurmak gibidir: Kısa bir giriş, merak uyandıran gelişme ve bütün yükü taşıyan son cümle. Son cümleden önceki küçük bir es, fıkrayı güldüren şeydir.</p>",
+    "akraba": [
+     "fıkra yazarı",
+     "paragraf",
+     "fakir",
+     "fıkara"
+    ],
+    "yanlis": "Kelime iki hecelidir ve “ı” ile yazılır: fık·ra. “Fıkara” (yoksullar) ile karıştırılmamalıdır; ikisi aynı Arapça kökten gelse de ayrı kelimelerdir."
+   }
+  },
+  {
+   "kelime": "vezin",
+   "adres": "vezin",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "yanlis alanı “vezni (vezin + i), “vezne” değil” diyerek vezne'yi ilgisiz bir biçim gibi gösteriyor. Oysa vezne (para ödenen gişe) de aynı √wzn kökünden, Arapça wazna “tartı, tartılan şey” kelimesinden Osmanlıca vezne “bir tür terazi” yoluyla gelir: eskiden paranın tartılarak alınıp verildiği yer. Bu, aileye eklenmeye değer şaşırtıcı bir akrabadır.",
+   "oneri": "yanlis uyarısını “vezne ayrı bir kelimedir ama aynı köktendir” biçiminde düzelt; vezin ve mizan akraba listelerine vezne'yi ekle.",
+   "kaynaklar": [
+    "Wiktionary/Kaikki, Türkçe “vezne” maddesi (Osm. وزنه vezne “kind of balance” < Ar. وَزْنَة wazna): https://kaikki.org/dictionary/Turkish/meaning/v/ve/vezne.html",
+    "Wiktionary, Arapça و ز ن kökü"
+   ],
+   "alanlar": {
+    "yanlis": "Kelime ek alınca ünlü düşer: “vezni” (vezin + i); “vezini” yanlıştır. Gişe anlamındaki “vezne” ise ayrı bir kelimedir, ama o da aynı “tartmak” kökünden gelir.",
+    "akraba": [
+     "mizan",
+     "mevzun",
+     "tevazün",
+     "muvazene",
+     "vezne"
+    ]
+   }
+  },
+  {
+   "kelime": "şampiyon",
+   "adres": "sampiyon",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "Sitedeki şampiyon kaydının (2026-12-18) kökü “campus (alan, savaş alanı)” yazılı ama aile alanı boş. Dün eklenen kampanya, kamp, kampüs ve şampanya “campus” ailesine girdi; şampiyon da Geç Latince campio < campus yoluyla aynı köktendir (kampanya kaydının akraba listesinde de yer alıyor), ama sitede bu aileye bağlanmıyor.",
+   "oneri": "şampiyon kaydının aile alanını “campus” yap; dilersen kamp, kampüs ve şampanya akraba listelerine de şampiyon'u ekle.",
+   "kaynaklar": [
+    "Etymonline, “champion” maddesi (Geç Lat. campionem < Lat. campus)",
+    "mevcut.json → aileler → campus"
+   ],
+   "alanlar": {
+    "aile": "campus"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-29.json"
+}
