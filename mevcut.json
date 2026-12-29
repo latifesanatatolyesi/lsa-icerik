@@ -800,6 +800,10 @@
   {
    "slug": "akici-konusma-nasil-olur",
    "baslik": "Akıcı Konuşma Nasıl Olur? Takılmadan Konuşmanın 7 Yolu"
+  },
+  {
+   "slug": "toplantida-etkili-konusma",
+   "baslik": "Toplantıda Etkili Konuşma: Söz Alma ve Ses Rehberi"
   }
  ],
  "tiratlar": [
@@ -972,6 +976,7 @@
   "Sezuan'ın İyi İnsanı (Shen Te) | Shen Te | Bertolt Brecht",
   "Simavnalı Şeyh Bedreddin (Bedreddin) | Şeyh Bedreddin | Orhan Asena",
   "Size Nasıl Geliyorsa (Jaques) | Jaques | William Shakespeare",
+  "Size Nasıl Geliyorsa (Orlando) | Orlando | William Shakespeare",
   "Size Nasıl Geliyorsa (Phebe) | Phebe | William Shakespeare",
   "Size Nasıl Geliyorsa (Rosalind) | Rosalind | William Shakespeare",
   "Sonu İyi Biten İyidir | Helena | William Shakespeare",
@@ -1104,6 +1109,7 @@
   "Hân-ı Yağma | Tevfik Fikret",
   "Hürriyet Kasidesi (seçme beyitler) | Namık Kemal",
   "Hürriyete Doğru | Orhan Veli Kanık",
+  "Innisfree Göl Adası (The Lake Isle of Innisfree) | W. B. Yeats",
   "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
@@ -1171,6 +1177,7 @@
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Söz Ola Kese Savaşı | Yunus Emre",
+  "Süleymaniye'de Bayram Sabahı | Yahya Kemal Beyatlı",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
@@ -1269,7 +1276,9 @@
   "baharat",
   "bakkal",
   "baldız",
+  "bale",
   "balkon",
+  "balo",
   "banal",
   "barbar",
   "barbunya",
@@ -1546,6 +1555,7 @@
   "konkordato",
   "konkur",
   "kontralto",
+  "kontrol",
   "konuk",
   "konuşmak",
   "koreografi",
@@ -1790,6 +1800,9 @@
   "restoran",
   "robot",
   "rol",
+  "rota",
+  "rulo",
+  "rutin",
   "rüya",
   "sabır",
   "safir",
@@ -1887,6 +1900,7 @@
   "tirat",
   "tiyatro",
   "toksik",
+  "tornavida",
   "torun",
   "trajedi",
   "traktör",
@@ -1896,6 +1910,8 @@
   "tsunami",
   "tuluat",
   "tulumba",
+  "tur",
+  "turne",
   "turşu",
   "tuvalet",
   "tuğra",
@@ -1910,6 +1926,7 @@
   "ulema",
   "usta",
   "uşak",
+  "vantrilok",
   "varoş",
   "velet",
   "velvele",
@@ -2204,6 +2221,7 @@
   "sirca-hayvan-koleksiyonu-amanda",
   "sirca-hayvan-koleksiyonu-tom",
   "size-nasil-geliyorsa-jaques",
+  "size-nasil-geliyorsa-orlando",
   "size-nasil-geliyorsa-phebe",
   "size-nasil-geliyorsa-rosalind",
   "sonu-iyi-biten-iyidir-helena",
@@ -2365,7 +2383,9 @@
   "rota": {
    "kok": "rota (tekerlek)",
    "kelimeler": [
-    "rol"
+    "rol",
+    "kontrol",
+    "rulo"
    ]
   },
   "sophós": {
@@ -3969,6 +3989,34 @@
     "para",
     "parça"
    ]
+  },
+  "rumpere": {
+   "kok": "rumpere (kırmak)",
+   "kelimeler": [
+    "rota",
+    "rutin"
+   ]
+  },
+  "tornare": {
+   "kok": "tornare (tornada çevirmek)",
+   "kelimeler": [
+    "tur",
+    "turne",
+    "tornavida"
+   ]
+  },
+  "ballare": {
+   "kok": "ballare (dans etmek)",
+   "kelimeler": [
+    "bale",
+    "balo"
+   ]
+  },
+  "loqui": {
+   "kok": "loqui (konuşmak)",
+   "kelimeler": [
+    "vantrilok"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4030,6 +4078,7 @@
   "telefonda etkili konuşma",
   "tirat nasıl çalışılır",
   "tok ses",
+  "toplantıda etkili konuşma",
   "ulama nedir",
   "yabancı isimler nasıl okunur",
   "yer adlarında vurgu",
