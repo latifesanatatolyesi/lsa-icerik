@@ -1,0 +1,930 @@
+{
+ "tarih": "2026-12-30",
+ "ozet": "30 Aralık ilk paketi (2 yazı, 2 tirat, 4 şiir, 19 kelime). Yazılar: 'Ünlü Düşmesi Nedir? Kural, Örnek ve Okunuş' (Türkçe; rakip sayfalar (turkedebiyati.org, egitim.net.tr) okul düzeyinde kural ve örnek listesinde kalıyor, bu yazı düşme olan/olmayan kelime tablosu, 'koyunu/koynu' gibi tuzak çiftleri, konuşma dilindeki 'burda/geliyom' düşmeleri, ters hata ve 5 adımlı okuma egzersizi veriyor; dış kaynak TDK Güncel Türkçe Sözlük) ve 'Tez Savunması Nasıl Yapılır? 8 Adımda Hazırlık' (sunum ve iş iletişimi; rakip sayfalar genel slayt önerileri veriyor, bu yazı hikâye iskeleti, süre bölme, ezberlenecek açılış, ses/hız tablosu, jüri soru türleri ve üç adımlı cevap yöntemi, prova planı ve savunma günü listesi sunuyor; süre ve kurallar için enstitü yönergesine yönlendiriyor; dış kaynak YÖK). Tiratlar (telifsiz, LSA çevirisi; İngilizce metinler Gutenberg kaynaklı GitHub kopyasından): Titus Andronicus / Tamora (II.3) ve Verona'nın İki Beyefendisi / Proteus (II.6). Telifli tirat için Brecht 'Kafkas Tebeşir Dairesi' (Gruşe), Necati Cumalı ve Turgut Özakman oyunları arandı; tiradın sahnesi ya da Türkçe basım künyesi güvenilir biçimde doğrulanamadığı için bu pakete telifli tirat eklenmedi (bu yüzden tirat sayısı 2). Şiirler: Shakespeare Sone 55 (LSA çevirisi, tam metin), Köroğlu 'Benden Selam Olsun Bolu Beyi'ne' (turkedebiyati.org okunuşu, tam metin), Nâzım Hikmet 'Vasiyet' (27 Nisan 1953, künye) ve Robert Frost 'Stopping by Woods on a Snowy Evening' (The New Republic 1923, künye). Kelimeler (Etymonline ağırlıklı; ekoloji için Dictionary.com, akordeon patent tarihi için Wikipedia): yeni 'páthos' ailesi (sempati, empati, antipati), yeni 'Moûsa' ailesi (müzik, müze, mozaik), yeni 'bulla' ailesi (bilet, bülten), yeni 'oîkos' ailesi (ekonomi, ekoloji); sosis mevcut 'sal', akordeon mevcut 'cor' ailesine; ayrıca piyano, şovenizm, kriz, maraton (Pheidippides söylencesi ayrı tutuldu), virüs, bravo, kupon. Instagram listesinde sözlükte olmayan kelimelerin (kapara, kallavi, daniska vb.) kökenleri bu ortamda Nişanyan ve TDK açılamadığı için doğrulanamadı; videolu kelime yok. Not: nisanyansozluk.com ve sozluk.gov.tr bu ortamdan açılamadı; Türkçeye geçiş dilleri yaygın sözlük bilgisine göre yazıldı, kaynak alanlarında yalnız açılabilen sözlükler anıldı.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "unlu-dusmesi-nedir",
+   "title": "Ünlü Düşmesi Nedir? Kural, Örnek ve Okunuş",
+   "anahtar": "ünlü düşmesi",
+   "excerpt": "Ünlü düşmesi nedir? Kuralı, Türkçe ve Arapça kökenli örnekleri, düşme olmayan kelimeleri ve konuşmada doğru okunuşu egzersizlerle öğren.",
+   "body": "<p>Ünlü düşmesi, Türkçede iki heceli bazı kelimelere ünlüyle başlayan bir ek geldiğinde ikinci hecedeki dar ünlünün (ı, i, u, ü) söylenmeyip yazılmaması olayıdır: <em>ağız → ağzı</em>, <em>burun → burnu</em>, <em>şehir → şehri</em>. Kuralı bilmek yalnız yazım için değil, konuşma için de önemlidir; çünkü kulağımız bazen yazıda olmayan düşmeleri de yapar, bazen de yazıda olan düşmeyi unutur. Bu yazıda ünlü düşmesinin kuralını, istisnalarını ve özenli konuşmada nasıl okunacağını örnek cümleler ve egzersizlerle bulacaksın.</p>\n\n<h2>Ünlü düşmesi nedir? Kısa tanım</h2>\n<p>Ünlü düşmesi bir ses olayıdır. Kelime ek aldığında, kelimenin içindeki bir ünlü artık söylenmez. Bu düşme yazıya da yansır; yani \"ağızı\" değil, \"ağzı\" yazarız.</p>\n<p>Olayın mantığı söyleyiş kolaylığıdır. \"A-ğı-zı\" diye üç hece söylemek yerine dil, ortadaki dar ünlüyü atlayıp \"ağ-zı\" diye iki heceye iner. Türkçenin pek çok ses olayı gibi bu da ağzın en kısa yolu bulma eğiliminden doğar.</p>\n<p>Ders kitaplarında bu konu çoğu zaman \"hece düşmesi\" adıyla da geçer. Düşen şey aslında bir ünlüdür, ama ünlü düşünce bir hece de eksildiği için iki ad birlikte kullanılır.</p>\n\n<h2>Ünlü düşmesi kuralı: Hangi kelimelerde olur?</h2>\n<p>Kuralın temel biçimi şöyledir: <strong>İki heceli bazı kelimelere ünlüyle başlayan bir ek geldiğinde, ikinci hecedeki dar ünlü düşer.</strong> Bu tanımdaki üç koşulu ayrı ayrı akılda tutmak işini kolaylaştırır:</p>\n<ol>\n<li>Kelime genellikle iki hecelidir.</li>\n<li>Gelen ek ünlüyle başlar: -ı, -i, -a, -e, -ım, -ın gibi.</li>\n<li>Düşen ünlü ikinci hecededir ve dar ünlüdür.</li>\n</ol>\n<h3>Türkçe kökenli kelimelerde ünlü düşmesi</h3>\n<p>Beden adlarında ve akrabalık sözlerinde bu olay çok sık görülür:</p>\n<table>\n<tr><th>Kelime</th><th>Ekli hâli</th><th>Düşen ünlü</th></tr>\n<tr><td>ağız</td><td>ağzı, ağzım</td><td>ı</td></tr>\n<tr><td>burun</td><td>burnu, burnum</td><td>u</td></tr>\n<tr><td>alın</td><td>alnı, alnın</td><td>ı</td></tr>\n<tr><td>gönül</td><td>gönlü, gönlüm</td><td>ü</td></tr>\n<tr><td>oğul</td><td>oğlu, oğlum</td><td>u</td></tr>\n<tr><td>karın</td><td>karnı, karnım</td><td>ı</td></tr>\n<tr><td>boyun</td><td>boynu, boynum</td><td>u</td></tr>\n<tr><td>omuz</td><td>omzu, omzum</td><td>u</td></tr>\n</table>\n<h3>Arapça kökenli kelimelerde ünlü düşmesi</h3>\n<p>Arapçadan gelen ve iki ünsüz yan yana gelecek biçimde kurulmuş birçok kelime de aynı davranışı gösterir:</p>\n<ul>\n<li>akıl → aklı, isim → ismi, resim → resmi</li>\n<li>şehir → şehri, fikir → fikri, zihin → zihni</li>\n<li>vakit → vakti, sabır → sabrı, kayıt → kaydı</li>\n<li>hüküm → hükmü, metin → metni, nesil → nesli</li>\n</ul>\n<p>Bu kelimelerin çoğu Arapçada zaten iki ünsüzün yan yana geldiği bir biçime sahiptir; Türkçe kelimenin yalın hâlinde araya bir ünlü sokar, ek gelince bu ünlü yeniden çekilir. Bu yüzden \"akıl\" kelimesinde ünlü düşüyor gibi görünse de aslında kelime kendi özgün iskeletine döner.</p>\n\n<h2>Fiillerde, birleşik kelimelerde ve yardımcı fiillerle ünlü düşmesi</h2>\n<p>Ünlü düşmesi yalnız isimlerde görülmez. Fiil yapan bazı eklerle ve yardımcı fiillerle de karşımıza çıkar.</p>\n<h3>Fiillerde</h3>\n<ul>\n<li>devir- → devril-, ayır- → ayrıl-, çevir- → çevril-</li>\n<li>oyun + -a → oyna-, yumurta + -la → yumurtla-</li>\n</ul>\n<h3>Et- ve ol- yardımcı fiilleriyle</h3>\n<p>Arapça kökenli bir isim \"etmek\" ya da \"olmak\" ile birleşip tek kelime gibi yazıldığında düşme yazıya geçer:</p>\n<ul>\n<li>sabır + etmek → sabretmek</li>\n<li>kayıp + olmak → kaybolmak</li>\n<li>emir + etmek → emretmek</li>\n<li>keşif + etmek → keşfetmek</li>\n</ul>\n<h3>Birleşik kelimelerde</h3>\n<p>Bazı birleşik kelimelerde iki ünlü yan yana gelince biri düşer: <em>kahve + altı → kahvaltı</em>, <em>pazar + ertesi → pazartesi</em>, <em>cuma + ertesi → cumartesi</em>, <em>ne + için → niçin</em>. Bu kelimeler artık bu biçimleriyle yazılır; \"pazarertesi\" yazımı yanlıştır.</p>\n\n<h2>Ünlü düşmesi olmayan kelimeler: Sık yapılan hatalar</h2>\n<p>Kuralın en çok karıştırılan yanı, her iki heceli kelimede işlememesidir. Görünüşte aynı yapıda olan birçok kelime ek aldığında ünlüsünü korur:</p>\n<table>\n<tr><th>Doğru</th><th>Yanlış</th></tr>\n<tr><td>koyunu (hayvan)</td><td>koynu</td></tr>\n<tr><td>oyunu</td><td>oynu</td></tr>\n<tr><td>ölümü</td><td>ölmü</td></tr>\n<tr><td>kurulu</td><td>kurlu</td></tr>\n</table>\n<p>\"Koyun\" örneği özellikle öğreticidir. Hayvan adı olan <em>koyun</em> ek alınca <em>koyunu</em> olur; \"göğüs, bağır\" anlamındaki <em>koyun</em> ise <em>koynu</em> olur: \"Çocuğu koynuna aldı.\" Aynı yazılan iki kelimeyi ünlü düşmesi birbirinden ayırır.</p>\n<p>Bir başka ayrıntı: İsimlere gelen ek ünsüzle başlıyorsa düşme olmaz. \"Ağızdan\", \"burunlu\", \"gönülden\" biçimlerinde dar ünlü yerinde kalır. \"Yumurtla-\" gibi birkaç fiil bu genel eğilimin dışında kalır ve sözlükteki biçimleriyle öğrenilir.</p>\n<p>Bir kelimede ünlü düşüp düşmediğinden emin değilsen tahmin etme; <a href=\"https://sozluk.gov.tr/\">TDK Güncel Türkçe Sözlük</a> ve Yazım Kılavuzu, kelimenin ekli biçimini çoğu zaman madde başında gösterir. Kökenini merak ettiğin kelimeler için de <a href=\"sozluk.html\">LSA Sözlük'e</a> göz atabilirsin.</p>\n\n<h2>Konuşmada ünlü düşmesi: Yazıda olmayan düşmeler</h2>\n<p>Diksiyon açısından asıl ilginç olan burasıdır. Günlük konuşmada yazıda olmayan pek çok ünlü düşmesi yaparız:</p>\n<ul>\n<li>burada → \"burda\", nerede → \"nerde\", şurada → \"şurda\"</li>\n<li>geliyorum → \"geliyom\", yapıyorum → \"yapıyom\"</li>\n<li>oradan → \"ordan\", sonra → \"sora\"</li>\n</ul>\n<p>Bunlar konuşma dilinde son derece yaygındır ve arkadaş sohbetinde kimse bunları yanlış saymaz. Ama sunumda, sahnede, haber okurken ya da bir iş görüşmesinde fazla sık yapıldığında konuşma özensiz ve aceleci duyulur. Derslerde en sık gördüğümüz durum şudur: Kişi heyecanlanınca hızlanır, hızlanınca da bu düşmeler çoğalır. Sonuçta kelimeler birbirine yapışır.</p>\n<p>Bu yüzden diksiyon çalışmasında amaç, yazıdaki kurala uyan düşmeleri doğal biçimde yapmak, yazıda olmayan düşmeleri ise bilinçli olarak denetlemektir. Kelime sonlarını yutma alışkanlığın varsa <a href=\"yazi-kelimeleri-yutarak-konusmak.html\">kelimeleri yutarak konuşmak</a> yazımızdaki egzersizler bu konuyu tamamlar.</p>\n<h3>Ters hata: Düşmesi gereken ünlüyü korumak</h3>\n<p>Bazen de tersi olur. Özellikle \"doğru konuşacağım\" diye fazla dikkat eden kişi, düşmesi gereken ünlüyü söyler: \"ağızı\", \"şehiri\", \"resimi\". Bu da yanlıştır ve kulakta yapay duyulur. Doğru söyleyiş, yazıdaki biçimle aynıdır: \"ağzı\", \"şehri\", \"resmi\".</p>\n\n<h2>Şiirde ve sahnede ünlü düşmesi</h2>\n<p>Hece ölçüsüyle yazılmış şiirlerde şair, dizedeki hece sayısını tutturmak için bir ünlüyü düşürebilir ve bunu kesme işaretiyle gösterebilir. Halk şiirindeki \"Karac'oğlan\" yazımı bunun bilinen örneğidir. Böyle bir dizeyi okurken düşen ünlüyü geri getirme; şairin istediği ritim o düşmeyle kurulmuştur.</p>\n<p>Şiir okurken ünlü düşmesine yakın bir başka ses olayı da ulamadır: Ünsüzle biten kelime, ünlüyle başlayan kelimeye bağlanır. İkisi birlikte çalışıldığında şiir hem akıcı hem anlaşılır olur. Ayrıntılı bilgi için <a href=\"yazi-ulama-nedir.html\">ulama nedir</a> ve <a href=\"yazi-hece-olcusu-nasil-okunur.html\">hece ölçüsü nasıl okunur</a> yazılarımıza bakabilirsin.</p>\n<p>Sınav için şiir çalışıyorsan <a href=\"siir-bul.html\">şiir bulma aracımızla</a> hece ölçüsüyle yazılmış şiirleri seçip bu düşmeleri işaretleyerek prova edebilirsin.</p>\n\n<h2>Ünlü düşmesi egzersizi: 5 adımlı çalışma</h2>\n<p>Bu çalışmayı günde 5–10 dakika, yüksek sesle yap:</p>\n<ol>\n<li><strong>Çift okuma:</strong> Tablodaki kelimeleri önce yalın, sonra ekli hâliyle oku: \"ağız, ağzı; burun, burnu; gönül, gönlü\". Ekli hâlde iki heceyi net ve eşit uzunlukta söyle.</li>\n<li><strong>Cümle içinde:</strong> \"Oğlunun gönlü kırıldı.\" \"Şehrin kaydı tutuldu.\" \"Aklıma bir fikir geldi, fikrimi söyledim.\" Cümleyi yavaş oku, sonra normal hızda tekrarla.</li>\n<li><strong>Tuzak çiftleri:</strong> \"Koyunu ağıla, çocuğu koynuna aldı.\" \"Oyunu oynadık.\" Burada amaç, düşme olan ve olmayan biçimleri karıştırmamaktır.</li>\n<li><strong>Konuşma dili denetimi:</strong> \"Burada ne yapıyorsun? Nereden geliyorsun? Sonra konuşuruz.\" cümlelerini önce özenli biçimde, her heceyi duyurarak oku. Sonra aynı cümleleri kayda al ve hangi ünlüleri yuttuğunu dinle.</li>\n<li><strong>Metinle çalışma:</strong> Kısa bir paragraf seç, ünlü düşmesi olan kelimelerin altını çiz ve <a href=\"yazi-kalem-egzersizi-diksiyon.html\">kalem egzersizi</a> ile birlikte oku.</li>\n</ol>\n<p>Kendi kaydını dinlemekte zorlanıyorsan <a href=\"konusma-analizi.html\">konuşma analizi aracımız</a> hız ve duraklama alışkanlıklarını görmene yardım eder.</p>\n<p>Latife Sanat Atölyesi'nde <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimi</a>, ses olaylarını kuru kurallar olarak değil, konuşmanı daha anlaşılır ve etkili kılan araçlar olarak ele alır. Herkesin konuşma alışkanlığı farklıdır; bu yüzden her öğrenciye ayrı bir yol çizeriz. Eğitimler hakkında bilgi almak için <a href=\"kayit.html\">kayıt sayfasını</a> ziyaret edebilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Ünlü düşmesi nedir, kısaca nasıl tanımlanır?</h3>\n<p>İki heceli bazı kelimelere ünlüyle başlayan bir ek geldiğinde, ikinci hecedeki dar ünlünün düşmesidir. Örneğin \"ağız\" kelimesi \"-ı\" ekini alınca \"ağzı\", \"burun\" kelimesi \"burnu\" olur.</p>\n<h3>Ünlü düşmesi hangi ünlülerde olur?</h3>\n<p>Kural genellikle dar ünlülerde, yani ı, i, u, ü seslerinde işler. Birleşik kelimelerde ise \"kahvaltı\" ve \"pazartesi\" örneklerinde olduğu gibi geniş ünlüler de düşebilir.</p>\n<h3>Her iki heceli kelimede ünlü düşmesi olur mu?</h3>\n<p>Hayır. \"Oyun → oyunu\", \"koyun (hayvan) → koyunu\" gibi birçok kelimede ünlü korunur. Emin olmadığın kelimede sözlüğe bakmak en güvenli yoldur.</p>\n<h3>\"Burda\" demek yanlış mı?</h3>\n<p>Yazıda doğru biçim \"burada\"dır. Konuşma dilinde \"burda\" çok yaygındır; ama sunum, sahne ve haber okuma gibi özenli konuşma gerektiren durumlarda kelimeyi tam söylemek daha anlaşılır ve özenli duyulur.</p>\n<h3>Ünlü düşmesi ile ünlü daralması aynı şey mi?</h3>\n<p>Hayır. Ünlü düşmesinde ünlü tamamen kaybolur (ağız → ağzı). Ünlü daralmasında ise geniş ünlü daralır ama kaybolmaz (bekle- → bekliyor). İkisi ayrı ses olaylarıdır; daralmayı <a href=\"yazi-unlu-daralmasi-nedir.html\">ünlü daralması</a> yazımızda anlattık.</p>",
+   "kapak": "gorsel/unlu-dusmesi-nedir.jpg"
+  },
+  {
+   "slug": "tez-savunmasi-nasil-yapilir",
+   "title": "Tez Savunması Nasıl Yapılır? 8 Adımda Hazırlık",
+   "anahtar": "tez savunması nasıl yapılır",
+   "excerpt": "Tez savunması nasıl yapılır? Sunum planı, slayt, ses ve hız ayarı, jüri sorularına cevap ve savunma günü kontrol listesiyle 8 adımlık rehber.",
+   "body": "<p>Tez savunması nasıl yapılır sorusunun kısa cevabı şudur: Çalışmanı jürinin dinleyebileceği bir hikâyeye dönüştür, süreni önceden bölerek prova et ve soruları savunulacak saldırılar değil, açıklanacak merak noktaları olarak karşıla. İyi bir savunmada içerik kadar konuşma biçimi de belirleyicidir; sakin bir hız, net cümle sonları ve doğru yerde verilen bir es, aylarca süren emeğin dinleyiciye ulaşmasını sağlar. Bu yazıda tez savunmasına hazırlığı sunum planından ses ve nefes çalışmasına, jüri sorularından son gün kontrol listesine kadar sekiz adımda anlatıyoruz.</p>\n\n<h2>Tez savunması nedir, jüri ne bekler?</h2>\n<p>Tez savunması, yüksek lisans ya da doktora öğrencisinin çalışmasını bir jüri önünde sunduğu ve sorulara cevap verdiği sözlü sınavdır. Sınavın süresi, jürinin kaç kişiden oluştuğu, sunumun ne kadar olacağı ve değerlendirmenin nasıl yapılacağı üniversiteden üniversiteye değişir. Bu yüzden ilk iş, enstitünün güncel tez yazım ve savunma yönergesini okumak ve danışmanına sana ayrılan süreyi sormaktır. Lisansüstü eğitimle ilgili genel mevzuata <a href=\"https://www.yok.gov.tr/\">Yükseköğretim Kurulu'nun sitesinden</a> ulaşabilirsin; ayrıntılar ise her üniversitenin kendi yönetmeliğindedir.</p>\n<p>Biçim değişse de jürinin aradığı şey genellikle aynıdır:</p>\n<ul>\n<li>Araştırma sorusunu açıkça söyleyebiliyor musun?</li>\n<li>Neden bu yöntemi seçtiğini gerekçelendirebiliyor musun?</li>\n<li>Bulgularının neyi gösterdiğini ve neyi göstermediğini biliyor musun?</li>\n<li>Alanına ne kattığını kendi cümlelerinle anlatabiliyor musun?</li>\n</ul>\n<p>Yani savunma, tezin özetini okumak değildir. Tezi senin yazdığını, onu senin düşündüğünü ve sınırlarını da bildiğini gösterme anıdır.</p>\n\n<h2>1. Adım: Tez sunumunu bir hikâye gibi kur</h2>\n<p>Tez yüzlerce sayfadır; sunum ise birkaç on dakikalık bir konuşmadır. Her şeyi anlatmaya çalışan sunum hiçbir şeyi anlatamaz. Bunun yerine çalışmanı bir yolculuk olarak düşün:</p>\n<ol>\n<li><strong>Sorun:</strong> Hangi boşluğu ya da soruyu fark ettin?</li>\n<li><strong>Soru:</strong> Bu boşluktan hangi araştırma sorusu doğdu?</li>\n<li><strong>Yol:</strong> Hangi yöntemle, hangi veriyle ilerledin?</li>\n<li><strong>Bulgu:</strong> Ne buldun? En önemli iki üç sonucu seç.</li>\n<li><strong>Anlam:</strong> Bu sonuç neden önemli, alanına ne katıyor?</li>\n<li><strong>Sınır ve gelecek:</strong> Çalışmanın sınırları neler, sonraki adım ne olabilir?</li>\n</ol>\n<p>Bu iskelet, dinleyicinin seni takip etmesini kolaylaştırır. Genel sunum hazırlığının ayrıntılarını <a href=\"yazi-sunum-nasil-hazirlanir.html\">sunum nasıl hazırlanır</a> yazımızda adım adım anlattık; tez savunması bu genel yapının daha disiplinli bir hâlidir.</p>\n\n<h2>2. Adım: Süreyi böl ve slaytı sade tut</h2>\n<p>Sana ayrılan süreyi öğrendikten sonra onu bölümlere dağıt. Örneğin toplam sürenin kabaca onda birini girişe, en büyük payı yönteme ve bulgulara, son bölümü de sonuç ve katkıya ayırabilirsin. Kesin oranlar yoktur; önemli olan, bulgulara geldiğinde zamanın tükenmemesidir.</p>\n<h3>Slayt hazırlarken</h3>\n<ul>\n<li>Her slayta tek bir ana fikir koy.</li>\n<li>Slayttaki yazıyı okuma; slayt senin değil, dinleyicinin yardımcısıdır.</li>\n<li>Tabloları sadeleştir, önemli değeri vurgula.</li>\n<li>Kaynakçayı ve ayrıntılı tabloları ek slaytlara koy; soru gelirse açarsın.</li>\n</ul>\n<p>Derslerde en sık gördüğümüz hata, slaydı konuşmanın metni gibi kullanmaktır. Kişi ekrana döner, cümleleri oradan okur ve jüriyle göz teması kopar. Slayttaki kelimeyi değil, o kelimenin anlamını söyle.</p>\n\n<h2>3. Adım: Açılış cümlesini ezberle, gerisini ezberleme</h2>\n<p>Savunmanın ilk otuz saniyesi heyecanın en yüksek olduğu andır. Bu yüzden ilk iki cümleni kelimesi kelimesine hazırla: Kendini ve tezinin adını söyle, ardından araştırma sorusunu tek cümleyle ver. Örneğin:</p>\n<blockquote>\"Bu çalışmada şu soruyu sordum: … Bugün size bu soruyu nasıl araştırdığımı ve ne bulduğumu anlatacağım.\"</blockquote>\n<p>Açılıştan sonrası için metin ezberleme; anahtar kelimelerden oluşan bir akış yeterlidir. Ezberlenmiş metin bir kelime unutulunca dağılır, akışı bilen konuşma ise yolunu bulur. İlk cümlelerle ilgili daha fazla teknik için <a href=\"yazi-sunuma-nasil-baslanir.html\">sunuma nasıl başlanır</a> yazımıza bakabilirsin.</p>\n\n<h2>4. Adım: Sesini ve hızını ayarla</h2>\n<p>Tez savunmasında söylediklerin kadar nasıl söylediğin de jürinin seni algılayışını etkiler. Konuşmanın birkaç temel ayarı vardır:</p>\n<table>\n<tr><th>Sorun</th><th>Ne yapmalı?</th></tr>\n<tr><td>Heyecanla hızlanmak</td><td>Her bölümün başında bir nefes al; ilk cümleyi bilinçli olarak yavaş söyle.</td></tr>\n<tr><td>Cümle sonlarını yutmak</td><td>Cümlenin son kelimesini tam söyle, sesi düşürüp bitir; soru sorar gibi yükseltme.</td></tr>\n<tr><td>Monoton ses</td><td>Bulguları ve önemli sayıları vurgula; vurgudan sonra kısa bir es ver.</td></tr>\n<tr><td>Kısık, içe dönük ses</td><td>Sesi masaya değil odanın arka duvarına gönder; omuzları gevşet.</td></tr>\n<tr><td>\"Eee\", \"yani\" dolguları</td><td>Düşünürken susmaya izin ver; kısa sessizlik dolgu sözden daha güvenli duyulur.</td></tr>\n</table>\n<p>Özellikle sayılar ve terimler savunmada çok geçer. Yüzdeleri, tarihleri ve kısaltmaları nasıl okuyacağını önceden çalış; \"yüzde on iki virgül beş\" ile \"on iki buçuk yüzde\" arasında kararsız kalmak akışı bozar. Bu konuda <a href=\"yazi-sayilar-nasil-okunur.html\">sayılar nasıl okunur</a> yazımız işine yarar.</p>\n<h3>Nefes desteği</h3>\n<p>Uzun teknik cümleler nefesi tüketir. Cümleni bölmeyi öğren: Bir düşünce, bir nefes. Diyafram nefesi ve konuşurken nefes kontrolü üzerine yaptığımız çalışmalar, uzun bir sunumda sesin sonlara doğru zayıflamasını önler.</p>\n\n<h2>5. Adım: Beden dili ve jüriyle temas</h2>\n<p>Jüri karşısında ayakta mı oturarak mı sunum yapacağın kuruma göre değişir. Hangisi olursa olsun:</p>\n<ul>\n<li>Ayaklarını yere sağlam bas, ağırlığını iki ayağa eşit dağıt.</li>\n<li>Ellerini saklama; açıklama yaparken doğal biçimde kullan.</li>\n<li>Göz temasını tek bir jüri üyesine değil, sırayla herkese yay.</li>\n<li>Slayt değiştirirken konuşmayı kısaca durdur; ekrana dönüp konuşma.</li>\n</ul>\n<p>Beden dilinin ayrıntıları için <a href=\"yazi-sunumda-beden-dili.html\">sunumda beden dili</a> yazımızı okuyabilirsin.</p>\n\n<h2>6. Adım: Tez savunmasında sorulan sorulara hazırlan</h2>\n<p>Soru bölümü çoğu öğrencinin en çok korktuğu kısımdır. Oysa sorular, jürinin çalışmanla gerçekten ilgilendiğini gösterir. Sorular kuruma ve alana göre değişse de bazı soru türleri sık karşına çıkar:</p>\n<ul>\n<li><strong>Gerekçe soruları:</strong> \"Neden bu yöntemi seçtiniz?\" \"Örnekleminizi nasıl belirlediniz?\"</li>\n<li><strong>Sınır soruları:</strong> \"Bu sonuç genellenebilir mi?\" \"Çalışmanın zayıf yanı nedir?\"</li>\n<li><strong>Alan soruları:</strong> \"Bulgularınız şu çalışmayla nasıl karşılaştırılabilir?\"</li>\n<li><strong>Gelecek soruları:</strong> \"Bu çalışmayı yeniden yapsaydınız neyi değiştirirdiniz?\"</li>\n</ul>\n<h3>Cevap verirken üç adım</h3>\n<ol>\n<li><strong>Dinle ve bekle:</strong> Soruyu sonuna kadar dinle. Bir iki saniye düşünmek zayıflık değildir.</li>\n<li><strong>Soruyu netleştir:</strong> Emin değilsen \"Sorunuzu şöyle anladım…\" diye özetle.</li>\n<li><strong>Önce cevabı, sonra gerekçeyi söyle:</strong> Kısa bir cevap cümlesiyle başla, ardından gerekçeni ver.</li>\n</ol>\n<p>Bilmediğin bir şey sorulursa uydurma. \"Bu konuyu bu çalışmada ele almadım, ama şöyle bir yoldan bakılabilir\" demek dürüst ve akademik bir tavırdır. Soru cevap yönetimini <a href=\"yazi-sunumda-soru-cevap-bolumu-nasil-yonetilir.html\">sunumda soru cevap bölümü</a> yazımızda ayrıntılı anlattık.</p>\n\n<h2>7. Adım: Prova et, kaydet, dinle</h2>\n<p>Savunmayı en az üç kez baştan sona, yüksek sesle ve saat tutarak prova et:</p>\n<ol>\n<li><strong>İlk prova:</strong> Yalnız, süre ölçerek. Hangi bölüm uzuyor, gör.</li>\n<li><strong>İkinci prova:</strong> Ses kaydıyla. Hızını, dolgu sözlerini ve cümle sonlarını dinle.</li>\n<li><strong>Üçüncü prova:</strong> Bir arkadaşına ya da aile üyesine sun ve senden soru sormasını iste.</li>\n</ol>\n<p>Kayıt dinlemek çoğu kişiye zor gelir, çünkü kendi sesimizi kayıtta farklı duyarız. Kendi hızını ve duraklamalarını görmek istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> kullanabilirsin.</p>\n\n<h2>8. Adım: Savunma günü kontrol listesi</h2>\n<ul>\n<li>Sunum dosyasını en az iki ayrı yerde yanında bulundur.</li>\n<li>Salona erken git, bilgisayarı ve projeksiyonu dene.</li>\n<li>Su getir; sesin kuruduğunda küçük bir yudum iyi gelir.</li>\n<li>Girişten önce birkaç dakika nefes ve ses ısıtması yap: Uzun bir \"mmm\" ile başla, ardından birkaç tekerleme söyle.</li>\n<li>Tezin basılı ya da dijital bir kopyasını yanında tut; sayfa numarasıyla cevap vermek güven verir.</li>\n<li>Sunumun sonunda jüriye ve danışmanına kısaca teşekkür et; uzun bir kapanış konuşması gerekmez.</li>\n</ul>\n<p>Topluluk önünde konuşmak senin için genel olarak zorsa, savunmadan önce bu kaygıyı ayrıca çalışmak işini kolaylaştırır. Latife Sanat Atölyesi'nde <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimi</a>, nefes, ses, vurgu ve ifade çalışmalarıyla sunum ve sınav konuşmalarına hazırlanmanı destekler; her öğrenciye kendi ihtiyacına göre bir yol çizeriz. Bilgi almak için <a href=\"kayit.html\">kayıt sayfasına</a> göz atabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Tez savunması ne kadar sürer?</h3>\n<p>Süre üniversiteye, programa ve tezin düzeyine göre değişir. Sunum ve soru bölümünün süresini enstitünün güncel yönergesinden ve danışmanından öğrenmek en doğru yoldur; provalarını bu süreye göre yap.</p>\n<h3>Tez savunmasında heyecanı nasıl yenerim?</h3>\n<p>Heyecanı tamamen yok etmek gerekmez; amaç onu yönetmektir. Açılış cümleni ezberle, girişten önce nefes çalışması yap ve ilk cümleyi bilinçli olarak yavaş söyle. Bol prova, heyecanın en etkili ilacıdır.</p>\n<h3>Tez savunmasında slayt mı okunur, serbest mi konuşulur?</h3>\n<p>Slayt okunmaz. Slayt ana fikri ve görseli taşır; sen o fikri kendi cümlelerinle açıklarsın. Anahtar kelimelerle hazırlanmış bir akış, hem doğal hem güvenli bir konuşma sağlar.</p>\n<h3>Jüri bilmediğim bir şey sorarsa ne yapmalıyım?</h3>\n<p>Dürüst ol. Bu konuyu çalışmanda ele almadığını söyle, ardından konuya nasıl yaklaşılabileceğine dair kısa bir düşünce paylaş. Uydurma bir cevap, bilmediğini kabul etmekten çok daha fazla zarar verir.</p>\n<h3>Tez savunmasında nasıl giyinmeliyim?</h3>\n<p>Kurumun ve alanının alışılmış tarzına uygun, rahat hareket edebileceğin ve dikkati üstünden çekmeyecek kıyafetler seç. Önemli olan, jürinin dikkatinin senin söylediklerinde kalmasıdır.</p>",
+   "kapak": "gorsel/tez-savunmasi-nasil-yapilir.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Titus Andronicus (Tamora)",
+   "karakter": "Tamora, Gotların Kraliçesi",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Titus Andronicus, II. Perde, 3. Sahne; Tamora'nın “Have I not reason, think you, to look pale?” sözleriyle başlayan konuşması. Oyun ilk kez 1594'te quarto olarak basıldı, 1623'te First Folio'ya girdi. İngilizce metin, Project Gutenberg kaynaklı oyun metninin GitHub'daki kopyasıyla (martin-gorner/tensorflow-rnn-shakespeare deposundaki titusandronicus.txt) karşılaştırılmıştır; konuşma kesintisiz ve tam olarak çevrilmiştir. Çeviri dizeleri satır satır izler, ölçü korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Aaron'un tiradı da vardır.",
+   "baglam": "Roma imparatoru Saturninus'la evlenerek imparatoriçe olan Got kraliçesi Tamora, oğlunu kurban eden Titus'un ailesinden öç almak ister. Av sırasında ormanın ıssız bir köşesinde sevgilisi Aaron'la buluşur; Aaron ona o gün Titus'un kızı Lavinia ile kocası Bassianus'u yok etmeyi önerir. Tam o sırada Bassianus ve Lavinia çıkagelir, Tamora'yı Aaron'la gördükleri için onunla alay eder, olanları imparatora anlatacaklarını söylerler. Tamora'nın oğulları Demetrius ve Chiron girip annelerinin neden bu kadar solgun olduğunu sorar. Tamora'nın cevabı baştan sona bir yalandır: Oğullarını Bassianus'u öldürmeye kışkırtmak için başına gelmemiş bir saldırıyı anlatır.",
+   "ipucu": "Bu tiradın anahtarı, Tamora'nın yalan söylediğini senin bilmen ama sahnedeki oğullarının bilmemesidir. Korkmuş, kirletilmiş bir kadını oynamıyorsun; korkmuş, kirletilmiş bir kadın rolü yapan, ne istediğini çok iyi bilen bir kraliçeyi oynuyorsun. Vadinin betimlemesini, baykuşu, kuzguna, yılanlara ve kurbağalara uzanan listeyi bir korku masalı anlatır gibi büyüt: Her yeni yaratıkta sesin biraz daha yükselsin, tempo hızlansın. “Alçak zina düşkünü” ve “şehvetli Got” sözlerinde aşağılanmışlığı göster ama bu sözleri Bassianus ve Lavinia'nın yüzüne fırlatır gibi söyle. Son iki dize bir emirdir: Gözyaşı değil, buyruk. Sesi indir, yavaşla ve “bana evlat demeyin” cümlesini bir tehdit gibi bitir. Oğulların sahnede yoksa onları iki noktaya yerleştir ve ikisine ayrı ayrı bak.",
+   "metin": "<p>Solgun görünmek için sebebim yok mu sanıyorsunuz?<br>Bu ikisi beni kandırıp buraya, bu yere getirdiler:<br>Görüyorsunuz, çorak, lanetli bir vadi bu;<br>Ağaçlar, yaz olmasına rağmen, bitkin ve cılız,<br>Yosunla, uğursuz ökseotuyla sarılmış:<br>Burada güneş hiç parlamaz; burada hiçbir şey üremez,<br>Gece baykuşuyla ölüm getiren kuzgundan başka.<br>Bana bu iğrenç çukuru gösterdiklerinde<br>Dediler ki burada, gecenin ölü saatinde,<br>Bin şeytan, tıslayan bin yılan,<br>On bin şişkin kurbağa, bir o kadar kirpi<br>Öyle korkunç, öyle karmakarışık çığlıklar atarmış ki<br>Bunu duyan her ölümlü<br>Ya hemen çıldırır ya da birden ölürmüş.<br>Bu cehennemî masalı anlatır anlatmaz<br>Hemen ardından beni burada,<br>Kasvetli bir porsuk ağacının gövdesine bağlayacaklarını<br>Ve bu sefil ölüme bırakacaklarını söylediler.<br>Sonra bana alçak zina düşkünü,<br>Şehvetli Got dediler; bu anlamda<br>Bir kulağın duyabileceği en acı sözlerle andılar beni.<br>Siz bir mucize eseri gelmeseydiniz,<br>Bu intikamı benden çoktan almış olacaklardı.<br>Bunun öcünü alın, ananızın canını seviyorsanız,<br>Yoksa bundan böyle bana evlat demeyin.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Verona'nın İki Beyefendisi (Proteus)",
+   "karakter": "Proteus",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Two Gentlemen of Verona (Verona'nın İki Beyefendisi), II. Perde, 6. Sahne; Proteus'un tek başına sahnede olduğu ve sahnenin tamamını oluşturan konuşması (“To leave my Julia, shall I be forsworn” sözleriyle başlar). Oyun ilk kez 1623'te First Folio'da basıldı. İngilizce metin, Project Gutenberg kaynaklı oyun metninin GitHub'daki kopyasıyla (martin-gorner/tensorflow-rnn-shakespeare deposundaki twogentlemenofverona.txt) karşılaştırılmıştır; konuşma tam olarak çevrilmiştir. Aslında Proteus, Silvia'nın yanında Julia'nın dönemin ırksal bir benzetmesiyle karanlık bir yüz gibi göründüğünü söyler; çeviride bu dize anlamı koruyarak “sönük bir gölge” imgesiyle verilmiştir. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Julia ve Launce tiratları da vardır.",
+   "baglam": "Verona'lı iki yakın dost, Valentine ile Proteus, Milano Dükü'nün sarayında yeniden buluşmuştur. Proteus Verona'dan ayrılırken sevgilisi Julia'ya sadakat yemini etmiş, yüzük değiş tokuş etmiştir. Milano'da ise Valentine'in sevdiği, dükün kızı Silvia'yı görür ve ona ilk bakışta âşık olur. Bir önceki sahnede Valentine, ona güvenerek Silvia'yla o gece ip merdivenle kaçacaklarını anlatmıştır. Proteus tek başına kalır ve kararını verir.",
+   "ipucu": "Bu bir vicdan muhasebesi gibi başlar, bir komplo planıyla biter; tiradın bütün işi bu yolculuktur. İlk üç dizedeki “yeminimi bozmuş olacağım” tekrarını üç ayrı tartı gibi kur: Julia, Silvia, Valentine. Her tekrarda yük biraz daha artsın. Yıldız ve güneş karşılaştırmasında Proteus kendini ikna etmeye başlar; burada sesine bir hafiflik, neredeyse bir sevinç girebilir. “Yazıklar olsun, saygısız dil!” dizesi kendine verdiği bir tokattır; dur, sonra yeniden başla. Ortadaki kaybetme ve bulma oyununu bir hesap gibi oyna, kelimeleri tart. “Valentine'e biraz ihanet etmeden” dizesinden sonra karar verilmiştir: Tempo hızlanır, cümleler kısalır, plan adım adım açılır. Son iki dizeyi seyirciye sırrını açan biri gibi söyle; Proteus'u bir kötü adam olarak değil, kendi bencilliğini haklı çıkarmaya çalışan genç bir âşık olarak oyna.",
+   "metin": "<p>Julia'yı bırakırsam yeminimi bozmuş olacağım;<br>Güzel Silvia'yı seversem yeminimi bozmuş olacağım;<br>Dostuma ihanet edersem, bir kez daha yeminimi bozmuş olacağım.<br>Bana ilk yeminimi ettiren o güç,<br>Şimdi beni bu üç katlı yalan yemine sürüklüyor:<br>Aşk yemin ettirdi bana, aşk şimdi yeminimi bozduruyor.<br>Ey kulağıma tatlı tatlı fısıldayan Aşk, eğer sen günah işlediysen,<br>Öğret bana, senin baştan çıkardığın kuluna, bunu nasıl bağışlatayım!<br>Önce göz kırpan bir yıldıza tapıyordum,<br>Ama şimdi gökteki bir güneşe tapıyorum.<br>Düşünmeden edilen yeminler düşünülerek bozulabilir;<br>Kötüyü iyiyle değiştirmeyi aklına öğretecek<br>Kararlı bir iradesi olmayan, akıldan yoksundur.<br>Yazıklar olsun, saygısız dil! Ona kötü demek,<br>Ki sen onun üstünlüğünü nice kez<br>Ruhu bağlayan yirmi bin yeminle övdün.<br>Sevmekten vazgeçemiyorum, ama yine de vazgeçiyorum;<br>Yalnız sevmem gereken yerde sevmekten vazgeçiyorum.<br>Julia'yı kaybediyorum, Valentine'i kaybediyorum:<br>Onları tutarsam kendimi kaybetmem gerek;<br>Onları kaybedersem, kaybımla şunları bulurum:<br>Valentine yerine kendimi, Julia yerine Silvia'yı.<br>Ben kendime bir dosttan daha değerliyim,<br>Çünkü aşk her zaman en çok kendini değerli bilir;<br>Ve Silvia (tanık olsun onu güzel yaratan gökler!)<br>Julia'yı yanında sönük bir gölgeye çeviriyor.<br>Julia'nın yaşadığını unutacağım,<br>Ona olan aşkımın öldüğünü hatırlayarak;<br>Ve Valentine'i bir düşman sayacağım,<br>Gözümü daha tatlı bir dost olarak Silvia'ya dikerek.<br>Valentine'e biraz ihanet etmeden<br>Artık kendime sadık kalamam.<br>Bu gece o, ipten bir merdivenle<br>Göklerden inmiş Silvia'nın penceresine tırmanmayı düşünüyor;<br>Sırdaşı da benim, onun rakibi.<br>Şimdi hemen babasına haber vereceğim<br>Kılık değiştirip kaçmayı tasarladıklarını;<br>O da öfkeye kapılıp Valentine'i sürgün edecek,<br>Çünkü kızını Thurio'yla evlendirmek istiyor.<br>Ama Valentine gidince, kurnaz bir oyunla<br>O ahmak Thurio'nun ağır aksak işini hemen bozarım.<br>Aşk, bana kanat ver ki niyetim hızlansın,<br>Bu tuzağı kurmam için bana akıl verdiğin gibi!</p>",
+   "_yazar_olum": 1616
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Sone 55 (Ne mermer ne de prenslerin yaldızlı anıtları)",
+   "sair": "William Shakespeare",
+   "yil": "1609 (Shake-speares Sonnets)",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Coşkulu",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Sonnet 55 (“Not marble, nor the gilded monuments” dizesiyle başlar). Soneler ilk kez 1609'da Thomas Thorpe tarafından Shake-speares Sonnets adıyla basıldı. İngilizce metin, Project Gutenberg kaynaklı sone metninin GitHub'daki kopyasıyla (martin-gorner/tensorflow-rnn-shakespeare deposundaki sonnets.txt) karşılaştırılmıştır. Çeviri on dört dizeyi ve son beyitteki dönüşü korur; ölçü ve uyak korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede şairin başka soneleri de vardır.",
+   "ipucu": "Bu sone, şiirin taştan ve tunçtan daha kalıcı olduğunu ilan eden bir meydan okumadır; o yüzden alçakgönüllü değil, emin bir sesle başla. İlk dörtlükte “mermer”, “anıt” ve “taş” sözcüklerine ağırlık ver, “süpürülmemiş taş” ve “kaba zaman” sözlerinde küçümseme duyulsun. İkinci dörtlük bir yıkım tablosudur: Savaşı, devrilen heykelleri ve ateşi hızlanan bir tempoyla ver, ama “canlı kaydını” sözünde yavaşla, çünkü şiirin bütün iddiası bu iki kelimededir. Üçüncü dörtlükte ses yeniden genişler, gelecek kuşaklara uzanır. Son beyitten önce kısa bir es ver; son iki dizeyi coşkuyla değil, sıcak ve kesin bir sesle, karşındaki tek bir kişiye söyler gibi bitir.",
+   "sozluk": "Mars = Roma mitolojisinde savaş tanrısı\nmahşer (kıyamet) günü = dinî inanışta ölülerin dirilip yargılanacağı gün",
+   "metin": "Ne mermer ne de prenslerin yaldızlı anıtları\nBu güçlü dizeden daha uzun yaşayacak;\nSen bu satırlarda, kaba zamanın kirlettiği\nSüpürülmemiş taştan çok daha parlak ışıldayacaksın.\nYıkıcı savaş heykelleri devirdiğinde,\nKargaşalar taş ustalarının eserini kökünden söktüğünde,\nNe Mars'ın kılıcı ne savaşın hızlı ateşi yakabilecek\nSenin anının bu canlı kaydını.\nÖlüme ve her şeyi unutturan düşmanlığa karşı\nYürüyüp gideceksin; övgün hep yer bulacak\nBu dünyayı kıyamet gününe dek eskitecek\nBütün gelecek kuşakların gözlerinde bile.\nÖyleyse, sen kendin dirilinceye dek, o mahşer gününe kadar,\nBu dizelerde yaşarsın, bir de âşıkların gözlerinde.",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Benden Selam Olsun Bolu Beyi'ne",
+   "sair": "Köroğlu",
+   "yil": "16. yüzyıl (halk ağzında yaşayan koşma)",
+   "donem": "Halk şiiri",
+   "tema": "Umut ve direnç",
+   "ton": "Epik",
+   "sure": "Kısa",
+   "bicim": "Halk nazmı (koşma, semai)",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "",
+   "kaynak": "Köroğlu'na mal edilen koşma; 11'li hece ölçüsüyle (6+5) yazılmış üç dörtlüktür ve son dörtlükte şairin adı geçer. Köroğlu, Kültür ve Turizm Bakanlığı'nın tanıtım sayfasında 16. yüzyıl halk şairi olarak anılan, adı aynı zamanda Türk dünyasının yaygın Köroğlu destanının kahramanına verilmiş bir halk şairidir; kesin doğum ve ölüm tarihleri bilinmez. Halk ağzında yaşayan şiirlerde olduğu gibi bu koşmanın da farklı okunuşları vardır; buradaki metin Türk Edebiyatı (turkedebiyati.org) Köroğlu sayfasındaki okunuşa göre verilmiştir (ör. “bölük bölük”, “tüfenk icad oldu”). Eser yüzyıllar önce ortaya çıktığı için telifsizdir; _yazar_olum alanındaki yıl yalnız telif denetimi için yaklaşık bir değerdir.",
+   "ipucu": "Bu şiir bir meydan okumadır: Köroğlu, karşısındaki Bolu Beyi'ne selam yollar ama bu selam bir savaş çağrısıdır. İlk dizeyi geniş ve gür bir sesle, uzaktaki birine seslenir gibi aç; “yaslanmalıdır” ve “seslenmelidir” sözlerindeki -malıdır kalıbını buyurgan ve kendinden emin söyle. Ok gıcırtısı ve kalkan sesi dizesinde ünsüzleri net çıkar, dağların yankısını sesinle büyüt. İkinci dörtlük şiirin acı noktasıdır: “Tüfenk icad oldu mertlik bozuldu” dizesi bir yakınma, bir yastır; burada tempoyu düşür, sesi biraz kıs ve “eğri kılıç kında paslanmalıdır” dizesini bir hayal kırıklığıyla bitir. Son dörtlükte Köroğlu yeniden ayağa kalkar: Ses ve hız artar, son dizeyi destan anlatan bir âşık gibi yüksek ve kararlı bitir. Hece ölçüsünde altıncı heceden sonraki durağı hisset ama dizeyi orada kırma.",
+   "sozluk": "seda = ses, yankı\ntüfenk = tüfek (eski söyleyiş)\nicad olmak = icat edilmek, bulunmak\nmertlik = yiğitlik, cesaret ve dürüstlük\nkın = kılıcın konduğu kılıf\nşan = ün, şeref\ner meydanı = savaş alanı; yiğitlerin sınandığı yer\nKırat = Köroğlu'nun destanlardaki ünlü atı\nşalvar = bolca dikilmiş, paçaları büzgülü geleneksel pantolon",
+   "metin": "Benden selam olsun Bolu Beyi'ne\nÇıkıp şu dağlara yaslanmalıdır\nOk gıcırtısından kalkan sesinden\nDağlar seda verip seslenmelidir\n\nDüşman geldi bölük bölük dizildi\nAlnımıza kara yazı yazıldı\nTüfenk icad oldu mertlik bozuldu\nEğri kılıç kında paslanmalıdır\n\nKöroğlu düşer mi hele şanından\nÇoğunu ayırır er meydanından\nKırat köpüğünden düşman kanından\nÇevrem dolup şalvar ıslanmalıdır",
+   "_yazar_olum": 1600
+  },
+  {
+   "ad": "Vasiyet",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "1953 (27 Nisan 1953, Moskova, Barviha)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Gurbet ve özlem",
+   "ton": "Hüzünlü",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet Ran, “Vasiyet” (“Yoldaşlar” hitabıyla başlar). Şiirin altında 27 Nisan 1953, Moskova, Barviha Hastanesi kaydı bulunur (Marxists Internet Archive'daki İngilizce çevirinin künyesi: “Last Will and Testament”). nazimhikmet.org.tr sitesinin şairin yurt dışı dönemi şiirlerini anlatan sayfası, “Vasiyet”i “Ceviz Ağacı” ve “Mavi Liman” ile birlikte yurt özlemini işleyen başarılı şiirleri arasında sayar. Şiir, şairin bütün şiirlerini toplayan basımlarda yer alır; çalışırken cilt ve sayfa için elindeki toplu şiirler baskısına bak. Nâzım Hikmet 1963'te öldüğü için şiir telif koruması altındadır; buraya alıntı konmamıştır.",
+   "ipucu": "Şiir, ölümünü yurdundan uzakta bekleyen bir şairin yoldaşlarına bıraktığı son istektir; ama bir ağıt değil, sakin ve açık bir vasiyettir. Hitabı kalabalık bir salona değil, yatağının başında duran birkaç dosta söyler gibi kur. Gömülmek istediği Anadolu köyünü, yanında yatacağı insanları ve mezarının üstünden geçecek yeni hayatı anlatırken sesin hüzünle umut arasında gidip gelsin; özlemi ağlamaklı bir tonla değil, gözlerinin önünde canlandırdığı somut resimlerle ver. Şiirdeki insan adlarına ve köy hayatına dair ayrıntılara birer küçük es bırak. Şiirin sonunda istediği sade işaret, bütün şiirin en yalın ve en güçlü yeridir: Sesi alçalt, tempoyu düşür ve son sözden sonra sessizliği birkaç saniye koru.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  },
+  {
+   "ad": "Karlı Bir Akşam Ormanın Kıyısında Dururken (Stopping by Woods on a Snowy Evening)",
+   "sair": "Robert Frost",
+   "yil": "1923 (The New Republic, 7 Mart 1923; New Hampshire)",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Oyunculuk seçmesi, Okul gösterisi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Robert Frost, “Stopping by Woods on a Snowy Evening”. Şiir ilk kez 7 Mart 1923'te The New Republic dergisinde yayımlandı (History.com, This Day in History), ardından şairin aynı yıl çıkan ve 1924 Pulitzer Şiir Ödülü'nü kazanan New Hampshire kitabına girdi. Dört dörtlükten oluşur; dizeler dört vurgulu ölçüyle yazılmıştır ve her dörtlüğün uyaksız kalan dizesi bir sonraki dörtlüğün uyağını hazırlar; son dörtlükte aynı uyak sürer ve son dize tekrarlanır. Şiirin Türkçeye farklı çevirileri vardır; çalışacağın çeviriyi bir yayınevi basımından seç. Frost 1963'te öldüğü için Türkiye'de şiir ve çevirileri telif koruması altındadır; buraya alıntı konmamıştır.",
+   "ipucu": "Şiir, karlı bir akşam atıyla yolda giden birinin bir ormanın kıyısında kısa bir süre durup karın yağışını seyretmesini anlatır; olay neredeyse yoktur, bütün şiir o durmanın içindedir. Bu yüzden acele etme: Tempoyu yavaş, sesi yumuşak tut, ama uyutucu bir tekdüzeliğe düşme. At, sahibinin neden durduğunu anlamaz; bu küçük gülümsemeyi ikinci ve üçüncü dörtlükte sesine yansıt. Son dörtlükte ormanın çekiciliği ile tutulması gereken sözler arasındaki gerilimi hissettir. Tekrarlanan son dizeyi iki kez aynı biçimde okuma: İlki yolculuğa dönüş kararıdır, ikincisi daha derin, daha yorgun bir düşünce gibi, alçak sesle ve yavaşlayarak söylenir.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "sempati",
+   "h": "sem·pa·ti",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Duygu ve karakter",
+   "kok": "páthos (duygu, acı çekme)",
+   "aile": "páthos",
+   "video": "",
+   "a": "Birine karşı duyulan yakınlık, sıcaklık ve beğeni; bir kişinin başkalarında uyandırdığı hoş duygu.",
+   "o": "Fransızca sympathie kelimesinden gelir; bu da Yunanca syn “birlikte” ve páthos “duygu, acı” sözlerinden kurulmuş sympátheia “birlikte duyma” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "páthos “duygu, acı, başa gelen şey”"
+    ],
+    [
+     "Yunanca",
+     "sympátheia “birlikte duyma, duygu ortaklığı”"
+    ],
+    [
+     "Geç Latince",
+     "sympathia “duygu ortaklığı”"
+    ],
+    [
+     "Fransızca",
+     "sympathie “yakınlık”"
+    ],
+    [
+     "Türkçe",
+     "sempati"
+    ]
+   ],
+   "hikaye": "<p>Bugün <strong>sempati</strong> deyince güler yüzlü, sevimli birini düşünürüz. Kelimenin ilk anlamı ise çok daha gizemlidir. Online Etymology Dictionary, kelimenin İngilizcede 16. yüzyılın sonunda önce “şeyler arasındaki yakınlık, uyum” anlamında kullanıldığını yazar: beden ile ruh arasındaki ya da insanla giysisi arasındaki bağ gibi.</p><p>Orta Çağ ve sonrasında bu söz, uzaktaki iki şeyin birbirini gizli bir güçle etkilediği inancını da anlatıyordu. Etymonline, yaranın kanına bulanmış bir beze sürülen ilacın yarayı iyileştireceği inancından söz eder. “Birlikte duymak” fikri, önce nesneler arasında bir bağ olarak düşünülmüştür.</p><p>Kelimenin kökündeki <em>páthos</em> “duygu” olduğu kadar “acı çekmek” anlamındadır. Yani sempati, harfiyen “birlikte acı çekmek”tir. Aynı kökten <em>empati</em> ve <em>antipati</em> de doğar; üçü, birine karşı nasıl duyduğumuzu anlatan küçük bir aile kurar.</p>",
+   "d": "Yeni öğretmene karşı sempati duydum. Sahneye çıkar çıkmaz seyircinin sempatisini kazandı. “Sempatik” sıfatı da aynı kelimeden türemiştir.",
+   "yanlis": "",
+   "akraba": [
+    "empati",
+    "antipati",
+    "sempatik",
+    "patetik"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “sympathy” maddesi (Fransızca sympathie, Geç Latince sympathia, Yunanca sympatheia < syn + pathos; 1580'lerde “şeyler arasındaki yakınlık” anlamı)."
+  },
+  {
+   "k": "empati",
+   "h": "em·pa·ti",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Duygu ve karakter",
+   "kok": "páthos (duygu, acı çekme)",
+   "aile": "páthos",
+   "video": "",
+   "a": "Kendini karşındakinin yerine koyarak onun duygularını ve düşüncelerini anlayabilme.",
+   "o": "Batı dillerine 20. yüzyılın başında Almanca Einfühlung “içine duyma” kavramının karşılığı olarak girmiş, Yunanca en “içinde” ve páthos “duygu” sözlerinden kurulmuştur; Türkçeye Fransızca empathie yoluyla geçmiştir.",
+   "zincir": [
+    [
+     "Yunanca",
+     "páthos “duygu”"
+    ],
+    [
+     "Yunanca",
+     "empátheia “tutku, duygu durumu”"
+    ],
+    [
+     "Almanca",
+     "Einfühlung “içine duyma” (estetik terimi, 19. yüzyıl)"
+    ],
+    [
+     "İngilizce",
+     "empathy (1908)"
+    ],
+    [
+     "Fransızca",
+     "empathie"
+    ],
+    [
+     "Türkçe",
+     "empati"
+    ]
+   ],
+   "hikaye": "<p><strong>Empati</strong> bize çok eski bir kelime gibi gelir, oysa yaşı yüz yılı biraz geçer. Online Etymology Dictionary, İngilizce <em>empathy</em> kelimesinin 1908'de Almanca <em>Einfühlung</em> “içine duyma” kavramının karşılığı olarak kullanılmaya başlandığını yazar.</p><p>Şaşırtıcı olan, kelimenin psikolojiden değil sanattan doğmasıdır. Alman estetiğinde <em>Einfühlung</em>, bir resme ya da heykele bakan kişinin kendi duygusunu o esere yansıtmasını anlatıyordu: Bir sanat eserini anlamak, onun içine girip onu içeriden duymaktı. Etymonline, terimi 1909'da psikoloji derslerinde kullananlar arasında Edward Bradford Titchener'ı anar.</p><p>Kelime Yunanca <em>en</em> “içinde” ve <em>páthos</em> “duygu” sözleriyle kurulmuştur. Böylece aynı aileden üç kardeş ortaya çıkar: <em>sempati</em> birlikte duymak, <em>empati</em> içine girerek duymak, <em>antipati</em> karşıt duymaktır. Oyuncular için empati, karakteri yargılamadan anlamanın ilk adımıdır.</p>",
+   "d": "İyi bir dinleyici empati kurmayı bilir. Karakterini oynamadan önce ona karşı empati geliştirmeye çalış. Sıfatı “empatik” olarak kullanılır.",
+   "yanlis": "Empati, sempatiyle karıştırılmamalıdır: Sempati birinden hoşlanmak, empati ise onun yerine kendini koyabilmektir.",
+   "akraba": [
+    "sempati",
+    "antipati",
+    "empatik"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “empathy” maddesi (1908, Almanca Einfühlung karşılığı; Yunanca empatheia < en + pathos; Titchener 1909)."
+  },
+  {
+   "k": "antipati",
+   "h": "an·ti·pa·ti",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Duygu ve karakter",
+   "kok": "páthos (duygu, acı çekme)",
+   "aile": "páthos",
+   "video": "",
+   "a": "Birine ya da bir şeye karşı duyulan, çoğu zaman nedeni açıkça bilinmeyen soğukluk ve hoşlanmama.",
+   "o": "Fransızca antipathie kelimesinden gelir; bu da Yunanca antí “karşı” ve páthos “duygu” sözlerinden kurulmuş antipátheia kelimesine dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "páthos “duygu, acı”"
+    ],
+    [
+     "Yunanca",
+     "antipathḗs “karşıt duygulu”"
+    ],
+    [
+     "Yunanca",
+     "antipátheia “karşıt duygu”"
+    ],
+    [
+     "Latince",
+     "antipathia"
+    ],
+    [
+     "Fransızca",
+     "antipathie"
+    ],
+    [
+     "Türkçe",
+     "antipati"
+    ]
+   ],
+   "hikaye": "<p><strong>Antipati</strong>, sempatinin tam karşısında durur. Online Etymology Dictionary'ye göre kelime İngilizcede 1600 dolaylarında “doğal hoşlanmazlık, tiksinti” anlamıyla görülür ve Yunanca <em>antipátheia</em> sözüne dayanır: <em>antí</em> “karşı” ve <em>páthos</em> “duygu, acı çekme”.</p><p>Yunancadaki sıfat <em>antipathḗs</em> yalnız “karşıt duygulu” demek değildi; Etymonline'ın aktardığına göre “bir acıya karşılık veren” anlamına da gelebiliyordu. Kelimenin içinde iki doğa arasındaki uyumsuzluk fikri vardır. Etymonline'ın alıntıladığı 1826 tarihli bir yazı, kelimenin aslında bir kişinin ötekinden nefret etmesini değil, iki yapı arasındaki karşıtlığı anlattığını savunur.</p><p>Gündelik dilde antipati, çoğu zaman nedenini söyleyemediğimiz bir soğukluktur. Sahnede bu duygu çok işe yarar: Seyircinin bir karaktere antipati duyması, yazarın ve oyuncunun bilerek kurduğu bir etki olabilir.</p>",
+   "d": "İlk görüşte ona karşı bir antipati duydu. Kötü karakteri öyle iyi oynadı ki seyirci antipatisini saklayamadı. Sıfatı “antipatik”tir.",
+   "yanlis": "",
+   "akraba": [
+    "sempati",
+    "empati",
+    "antipatik"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “antipathy” maddesi (1600 dolayı, Latince antipathia, Yunanca antipatheia < antipathēs < anti + pathein)."
+  },
+  {
+   "k": "müzik",
+   "h": "mü·zik",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "Moûsa (Musa, ilham perisi)",
+   "aile": "Moûsa",
+   "video": "",
+   "a": "Duygu ve düşünceleri seslerin uyumu, ritmi ve ezgisiyle anlatma sanatı; bu sanatla ortaya konan eser.",
+   "o": "Fransızca musique kelimesinden gelir; bu da Latince musica yoluyla Yunanca mousikḗ (tékhnē) “Musalara ait sanat” sözüne, yani ilham perileri Musaların adına dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "Moûsa “Musa, ilham perisi; şarkı”"
+    ],
+    [
+     "Yunanca",
+     "mousikḗ (tékhnē) “Musaların sanatı”"
+    ],
+    [
+     "Latince",
+     "musica “müzik sanatı (şiiri de kapsar)”"
+    ],
+    [
+     "Fransızca",
+     "musique"
+    ],
+    [
+     "Türkçe",
+     "müzik"
+    ]
+   ],
+   "hikaye": "<p><strong>Müzik</strong> kelimesinin içinde dokuz kız kardeş saklıdır. Antik Yunan mitolojisinde Zeus ile hafıza tanrıçası Mnemosyne'nin kızları olan Musalar, sanatların koruyucusuydu: Biri destan şiirinin, biri tragedyanın, biri komedyanın, biri dansın, biri de flütle çalınan müziğin perisiydi.</p><p>Online Etymology Dictionary, Latince <em>musica</em> kelimesinin Yunanca <em>mousikḗ (tékhnē)</em> “Musaların sanatı” sözünden geldiğini yazar. Şaşırtıcı olan, bu sözün klasik Yunancada yalnız sesleri değil, Musaların koruduğu bütün sanatları, özellikle müzikle şiiri birlikte anlatmasıdır. Latincede de <em>musica</em> şiiri kapsıyordu.</p><p>Yani eski Yunanlar için müzik ile şiir ayrı şeyler değildi; şiir söylenir, müzik sözle birlikte yaşardı. Bir dizeyi okurken ritmini ve ezgisini duymak bu yüzden diksiyonun da temelidir. Aynı aileden <em>müze</em> ve <em>mozaik</em> de Musaların adını taşır.</p>",
+   "d": "Akşamları klasik müzik dinler. Bu şiirin kendine özgü bir müziği var. Oyunun müziklerini genç bir besteci yaptı.",
+   "yanlis": "Eski metinlerde aynı kökten gelen “musiki” kelimesi de görülür; ikisi aynı Yunanca sözün farklı yollardan gelmiş biçimleridir.",
+   "akraba": [
+    "müze",
+    "mozaik",
+    "musiki"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “music” maddesi (Eski Fransızca musique, Latince musica, Yunanca mousikē (technē) < mousikos < Mousa; klasik Yunancada Musaların koruduğu her sanat, özellikle müzik ve lirik şiir)."
+  },
+  {
+   "k": "müze",
+   "h": "mü·ze",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "Moûsa (Musa, ilham perisi)",
+   "aile": "Moûsa",
+   "video": "",
+   "a": "Sanat, bilim ve tarih açısından değerli eserlerin korunup sergilendiği yer.",
+   "o": "Fransızca musée kelimesinden gelir; bu da Latince museum yoluyla Yunanca mouseîon “Musaların tapınağı; çalışma ve öğrenim yeri” sözüne dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "Moûsa “Musa, ilham perisi”"
+    ],
+    [
+     "Yunanca",
+     "mouseîon “Musaların tapınağı; okul, kütüphane”"
+    ],
+    [
+     "Latince",
+     "museum “kütüphane, çalışma yeri”"
+    ],
+    [
+     "Fransızca",
+     "musée"
+    ],
+    [
+     "Türkçe",
+     "müze"
+    ]
+   ],
+   "hikaye": "<p>Bugün <strong>müze</strong> deyince camekânlar, heykeller ve sessiz salonlar gelir aklımıza. Kelimenin ilk anlamı ise bir tapınaktır. Online Etymology Dictionary, Yunanca <em>mouseîon</em> kelimesinin önce “Musaların tapınağı, kutsal yeri” anlamına geldiğini, sonra “çalışma yeri, kütüphane, sanat ve şiir okulu” anlamını kazandığını yazar.</p><p>Etymonline'a göre kelime İngilizcede ilk kez 1610'larda İskenderiye'deki ünlü bilim ve öğrenim kurumunu anlatmak için kullanıldı. 1640'larda bilim insanlarının çalıştığı kütüphaneler için, 1680'lerde ise bugünkü anlamıyla, sanat ve bilim eserlerinin korunup sergilendiği yapılar için kullanılmaya başlandı.</p><p>Yani ilk müzeler bakılacak değil, düşünülecek yerlerdi: İlham perilerinin koruduğu, insanların okuyup tartıştığı mekânlar. Bir müzeye girdiğinde aslında bir ilham tapınağına girmiş olursun.</p>",
+   "d": "Hafta sonu bir resim müzesi gezdik. Bu konak bugün müze olarak kullanılıyor. Müzede fotoğraf çekmek yasak olabilir.",
+   "yanlis": "",
+   "akraba": [
+    "müzik",
+    "mozaik"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “museum” maddesi (1610'lar, İskenderiye'deki üniversite binası; Latince museum, Yunanca mouseion “Musaların yeri”; 1680'lerde bugünkü anlamı)."
+  },
+  {
+   "k": "mozaik",
+   "h": "mo·za·ik",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Moûsa (Musa, ilham perisi)",
+   "aile": "Moûsa",
+   "video": "",
+   "a": "Renkli taş, cam ya da seramik parçalarının yan yana dizilmesiyle yapılan süsleme ve resim; mecazen farklı öğelerden oluşan bütün.",
+   "o": "Fransızca mosaïque kelimesinden gelir; bu da İtalyanca mosaico yoluyla Orta Çağ Latincesinde musaicum “Musaların işi” sözüne, yani Musaların adına dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "Musa “ilham perisi” (Yunanca Moûsa'dan)"
+    ],
+    [
+     "Latince",
+     "musaicus “Musalara ait”"
+    ],
+    [
+     "Orta Çağ Latincesi",
+     "musaicum “mozaik işi, Musaların işi”"
+    ],
+    [
+     "İtalyanca",
+     "mosaico"
+    ],
+    [
+     "Fransızca",
+     "mosaïque"
+    ],
+    [
+     "Türkçe",
+     "mozaik"
+    ]
+   ],
+   "hikaye": "<p>Bir <strong>mozaik</strong>, binlerce küçük taşın sabırla yan yana konmasıyla ortaya çıkar. Peki bu sanatın adında neden ilham perileri vardır?</p><p>Online Etymology Dictionary, kelimenin İtalyanca <em>mosaico</em> yoluyla Orta Çağ Latincesindeki <em>musaicum</em> sözünden geldiğini yazar. <em>Musaicum</em>, “Musalara ait” anlamındaki <em>musaicus</em> sıfatından türemiştir; yani mozaik harfiyen “Musaların işi”dir. Etymonline, bu adın verilmesini Orta Çağ'daki pek çok mozaiğin Musalara adanmış olmasıyla açıklar ama nedenin kesin olarak bilinmediğini de not eder.</p><p>İlginç bir ayrıntı daha var: Etymonline'ın aktardığına göre Ernest Klein, Geç Yunancadaki “mozaik işi” anlamının Latinceden Yunancaya geri geçtiğini düşünür. Kelime böylece Yunancadan Latinceye, oradan yeniden Yunancaya gidip gelmiş olur. Bugün “kültürel mozaik” derken de aynı fikri kullanırız: Küçük ve farklı parçaların bir araya gelip tek bir resim oluşturması.</p>",
+   "d": "Kilisenin kubbesindeki mozaikler çok iyi korunmuş. İstanbul, kültürlerin oluşturduğu bir mozaiktir. Banyonun duvarına mozaik döşendi.",
+   "yanlis": "“Mozaik” yazılır ve üç hecede söylenir: mo·za·ik. “Mozayik” yazımı yanlıştır.",
+   "akraba": [
+    "müzik",
+    "müze"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “mosaic” maddesi (Eski Fransızca mosaicq, İtalyanca mosaico, Orta Çağ Latincesi musaicum “work of the Muses” < musaicus < Musa; Klein'a göre Geç Yunanca anlamı Latinceden alınmış)."
+  },
+  {
+   "k": "bilet",
+   "h": "bi·let",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "bulla (yuvarlak nesne, mühür)",
+   "aile": "bulla",
+   "video": "",
+   "a": "Bir yere girmek, bir taşıta binmek ya da bir çekilişe katılmak için alınan, bedeli ödendiğini gösteren kâğıt ya da belge.",
+   "o": "Fransızca billet “not, pusula, kâğıt parçası” kelimesinden gelir; bu da “yazılı belge” anlamındaki bille sözünün küçültmesidir ve Orta Çağ Latincesinde “mühür, mühürlü belge” anlamındaki bulla kelimesine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "bulla “yuvarlak nesne, kabarcık”"
+    ],
+    [
+     "Orta Çağ Latincesi",
+     "bulla “mühür; mühürlü belge, ferman”"
+    ],
+    [
+     "Anglo-Fransızca / Eski Fransızca",
+     "bille “yazılı belge”"
+    ],
+    [
+     "Fransızca",
+     "billet “küçük yazılı kâğıt, pusula”"
+    ],
+    [
+     "Türkçe",
+     "bilet"
+    ]
+   ],
+   "hikaye": "<p>Tiyatroya giderken cebimizdeki <strong>bilet</strong>, uzak bir atadan, bir mühürden gelir. Latincede <em>bulla</em> önce “yuvarlak nesne, kabarcık” demekti. Online Etymology Dictionary'nin açıkladığına göre kelime zamanla belgelerin altına basılan yuvarlak mühür için, sonra da bu mühürle onaylanmış belge için kullanıldı. Papalık fermanlarına bugün hâlâ “bulla” denmesi bundandır.</p><p>Etymonline, Anglo-Fransızcadaki <em>bille</em> “yazılı belge” sözünün Orta Çağ Latincesindeki bu <em>bulla</em> kelimesine dayandığını, <em>billet</em> kelimesinin de bunun küçültme biçimi olduğunu yazar. Böylece <em>billet</em>, “küçük yazılı kâğıt, pusula” anlamına geldi. Fransızcada bu kelime zamanla giriş ve yolculuk kâğıdının adı oldu ve Türkçeye bu anlamla geçti.</p><p>Yani elimizdeki bilet, minik bir resmî belgedir: Bir zamanlar mühürle onaylanan bir izin kâğıdının uzak torunu. Aynı kökten <em>bülten</em> kelimesi de gelir.</p>",
+   "d": "Oyunun biletleri bir haftada tükendi. Otobüs biletini kaybetme. Bilet gişesi saat ondokuzda açılıyor.",
+   "yanlis": "",
+   "akraba": [
+    "bülten"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “bill (n.1)” ve “billet (n.2)” maddeleri (Anglo-Fransızca bille, billette < Orta Çağ Latincesi bulla “decree, seal, sealed document”); “bull (n.2)” maddesi (bulla önce mühür, sonra mühürlü belge)."
+  },
+  {
+   "k": "bülten",
+   "h": "bül·ten",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "bulla (yuvarlak nesne, mühür)",
+   "aile": "bulla",
+   "video": "",
+   "a": "Bir kurumun ya da yayın organının belli aralıklarla yayımladığı kısa haber ve duyuru metni; haber bülteni.",
+   "o": "Fransızca bulletin kelimesinden gelir; bu da İtalyanca bulletta “belge, oy pusulası” sözünün küçültmesi olan bullettino kelimesine, o da Latince bulla “yuvarlak nesne, mühür” sözüne dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "bulla “yuvarlak nesne; mühür”"
+    ],
+    [
+     "İtalyanca",
+     "bulletta “belge, oy pusulası”"
+    ],
+    [
+     "İtalyanca",
+     "bullettino “küçük belge”"
+    ],
+    [
+     "Fransızca",
+     "bulletin “kısa resmî bildiri”"
+    ],
+    [
+     "Türkçe",
+     "bülten"
+    ]
+   ],
+   "hikaye": "<p>Akşam haberlerinin adı olan <strong>bülten</strong>, aslında “küçük bir belge” demektir. Online Etymology Dictionary'ye göre İngilizce <em>bulletin</em> 1765'te Fransızcadan alınmıştır; Fransızca kelime 16. yüzyıldan beri bilinir ve İtalyanca <em>bullettino</em> örneğine göre kurulmuştur.</p><p><em>Bullettino</em>, İtalyancada “belge, oy pusulası” anlamındaki <em>bulletta</em> kelimesinin küçültmesidir; <em>bulletta</em> da Latince <em>bulla</em> “yuvarlak nesne” sözüne dayanır. Etymonline'ın açıkladığı gibi <em>bulla</em> önce mührün kendisi, sonra mühürlü belge anlamına gelmişti.</p><p>Böylece bülten ile bilet akraba çıkar: İkisi de mühürle onaylanan bir kâğıdın küçük torunlarıdır. Biri bir yere girme izni olmuş, öteki duyurulan haberin adı. Haber bülteni okuyan bir spiker de bir anlamda “resmî bir pusulayı” yüksek sesle okumaktadır.</p>",
+   "d": "Akşam haber bültenini izledik. Okulun aylık bülteninde gösterimiz duyuruldu. Hava durumu bülteni yağmur bekleniyor dedi.",
+   "yanlis": "",
+   "akraba": [
+    "bilet"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “bulletin” maddesi (1765, Fransızca bulletin, İtalyanca bulletino < bulletta “document, ballot paper” < Latince bulla); “bull (n.2)” maddesi."
+  },
+  {
+   "k": "sosis",
+   "h": "so·sis",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Yeme içme",
+   "kok": "sal (tuz)",
+   "aile": "sal",
+   "video": "",
+   "a": "Kıyılmış ve baharatlanmış etin ince bir kılıfa doldurulmasıyla yapılan, haşlanarak ya da kızartılarak yenen yiyecek.",
+   "o": "Fransızca saucisse kelimesinden gelir; bu da Latincede salsus “tuzlanmış” sözünden türemiş, “tuzla çeşnilendirilmiş” anlamındaki bir kelimeye, yani sal “tuz” köküne dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "sal “tuz”"
+    ],
+    [
+     "Latince",
+     "salsus “tuzlanmış”"
+    ],
+    [
+     "Latince",
+     "salsicus “tuzla çeşnilendirilmiş”; halk Latincesinde *salsica"
+    ],
+    [
+     "Eski Fransızca",
+     "saucisse"
+    ],
+    [
+     "Türkçe",
+     "sosis"
+    ]
+   ],
+   "hikaye": "<p>Kahvaltı sofrasındaki <strong>sosis</strong>, sofradaki başka birkaç kelimeyle aynı aileden gelir: <em>salata</em>, <em>salam</em>, <em>salça</em> ve <em>sos</em>. Hepsinin ortak atası Latince <em>sal</em>, yani “tuz”dur.</p><p>Online Etymology Dictionary, İngilizce <em>sausage</em> kelimesinin Kuzey Fransızcası <em>saussiche</em> (Eski Fransızca <em>saucisse</em>) yoluyla Latincedeki “tuzla çeşnilendirilmiş” anlamındaki <em>salsicus</em> sözüne dayandığını yazar. <em>Salsicus</em>, <em>salsus</em> “tuzlanmış” kelimesinden, o da “tuzlamak” fiilinden ve <em>sal</em> “tuz” kökünden gelir.</p><p>Bu bağ rastlantı değildir. Buzdolabının olmadığı çağlarda eti saklamanın en güvenli yolu onu tuzlamaktı. Kıyılmış eti tuz ve baharatla karıştırıp bir kılıfa doldurmak, hem lezzet hem dayanıklılık sağlıyordu. Yani sosis, adını içindeki etten değil, onu koruyan tuzdan alır.</p>",
+   "d": "Kahvaltıda yumurtalı sosis yedik. Mangalda sosis pişirdiler.",
+   "yanlis": "",
+   "akraba": [
+    "salata",
+    "salam",
+    "salça",
+    "sos",
+    "salamura"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “sausage” maddesi (Kuzey Fransızcası saussiche, Eski Fransızca saucisse < halk Latincesi *salsica < Latince salsicus “seasoned with salt” < salsus < sal)."
+  },
+  {
+   "k": "piyano",
+   "h": "pi·ya·no",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "planus (düz) → piano (yumuşak)",
+   "aile": "",
+   "video": "",
+   "a": "Tuşlara basıldığında keçeli çekiçlerin gerili tellere vurmasıyla ses veren, klavyeli büyük çalgı.",
+   "o": "İtalyanca piano kelimesinden gelir; bu, “yumuşak ve güçlü” anlamındaki pianoforte (piano e forte) adının kısaltmasıdır.",
+   "zincir": [
+    [
+     "Latince",
+     "planus “düz, pürüzsüz”"
+    ],
+    [
+     "İtalyanca",
+     "piano “yavaş, yumuşak (sesle)”"
+    ],
+    [
+     "İtalyanca",
+     "gravicembalo col piano e forte “yumuşak ve güçlü çalabilen klavsen” (18. yüzyıl başı)"
+    ],
+    [
+     "İtalyanca",
+     "pianoforte → piano"
+    ],
+    [
+     "Türkçe",
+     "piyano"
+    ]
+   ],
+   "hikaye": "<p><strong>Piyano</strong>, adını en önemli yeteneğinden alır: yumuşak da güçlü de çalabilmesinden. Online Etymology Dictionary'ye göre 1710 dolaylarında bu çalgının uzun adı <em>gravicembalo col piano e forte</em>, yani “yumuşak ve güçlü çalabilen klavsen”di. Adın Padovalı çalgı yapımcısı Bartolomeo Cristofori'den geldiği söylenir.</p><p>Bunun önemi şuradadır: Klavsende teller tırnakla çekilir ve tuşa ne kadar sert basarsan bas, ses hep aşağı yukarı aynı güçte çıkar. Cristofori'nin çalgısında ise teller çekiçle vurulur; parmağın kuvveti sesin gücünü değiştirir. Böylece çalgı <em>pianoforte</em> adını aldı, sonra kısalıp <em>piano</em> oldu.</p><p>İtalyanca <em>piano</em> “yavaş, yumuşak” anlamındadır ve Latince <em>planus</em> “düz, pürüzsüz” kelimesinden gelir. Müzikte bugün de “piano” notası “yumuşak çal” demektir. Diksiyonda da aynı ilke geçerlidir: Güçlü bir konuşmacı, sesini yalnız yükseltmeyi değil, yumuşatmayı da bilir.</p>",
+   "d": "Çocukluğundan beri piyano çalıyor. Gösteride şiiri piyano eşliğinde okudu.",
+   "yanlis": "“Piyano” yazılır; “piano” yazımı Türkçe metinde yanlıştır.",
+   "akraba": [
+    "piyanist"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “piano” ve “pianoforte” maddeleri (piano < Latince planus; gravicembalo col piano e forte, 1710 dolayı; adı Cristofori'ye bağlanır)."
+  },
+  {
+   "k": "akordeon",
+   "h": "a·kor·de·on",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "cor (kalp)",
+   "aile": "cor",
+   "video": "",
+   "a": "Körükle gönderilen havanın madenî dilleri titreştirmesiyle ses veren, tuşlu ya da düğmeli taşınabilir çalgı.",
+   "o": "Fransızca accordéon kelimesinden gelir; çalgının adını 1829'da Viyanalı çalgı yapımcısı Cyrill Demian Almanca Akkordion olarak koymuştur. Ad, “akor, uyum” anlamındaki Akkord sözüne, o da sonunda Latince cor “kalp” köküne dayanan accordare “uzlaşmak, uyuşmak” fiiline bağlanır.",
+   "zincir": [
+    [
+     "Latince",
+     "ad + cor “kalbe doğru”"
+    ],
+    [
+     "Halk Latincesi",
+     "accordare “uzlaştırmak, uyuşturmak”"
+    ],
+    [
+     "Fransızca",
+     "accord “uyum; akor”"
+    ],
+    [
+     "Almanca",
+     "Akkord “akor” → Akkordion (1829, Cyrill Demian)"
+    ],
+    [
+     "Fransızca",
+     "accordéon"
+    ],
+    [
+     "Türkçe",
+     "akordeon"
+    ]
+   ],
+   "hikaye": "<p><strong>Akordeon</strong>, adı doğum belgesiyle birlikte bilinen ender çalgılardandır. Wikipedia'nın Cyrill Demian maddesine göre Viyanalı çalgı yapımcısı Demian ve oğulları, çalgıyı 6 Mayıs 1829'da patent için sundular ve patent 23 Mayıs 1829'da verildi. Ad da bu patentle doğdu.</p><p>Online Etymology Dictionary, Almanca <em>Akkordion</em> adının <em>Akkord</em> “müzikte akor, seslerin uyumu” kelimesine dayandığını yazar. Demian'ın çalgısı, tek bir tuşla bütün bir akoru çalabiliyordu; adı da buradan gelir.</p><p>Şaşırtıcı olan, kökün daha derinlerinde bir kalp olmasıdır. Etymonline'a göre <em>accord</em> “uyum” sözü halk Latincesindeki <em>accordare</em> fiilinden gelir ve bu fiil Latince <em>ad</em> “-e doğru” ile <em>cor</em> “kalp” sözlerine bağlanır: kalpleri bir araya getirmek. Çalgıyı ayarlamak anlamındaki <em>akort</em> ile ticaret dilindeki <em>konkordato</em> da aynı kalpten gelen akrabalardır.</p>",
+   "d": "Düğünde akordeon çalan bir müzisyen vardı. Oyunun müziğini akordeonla canlı çaldılar.",
+   "yanlis": "Yazımı “akordeon”dur; konuşma dilindeki “akordiyon” söyleyişi yaygın olsa da yazıda “akordeon” tercih edilir.",
+   "akraba": [
+    "akort",
+    "akor",
+    "konkordato"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “accordion” ve “accord” maddeleri (Almanca Akkordion < Akkord; Cyrill Demian, 1829; accord < halk Latincesi accordare < ad + cor); Wikipedia, “Cyrill Demian” (patent 6 Mayıs 1829, verilişi 23 Mayıs 1829)."
+  },
+  {
+   "k": "şovenizm",
+   "h": "şo·ve·nizm",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "Chauvin (özel ad)",
+   "aile": "",
+   "video": "",
+   "a": "Kendi milletini aşırı ve gözü kapalı biçimde üstün görme, başka milletleri küçümseme; mecazen herhangi bir grubun kendini aşırı üstün görmesi.",
+   "o": "Fransızca chauvinisme kelimesinden gelir; kelime, Napolyon'a ve imparatorluğa körü körüne bağlılığıyla anılan Nicolas Chauvin adlı bir askerin adından türemiştir.",
+   "zincir": [
+    [
+     "Fransızca",
+     "Chauvin (Napolyon ordusunda aşırı sadakatiyle anılan asker tipi)"
+    ],
+    [
+     "Fransızca",
+     "chauvinisme (1839)"
+    ],
+    [
+     "Türkçe",
+     "şovenizm"
+    ]
+   ],
+   "hikaye": "<p><strong>Şovenizm</strong>, bir insanın adından doğmuş bir kelimedir; ama o insanın gerçekten yaşayıp yaşamadığı bile kesin değildir. Online Etymology Dictionary'ye göre Fransızca <em>chauvinisme</em> 1839'da görülür ve Napolyon'un Büyük Ordusu'nda, imparatorluk yıkıldıktan sonra bile Napolyon'a tapınırcasına bağlı kalan Nicolas Chauvin adlı bir askerin adından gelir.</p><p>Bu tipi halka sevdiren, 1831'de sahnelenen <em>La Cocarde Tricolore</em> adlı popüler vodvil oldu. Etymonline, Chauvin adının Napolyon ordusunda yaygın olduğunu, ancak etimologların bu karakterin arkasındaki gerçek kişiyi açıkça belirleyemediğini not eder. Yani şovenizm, belki de bir sahne karakterinin adını taşıyan bir kelimedir.</p><p>Kelime zamanla genişledi. Etymonline'a göre “erkek şovenizmi” ifadesi 1960'ların sonunda yaygınlaştı. Bugün şovenizm, bir grubun kendini başkalarından üstün görmesinin genel adıdır.</p>",
+   "d": "Sporda şovenizm, rekabeti düşmanlığa çevirebilir. Yazar, eserlerinde her türlü şovenizmi eleştirdi. Bu tutuma “şoven” denir.",
+   "yanlis": "“Şovenizm” yazılır; “şövenizm” ya da “şovanizm” yazımı yanlıştır.",
+   "akraba": [
+    "şoven"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “chauvinism” maddesi (Fransızca chauvinisme, 1839; Nicolas Chauvin; La Cocarde Tricolore vodvili, 1831; gerçek kişinin kimliği belirsiz; “male chauvinist” 1960'ların sonu)."
+  },
+  {
+   "k": "kriz",
+   "h": "kriz",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "krínein (ayırmak, karar vermek)",
+   "aile": "",
+   "video": "",
+   "a": "Bir durumun en tehlikeli ve belirleyici anı; ekonomide ve toplumda ağır bunalım; bir hastalıkta ya da duyguda ani ve şiddetli nöbet.",
+   "o": "Fransızca crise kelimesinden gelir; bu da Latince yoluyla Yunanca “ayırma, karar, yargı” anlamındaki krísis kelimesine, o da krínein “ayırmak, karar vermek” fiiline dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "krínein “ayırmak, seçmek, karar vermek”"
+    ],
+    [
+     "Yunanca",
+     "krísis “karar, yargı; hastalıkta dönüm noktası”"
+    ],
+    [
+     "Latince",
+     "crisis"
+    ],
+    [
+     "Fransızca",
+     "crise"
+    ],
+    [
+     "Türkçe",
+     "kriz"
+    ]
+   ],
+   "hikaye": "<p><strong>Kriz</strong> kelimesi bize hep kötü bir şeyi anlatır gibi gelir. Oysa kökünde bir karar anı vardır. Online Etymology Dictionary, Yunanca <em>krísis</em> kelimesinin harfiyen “karar, yargılama sonucu, seçim” anlamına geldiğini ve <em>krínein</em> “ayırmak, karar vermek” fiilinden türediğini yazar.</p><p>Kelime ilk önce tıpta özel bir anlam kazandı. Etymonline'a göre Hipokrat ve Galenos <em>krísis</em> sözünü hastalığın “dönüm noktası” için kullanıyordu: hastanın ya iyileşmeye ya da ölüme doğru gideceği belirleyici an. İngilizcede de kelime 15. yüzyılın başında önce bu tıbbi anlamla görülür; tıp dışındaki genel “belirleyici durum” anlamı 1620'lerden itibaren belgelenir.</p><p>Yani kriz, aslında bir yol ayrımıdır: İşlerin hangi yöne döneceğinin belli olduğu an. Tiyatroda da öyledir; bir oyunun doruk noktasında karakter bir karar vermek zorunda kalır. Aynı Yunanca fiilden <em>kritik</em> kelimesi de gelir.</p>",
+   "d": "Şirket ağır bir ekonomik kriz yaşadı. Sahne korkusu bazen bir panik krizine dönüşebilir. Oyunun kriz anında herkes sustu.",
+   "yanlis": "",
+   "akraba": [
+    "kritik",
+    "kriter"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “crisis” maddesi (Yunanca krisis “turning point in a disease; judgment” < krinein “to separate, decide, judge”; tıbbi anlam 15. yüzyıl başı, genel anlam 1620'ler)."
+  },
+  {
+   "k": "ekonomi",
+   "h": "e·ko·no·mi",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Meslek ve iş",
+   "kok": "oîkos (ev)",
+   "aile": "oîkos",
+   "video": "",
+   "a": "Bir toplumun ya da ülkenin üretim, dağıtım ve tüketim düzeni; kaynakları dikkatli kullanma, tutumluluk.",
+   "o": "Fransızca économie kelimesinden gelir; bu da Latince oeconomia yoluyla Yunanca oîkos “ev” ve némein “yönetmek, paylaştırmak” sözlerinden kurulmuş oikonomía “ev yönetimi” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "oîkos “ev” + némein “yönetmek, paylaştırmak”"
+    ],
+    [
+     "Yunanca",
+     "oikonómos “kâhya, evin yöneticisi”"
+    ],
+    [
+     "Yunanca",
+     "oikonomía “ev yönetimi, tutumluluk”"
+    ],
+    [
+     "Latince",
+     "oeconomia"
+    ],
+    [
+     "Fransızca",
+     "économie"
+    ],
+    [
+     "Türkçe",
+     "ekonomi"
+    ]
+   ],
+   "hikaye": "<p>Bugün bütçeler, piyasalar ve faiz oranları <strong>ekonomi</strong> kelimesiyle anılır. Kelimenin ilk anlamı ise çok daha evcimendir: “ev idaresi.” Online Etymology Dictionary'ye göre Yunanca <em>oikonomía</em> “ev yönetimi, tutumluluk” demekti ve <em>oikonómos</em> “kâhya, evi çekip çeviren kişi” sözünden türemişti.</p><p>Kelimenin parçaları <em>oîkos</em> “ev” ve <em>némein</em> “yönetmek, paylaştırmak” sözleridir. Etymonline, İngilizcede kelimenin 1530'larda önce “ev idaresi” anlamıyla görüldüğünü, “bir ülkenin servet ve kaynakları” anlamının 1650'lerde, “tutumluluk” anlamının ise 1660'larda ortaya çıktığını yazar.</p><p>Yani devletlerin ekonomisi, aslında büyütülmüş bir ev bütçesidir. “Ekonomik paket” derken kullandığımız “ucuz, tasarruflu” anlamı da bu eski tutumluluk fikrinden gelir. Aynı <em>oîkos</em> kökünden <em>ekoloji</em> de türemiştir: biri evin hesabını, öteki evin bilgisini anlatır.</p>",
+   "d": "Ülke ekonomisi bu yıl büyüdü. Ekonomi okumak istiyor. Sahnede kelime ekonomisi, gereksiz sözden kaçınmak demektir.",
+   "yanlis": "",
+   "akraba": [
+    "ekoloji",
+    "ekonomik",
+    "ekonomist"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “economy” maddesi (1530'lar “household management”; Latince oeconomia, Yunanca oikonomia < oikonomos < oikos + nemein; 1650'ler ülke serveti, 1660'lar tutumluluk)."
+  },
+  {
+   "k": "ekoloji",
+   "h": "e·ko·lo·ji",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "oîkos (ev)",
+   "aile": "oîkos",
+   "video": "",
+   "a": "Canlıların birbirleriyle ve çevreleriyle olan ilişkilerini inceleyen bilim dalı; bu ilişkilerin bütünü.",
+   "o": "Fransızca écologie kelimesinden gelir; kelime, 19. yüzyılda Alman biyolog Ernst Haeckel'in Yunanca oîkos “ev” ve -logía “bilim” öğelerinden kurduğu Almanca Ökologie terimine dayanır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "oîkos “ev, yurt” + lógos “söz, bilgi”"
+    ],
+    [
+     "Almanca",
+     "Ökologie (Ernst Haeckel)"
+    ],
+    [
+     "İngilizce",
+     "oecology → ecology (1870'ler)"
+    ],
+    [
+     "Fransızca",
+     "écologie"
+    ],
+    [
+     "Türkçe",
+     "ekoloji"
+    ]
+   ],
+   "hikaye": "<p><strong>Ekoloji</strong>, doğayı büyük bir ev olarak görür. Kelimeyi bilim diline Alman biyolog Ernst Haeckel kazandırdı; Dictionary.com'un köken bilgisine göre terim Almanca <em>Ökologie</em> biçiminde ortaya çıktı ve İngilizcede 1870'lerde, önce <em>oecology</em> yazımıyla görüldü.</p><p>Kelimenin ilk parçası Yunanca <em>oîkos</em>, yani “ev”dir; ikinci parçası ise bilim dallarının adlarında sıkça gördüğümüz <em>-loji</em> “bilgisi, bilimi” ekidir. Haeckel'in fikri şaşırtıcı derecede sadedir: Canlıların çevreleriyle ilişkisini incelemek, bir evin içindeki düzeni incelemeye benzer. Herkesin bir yeri, bir görevi ve ötekilerle bir bağı vardır.</p><p>Böylece <em>ekonomi</em> ile <em>ekoloji</em> aynı evin iki odası olur: Biri evin idaresini, öteki evin bilgisini anlatır. Bugün sık duyduğumuz <em>eko-</em> ön eki ise, Online Etymology Dictionary'ye göre ancak 1960'ların sonunda bu kelimeden ayrılıp bağımsız bir öğe gibi kullanılmaya başlandı.</p>",
+   "d": "Ekoloji dersinde orman ekosistemini inceledik. İklim değişikliği bölgenin ekolojisini etkiliyor.",
+   "yanlis": "",
+   "akraba": [
+    "ekonomi",
+    "ekolojik",
+    "ekosistem"
+   ],
+   "kaynak": "Dictionary.com, “ecology” maddesi köken bilgisi (1870–75, eski yazımı oecology, Almanca Ökologie < Yunanca oîk(os) “ev” + -logie; E. H. Haeckel); Online Etymology Dictionary (Etymonline), “eco-” maddesi (1969'dan itibaren bağımsız ön ek)."
+  },
+  {
+   "k": "maraton",
+   "h": "ma·ra·ton",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Yer ve isimler",
+   "kok": "Marathṓn (yer adı, “rezene tarlası”)",
+   "aile": "",
+   "video": "",
+   "a": "Yaklaşık 42 kilometrelik uzun mesafe koşusu; mecazen çok uzun süren ve dayanıklılık isteyen iş ya da etkinlik.",
+   "o": "Fransızca marathon kelimesinden gelir; kelime, Atina yakınlarındaki Marathon kasabasının adından ve oradan Atina'ya koşulduğu anlatılan bir habercinin söylencesinden alınmıştır.",
+   "zincir": [
+    [
+     "Yunanca",
+     "Marathṓn “rezene tarlası” (Attika'da yer adı)"
+    ],
+    [
+     "Modern olimpiyatlar",
+     "marathon “Marathon'dan Atina'ya uzun koşu” (1896)"
+    ],
+    [
+     "Fransızca",
+     "marathon"
+    ],
+    [
+     "Türkçe",
+     "maraton"
+    ]
+   ],
+   "hikaye": "<p><strong>Maraton</strong> bir yer adıdır ve bu yerin adı bir bitkiden gelir. Online Etymology Dictionary'ye göre Attika'daki Marathon kasabasının adı Yunancada harfiyen “rezene tarlası, rezene” demektir; muhtemelen orada rezene yetiştiği için. Kelimenin kendi kökeni ise belirsizdir.</p><p>Koşuyla ilgili ünlü hikâye bir söylencedir. Yaygın anlatıma göre MÖ 490'da Yunanlar Perslere karşı Marathon'da zafer kazanınca Pheidippides adlı bir haberci Atina'ya koşup haberi vermiştir. Ama Etymonline'ın hatırlattığı gibi en eski kaynak olan Herodotos başka bir şey anlatır: Pheidippides, yardım istemek için Atina'dan Sparta'ya koşmuştur.</p><p>1896'daki ilk modern olimpiyatların düzenleyicileri, daha dramatik olan savaş alanından Atina'ya koşu söylencesini seçti. Yarış Marathon kasabasında başladı ve Atina'daki Panathinaiko Stadyumu'nda bitti. Etymonline'a göre mesafe 1924'e kadar değişkendi. “Dans maratonu” gibi mecaz kullanımlar ise 1910'larda başladı.</p>",
+   "d": "Bu yıl İstanbul Maratonu'na katılacak. Prova bir maratona döndü, gece yarısı bitti.",
+   "yanlis": "“Maraton” yazılır; “marathon” yazımı Türkçe metinde yanlıştır. Özel bir yarışın adı olduğunda büyük harfle yazılır: İstanbul Maratonu.",
+   "akraba": [
+    "maratoncu"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “marathon” maddesi (yer adı “fennel-field”, Beekes'e göre muhtemelen yabancı köken; Herodotos'taki Atina–Sparta koşusu; 1896 olimpiyat yarışı; mesafe 1924'e kadar değişken)."
+  },
+  {
+   "k": "virüs",
+   "h": "vi·rüs",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Beden ve sağlık",
+   "kok": "virus (zehir, yapışkan sıvı)",
+   "aile": "",
+   "video": "",
+   "a": "Ancak canlı hücrelerin içinde çoğalabilen, çok küçük hastalık etkeni; bilgisayarda kendini kopyalayarak zarar veren program.",
+   "o": "Fransızca virus kelimesinden gelir; bu da Latincede “zehir, zehirli sıvı, bitki özü, yapışkan sıvı” anlamındaki virus kelimesine dayanır.",
+   "zincir": [
+    [
+     "Hint-Avrupa ana dili (yeniden kurulmuş)",
+     "*weis- “akmak; zehirli sıvı”"
+    ],
+    [
+     "Latince",
+     "virus “zehir, zehirli sıvı, bitki özü”"
+    ],
+    [
+     "Fransızca",
+     "virus"
+    ],
+    [
+     "Türkçe",
+     "virüs"
+    ]
+   ],
+   "hikaye": "<p><strong>Virüs</strong> kelimesi, mikroskobun icadından çok önce de vardı; ama başka bir şeyi anlatıyordu. Latincede <em>virus</em> “zehir, zehirli sıvı” demekti; aynı zamanda bitki özü ya da yapışkan bir sıvı için de kullanılıyordu. Online Etymology Dictionary'ye göre kelime İngilizcede 14. yüzyılın sonunda “zehirli madde” anlamıyla görülür; tıpta ise önce yaradan akan irin ve sıvı için kullanılmıştır.</p><p>Etymonline'ın aktardığına göre 18. yüzyılın sonunda kelime, hastalıklı bir bedende oluşup aynı hastalığı başkasına bulaştıran “bulaşıcı madde” anlamına kaydı. Bugünkü anlamı, yani gözle görülmeyen hastalık etkeni anlamı 1870'lerden itibaren kullanılır ve 1890'ların sonunda bu etkenlerin keşfedilmesiyle yerleşir. Bilgisayar virüsü anlamı ise 1972'ye uzanır.</p><p>Kelimenin akrabaları da zehirle ilgilidir: Etymonline, Sanskritçe <em>viṣam</em> “zehir” ve Yunanca <em>iós</em> “zehir” kelimelerini aynı kökle ilişkilendirir. Yani virüs, binlerce yıldır aynı korkuyu taşıyan bir kelimedir; yalnız neyin zehirli olduğuna dair bilgimiz değişmiştir.</p>",
+   "d": "Grip bir virüsten kaynaklanır. Bilgisayarına virüs bulaşmış. “Viral” sıfatı da aynı kökten gelir.",
+   "yanlis": "“Virüs” yazılır; “virus” yazımı Türkçe metinde yanlıştır.",
+   "akraba": [
+    "viral"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “virus” maddesi (14. yüzyıl sonu “poisonous substance”, Latince virus “poison, sap of plants, slimy liquid”; 1790'larda bulaşıcı madde; 1870'ler mikrobiyolojik anlam; bilgisayar anlamı 1972)."
+  },
+  {
+   "k": "bravo",
+   "h": "bra·vo",
+   "t": "ünlem",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "bravo (gözü pek, yabani)",
+   "aile": "",
+   "video": "",
+   "a": "Bir başarıyı, iyi bir gösteriyi beğenip alkışlarken kullanılan söz: Aferin! Çok güzel!",
+   "o": "İtalyanca bravo kelimesinden gelir; kelime İtalyancada “cesur, gözü pek” anlamındadır ve daha önce “yabani, evcilleşmemiş” anlamına gelmiştir.",
+   "zincir": [
+    [
+     "İtalyanca",
+     "bravo “yabani, evcilleşmemiş”"
+    ],
+    [
+     "İtalyanca",
+     "bravo “gözü pek, cesur; usta”"
+    ],
+    [
+     "İtalyanca",
+     "Bravo! “aferin” (sahnede alkış sözü)"
+    ],
+    [
+     "Türkçe",
+     "bravo"
+    ]
+   ],
+   "hikaye": "<p>Bir gösterinin sonunda yükselen <strong>bravo</strong> sesleri, aslında oyuncuya “ne cesursun!” der. Online Etymology Dictionary'ye göre ünlem olarak <em>bravo</em> İngilizcede 1761'de görülür ve İtalyancada harfiyen “cesur” anlamına gelir.</p><p>Kelimenin karanlık bir geçmişi de vardır. Etymonline, İngilizcede <em>bravo</em> sözünün 1590'lardan itibaren ünlemden önce bir isim olarak, “gözü kara serseri, kiralık katil” anlamında kullanıldığını yazar. Aynı aileden gelen <em>brave</em> kelimesinin İtalyanca <em>bravo</em> “gözü pek” sözünden geldiğini, bu sözün de ilk anlamının “yabani, evcilleşmemiş” olduğunu not eder. İtalyancadaki kelimenin daha eski kökeni ise belirsizdir; Etymonline birkaç olası açıklamayı birlikte anar.</p><p>Sahne dilinde güzel bir ayrıntı daha var: İtalyancada kelime çekime girer. Etymonline'ın aktardığına göre erkek sanatçıya <em>bravo</em>, kadın sanatçıya <em>brava</em>, birden fazla sanatçıya <em>bravi</em> denir; en büyük beğeni ise <em>bravissimo</em>dur.</p>",
+   "d": "Perde kapanınca salon “bravo” sesleriyle doldu. Bravo, sınavı çok iyi geçmişsin!",
+   "yanlis": "",
+   "akraba": [
+    "bravissimo"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “bravo” ve “brave” maddeleri (ünlem 1761, isim “hired assassin” 1590'lar; İtalyanca bravo “bold, daring”, ilk anlamı “wild, untamed”, kökeni belirsiz; brava, bravi, bravissimo)."
+  },
+  {
+   "k": "kupon",
+   "h": "ku·pon",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Meslek ve iş",
+   "kok": "couper (kesmek)",
+   "aile": "",
+   "video": "",
+   "a": "Bir bütünden kesilip ayrılan, bir hakkı ya da indirimi gösteren kâğıt parçası; tahvillerde faiz ödemesini gösteren koparılabilir bölüm.",
+   "o": "Fransızca coupon “kesilmiş parça” kelimesinden gelir; bu da couper “kesmek” fiilinden, o da coup “darbe, vuruş” sözünden türemiştir.",
+   "zincir": [
+    [
+     "Fransızca",
+     "coup “darbe, vuruş”"
+    ],
+    [
+     "Fransızca",
+     "couper “kesmek”"
+    ],
+    [
+     "Fransızca",
+     "coupon “kesilip ayrılmış parça”"
+    ],
+    [
+     "Türkçe",
+     "kupon"
+    ]
+   ],
+   "hikaye": "<p><strong>Kupon</strong> kelimesi, elimizdeki kâğıdın nasıl doğduğunu adında taşır: Kesilerek. Fransızca <em>coupon</em> harfiyen “kesilmiş parça” demektir ve <em>couper</em> “kesmek” fiilinden gelir.</p><p>Online Etymology Dictionary'ye göre kelime İngilizcede 1822'de ilk olarak tahvillere bağlı faiz belgeleri için kullanıldı. Tahvil sahibi, faiz zamanı gelince belgenin kenarındaki küçük parçayı makasla kesip ayırır ve bu parçayı göstererek ödemesini alırdı. Kupon, bu kesilen parçanın adıydı.</p><p>Etymonline'a göre 1860'larda İngiliz seyahat acentesi Thomas Cook kelimeyi indirimli yolculuk belgeleri için kullandı; bugünkü “indirim kuponu” anlamı ise 1906'ya kadar yerleşti. Şaşırtıcı akrabalık da burada: <em>couper</em> fiili, “darbe” anlamındaki <em>coup</em> kelimesinden türemiştir. Yani kupon, bir makas darbesiyle bütünden ayrılan küçük bir parçadır.</p>",
+   "d": "Gazetedeki kuponları biriktirip kitap aldı. İndirim kuponunu kasada gösterdi.",
+   "yanlis": "",
+   "akraba": [
+    "kupür"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “coupon” maddesi (1822, tahvil faiz belgesi; Fransızca coupon “a piece cut off” < couper < coup; Thomas Cook 1860'lar; indirim anlamı 1906)."
+  }
+ ]
+}

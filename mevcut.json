@@ -804,6 +804,14 @@
   {
    "slug": "toplantida-etkili-konusma",
    "baslik": "Toplantıda Etkili Konuşma: Söz Alma ve Ses Rehberi"
+  },
+  {
+   "slug": "unlu-dusmesi-nedir",
+   "baslik": "Ünlü Düşmesi Nedir? Kural, Örnek ve Okunuş"
+  },
+  {
+   "slug": "tez-savunmasi-nasil-yapilir",
+   "baslik": "Tez Savunması Nasıl Yapılır? 8 Adımda Hazırlık"
   }
  ],
  "tiratlar": [
@@ -987,6 +995,7 @@
   "Tartuffe | Orgon | Molière",
   "Taziye (Heja) | Heja | Murathan Mungan",
   "Titus Andronicus (Aaron) | Aaron | William Shakespeare",
+  "Titus Andronicus (Tamora) | Tamora, Gotların Kraliçesi | William Shakespeare",
   "Troilus ve Cressida (Cressida) | Cressida | William Shakespeare",
   "Troyalı Kadınlar (Andromakhe) | Andromakhe | Euripides",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
@@ -1004,6 +1013,7 @@
   "Venedik Taciri (Shylock) | Shylock | William Shakespeare",
   "Verona'nın İki Beyefendisi (Julia) | Julia | William Shakespeare",
   "Verona'nın İki Beyefendisi (Launce) | Launce | William Shakespeare",
+  "Verona'nın İki Beyefendisi (Proteus) | Proteus | William Shakespeare",
   "Vişne Bahçesi (Lopahin) | Lopahin | Anton Çehov",
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
@@ -1060,6 +1070,7 @@
   "Ben Ruhi Bey Nasılım | Edip Cansever",
   "Ben Sana Mecburum | Attila İlhan",
   "Ben İçeri Düştüğümden Beri | Nâzım Hikmet Ran",
+  "Benden Selam Olsun Bolu Beyi'ne | Köroğlu",
   "Beni Candan Usandırdı | Fuzûlî",
   "Bir Günün Sonunda Arzu | Ahmet Haşim",
   "Bir Kuşun Resmini Yapmak İçin (Pour faire le portrait d’un oiseau) | Jacques Prévert",
@@ -1116,6 +1127,7 @@
   "Kaplan | William Blake",
   "Karadut | Bedri Rahmi Eyüboğlu",
   "Karanfil | Ahmet Haşim",
+  "Karlı Bir Akşam Ormanın Kıyısında Dururken (Stopping by Woods on a Snowy Evening) | Robert Frost",
   "Karıma Mektup | Nâzım Hikmet Ran",
   "Kerem Gibi | Nâzım Hikmet Ran",
   "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
@@ -1171,6 +1183,7 @@
   "Sone 130 (Sevgilimin gözleri hiç de güneşe benzemez) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
+  "Sone 55 (Ne mermer ne de prenslerin yaldızlı anıtları) | William Shakespeare",
   "Sone 60 (Dalgalar çakıllı kıyıya koştukça) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
   "Sone 71 (Ben öldüğümde benim için yas tutma artık) | William Shakespeare",
@@ -1183,6 +1196,7 @@
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
+  "Vasiyet | Nâzım Hikmet Ran",
   "Yabancı (L'Étranger) | Charles Baudelaire",
   "Yalnızlık Şiiri | Orhan Veli Kanık",
   "Yarın, Şafakta | Victor Hugo",
@@ -1249,6 +1263,7 @@
   "ahtapot",
   "ajitasyon",
   "ak",
+  "akordeon",
   "akort",
   "akrobat",
   "aksan",
@@ -1262,6 +1277,7 @@
   "alto",
   "alâmet",
   "amatör",
+  "antipati",
   "aptal",
   "arefe",
   "arena",
@@ -1296,6 +1312,7 @@
   "beynelmilel",
   "bezirgân",
   "biber",
+  "bilet",
   "bilge",
   "bilgi",
   "bilim",
@@ -1304,11 +1321,13 @@
   "bora",
   "botoks",
   "boykot",
+  "bravo",
   "budala",
   "bungalov",
   "burjuva",
   "börek",
   "börtü böcek",
+  "bülten",
   "cami",
   "cehennem",
   "cimcime",
@@ -1359,10 +1378,13 @@
   "egosantrik",
   "egzoz",
   "ekmek",
+  "ekoloji",
+  "ekonomi",
   "elmas",
   "emanet",
   "embesil",
   "emoji",
+  "empati",
   "enayi",
   "endaze",
   "enfes",
@@ -1570,6 +1592,7 @@
   "koz",
   "koğuş",
   "kravat",
+  "kriz",
   "krupiye",
   "kuaför",
   "kudret",
@@ -1579,6 +1602,7 @@
   "kumbara",
   "kumpanya",
   "kuple",
+  "kupon",
   "kurs",
   "kurye",
   "kuzen",
@@ -1639,6 +1663,7 @@
   "mandıra",
   "mantık",
   "manyak",
+  "maraton",
   "marifet",
   "masal",
   "masraf",
@@ -1680,6 +1705,7 @@
   "monolog",
   "moron",
   "moruk",
+  "mozaik",
   "muallim",
   "muhabbet",
   "muhabere",
@@ -1711,6 +1737,8 @@
   "müteradif",
   "mütevazı",
   "müthiş",
+  "müze",
+  "müzik",
   "müşahit",
   "mıh",
   "mısra",
@@ -1772,6 +1800,7 @@
   "peçete",
   "peşkir",
   "pijama",
+  "piyano",
   "pişekâr",
   "plankton",
   "ponçik",
@@ -1826,6 +1855,7 @@
   "sarhoş",
   "saye",
   "selam",
+  "sempati",
   "senaryo",
   "senfoni",
   "serbest",
@@ -1845,6 +1875,7 @@
   "sohbet",
   "soprano",
   "sos",
+  "sosis",
   "soyka",
   "standart",
   "stat",
@@ -1933,6 +1964,7 @@
   "velvele",
   "vernik",
   "vezin",
+  "virüs",
   "yakamoz",
   "yalan",
   "yalnız",
@@ -2011,6 +2043,7 @@
   "şifre",
   "şoför",
   "şok",
+  "şovenizm",
   "şıllık"
  ],
  "tirat_adresleri": [
@@ -2231,6 +2264,7 @@
   "tartuffe-dorine",
   "taziye-heja",
   "titus-andronicus-aaron",
+  "titus-andronicus-tamora-tamora-gotlarin-kralicesi",
   "troilus-ve-cressida-cressida",
   "troyali-kadinlar-andromakhe",
   "tut-elimden-rovni",
@@ -2251,6 +2285,7 @@
   "venedik-taciri-shylock",
   "verona-nin-iki-beyefendisi-julia",
   "verona-nin-iki-beyefendisi-launce",
+  "verona-nin-iki-beyefendisi-proteus",
   "vi-henry-1-bolum-jeanne-jeanne-joan-la-pucelle",
   "viii-henry-kralice-katherine",
   "viii-henry-wolsey-kardinal-wolsey",
@@ -2645,7 +2680,8 @@
     "salam",
     "salça",
     "sos",
-    "salamura"
+    "salamura",
+    "sosis"
    ]
   },
   "phōnḗ": {
@@ -3629,7 +3665,8 @@
    "kelimeler": [
     "akort",
     "rekor",
-    "konkordato"
+    "konkordato",
+    "akordeon"
    ]
   },
   "√χlf": {
@@ -4019,6 +4056,36 @@
    "kelimeler": [
     "vantrilok"
    ]
+  },
+  "páthos": {
+   "kok": "páthos (duygu, acı çekme)",
+   "kelimeler": [
+    "sempati",
+    "empati",
+    "antipati"
+   ]
+  },
+  "Moûsa": {
+   "kok": "Moûsa (Musa, ilham perisi)",
+   "kelimeler": [
+    "müzik",
+    "müze",
+    "mozaik"
+   ]
+  },
+  "bulla": {
+   "kok": "bulla (yuvarlak nesne, mühür)",
+   "kelimeler": [
+    "bilet",
+    "bülten"
+   ]
+  },
+  "oîkos": {
+   "kok": "oîkos (ev)",
+   "kelimeler": [
+    "ekonomi",
+    "ekoloji"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4078,6 +4145,7 @@
   "sunuma nasıl başlanır",
   "sunumda soru cevap",
   "telefonda etkili konuşma",
+  "tez savunması nasıl yapılır",
   "tirat nasıl çalışılır",
   "tok ses",
   "toplantıda etkili konuşma",
@@ -4086,6 +4154,7 @@
   "yer adlarında vurgu",
   "yoksul tiyatro nedir",
   "ünlü daralması",
+  "ünlü düşmesi",
   "İnce L nasıl okunur",
   "İstiklal Marşı nasıl okunur",
   "şapkalı harfler",
