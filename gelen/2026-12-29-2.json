@@ -1,0 +1,951 @@
+{
+ "tarih": "2026-12-29",
+ "ozet": "29 Aralık ikinci paketi (2 yazı, 4 tirat, 4 şiir, 20 kelime). Yazılar: 'Kısa Tiratlar: Sınava Uygun 14 Öneri ve Kesme Yöntemi' (konservatuvar sınavı; arşivde 'Kısa' işaretli 14 tirat tablosu, uzun tiradı anlamı bozmadan kısaltmanın 5 adımı, süre için okulun güncel kılavuzuna yönlendirme; dış kaynak Folger) ve 'Akıcı Konuşma Nasıl Olur? Takılmadan Konuşmanın 7 Yolu' (diksiyon ve konuşma; rakip sayfalar genel öneri ve tekerlemede kalıyor, bu yazı akıcılık/hız ayrımı tablosu, takılmanın 4 nedeni, 7 egzersiz ve akıcılık bozukluğunda dil ve konuşma terapistine yönlendirme veriyor; dış kaynak TDK sözlük). Tiratlar: Çehov, Ayı / Popova (VIII. sahne; Rusça aslından LSA çevirisi, RusDraCor TEI metniyle karşılaştırıldı) ve Shakespeare, Titus Andronicus / Aaron (V.1; Gutenberg kaynaklı metinden LSA çevirisi) tam metin; Arthur Miller, Bütün Oğullarım / Joe Keller (II. Perde sonu; Türkçesi 'Hepsi Oğlumdu', Ülkü Tamer, Mitos Boyut) ve O'Neill, Long Day's Journey into Night / Mary (IV. Perde, oyunun son konuşması; ölümden sonra yayımlanan eser, sitedeki Edmund kaydıyla tutarlı olarak yalnız künye, denetim aracı bu yüzden uyarı verdi) künye. Türk tiyatrosundan tirat yine yok (denge uyarısı): Turgut Özakman'ın Bir Şehnaz Oyun'u ve Namık Kemal'in Vatan yahut Silistre'si incelendi; birinde tiradın perde/sahne yeri, ötekinde güvenilir tam metin bu ortamdan doğrulanamadı. Şiirler: Shakespeare 'Sone 60' (İngilizce aslından) ve Puşkin 'Kış Akşamı (Зимний вечер)' (Rusça aslından; iki ayrı derlemeyle karşılaştırıldı) tam metin; Nâzım Hikmet 'Dünyanın En Tuhaf Mahluku' ve 'Hapiste Yatacak Olana Bazı Öğütler' (ikisi de Nâzım Hikmet Vakfı'na göre Yatar Bursa Kalesinde, Bütün Eserleri 1988) künye. Telifsiz Türk şiirinin tam metni bu ortamdan iki güvenilir kaynakla karşılaştırılamadığı için eklenmedi. Kelimeler (ticaret, ev ve kutlama kelimeleri; TDV İslâm Ansiklopedisi, Etymonline, Wiktionary, Küre Ansiklopedi): pazar ve bezirgân (yeni 'bāzār'), tezgâh (mevcut 'dast'), kaldırım (Rumca 'güzel yol' açıklamasının halk etimolojisi olduğu, Yunanca kalderimi'nin Türkçeden alıntı olduğu belirtildi), kalorifer ve konferans (mevcut 'ferre'), kibrit, gazino, fatura ve konfeti (yeni 'facere'), karnaval ('carne vale' açıklaması halk etimolojisi olarak ayrıldı), faiz (mevcut '√fyḍ'), nüfus (mevcut '√nfs'), kampanya, kamp, kampüs ve şampanya (yeni 'campus'), para ve parça (yeni 'pāra'), peçete. Elenen adaylar: vapur (kaynaklar İtalyanca vapore / Fransızca vapeur arasında ayrılıyor), kuruş (Groschen / Fr. gros ayrımı kaynaksız). Instagram listesinde sözlükte olmayan kelimelerin kökenleri bu çalışmada da doğrulanamadı; 'kapara' ise sitedeki 'kapora' ile aynı kelime olduğu için eklenmedi, bu yüzden videolu kelime yok. Not: nisanyansozluk.com bu ortamdan açılamadı; Nişanyan atıfları ikincil kaynaklar üzerindendir.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "kisa-tiratlar-sinav-icin-oneriler",
+   "title": "Kısa Tiratlar: Sınava Uygun 14 Öneri ve Kesme Yöntemi",
+   "anahtar": "kısa tiratlar",
+   "excerpt": "Kısa tiratlar sınavda nasıl seçilir, uzun tirat nasıl kısaltılır? Kadın ve erkek adaylar için 14 kısa tirat önerisi ve 5 adımlı kesme yöntemi.",
+   "body": "<p>Kısa tiratlar, konservatuvar sınavında ya da bir oyunculuk seçmesinde birkaç dakikalık süreye sığan, gerçek bir oyundan alınmış ve tek başına anlam taşıyan konuşmalardır. İyi bir kısa tiratta karakterin net bir ihtiyacı, en az bir düşünce dönüşü ve bir sonu vardır; kısa olması, eksik olması demek değildir. Bu yazıda kısa bir tiradı nasıl seçeceğini, uzun bir tiradı anlamını bozmadan nasıl kısaltacağını ve tirat arşivimizden kadın ve erkek adaylar için 14 somut öneriyi bulacaksın.</p>\n<p>Tirat seçiminin genel ölçütlerini <a href=\"yazi-konservatuvar-sinavi-icin-tirat-secimi.html\">konservatuvar sınavı için tirat seçimi rehberinde</a>, seçtiğin metni masadan sahneye taşımayı da <a href=\"yazi-tirat-nasil-calisilir.html\">tirat nasıl çalışılır yazısında</a> anlattık. Burada yalnız kısalığın getirdiği fırsatlara ve tuzaklara odaklanıyoruz.</p>\n\n<h2>Kısa tirat neden avantajlıdır?</h2>\n<p>Sınavda jüri çok sayıda adayı arka arkaya izler. Kısa ve iyi kurulmuş bir tirat, jürinin dikkatini baştan sona taşıyabileceğin bir uzunluktadır. Uzun bir metinde ilk dakikada kurduğun enerji çoğu zaman ortalarda dağılır; kısa metinde ise her cümle işini görmek zorundadır ve bu, seni de toparlar.</p>\n<p>Kısalığın ikinci avantajı zamandır. Jüri seni durdurmadan önce tiradın sonuna varabilirsen, kurduğun yolculuğu bütünüyle göstermiş olursun. Yarıda kesilen bir tiratta en güçlü yerin, yani dönüm noktan, hiç görülmeyebilir.</p>\n<p>Üçüncü avantaj çalışma derinliğidir. Kısa bir metni kelime kelime analiz etmek, her durağın ve vurgunun nedenini bilmek daha kolaydır. Derslerde sık gördüğümüz bir durum şudur: Aday, uzun bir tiradı ezberlemeye o kadar emek verir ki oynamaya enerjisi kalmaz. Kısa tirat, emeğini ezberden oyunculuğa kaydırır.</p>\n\n<h2>Kısa tirat kaç dakika olmalı? Sınav süresine göre seçim</h2>\n<p>Sınavlarda çoğunlukla bir ile üç dakika arasında süren bir bölüm beklenir; ama süre sınırı, sınavın aşamaları ve tiradın hangi dilden olacağı okuldan okula, hatta yıldan yıla değişir. Bu yüzden başvurduğun okulun <strong>güncel sınav kılavuzuna bak</strong>; kılavuzda yazan süre, bu yazıdaki her öneriden önce gelir.</p>\n<p>Süreyi ölçerken kelime sayısına değil, kendi oyun temponla tuttuğun süreye güven. Aynı metin, düz okunduğunda bir dakika, duraklarıyla ve düşünce dönüşleriyle oynandığında bir buçuk dakika sürebilir. Şu küçük kontrol listesini kullan:</p>\n<ul>\n<li>Metni sesli ve oynayarak okurken kronometreyle üç kez ölç; ortalamayı al.</li>\n<li>Sınav heyecanında tempo genellikle hızlanır. Ölçtüğün süreyi kılavuzdaki sınırın biraz altında tut ki duraklarından feda etmek zorunda kalma.</li>\n<li>Tiradın başında söyleyeceğin tanıtım cümlesini (adın, oyunun adı, yazar ve karakter) süreye dahil edip etmeyeceğini kılavuzdan kontrol et.</li>\n</ul>\n\n<h2>İyi bir kısa tiradın 5 özelliği</h2>\n<p>Kısa bir metnin her şeyi az sürede yapması gerekir. Seçmeden önce adayını şu beş soruya göre sına:</p>\n<ol>\n<li><strong>Net bir ihtiyaç var mı?</strong> Karakter birinden bir şey istiyor, bir şeyi engellemeye ya da kendini ikna etmeye çalışıyor olmalı. Yalnız bir duyguyu anlatan metinler kısa sürede tekrara düşer.</li>\n<li><strong>En az bir dönüş var mı?</strong> İyi bir kısa tiratta karakter, konuşmanın başındaki kişiyle sonundaki kişi arasında küçük de olsa bir yol alır: bir karar verir, bir gerçeği kabul eder, bir taktiği bırakıp diğerine geçer.</li>\n<li><strong>Bağlamsız anlaşılıyor mu?</strong> Jüri oyunu biliyor olabilir ama metnin, önceki sahneyi anlatmana gerek kalmadan anlaşılabilmesi gerekir.</li>\n<li><strong>Sana yakın mı?</strong> Karakterin yaşı, deneyimi ve derdi sana çok uzak olmamalı. Kısa sürede bir yaşlılık ya da aşırı bir karakterleştirme kurmaya çalışmak, oyunculuğunu gölgeler.</li>\n<li><strong>Sesini ve diksiyonunu gösterebiliyor mu?</strong> Kısa metinde de tempo değişimi, durak ve vurgu fırsatı olmalı. Tek tonda akan bir metin, ne kadar kısa olursa olsun uzun gelir.</li>\n</ol>\n\n<h2>Uzun bir tirat nasıl kısaltılır? Anlamı bozmadan kesme yöntemi</h2>\n<p>Sevdiğin bir tirat sınav süresinden uzunsa onu bırakmak zorunda değilsin. Oyuncular ve yönetmenler, seçmeler için tiratları kısaltır. Önemli olan, kesilen metnin hâlâ aynı karakterin aynı yolculuğu olmasıdır. Şu adımları izle:</p>\n<h3>1. Tiradın iskeletini çıkar</h3>\n<p>Metni oku ve üç yeri işaretle: Karakterin konuşmaya hangi ihtiyaçla başladığı, düşüncesinin döndüğü yer ve konuşmanın vardığı sonuç. Bu üç nokta tiradın omurgasıdır; ne kadar kısaltırsan kısalt, bunlar kalmalıdır.</p>\n<h3>2. Tekrarlanan örnekleri azalt</h3>\n<p>Uzun tiratların çoğunda karakter aynı fikri birkaç örnekle destekler. Üç örnekten en güçlü ikisini, bazen tek birini bırakmak, anlamı korurken süreyi kısaltır. Hangi örneğin senin sesinde en canlı durduğunu sesli okuyarak bul.</p>\n<h3>3. Başkasının araya girdiği yerleri temizle</h3>\n<p>Bazı uzun konuşmalar başka karakterlerin kısa sözleriyle bölünür. Bu araya girişleri çıkardığında karakterin cümleleri birbirine bağlanıyor mu, kontrol et. Bağlanmıyorsa geçişi bir durakla ya da bir bakış değişimiyle kurabilirsin; ama metne kendi cümleni ekleme.</p>\n<h3>4. Kelimeleri değiştirme, yalnız çıkar</h3>\n<p>Kısaltmak, yazarın cümlelerini yeniden yazmak değildir. Cümle ortasından parça koparmak, farklı sahnelerden cümleleri birleştirmek ya da yeni bağlaçlar eklemek metni bozar ve jüri bunu fark edebilir. Kestiğin her yerin, yalnız bir cümleyi ya da bir paragrafı bütünüyle çıkardığından emin ol.</p>\n<h3>5. Kesilmiş metni yeniden ölç ve dinlet</h3>\n<p>Kısaltılmış metni oynayarak yeniden ölç. Sonra oyunu bilmeyen birine dinlet ve \"Bu kişi ne istiyor, sonunda ne oldu?\" diye sor. Cevabı netse kesme başarılıdır.</p>\n\n<h2>Kısa tiratlar: Kadın oyuncular için 7 öneri</h2>\n<p>Aşağıdaki tiratların hepsi <a href=\"tiratlar.html\">tirat arşivimizde</a> süre filtresinde \"Kısa\" olarak işaretlidir. Telifsiz olanların tam metnini, telifli olanların künyesini ve çalışma notlarını orada bulabilirsin.</p>\n<table>\n<tr><th>Oyun ve karakter</th><th>Yazar</th><th>Ton</th><th>Neden iyi bir kısa tirat?</th></tr>\n<tr><td>Yerma (Yerma)</td><td>Federico García Lorca</td><td>Lirik</td><td>Kocasıyla tartışmanın ortasında çocuk özlemini şiirsel bir dille taşır; nefes ve tını çalışması için zengindir.</td></tr>\n<tr><td>Üç Kız Kardeş (Maşa)</td><td>Anton Çehov</td><td>Dramatik</td><td>Bir itirafın gerilimini kısa sürede kurar; söylemekle susmak arasında gidip gelir.</td></tr>\n<tr><td>Verona'nın İki Beyefendisi (Julia)</td><td>William Shakespeare</td><td>Komik</td><td>Kendi gururuyla kavga eden bir âşığın hızlı fikir değişimleri, zamanlama gösterir.</td></tr>\n<tr><td>Tartuffe (Dorine)</td><td>Molière</td><td>Komik</td><td>Keskin dilli bir hizmetçinin akıl dolu itirazı; artikülasyon ve tempo ister.</td></tr>\n<tr><td>Size Nasıl Geliyorsa (Phebe)</td><td>William Shakespeare</td><td>Komik</td><td>Âşık olduğunu kendinden bile saklayan birinin çelişkileri, ince bir mizah kurar.</td></tr>\n<tr><td>Kanlı Düğün (Ana)</td><td>Federico García Lorca</td><td>Trajik</td><td>Kayıp ve öfkeyi yalın cümlelerle taşır; abartıdan uzak bir trajedi çalışması sunar.</td></tr>\n<tr><td>Cadı Kazanı (Abigail)</td><td>Arthur Miller</td><td>Dramatik</td><td>Korkan arkadaşlarını susturmaya çalışan genç bir kızın tehditkâr gücü; net bir hedef ve partner hayali ister (telifli, künye).</td></tr>\n</table>\n\n<h2>Kısa tiratlar: Erkek oyuncular için 7 öneri</h2>\n<table>\n<tr><th>Oyun ve karakter</th><th>Yazar</th><th>Ton</th><th>Neden iyi bir kısa tirat?</th></tr>\n<tr><td>IV. Henry, 1. Bölüm (Falstaff)</td><td>William Shakespeare</td><td>Komik</td><td>Onur kavramını kendi mantığıyla sorgulayan bir soru-cevap oyunu; seyirciyle konuşmayı öğretir.</td></tr>\n<tr><td>Kral Lear (Edgar)</td><td>William Shakespeare</td><td>Dramatik</td><td>Kaçak ilan edilmiş bir gencin hayatta kalma kararı; düşünceden eyleme net bir geçiş içerir.</td></tr>\n<tr><td>Ölçüye Ölçü (Claudio)</td><td>William Shakespeare</td><td>Dramatik</td><td>Ölüm korkusunu imgelerle anlatır; ritim ve imge çalışması için çok değerlidir.</td></tr>\n<tr><td>On İkinci Gece (Orsino)</td><td>William Shakespeare</td><td>Lirik</td><td>Aşka ve müziğe dair ünlü açılış; yumuşak bir tını ve uzun cümle nefesi ister.</td></tr>\n<tr><td>Scapin'in Dolapları (Scapin)</td><td>Molière</td><td>Komik</td><td>Dolap çeviren bir uşağın enerjisi; beden ve tempo için iyi bir sınav.</td></tr>\n<tr><td>Ayaktakımı Arasında (Satin)</td><td>Maksim Gorki</td><td>Dramatik</td><td>\"İnsan\" kelimesi etrafında dönen bir inanç konuşması; coşkuyu kontrol etmeyi öğretir.</td></tr>\n<tr><td>Midas'ın Kulakları (Berber)</td><td>Güngör Dilmen</td><td>Komik</td><td>Türk tiyatrosundan, sır taşıyamayan birinin halleri (telifli, künye).</td></tr>\n</table>\n<p>Bu listeyi bir başlangıç noktası olarak kullan. Seçtiğin oyunun tamamını mutlaka oku; jüri, tiradın öncesini ve sonrasını sorabilir. Telifsiz İngilizce metinleri karşılaştırmak istersen <a href=\"https://www.folger.edu/explore/shakespeares-works/\">Folger Shakespeare Kütüphanesi'nin çevrim içi metinleri</a> güvenilir bir kaynaktır.</p>\n\n<h2>Kısa tirat çalışırken en sık yapılan 5 hata</h2>\n<ul>\n<li><strong>Hızlanmak:</strong> Metin kısa diye acele etme. Kısa tiradın gücü, duraklarında ve düşüncenin oluştuğu anlardadır. <a href=\"yazi-durak-ve-es-nerede-nefes-alinir.html\">Durak ve es</a> yazımız bu konuda yol gösterir.</li>\n<li><strong>Tek renkte kalmak:</strong> İki dakikalık bir metinde bile en az iki farklı ton ve tempo olmalı. Dönüş noktasını sesinle ve bedeninle işaretle.</li>\n<li><strong>Başı geç kurmak:</strong> Kısa tiratta ısınma payı yoktur. İlk cümleden önce karakterin neden konuşmaya başladığını içinde kur; ilk kelime bir ihtiyaçtan doğsun.</li>\n<li><strong>Sonu dağıtmak:</strong> Son cümleden sonra hemen karakterden çıkma. Bir nefeslik sessizlikle tiradı kapat, sonra jüriye dön.</li>\n<li><strong>Kısa diye az çalışmak:</strong> Kısa metin, hataları daha görünür kılar. Her kelimenin anlamını, her vurgunun nedenini bil; <a href=\"diksiyon.html\">diksiyon çalışması</a> burada doğrudan işine yarar.</li>\n</ul>\n<p>Kısa bir tiradı jüri karşısında rahatça oynayabilmek için metnin yanında sesin, nefesin ve bedenin de hazır olmalı. <a href=\"konservatuvar.html\">Konservatuvara hazırlık eğitimimizde</a> tirat seçimini ve kısaltmayı her öğrenciyle ayrı ayrı yapıyoruz; çünkü herkese uyan tek bir tirat yoktur. Temel sahne becerilerini geliştirmek istersen <a href=\"oyunculuk.html\">oyunculuk eğitimlerimize</a> göz atabilir, ders programı için <a href=\"kayit.html\">kayıt sayfasından</a> bize ulaşabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Konservatuvar sınavında tirat en fazla kaç dakika olmalı?</h3>\n<p>Kesin süre okuldan okula ve yıldan yıla değişir; bu yüzden başvurduğun okulun güncel sınav kılavuzuna bak. Pek çok sınavda bir ile üç dakika arasında süren bir bölüm beklenir. Tiradını kılavuzdaki sınırın biraz altında hazırlamak, heyecanla hızlanma ihtimaline karşı sana pay bırakır.</p>\n<h3>Uzun bir tiradı kısaltmak jüri tarafından hoş karşılanır mı?</h3>\n<p>Evet, anlamı ve karakterin yolculuğu korunduğu sürece kısaltma olağan bir uygulamadır. Yazarın cümlelerini değiştirmeden, yalnız bütün cümleleri ya da tekrarlanan örnekleri çıkararak kısalt. Farklı sahnelerden cümleleri birleştirmekten kaçın.</p>\n<h3>Kısa tirat seçmek zayıf görünür mü?</h3>\n<p>Hayır. Jüri metnin uzunluğuna değil, onu nasıl oynadığına bakar. İyi kurulmuş bir dönüşü ve net bir ihtiyacı olan kısa bir tirat, ortasında dağılan uzun bir tirattan daha güçlü bir izlenim bırakır.</p>\n<h3>Sınava kaç tirat hazırlamalıyım?</h3>\n<p>Sayıyı okulun kılavuzu belirler; bazı sınavlarda birden fazla tirat ya da tirat yanında şiir istenir. Genel bir öneri olarak birbirinden farklı tonda (örneğin biri dramatik, biri komik) iki metni hazır tutmak, jüri başka bir şey istediğinde seni rahatlatır.</p>\n<h3>Kısa tiratları nerede bulabilirim?</h3>\n<p>Sitemizdeki <a href=\"tiratlar.html\">tirat arşivinde</a> süreye, cinsiyete, döneme ve tona göre filtreleme yapabilirsin. Telifsiz eserlerin tam metnini, telifli eserlerin ise künyesini ve çalışma notlarını orada bulursun; telifli bir oyunun metnine yayınevinin basımından ulaşmalısın.</p>\n",
+   "kapak": "gorsel/kisa-tiratlar-sinav-icin-oneriler.jpg"
+  },
+  {
+   "slug": "akici-konusma-nasil-olur",
+   "title": "Akıcı Konuşma Nasıl Olur? Takılmadan Konuşmanın 7 Yolu",
+   "anahtar": "akıcı konuşma",
+   "excerpt": "Akıcı konuşma nedir, konuşurken neden takılırız? Takılmadan, düzenli ve rahat konuşmak için her gün yapabileceğin 7 akıcı konuşma egzersizi.",
+   "body": "<p>Akıcı konuşma, düşüncenin kesintisiz ve anlaşılır bir sırayla söze dönüşmesidir; hızlı konuşmak ya da hiç durmamak değildir. Akıcı konuşan biri de durur, düşünür, nefes alır; ama bu duraklar dinleyene \"kayboldu\" değil, \"düşünüyor\" mesajı verir. Bu yazıda akıcılığı bozan şeyleri tanıyacak, takılmadan konuşmak için her gün yapabileceğin 7 egzersizi öğreneceksin.</p>\n<p>Konuşurken takılmanın tek bir nedeni yoktur. Bazen kelime aklına gelmez, bazen cümleye nereye varacağını bilmeden başlarsın, bazen de nefesin cümlenin ortasında biter. Akıcılığı geliştirmek için önce hangisinin seni durdurduğunu bulmak gerekir.</p>\n\n<h2>Akıcı konuşma nedir, ne değildir?</h2>\n<p>\"Akıcı\" kelimesi \"akmak\" fiilinden gelir; söz için kullanıldığında suyun akışı gibi engelsiz ilerleyen bir anlatımı anlatır (kelimenin bütün anlamlarına <a href=\"https://sozluk.gov.tr/\">TDK Güncel Türkçe Sözlük</a>'ten bakabilirsin). Bu benzetme önemli bir şeyi gösterir: Akıcılık, konuşanın değil dinleyenin deneyimidir. Dinleyici seni zorlanmadan izleyebiliyorsa konuşman akıcıdır.</p>\n<p>Derslerde en sık karşılaştığımız yanlış inanç, akıcılığın hız demek olduğudur. Oysa hızlı konuşup sık sık geri dönen, cümleyi yarıda bırakıp yeniden başlayan biri akıcı değildir. Aşağıdaki tablo farkı özetler:</p>\n<table>\n<tr><th>Akıcı konuşma</th><th>Akıcı görünen ama akıcı olmayan konuşma</th></tr>\n<tr><td>Düşünce birimleri arasında bilinçli duraklar</td><td>Hiç durmadan, nefes nefese konuşma</td></tr>\n<tr><td>Cümleye ne söyleyeceğini bilerek başlama</td><td>Cümleye başlayıp yolda yön arama</td></tr>\n<tr><td>Fikirler arasında açık geçişler</td><td>Konudan konuya atlama</td></tr>\n<tr><td>Kelime bulamayınca sakin bir durak</td><td>Boşluğu \"eee\", \"yani\", \"şey\" ile doldurma</td></tr>\n</table>\n<p>Burada önemli bir ayrımı da yapmak gerekiyor. Seslerin, hecelerin ya da kelimelerin istemsizce tekrarlanması, sesin bir harfte takılıp kalması uzun süredir devam ediyor ve günlük hayatını etkiliyorsa bu, bir akıcılık bozukluğu olabilir. Böyle bir durumda bir dil ve konuşma terapistine danışman gerekir; bu yazıdaki egzersizler bir tedavi yöntemi değil, günlük konuşmayı toparlamaya yönelik çalışmalardır.</p>\n\n<h2>Konuşurken takılmanın 4 yaygın nedeni</h2>\n<h3>1. Düşünceyi söz sırasında kurmaya çalışmak</h3>\n<p>Ne söyleyeceğini bilmeden konuşmaya başladığında zihnin aynı anda iki iş yapar: hem fikri arar hem de cümleyi kurar. Takılmalar çoğunlukla bu çift yükten doğar.</p>\n<h3>2. Cümleleri gereğinden uzun kurmak</h3>\n<p>Yazı dilinden alışık olduğumuz uzun, yan cümleli yapılar konuşmada kolayca dağılır. Fiil cümlenin sonunda geldiği için Türkçede uzun cümle, dinleyiciyi de konuşanı da yorar.</p>\n<h3>3. Kelime bulamama</h3>\n<p>Aklındaki kelimeye ulaşamamak, akıcılığı en sık bozan şeylerdendir. Bunun çaresi yalnız kelime ezberlemek değil, bildiğin kelimeleri konuşurken kullanma alışkanlığıdır. <a href=\"yazi-kelime-dagarcigi-nasil-gelistirilir.html\">Kelime dağarcığı nasıl geliştirilir</a> yazımızda bunun yollarını anlattık.</p>\n<h3>4. Nefesin yetmemesi</h3>\n<p>Nefes cümlenin ortasında biterse ya cümleyi aceleyle tamamlarsın ya da yanlış yerde durursun. İkisi de akışı bozar. <a href=\"yazi-konusurken-nefes-kontrolu.html\">Konuşurken nefes kontrolü</a> bu yüzden akıcılığın temelidir.</p>\n\n<h2>Akıcı konuşma egzersizleri: Her gün yapabileceğin 7 çalışma</h2>\n<p>Bu egzersizleri bir telefonla kaydederek yapman çok işine yarar. Kendini dinlediğinde nerede durduğunu, nerede dolgu kullandığını açıkça duyarsın.</p>\n<h3>Egzersiz 1: Bir fikir, bir cümle</h3>\n<p>Bir konu seç (örneğin \"en sevdiğim mevsim\") ve bu konuda üç fikir belirle. Her fikri tek ve kısa bir cümleyle söyle, cümleler arasında bir nefes al. Amaç, her cümleye ne söyleyeceğini bilerek başlama alışkanlığını kazanmak.</p>\n<ul>\n<li>\"Sonbaharı seviyorum.\"</li>\n<li>\"Çünkü havanın serinlediği o ilk günler bana yeni bir başlangıç gibi geliyor.\"</li>\n<li>\"Bir de sokakların rengi değişiyor.\"</li>\n</ul>\n<h3>Egzersiz 2: Başı, ortası, sonu olan bir dakika</h3>\n<p>Kronometreyi bir dakikaya kur ve gündelik bir olayı anlat: sabah işe nasıl gittiğini, dün ne yediğini, son izlediğin filmi. Konuşmaya başlamadan önce yalnız üç kelime belirle: başlangıç, gelişme, son. Bu üç kelime, konuşmanın haritası olur.</p>\n<h3>Egzersiz 3: Bağlaç köprüleri</h3>\n<p>Akıcı konuşmada fikirleri birbirine bağlayan küçük köprüler vardır: \"çünkü\", \"bu yüzden\", \"ama\", \"üstelik\", \"sonuç olarak\", \"örneğin\". Bir konu hakkında konuşurken her yeni cümleye bu köprülerden biriyle başlamayı dene. Başta yapay gelecek; birkaç gün sonra fikirlerin kendiliğinden sıralandığını fark edeceksin.</p>\n<h3>Egzersiz 4: Sesli betimleme</h3>\n<p>Bulunduğun odaya bak ve gördüklerini bir dakika boyunca, durmadan değil ama dağılmadan anlat. Önce genelden başla (\"Geniş, aydınlık bir oda\"), sonra ayrıntıya in (\"Pencerenin önünde bir saksı var\"). Bu çalışma, kelime bulma hızını ve cümle kurma alışkanlığını aynı anda geliştirir.</p>\n<h3>Egzersiz 5: Dolgu yerine durak</h3>\n<p>Kendini kaydederek iki dakika konuş. Kaydı dinle ve \"eee\", \"yani\", \"işte\", \"şey\" gibi dolguları işaretle. Sonra aynı konuyu yeniden anlat; bu kez dolgu kullanmak istediğin her yerde ağzını kapat ve sessizce bir nefes al. Dinleyici için kısa bir sessizlik, bir dolgu kelimesinden çok daha rahat izlenir. Bu konuyu <a href=\"yazi-dolgu-kelimeleri-eee-demeyi-birakmak.html\">dolgu kelimelerini bırakma rehberimizde</a> ayrıntılı anlattık.</p>\n<h3>Egzersiz 6: Sesli okuma ile ritim kazanmak</h3>\n<p>Her gün beş dakika iyi yazılmış bir metni sesli oku: bir deneme, bir hikâye, bir gazete yazısı. Okurken noktalama işaretlerini durak olarak kullan, cümle sonlarında sesini indir. Sesli okuma, akıcı bir Türkçenin ritmini kulağına ve ağzına yerleştirir. Metin seçerken <a href=\"siir-bul.html\">şiir arşivimizden</a> kısa şiirlerle de başlayabilirsin.</p>\n<h3>Egzersiz 7: Soru kartları ile hazırlıksız konuşma</h3>\n<p>Küçük kâğıtlara gündelik sorular yaz: \"Çocukken ne olmak isterdin?\", \"Bir şehri neden seversin?\", \"En son ne öğrendin?\" Kartlardan birini rastgele çek, beş saniye düşün ve bir dakika cevap ver. Bu çalışma, beklenmedik bir soru karşısında düşünceni hızla toparlamayı öğretir. Daha fazlası için <a href=\"yazi-hazirliksiz-konusma-nasil-yapilir.html\">hazırlıksız konuşma yazımıza</a> bakabilirsin.</p>\n\n<h2>Takılmadan konuşmak için günlük hayatta 5 ipucu</h2>\n<ul>\n<li><strong>Önce cevabı söyle:</strong> Bir soruya cevap verirken önce ana fikri, sonra gerekçeyi söyle. \"Evet, bence gitmeliyiz; çünkü…\" yapısı, cümlenin yönünü baştan belirler.</li>\n<li><strong>Kısa cümle kur:</strong> Konuşurken bir cümlede bir fikir taşı. Uzun bir düşünceyi iki üç kısa cümleye bölmek, hem seni hem dinleyeni rahatlatır.</li>\n<li><strong>Yavaşla ama durma:</strong> Takıldığını hissettiğinde hızlanmak yerine tempoyu biraz düşür. Hızın yönetimi için <a href=\"yazi-hizli-konusma-nasil-yavaslatilir.html\">hızlı konuşmayı yavaşlatma önerilerimize</a> göz at.</li>\n<li><strong>Kelime bulamazsan tarif et:</strong> Aklına gelmeyen kelimeyi beklerken donup kalma. \"Hani şu, kapıyı açtığımızda çalan şey\" gibi bir tarif, akışı sürdürür; çoğu zaman kelime de o sırada gelir.</li>\n<li><strong>Göz temasını koru:</strong> Takıldığın anda bakışını kaçırmak, hem seni hem dinleyeni gerer. Gözünü dinleyende tutarak düşünmek, durağı doğal gösterir.</li>\n</ul>\n\n<h2>Akıcılık, diksiyon ve özgüven nasıl birleşir?</h2>\n<p>Akıcılık tek başına çalışılan bir beceri değildir. Sesleri net çıkarmak, nefesi doğru yerde almak ve vurguyu doğru kelimeye koymak, konuşmanın akışını doğrudan etkiler. Bu yüzden diksiyon çalışması ile akıcılık çalışması birbirini besler.</p>\n<p>Atölyemizde diksiyonu yalnız doğru telaffuz olarak değil, kişinin duygusunu ve düşüncesini nefes, beden, artikülasyon, vurgu ve tonlamayla aktarması olarak ele alıyoruz. Akıcılık da tam bu noktada ortaya çıkar: Ne söylemek istediğini bilen ve bunu taşıyacak araçlara sahip olan biri, rahat konuşur. Her öğrencinin akışını bozan şey farklı olduğu için çalışmayı kişiye göre düzenliyoruz.</p>\n<p>Kendi konuşmanı dışarıdan dinlemek istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> deneyebilirsin. Akıcılık üzerinde düzenli ve yönlendirilmiş biçimde çalışmak için <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimize</a> göz atabilir, ders programı için <a href=\"kayit.html\">kayıt sayfasından</a> bize yazabilirsin. Düzenli bir ders ve dersler arasında her gün kısa bir pratik, gelişimi kalıcı hâle getirir.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Akıcı konuşmak için ne yapmalıyım?</h3>\n<p>Önce seni neyin durdurduğunu bul: düşünceyi toparlamak mı, kelime bulmak mı, nefes mi? Sonra her gün kısa bir süre, kendini kaydederek bu yazıdaki egzersizleri yap. Bir fikri bir cümlede söylemek, bağlaç köprüleri kurmak ve sesli okumak en hızlı sonuç veren çalışmalardır.</p>\n<h3>Konuşurken neden takılıyorum?</h3>\n<p>En yaygın nedenler, cümleye ne söyleyeceğini bilmeden başlamak, cümleleri çok uzun kurmak, kelime bulamamak ve nefesin cümlenin ortasında bitmesidir. Heyecan da bu etkenleri artırır. Takılmalar uzun süredir devam ediyor ve günlük hayatını etkiliyorsa bir dil ve konuşma terapistine danışmalısın.</p>\n<h3>Hızlı konuşmak akıcı konuşmak mıdır?</h3>\n<p>Hayır. Akıcılık hızla değil, düşüncenin anlaşılır bir sırayla aktarılmasıyla ilgilidir. Çok hızlı konuşan biri sık sık geri dönüp cümle düzeltiyorsa dinleyici onu zorlanarak izler; daha yavaş ama düzenli konuşan biri ise akıcı bulunur.</p>\n<h3>Akıcı konuşma kaç günde gelişir?</h3>\n<p>Bunun için kesin bir süre verilemez; kişinin başlangıç noktasına ve ne kadar düzenli çalıştığına bağlıdır. Her gün kısa ama düzenli bir pratik, arada bir yapılan uzun çalışmalardan daha etkilidir. Değişimi görmek için kendini düzenli aralıklarla kaydedip eski kayıtlarınla karşılaştır.</p>\n<h3>Kitap okumak akıcı konuşmaya yardımcı olur mu?</h3>\n<p>Evet, özellikle sesli okursan. Okumak kelime dağarcığını genişletir; sesli okumak ise bu kelimeleri ağzına alıştırır ve cümle ritmini kazandırır. Okuduğun bir bölümü kitaba bakmadan kendi cümlelerinle anlatmak, okumayı doğrudan bir akıcılık egzersizine dönüştürür.</p>\n",
+   "kapak": "gorsel/akici-konusma-nasil-olur.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Ayı (Popova)",
+   "karakter": "Yelena İvanovna Popova",
+   "yazar": "Anton Çehov",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Komik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Anton Çehov, Медведь / Ayı, “tek perdelik şaka” (шутка в одном действии); 1888'de yazıldı ve aynı yıl Moskova'da sahnelendi. Tirat VIII. sahnededir (явление VIII): Smirnov'un kadınların sadakatsizliği üzerine uzun çıkışına Popova'nın “Позвольте, так кто же, по-вашему, верен и постоянен в любви? Не мужчина ли?” (Peki size göre aşkta sadık ve vefalı olan kim? Yoksa erkek mi?) sorusuyla karşılık vermesinin ve Smirnov'un “Evet, erkek!” demesinin ardından gelen, “Мужчина! (Злой смех.)” ile başlayıp “до самой могилы не сниму этого траура...” ile biten kesintisiz konuşmasıdır. Rusça metin, DraCor projesinin Rus tiyatrosu derlemesindeki (RusDraCor, chekhov-medved TEI dosyası; kaynağı Aleksey Komarov İnternet Kütüphanesi, ilibrary.ru) metinle cümle cümle karşılaştırılmıştır; hiçbir cümle atlanmamış, sahne notları parantez içinde Türkçeleştirilmiştir. Çehov 1904'te öldüğü için metin telifsizdir. Sitede bu oyundan Smirnov'un tiradı da vardır.",
+   "baglam": "Genç dul Popova, kocası Nikolay Mihayloviç öleli yedi ay olmasına rağmen kendini evine kapatmış, yas giysilerini çıkarmamaya yemin etmiştir. Kapısına, kocasının kendisine borçlu olduğu parayı hemen almak isteyen kaba toprak sahibi Smirnov dayanır. Popova parayı öbür gün ödeyebileceğini söyler, Smirnov ise gitmeyi reddeder. Tartışma büyür ve Smirnov bütün kadınların yalancı, sadakatsiz ve sevmekten aciz olduğunu ilan eder. Popova bu sözlere, kendi evliliğinin acı gerçeğini ilk kez yüksek sesle söyleyerek karşılık verir.",
+   "ipucu": "Bu bir komedi ama Popova için hiçbir şey komik değil; o, onuru zedelenmiş bir kadın olarak tam bir ciddiyetle konuşuyor. Güldüren şey, kocasının sadakatsizliğini bu kadar ayrıntılı sayarken hâlâ ona “erkeklerin en iyisi” demesindeki çelişki. Bu çelişkiyi oynama, Popova'nın inandığı gibi söyle; seyirci kendisi görecek. Konuşmayı üç aşamada kur: Önce alaycı, kısa bir kahkahayla Smirnov'un sözünü kendisine geri çevir. Sonra “Bir putperest gibi ona taptım” cümlesine doğru aşkını büyüt. “Ve ne oldu?” sorusunda dur: Buradan sonra gelen liste, yıllardır içinde biriktirdiği öfkedir, her maddede biraz daha hızlan. Son iki cümlede yeniden ağırbaşlı dul rolüne dön; bu dönüş ne kadar kararlıysa o kadar komik olur. Yası bir kostüm gibi taşı: dik bir duruş, kontrollü bir mendil, ama içeride kaynayan bir öfke.",
+   "metin": "<p>Erkek! <em>(Öfkeli bir kahkaha.)</em> Erkek aşkta sadık ve vefalıymış! Hele bakın, ne haber! <em>(Ateşli bir şekilde.)</em> Hem siz bunu söylemeye ne hakla cüret ediyorsunuz? Erkekler sadık ve vefalıymış! Madem iş buraya vardı, size şunu söyleyeyim: Bugüne kadar tanıdığım ve hâlâ tanıdığım bütün erkeklerin en iyisi rahmetli kocamdı... Onu tutkuyla, bütün varlığımla, ancak genç ve düşünen bir kadının sevebileceği gibi sevdim; ona gençliğimi, mutluluğumu, hayatımı, servetimi verdim, onunla nefes aldım, bir putperest gibi ona taptım ve... ve ne oldu? Bu erkeklerin en iyisi, beni her adımda en utanmazca aldattı! Ölümünden sonra masasında bir çekmece dolusu aşk mektubu buldum; sağken de (hatırlaması bile korkunç!) beni haftalarca yalnız bırakırdı, gözümün önünde başka kadınlara kur yapar, beni aldatır, paramı har vurup harman savurur, duygularımla alay ederdi... Ve bütün bunlara rağmen onu sevdim ve ona sadık kaldım... Dahası, o öldü, ben hâlâ ona sadığım, vefalıyım. Kendimi sonsuza dek dört duvar arasına gömdüm ve mezara girene kadar bu yası çıkarmayacağım...</p>",
+   "_yazar_olum": 1904
+  },
+  {
+   "ad": "Titus Andronicus (Aaron)",
+   "karakter": "Aaron",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Titus Andronicus (yaklaşık 1592–1594; ilk basım 1594 Quarto). Tirat V. Perde 1. Sahne'dedir: Lucius'un “Art thou not sorry for these heinous deeds?” (Bu iğrenç işlerden pişman değil misin?) sorusuna Aaron'un “Ay, that I had not done a thousand more” cevabıyla başlayıp “But that I cannot do ten thousand more” dizesiyle biten konuşmasıdır. İngilizce metin, Project Gutenberg'in Moby Shakespeare metninin (GitHub'daki cs109 ders deposunda bulunan titusandronicus.txt kopyası) esas alınmış; Lucius'un sorusu, Aaron'un ilk ve son dizeleri MIT'in Complete Works of William Shakespeare sitesindeki V.1 sahnesiyle karşılaştırılmıştır. Çeviri dize dize yapılmış, ölçü korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir.",
+   "baglam": "Romalı general Titus'un yenip esir aldığı Got Kraliçesi Tamora, Roma imparatoruyla evlenerek intikam fırsatı bulmuştur. Tamora'nın sevgilisi olan Mağripli Aaron, bu intikamın bütün planlarını kurmuş; Titus'un kızına yapılan saldırıyı, oğullarının idamını ve kendi elinin kesilmesini sağlamıştır. Şimdi Got ordusunun başındaki Titus'un oğlu Lucius, Aaron'u Tamora'dan olan bebeğiyle birlikte yakalamıştır. Aaron, bebeğin canını bağışlatmak için bütün suçlarını itiraf etmiş; Lucius da ona yaptıklarından pişman olup olmadığını sorar.",
+   "ipucu": "Aaron'u bağıran bir canavar gibi oynama; asıl ürkütücü olan, bu korkunç listeyi bir zevkle, neredeyse bir sanatçının gururuyla saymasıdır. Elleri bağlı, ölüme götürülmek üzere olan bir adam olduğunu unutma: Bedenin hareketsiz, gücün yalnız sesinde ve bakışında. İlk dizeyi Lucius'a meydan okuyan sakin bir alayla söyle. Sonraki liste bir yükseliş değil, bir keyif sıralamasıdır; her suça küçük bir an tanı, bazılarını hatırlarken gülümse. Mezardan çıkarılan ölüler ve deriye kazınan yazı bölümünde tempoyu düşür, ayrıntının tadını çıkar. “Bir sinek öldürür gibi” benzetmesini hafifçe, umursamazca söyle. Son iki dizedeki “pişmanlık” sözcüğü tiradın ironik zirvesidir: Sesini alçaltıp yavaşlat ve tek pişmanlığının yapamadıkları olduğunu açık bir gülümsemeyle bitir.",
+   "metin": "<p>Evet, bin tane daha yapmadığıma pişmanım.<br>Şu anda bile lanet ediyorum o güne (gerçi bana sorarsan,<br>Lanetimin çemberine pek az gün girer)<br>Ki o gün ün salmış bir kötülük yapmamışım:<br>Bir adam öldürmek ya da ölümünü tasarlamak;<br>Bir kızın ırzına geçmek ya da bunun yolunu kurmak;<br>Bir masumu suçlayıp yalan yere yemin etmek;<br>İki dostun arasına ölümcül bir düşmanlık sokmak;<br>Yoksulların hayvanlarının boynunu kırdırmak;<br>Gece ambarları, saman yığınlarını ateşe verip<br>Sahiplerine yangını gözyaşlarıyla söndürmelerini söylemek.<br>Çok kez ölüleri mezarlarından çıkardım,<br>Sevgili dostlarının kapısına dikip bıraktım,<br>Hem de acılarını neredeyse unuttukları bir zamanda;<br>Ve derilerine, ağaç kabuğuna yazar gibi,<br>Bıçağımla Roma harfleriyle kazıdım:<br>“Ben öldüm diye acınız ölmesin.”<br>Hah, binlerce korkunç iş yaptım,<br>Bir sinek öldürür gibi gönül rahatlığıyla;<br>Ve beni yürekten üzen tek bir şey varsa<br>O da on bin tane daha yapamayacak olmam.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Bütün Oğullarım (Joe Keller)",
+   "karakter": "Joe Keller",
+   "yazar": "Arthur Miller",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Türkçesi: Arthur Miller, Hepsi Oğlumdu, çeviren Ülkü Tamer (Mitos Boyut Yayınları; kitapyurdu kaydında 2010 tarihli baskı). Güncel baskı bilgisi için yayınevi kataloğuna bak.",
+   "kaynak": "Arthur Miller, All My Sons / Bütün Oğullarım (Türkçede “Hepsi Oğlumdu” adıyla da yayımlandı), üç perdelik oyun; ilk kez 1947'de New York'ta, Broadway'deki Coronet Tiyatrosu'nda Elia Kazan'ın yönetiminde sahnelendi. Tirat II. Perde'nin sonundadır: Kate'in ağzından kaçan bir sözle gerçeğe yaklaşan oğlu Chris'in sorularıyla köşeye sıkışan Joe Keller'in, savaş sırasında fabrikasından kusurlu uçak motoru parçalarının çıkmasına neden göz yumduğunu anlattığı itirafı. Konuşma Chris'in kısa ve öfkeli sözleriyle bölünür; sınav için bu araya girişler çıkarılarak kesintisiz bir bölüm hazırlanır. Miller 2005'te öldüğü için oyun telifli; metinden alıntı yapılmamıştır. Sitede bu oyundan Chris'in tiradı da vardır.",
+   "baglam": "İkinci Dünya Savaşı'ndan sonra, Amerika'da küçük bir kasaba. Fabrikatör Joe Keller'in ortağı Steve, savaş sırasında orduya çatlak uçak motoru parçaları gönderildiği ve yirmi bir pilotun öldüğü için hapistedir; Keller ise mahkemede aklanmıştır. Keller'in büyük oğlu Larry savaşta kaybolmuş, küçük oğlu Chris ise ağabeyinin eski nişanlısıyla evlenmek istemektedir. Steve'in oğlu George'un ziyaretinde Kate'in ağzından kaçan bir söz, Keller'in kusurlu parçaların gönderildiği gün hasta olduğu yönündeki savunmasını çürütür. Chris babasını sıkıştırır ve Keller ilk kez gerçeği söylemek zorunda kalır.",
+   "ipucu": "Keller kötü adam değildir; kendini hâlâ ailesi için her şeyi yapmış bir baba olarak görür. Tiradın gücü, itiraf ederken bile kendini savunmasından gelir. Konuşmayı Chris'i ikna etme çabası olarak kur: Oğlunun yüzündeki tiksintiyi görüyorsun ve her cümleyle onu geri kazanmaya çalışıyorsun. Önce iş dünyasının acımasızlığını anlatırken mantıklı ve hızlı ol; bir iş adamının kendinden emin dili bu. Ardından korkuya geç: kırk yıllık emeğin beş dakikada yok olacağı korkusu. Doruk noktası, bunu oğlu için yaptığını söylediği yerdir; burada ses yükselmez, kırılır. Ellerini kullan, bu adam ellerini kullanarak hayatını kazanmış biridir. Sınav için kendi baskından, Chris'in araya girişlerini çıkararak 2–3 dakikalık bir bölüm hazırla.",
+   "metin": "",
+   "_yazar_olum": 2005
+  },
+  {
+   "ad": "Long Day's Journey into Night (Mary)",
+   "karakter": "Mary Tyrone",
+   "yazar": "Eugene O'Neill",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Eugene O'Neill, Long Day's Journey into Night (Türkçede “Uzun Günden Geceye Yolculuk” gibi adlarla anılır), dört perdelik oyun; 1939–1941 arasında yazıldı. Yazar 1953'te öldü; oyun ölümünden sonra, 1956'da Yale University Press tarafından yayımlandı ve aynı yıl ilk kez sahnelendi. Tirat, IV. Perde'nin ve oyunun son konuşmasıdır: Mary'nin kolunda gelinliğiyle salona inip manastır okulundaki son yılını, Başrahibe Elizabeth'le yaptığı konuşmayı ve bahar gelince James Tyrone'a âşık oluşunu anlattığı bölüm. Eser ölümden sonra yayımlandığı ve yayın hakları hâlâ korunduğu için, sitedeki Edmund kaydında olduğu gibi yalnız künye verilmiş, metinden alıntı yapılmamıştır. Türkçe basım bilgisi bu çalışmada doğrulanamadı; oyunu okumak için bir kütüphane kataloğuna ya da özgün İngilizce basıma başvur. Sitede bu oyundan Edmund'un tiradı da vardır.",
+   "baglam": "1912 yazında Connecticut'taki bir yazlık evde, Tyrone ailesinin uzun bir günü geceye dönmüştür. Anne Mary, uzun süredir mücadele ettiği morfin bağımlılığına yeniden dönmüş; kocası James, oğulları Jamie ve ağır hasta olan Edmund bütün gün bunu görmezden gelmeye çalışmıştır. Gece yarısını geçerken üç erkek salonda içki içip birbirlerini suçlarken Mary, uyuşturucunun içinde kaybolmuş hâlde, kolunda gençliğinden kalma gelinliğiyle merdivenlerden iner. Onları neredeyse tanımaz; aklı, rahibe olmayı düşündüğü genç kızlık yıllarındadır.",
+   "ipucu": "Mary bu konuşmada kimseyle konuşmaz; karşısındaki üç erkeği görür ama onları geçmişin içinden görür. Bu yüzden tiradı bir anlatı gibi değil, bir hatırlama gibi oyna: Cümleler sana bir anda geliyor, bazıları yarıda kalıyor, bazılarına şaşırıyorsun. Sesini genç bir kızın hafifliğine yaklaştır ama taklit etme; yaşlı bedenin içinden konuşan genç bir ruh olsun. Başrahibe Elizabeth'in öğüdünü anlatırken saygılı ve biraz incinmiş ol. Konuşmanın sonunda bahar ve âşık oluş anısına ulaştığında bir an gerçekten mutlusun; son cümledeki “bir süre” sözünün altındaki kaybı ise açıklamadan, yalnız bir duraksamayla hissettir. Bağımlılığı fiziksel abartılarla oynama; dalgın bakış, yavaş tempo ve ellerin huzursuzluğu yeter.",
+   "metin": "",
+   "_yazar_olum": 1953
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Sone 60 (Dalgalar çakıllı kıyıya koştukça)",
+   "sair": "William Shakespeare",
+   "yil": "1609 (Shake-speares Sonnets)",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, Sonnet 60 (“Like as the waves make towards the pebbled shore” dizesiyle başlar); ilk kez 1609'da Thomas Thorpe'un yayımladığı Shake-speares Sonnets kitabında basıldı. İngilizce metin, Project Gutenberg kaynaklı sone derlemesinin GitHub'daki kopyalarıyla (sachinruk/deepschool.io ve başka depolardaki sonnets.txt) karşılaştırılmıştır. Çeviri 14 dizelik yapıyı ve son beyitteki dönüşü korur; ölçü ve uyak korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede şairin başka soneleri de vardır.",
+   "ipucu": "Sone zamanın akışını dalgaların ritmiyle anlatır; ilk dörtlükte bu ritmi sesinle kur: Her dize bir dalga gibi kıyıya varsın, dize sonlarında hafifçe yavaşla ama sesi düşürme. İkinci dörtlükte insan hayatı doğumdan olgunluğa ve çöküşe uzanır; “Eğri tutulmalar” dizesinde ton kararır. Üçüncü dörtlük zamanın yıkıcılığını sayar; fiilleri (deler, kazır, beslenir) sert ve net söyle, son dizedeki tırpanı bir kesinlik gibi bitir. Son beyitteki “Yine de” şiirin dönüm noktasıdır: Burada dur, nefes al ve sesine bir umut, hatta küçük bir meydan okuma kat. Uzun cümleler dize sonunda bitmez; nefesi noktalama işaretlerinde al.",
+   "sozluk": "tırpan = ot ve ekin biçmeye yarayan, uzun saplı, eğri bıçaklı alet; geleneksel resimde Zaman'ın ve ölümün elindedir\ntutulma = Güneş ya da Ay'ın görünmez olması; burada şanın ve parlaklığın kararması",
+   "metin": "Dalgalar çakıllı kıyıya nasıl koşuyorsa,\nDakikalarımız da öyle koşuyor sonlarına;\nHer biri öndekinin yerini alarak\nArdı ardına bir emekle hep ileri çabalıyor.\nDoğum, bir kez ışığın engin denizine çıkınca,\nOlgunluğa doğru emekler; ona taç giydirildi mi,\nEğri tutulmalar onun ihtişamına karşı savaşır,\nVe veren Zaman şimdi kendi armağanını yıkar.\nZaman, gençliğe kondurulmuş çiçeği deler geçer,\nGüzelliğin alnına yan yana çizgiler kazır,\nDoğanın gerçeğindeki ne varsa eşsiz, onunla beslenir,\nVe onun tırpanının biçmesi için olmayan hiçbir şey ayakta kalmaz:\nYine de umut edilen zamanlara dek dizem ayakta kalacak,\nOnun acımasız eline rağmen senin değerini övecek.",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Kış Akşamı (Зимний вечер)",
+   "sair": "Aleksandr Puşkin",
+   "yil": "1825 (ilk basım: Severnıye Tsvetı na 1830 god almanağı, 1829)",
+   "donem": "Dünya şiiri",
+   "tema": "Gurbet ve özlem",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Aleksandr Puşkin, “Зимний вечер” (Kış Akşamı), “Буря мглою небо кроет” dizesiyle başlar. Şiir 1825'te, şairin sürgünde bulunduğu Mihaylovskoye köyünde yazıldı ve ilk kez Severnıye Tsvetı na 1830 god (Kuzey Çiçekleri, 1830 yılı için) almanağında, St. Petersburg'da 1829'da yayımlandı. Rusça metin iki ayrı kaynakla karşılaştırılmıştır: GitHub'daki stswoon/poetry derlemesindeki metin (A. S. Puşkin, 10 ciltlik Toplu Eserler, Moskova: GİHL, 1959–1962, 2. cilt esas alınarak; ru.wikisource ve azbyka.ru ile karşılaştırılmış) ve lucky-on/stihoteka derlemesindeki metin; aralarında fark yoktur. Şiirde seslenilen “yaşlı kadın”, şairin dadısı Arina Rodionovna'dır. Çeviri dört kıtalık yapıyı ve son kıtadaki tekrarı korur; ölçü ve uyak korunmamıştır. Puşkin 1837'de öldüğü için metin telifsizdir. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Şiirin iki dünyası var: dışarıda uluyan bir kar fırtınası, içeride küçük, loş bir kulübe ve iki yalnız insan. İlk kıtada fırtınayı sesinle çiz: “uluyor” ile “ağlıyor” arasındaki farkı tonla göster, hışırtı ve tıkırtıyı ünsüzlerin netliğiyle duyur ama ses efekti taklidine girme. İkinci kıtada ses içeri girer ve yumuşar; dadıya yönelik soruları gerçekten sorar gibi, cevap bekleyerek söyle. Üçüncü kıtada bir neşe denemesi var: “İçelim” çağrısı kederi dağıtma çabasıdır, ışığı yak ama zorlama. Türkü istenen dizelerde sesin bir masal anlatıcısına yaklaşsın. Son kıta ilk kıtanın tekrarıdır; aynı sözleri aynı biçimde söyleme. Fırtına artık daha uzak, “içelim” çağrısı ise daha yorgun ve daha içten olsun.",
+   "sozluk": "iğ = yün, pamuk gibi lifleri eğirip iplik yapmaya yarayan, ucu sivri ağaç çubuk\nbaştankara = Rus halk türkülerinde sık geçen, küçük bir ötücü kuş (Rusça sinitsa)\nköhne = çok eski, eskimiş",
+   "metin": "Fırtına sisle örtüyor göğü,\nKar hortumlarını döndürerek;\nKâh bir hayvan gibi uluyor,\nKâh bir çocuk gibi ağlıyor,\nKâh eskimiş damın üstünde\nBirden samanları hışırdatıyor,\nKâh gecikmiş bir yolcu gibi\nPenceremizi tıklatıyor.\n\nKöhne kulübemiz\nHem hüzünlü hem karanlık.\nNe oldu sana, ihtiyarcığım,\nPencerenin önünde susup kaldın?\nYoksa fırtınanın ulumasından\nYoruldun mu, dostum,\nYoksa iğinin vızıltısı altında\nUyukluyor musun?\n\nİçelim, zavallı gençliğimin\nİyi yürekli arkadaşı,\nKederden içelim; hani kupa?\nYüreğimiz ferahlar.\nBana bir türkü söyle: Bir baştankara\nDenizin ötesinde nasıl sessizce yaşarmış;\nBana bir türkü söyle: Bir genç kız\nSabahleyin suya nasıl gidermiş.\n\nFırtına sisle örtüyor göğü,\nKar hortumlarını döndürerek;\nKâh bir hayvan gibi uluyor,\nKâh bir çocuk gibi ağlıyor.\nİçelim, zavallı gençliğimin\nİyi yürekli arkadaşı,\nKederden içelim; hani kupa?\nYüreğimiz ferahlar.",
+   "_yazar_olum": 1837
+  },
+  {
+   "ad": "Dünyanın En Tuhaf Mahluku",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "Yatar Bursa Kalesinde (Bütün Eserleri, 1988)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Vatan ve toplum",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet, “Dünyanın En Tuhaf Mahluku”. Nâzım Hikmet Kültür ve Sanat Vakfı'nın şairin cezaevi yıllarını anlatan sayfasına göre şiir, şairin Bütün Eserleri ilk kez basılırken 1988'de yayımlanan ve 1929–1951 arasında yazılıp başka kitaplarına girmemiş şiirleri (çoğu 1948–1951 tarihli) toplayan Yatar Bursa Kalesinde kitabındadır. Şiir, “kardeşim” diye seslendiği birini, kendi küçük dünyasına çekilmiş ve çevresinde olup bitene kayıtsız kalan insanı, art arda gelen hayvan benzetmeleriyle eleştirir. Nâzım Hikmet 1963'te öldüğü için şiir telifli; metinden alıntı yapılmamıştır. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Şiir bir seslenmedir: Karşında gerçekten bir “kardeş” var ve sen ona hem kızgın hem de onu uyandırmak isteyen biri olarak konuşuyorsun. Bu yüzden sahnede bakışını bir noktaya, hayalindeki o kişiye yerleştir. Benzetmeler art arda gelir; her birini ayrı bir resim olarak kur, aynı tonda sıralama. Bazılarında alay, bazılarında acıma, bazılarında öfke ağır bassın. Nâzım'ın serbest dizelerinde kısa dizeler bir vuruş, uzun dizeler bir açıklamadır; ritmi dize uzunluğundan oku. Şiirin sonunda varılan yargıyı bağırarak değil, dinleyicinin gözüne bakarak, sakin ve keskin söyle. Kendi baskından kelimeleri tek tek kontrol et; “mahluk” gibi sözcüklerde vurguyu ve uzun ünlüleri doğru yerleştir.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  },
+  {
+   "ad": "Hapiste Yatacak Olana Bazı Öğütler",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "Yatar Bursa Kalesinde (Bütün Eserleri, 1988)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Umut ve direnç",
+   "ton": "Didaktik",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet, “Hapiste Yatacak Olana Bazı Öğütler” (kimi seçkilerde “Hapiste Yatacak Olana Dair Bazı Öğütler” diye de anılır; başlık burada Nâzım Hikmet Kültür ve Sanat Vakfı sayfasındaki biçimiyle verilmiştir). Vakfın sayfasına göre şiir, 1988'de Bütün Eserleri içinde yayımlanan Yatar Bursa Kalesinde kitabındadır. Şiirin İngilizcesi Randy Blasing ve Mutlu Konuk çevirisiyle Poems of Nazim Hikmet (Persea Books) kitabında yer alır. Şiir, uzun bir hapis cezasına girecek birine, umudunu ve iç dünyasını korumanın, gündelik düzenini sürdürmenin ve okuyup yazarak, el işi yaparak yaşamaya devam etmenin yollarını öğüt biçiminde anlatır. Nâzım Hikmet 1963'te öldüğü için şiir telifli; metinden alıntı yapılmamıştır.",
+   "ipucu": "Şiir bir öğüt metnidir ama öğüt veren kişi bir öğretmen değil, aynı acıyı yaşamış biridir; bu yüzden ses yukarıdan değil, yan yana oturan birinin sesidir. Okumaya başlamadan önce karşındaki kişiyi hayal et: Henüz içeri girmemiş, korkan, belki çok genç biri. Öğütleri sayarken her birine yeni bir başlangıç ver; bazıları pratik ve neredeyse gündelik, bazıları ise insanın iç dünyasına dair. Bu iki katmanı ton değişimiyle ayır. Şiirde acı ve kayıp da vardır; bunlara geldiğinde sesini yumuşat ama acındırma, çünkü şiirin amacı umut aşılamaktır. Uzun bir şiir olduğu için sınavda kendi baskından anlamı bütün kalan bir bölüm seç ve son öğüdü, şiirin asıl mesajı olarak açık ve kararlı söyle.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "pazar",
+   "h": "pa·zar",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Toplum ve hukuk",
+   "kok": "bāzār (çarşı, alışveriş yeri)",
+   "aile": "bāzār",
+   "a": "Belli günlerde alıcı ve satıcıların açık bir alanda buluştuğu alışveriş yeri; ayrıca haftanın yedinci günü.",
+   "o": "Farsça bāzār “alışveriş yeri” kelimesinden gelir; aynı Farsça kelime İtalyanca üzerinden İngilizceye “bazaar” olarak da geçmiştir.",
+   "zincir": [
+    [
+     "Eski İranca (yeniden kurulmuş)",
+     "*vahacarana “alışveriş, satış”"
+    ],
+    [
+     "Orta Farsça (Pehlevice)",
+     "vāčār “çarşı”"
+    ],
+    [
+     "Farsça",
+     "bāzār “alışveriş yeri”"
+    ],
+    [
+     "Türkçe",
+     "pazar"
+    ]
+   ],
+   "hikaye": "<p>Mahallenin semt <strong>pazarı</strong>, binlerce yıllık bir kelimeyi her hafta yeniden kurar. Kelime Farsça <em>bāzār</em> sözünden gelir. Online Etymology Dictionary, bu kelimenin Pehlevice biçimini <em>vāčār</em> olarak verir ve kökünü Eski İranca <em>*vahacarana</em> “satış, alışveriş” biçimine kadar götürür.</p><p>Şaşırtıcı olan, aynı kelimenin batıya da yolculuk etmesidir. Farsça <em>bāzār</em>, İtalyancaya <em>bazarra</em> olarak geçmiş, oradan da 1580'lerde İngilizceye <em>bazaar</em> diye girmiştir. Yani İngilizcedeki “bazaar” ile Türkçedeki “pazar” aynı Fars çarşısının iki farklı yoldan gelen torunlarıdır.</p><p>TDV İslâm Ansiklopedisi'nin “Pazar” maddesi de kelimenin aslının Farsça <em>bâzâr</em> olduğunu, alıcı ve satıcıların belirli zamanlarda ticaret için toplandığı açık alanı anlattığını belirtir. Türkçede kelimenin başındaki <em>b</em> sesi <em>p</em>'ye dönmüştür. Aynı kökten gelen <em>bezirgân</em> ise bu değişime uğramamış, Farsça biçimine daha yakın kalmıştır.</p>",
+   "d": "Cumartesi sabahı semt pazarına gittik. Pazarlık etmeyi bilmiyorum. Bu ürünün yurt dışında geniş bir pazarı var.",
+   "yanlis": "Haftanın günü olarak “Pazar” cümle ortasında küçük harfle yazılır; ancak belirli bir tarih bildiriliyorsa büyük harfle başlar: “29 Aralık 2026 Salı” gibi.",
+   "akraba": [
+    "bezirgân",
+    "pazarlık",
+    "pazartesi"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “bazaar” maddesi (Far. bazar, Pehlevice vacar, Eski İranca *vaha-carana; İt. bazarra yoluyla İng. 1580'ler); TDV İslâm Ansiklopedisi, “Pazar” maddesi (Far. bâzâr).",
+   "video": ""
+  },
+  {
+   "k": "bezirgân",
+   "h": "be·zir·gân",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "bāzār (çarşı, alışveriş yeri)",
+   "aile": "bāzār",
+   "a": "Tüccar, alışveriş yapan kimse; bugün daha çok her şeyi kâr hesabıyla gören kimse için küçümseyerek kullanılır.",
+   "o": "Farsça bāzārgān ya da bāzergān “alışveriş yapan, tüccar” kelimesinden gelir; kelimenin içinde “pazar” saklıdır.",
+   "zincir": [
+    [
+     "Farsça",
+     "bāzār “çarşı, alışveriş yeri”"
+    ],
+    [
+     "Farsça",
+     "bāzārgān / bāzergān “alışveriş yapan, tüccar”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "bāzergān, bezirgân “ipek ve kumaş tüccarı”"
+    ],
+    [
+     "Türkçe",
+     "bezirgân"
+    ]
+   ],
+   "hikaye": "<p>Masallardaki <strong>bezirgânbaşı</strong>, kervanıyla şehir şehir dolaşan zengin tüccardır. Kelimenin içine dikkatle bakınca tanıdık bir söz görürsün: <em>pazar</em>. Bezirgân, Farsça <em>bāzārgān</em> ya da <em>bāzergān</em> “alışveriş yapan” kelimesinden gelir; yani kelime kelime “pazarcı”dır.</p><p>TDV İslâm Ansiklopedisi'nin “Bezirgân” maddesine göre kelime, Fatih dönemi kanunnamelerinde sık sık “her türlü ticaret ve alım satımla, özellikle ipek ve kumaşla uğraşan tüccar” anlamında geçer. XVI. yüzyıl sancak kanunnamelerinde ipek tüccarlarını ve gezgin tüccarları da anlatır; Gelibolulu Mustafa Âlî ise kelimeyi “zengin tüccar” anlamında kullanır. Maddede kelimenin Türkçeye ne zaman girdiğinin kesin olarak bilinmediği de belirtilir.</p><p>Zamanla kelimenin anlamı karardı. Bugün “bezirgân” dendiğinde çoğu zaman saygın bir tüccar değil, her şeyi kazanç gözüyle gören, insanı bile alınıp satılan bir mal gibi görebilen kişi anlaşılır. Aynı kökten gelen <em>pazar</em> ise bu kötü üne hiç bulaşmamıştır.</p>",
+   "d": "Kervanın başındaki bezirgânbaşı yolcuları uyardı. Sanatı yalnız para gözüyle gören bezirgân zihniyetini eleştirdi.",
+   "yanlis": "“Bezirgan” yazılışı da görülür; düzeltme işaretiyle “bezirgân” yazılır, son hecedeki a ince ve uzunca okunur.",
+   "akraba": [
+    "pazar",
+    "bezirgânbaşı"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Bezirgân” maddesi (Far. bâzârgân / bâzergân “alışveriş yapan”; Fatih kanunnamelerindeki kullanım); Online Etymology Dictionary (Etymonline), “bazaar” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "tezgâh",
+   "h": "tez·gâh",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "dast (el) + gāh (yer)",
+   "aile": "dast",
+   "a": "Dükkânlarda satıcının önündeki uzun masa; üzerinde el ya da makineyle iş yapılan araç; mecazen bir işi gizlice çevirmek için kurulan düzen.",
+   "o": "Farsça dastgāh “el yeri” kelimesinden gelir: dast “el” ve gāh “yer” birleşmiştir.",
+   "zincir": [
+    [
+     "Farsça",
+     "dast “el” + gāh “yer, mekân”"
+    ],
+    [
+     "Farsça",
+     "dastgāh “el yeri, el işinin yapıldığı düzen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "destgâh, tezgâh"
+    ],
+    [
+     "Türkçe",
+     "tezgâh"
+    ]
+   ],
+   "hikaye": "<p>Bir marangozun <strong>tezgâhı</strong>, bir kuyumcunun tezgâhı, bir meyhanenin tezgâhı… Hepsinin ortak noktası, ellerin çalıştığı yer olmasıdır. Kelime de tam olarak bunu söyler: Farsça <em>dastgāh</em>, <em>dast</em> “el” ile <em>gāh</em> “yer” sözlerinin birleşimidir. Küre Ansiklopedi'nin Kubbealtı Lugatı ve Nişanyan Sözlük'e dayanan maddesi kelimeyi “el yeri, el ile yapılan işlerin düzenlendiği yer” diye açıklar.</p><p>Osmanlı Türkçesinde <em>destgâh</em> biçimi zamanla <em>tezgâh</em>'a dönüşmüştür; bu yüzden kelimenin içindeki “eli” bugün kimse fark etmez. Oysa <em>gāh</em> başka tanıdık kelimelerde de yaşar: <em>dergâh</em> “kapı yeri”, <em>karargâh</em> “kalınacak yer” demektir.</p><p>Kelimenin mecaz anlamı da eller üzerinden kurulur. “Tezgâh kurmak” ya da “bir şey tezgâhlamak”, birinin aleyhine el altından bir düzen hazırlamak demektir. Tıpkı bir dokuma tezgâhında ipliklerin sabırla örülmesi gibi, bir hile de adım adım örülür.</p>",
+   "d": "Kasiyer tezgâhın arkasından gülümsedi. Dedemin evde küçük bir marangoz tezgâhı vardı. Bu işin bir tezgâh olduğu sonradan anlaşıldı.",
+   "yanlis": "Düzeltme işaretiyle “tezgâh” yazılır; “tezgah” yazımı yaygın ama TDK yazımı “tezgâh”tır. Ek alırken “tezgâhı, tezgâhta” olur.",
+   "akraba": [
+    "tezgâhtar",
+    "tezgâhlamak",
+    "düstur",
+    "dergâh",
+    "karargâh"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Tezgâh” maddesi (Far. dastgāh “el yeri”; kaynakça: Kubbealtı Lugatı, Nişanyan Etimolojik Sözlük, TDK Güncel Türkçe Sözlük).",
+   "video": ""
+  },
+  {
+   "k": "kaldırım",
+   "h": "kal·dı·rım",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "kaldır- (yükseltmek, dikmek)",
+   "a": "Yolun kenarında yayaların yürümesi için yapılmış, genellikle yoldan yüksekçe döşenmiş yer; taş döşeli yol.",
+   "o": "Türkçe kaldır- “yükseltmek, dikmek” fiilinden -ım ekiyle türemiştir; Rumca “güzel yol” anlamına geldiği düşüncesi bir halk etimolojisidir.",
+   "zincir": [
+    [
+     "Türkçe",
+     "kal- “kalmak” → kaldır- “yükseltmek, ayağa dikmek”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kaldırım “döşeli yol, set, bent”"
+    ],
+    [
+     "Türkçe",
+     "kaldırım “yaya yolu”"
+    ],
+    [
+     "Yunanca (Türkçeden alıntı)",
+     "kalderími “taş döşeli patika”"
+    ]
+   ],
+   "hikaye": "<p>Çok yaygın bir söylenceye göre <strong>kaldırım</strong> Rumca <em>kalós drómos</em> “güzel yol” sözünden gelir. Kulağa ne kadar hoş gelse de bu açıklama doğru değildir. Wiktionary'nin Nişanyan Sözlük'e dayanan maddesi, bu bağlantıyı bir halk etimolojisi olarak niteler ve kelimeyi Türkçe <em>kaldır-</em> “yükseltmek, dikmek” fiiline bağlar.</p><p>Yani kaldırım, kelime kelime “kaldırılmış, yükseltilmiş olan”dır. Osmanlı Türkçesinde kelime yalnız yaya yolunu değil, döşeli yolu, seti ve bendi de anlatıyordu; hepsinde ortak olan, toprağın üzerine yükseltilmiş bir yapıdır.</p><p>İşin asıl şaşırtıcı yanı, ödünç alışın yönüdür. Yunanistan'ın dağ köylerindeki taş döşeli eski patikalara bugün <em>kalderími</em> denir. Bu kelime Yunancadan Türkçeye değil, Türkçeden Yunancaya geçmiştir; “güzel yol” açıklaması ise sonradan, kelimenin Yunanca kulağa tanıdık gelmesinden doğmuştur. Necip Fazıl'ın “Kaldırımlar” şiirinde yalnızlığın arkadaşı olan bu yollar, adını Türkçenin kendi fiilinden alır.</p>",
+   "d": "Çocuklar kaldırımda top oynuyordu. Arnavut kaldırımı döşeli sokaklar yağmurda kayganlaşır.",
+   "yanlis": "“Kaldırım” yerine “kaldırın” ya da “kaldrım” yazımı yanlıştır. Kelime Rumca “kalós drómos”tan gelmez; bu yaygın bir halk etimolojisidir.",
+   "akraba": [
+    "kaldırmak",
+    "kalkmak"
+   ],
+   "kaynak": "Wiktionary, “kaldırım” maddesi (Osm. kaldırım < kaldır-; Rumca kalós drómos bağlantısı halk etimolojisi; kaynak: Nişanyan Sözlük, “kaldırım”); Wikipedia, “Kalderimi” maddesi (Yunanca kelimenin Türkçe kaldırım'dan alıntı olduğu, Nişanyan'a atıfla).",
+   "video": "",
+   "aile": ""
+  },
+  {
+   "k": "kalorifer",
+   "h": "ka·lo·ri·fer",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "ferre (taşımak, getirmek)",
+   "aile": "ferre",
+   "a": "Bir merkezden ısıtılan su ya da buharın borularla dolaştırılmasıyla binayı ısıtan sistem; bu sistemin peteği.",
+   "o": "Fransızca calorifère kelimesinden gelir; Latince calor “ısı” ile “taşıyan” anlamı veren -fère (ferre “taşımak”) ekinin birleşimidir.",
+   "zincir": [
+    [
+     "Latince",
+     "calor “ısı” + ferre “taşımak”"
+    ],
+    [
+     "Fransızca",
+     "calorifère “ısı taşıyan; ısıtma aygıtı”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kalorifer"
+    ],
+    [
+     "Türkçe",
+     "kalorifer"
+    ]
+   ],
+   "hikaye": "<p>Kışın evini ısıtan <strong>kalorifer</strong>, adında görevini taşır: “ısı taşıyan.” Kelime Fransızca <em>calorifère</em> sözünden gelir. Wiktionary bu Fransızca kelimeyi Latince <em>calor</em> “ısı” ile <em>-fère</em> ekinin birleşimi olarak açıklar; <em>-fère</em> de Latince <em>ferre</em> “taşımak, getirmek” fiilinden gelen ve “taşıyan” anlamı veren bir ektir.</p><p>Bu tanım, sistemin çalışma biçimine de birebir uyar. Kazanda ısıtılan su, borular aracılığıyla odalara taşınır; ısıyı üreten değil, taşıyan şey kaloriferin kendisidir. Aynı Fransızca kelime Almancaya <em>Kalorifer</em>, Lehçeye <em>kaloryfer</em> olarak da geçmiştir.</p><p><em>Calor</em> kökü başka kelimelerde de karşına çıkar: Yiyeceklerin enerji değerini ölçtüğümüz <em>kalori</em> de “ısı” kelimesinden türemiştir. <em>Ferre</em> “taşımak” ise sözlüğümüzdeki <em>referans</em> ve <em>konferans</em> kelimelerinin de köküdür.</p><p>Kelimenin Türkçedeki yolculuğu da ilginçtir: Fransızcadaki <em>è</em> Türkçede düz bir <em>e</em> olmuş, sonda okunmayan <em>e</em> ise yazıdan da düşmüştür. Böylece kelime Türkçenin ses düzenine uyup bugünkü biçimini almıştır.</p>",
+   "d": "Kaloriferler yanmaya başladı, ev ısındı. Islak çorapları kaloriferin üstüne serdi.",
+   "yanlis": "“Kalörifer” ya da “kalöri” yazımları yanlıştır; doğrusu “kalorifer” ve “kalori”dir.",
+   "akraba": [
+    "referans",
+    "konferans",
+    "kalori"
+   ],
+   "kaynak": "Wiktionary, “calorifère” maddesi (Lat. calor “ısı” + -fère; Türkçe kalorifer bu kelimenin alıntısı olarak gösterilir); Online Etymology Dictionary (Etymonline), “conference” maddesi (ferre “taşımak”).",
+   "video": ""
+  },
+  {
+   "k": "konferans",
+   "h": "kon·fe·rans",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "ferre (taşımak, getirmek)",
+   "aile": "ferre",
+   "a": "Bir konuyu bir topluluğa anlatmak için yapılan konuşma; bir konuyu görüşmek için düzenlenen toplantı.",
+   "o": "Fransızca conférence kelimesinden gelir; kökü Latince conferre “bir araya getirmek, birlikte görüşmek” fiilidir (com “birlikte” + ferre “taşımak”).",
+   "zincir": [
+    [
+     "Latince",
+     "com “birlikte” + ferre “taşımak”"
+    ],
+    [
+     "Latince",
+     "conferre “bir araya getirmek; görüşmek”"
+    ],
+    [
+     "Orta Çağ Latincesi",
+     "conferentia “birlikte danışma”"
+    ],
+    [
+     "Fransızca",
+     "conférence"
+    ],
+    [
+     "Türkçe",
+     "konferans"
+    ]
+   ],
+   "hikaye": "<p>Bir <strong>konferans</strong> salonuna girdiğinde aslında Latince bir eylemin içine giriyorsun: “birlikte taşımak.” Kelimenin kökü olan Latince <em>conferre</em>, <em>com</em> “birlikte” ile <em>ferre</em> “taşımak” fiilinin birleşimidir. Online Etymology Dictionary'ye göre bu fiil “bir araya getirmek; bir şeyi enine boyuna konuşmak” anlamına geliyordu.</p><p>Fikirleri bir masaya taşıyıp orada birleştirmek: İlk konferansların yaptığı tam olarak buydu. Etymonline'a göre kelime İngilizcede önce 1550'lerde “birlikte danışma” anlamında görülür, “resmî toplantı” anlamı ise 1580'lerde ortaya çıkar. Türkçeye Fransızca <em>conférence</em> biçiminden girmiştir.</p><p>Türkçede “konferans” zamanla tek bir konuşmacının dinleyicilere bir konuyu anlattığı konuşmayı da anlatır oldu. Ama kelimenin özünde hâlâ bir paylaşım var: Konuşmacı fikrini taşır, dinleyici sorusunu getirir. Aynı <em>ferre</em> kökü, “ısı taşıyan” <em>kalorifer</em>de ve “geri götüren, gönderme yapan” <em>referans</em>ta da yaşar.</p>",
+   "d": "Yazar, üniversitede dil üzerine bir konferans verdi. Bakanlar konferansı yarın başlıyor.",
+   "yanlis": "“Konfrans” ya da “konferas” söylenişleri yanlıştır; kelime üç hecede değil, dört hecede söylenir: kon·fe·rans.",
+   "akraba": [
+    "referans",
+    "kalorifer"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “conference” maddesi (Orta Çağ Lat. conferentia < Lat. conferre; com + ferre; anlam tarihleri).",
+   "video": ""
+  },
+  {
+   "k": "kibrit",
+   "h": "kib·rit",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "kibrīt (kükürt)",
+   "a": "Ucundaki yanıcı madde sürtünmeyle tutuşan küçük çubuk.",
+   "o": "Arapça kibrīt “kükürt” kelimesinden gelir; Arapçaya Aramice üzerinden, Akadca kibrītu “kükürt” kelimesinden geçmiştir.",
+   "zincir": [
+    [
+     "Akadca",
+     "kibrītu “kükürt; meşale”"
+    ],
+    [
+     "Aramice",
+     "kiḇrīṯā “kükürt”"
+    ],
+    [
+     "Arapça",
+     "kibrīt “kükürt; kibrit”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kibrit"
+    ],
+    [
+     "Türkçe",
+     "kibrit"
+    ]
+   ],
+   "hikaye": "<p>Elindeki küçük çöp, adını binlerce yıllık bir maddeden alır. Arapça <em>kibrīt</em>, aslında “kükürt” demektir. Wiktionary'ye göre kelime Arapçaya Aramice <em>kiḇrīṯā</em> sözünden, o da Akadca <em>kibrītu</em> “kükürt; meşale” kelimesinden geçmiştir. Yani kelimenin izi Mezopotamya'nın çivi yazılı tabletlerine kadar uzanır.</p><p>İlk sürtünmeli kibritlerin uçlarında tutuşmayı sağlayan maddelerden biri kükürttü. Böylece “kükürt” kelimesi, kükürtle tutuşan çubuğun adı oldu. Arapçada bugün de <em>kibrīt</em> hem kükürt hem kibrit anlamını taşır.</p><p>Osmanlı Türkçesinde kelimenin şaşırtıcı bir kullanımı daha vardı: <em>kibrît-i ahmer</em>, yani “kırmızı kükürt.” Eski simyada bu, bulunması neredeyse imkânsız, değersiz madenleri altına çevirdiğine inanılan efsanevi maddeydi. Divan şiirinde de ele geçmez, nadir şeyler için bir benzetme olarak kullanılmıştır. Kelime Türkçeden Bulgarcaya, Makedoncaya ve Rumencaya da geçmiştir.</p><p>Kısacası her kibrit çaktığında, çok eski bir Mezopotamya kelimesini ateşe veriyorsun.</p>",
+   "d": "Mumu yakmak için bir kibrit çaktı. Kibrit kutusu boş çıktı.",
+   "yanlis": "",
+   "akraba": [
+    "kibrît-i ahmer"
+   ],
+   "kaynak": "Wiktionary, Arapça “كبريت” (kibrīt) maddesi (Aram. kiḇrīṯā < Akad. kibrītu “kükürt; meşale”; Osm. ve Türkçe kibrit alıntı olarak gösterilir); Küre Ansiklopedi, “Kibrît-i Ahmer” maddesi.",
+   "video": "",
+   "aile": ""
+  },
+  {
+   "k": "gazino",
+   "h": "ga·zi·no",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "casa (ev)",
+   "a": "Yemekli ve içkili olarak canlı müziğin ve sahne gösterilerinin sunulduğu eğlence yeri.",
+   "o": "İtalyanca casino “küçük ev” kelimesinden gelir; casa “ev” kelimesine küçültme anlamı veren -ino eki getirilmiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "casa “kulübe, küçük ev”"
+    ],
+    [
+     "İtalyanca",
+     "casa “ev” + -ino (küçültme) → casino “küçük ev”"
+    ],
+    [
+     "İtalyanca",
+     "casino “müzik ve dans salonu; kumarhane”"
+    ],
+    [
+     "Türkçe",
+     "gazino “eğlence yeri”"
+    ]
+   ],
+   "hikaye": "<p>Türk müziğinin efsanevi <strong>gazino</strong> sahneleri, adını aslında mütevazı bir kelimeden alır: “küçük ev.” Kelime İtalyanca <em>casino</em> sözünden gelir. Online Etymology Dictionary'ye göre <em>casino</em>, <em>casa</em> “ev” kelimesinin küçültme biçimidir; Latince <em>casa</em> da “kulübe, kır evi” anlamındadır.</p><p>Etymonline'ın kaydettiğine göre kelime 1744'te “müzik ya da dans için halka açık salon” anlamında görülür. “Aristokratların kumar oynadığı bina” anlamı ise 1820'lere doğru, önce İtalyan bağlamında ortaya çıkar. Kumarhane anlamı Batı dillerinde ağır basarken Türkçede kelime başka bir yöne gitti.</p><p>Türkçede <em>gazino</em>, canlı müziğin, sahne sanatçılarının ve yemekli eğlencenin adı oldu; kumar bu anlamın merkezinde değildir. Kelimenin başındaki <em>k</em> sesi de Türkçede <em>g</em>'ye dönmüştür. Bugün kumarhane için ise kelimenin özgün biçimi <em>kumarhane</em> ya da yabancı biçimiyle <em>casino</em> kullanılır; yani aynı İtalyanca kelime Türkçede iki ayrı anlam ve iki ayrı söyleyişle yaşar.</p>",
+   "d": "Ünlü ses sanatçısı yıllarca bu gazinoda sahneye çıktı. Yılbaşı gecesi gazinoda canlı müzik vardı.",
+   "yanlis": "",
+   "akraba": [],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “casino” maddesi (İt. casino “küçük ev” < casa; 1744 “müzik ve dans salonu”, 1820 dolayında kumarhane anlamı).",
+   "video": "",
+   "aile": ""
+  },
+  {
+   "k": "fatura",
+   "h": "fa·tu·ra",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "facere (yapmak)",
+   "aile": "facere",
+   "a": "Satılan bir malın ya da yapılan bir hizmetin cinsini, miktarını ve tutarını gösteren belge.",
+   "o": "İtalyanca fattura kelimesinden gelir; kökü Latince facere “yapmak” fiilinden türeyen factura “yapım, yapılış” kelimesidir.",
+   "zincir": [
+    [
+     "Latince",
+     "facere “yapmak”"
+    ],
+    [
+     "Latince",
+     "factura “yapım, yapılış”"
+    ],
+    [
+     "İtalyanca",
+     "fattura “yapılan işin dökümü; fatura”"
+    ],
+    [
+     "Türkçe",
+     "fatura"
+    ]
+   ],
+   "hikaye": "<p>Her ay gelen elektrik <strong>faturası</strong>, adında bir iş anlatır: “yapılan şey.” Kelime İtalyanca <em>fattura</em> sözünden gelir; onun kökünde de Latince <em>facere</em> “yapmak” fiilinden türeyen <em>factura</em> “yapım, yapılış” kelimesi vardır. Küre Ansiklopedi'nin Kubbealtı Lugatı ve Nişanyan Sözlük'e dayanan maddesine göre kelime önce “imal etme, üretim” anlamı taşımış, zamanla “yapılan işin dökümünü içeren belge” anlamını kazanmıştır.</p><p>Bu anlam kayması ticaretin mantığına çok uyar: Bir zanaatkâr ne yaptıysa onu yazar, karşılığını ister. Belge, yapılan işin kaydıdır. İtalyan tüccarlarının Akdeniz ticaretindeki ağırlığı, pek çok ticaret teriminin Türkçeye İtalyancadan geçmesini sağlamıştır.</p><p>Aynı <em>facere</em> kökü, karnavallarda havaya saçılan <em>konfeti</em>nin de atasıdır. Bugün “faturayı birine kesmek” deyimi ise mecaz anlamda bir sorumluluğu ya da suçu ona yüklemek demektir.</p><p>Kısacası her fatura, ödediğin paranın karşılığında “ne yapıldığını” anlatan küçük bir belgedir.</p>",
+   "d": "Su faturasını son gün ödedim. Mağaza aldığım ürün için fatura kesti. Yaşanan başarısızlığın faturası yöneticiye kesildi.",
+   "yanlis": "“Faktura” biçimi Türkçe değildir; doğrusu “fatura”dır.",
+   "akraba": [
+    "konfeti"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Fatura” maddesi (İt. fattura < Lat. factura < facere; kaynakça: Kubbealtı Lugatı, Nişanyan Etimolojik Sözlük, TDK Güncel Türkçe Sözlük).",
+   "video": ""
+  },
+  {
+   "k": "konfeti",
+   "h": "kon·fe·ti",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "facere (yapmak)",
+   "aile": "facere",
+   "a": "Eğlencelerde, kutlamalarda havaya saçılan renkli küçük kâğıt parçaları.",
+   "o": "İtalyanca confetti kelimesinden gelir; bu kelime confetto “şekerleme” sözünün çoğuludur ve kökü Latince conficere “hazırlamak” (com + facere “yapmak”) fiilidir.",
+   "zincir": [
+    [
+     "Latince",
+     "com + facere “yapmak” → conficere “hazırlamak”"
+    ],
+    [
+     "Latince",
+     "confectum “hazırlanmış şey”"
+    ],
+    [
+     "İtalyanca",
+     "confetto “şekerleme”, çoğulu confetti"
+    ],
+    [
+     "İtalyanca",
+     "confetti “karnavalda atılan alçı ve kireç topakları”"
+    ],
+    [
+     "Türkçe",
+     "konfeti “renkli kâğıt parçaları”"
+    ]
+   ],
+   "hikaye": "<p>Bir doğum günü partisinde havaya saçılan <strong>konfeti</strong>, aslında “şekerleme” demektir. Kelime İtalyanca <em>confetto</em> “şekerleme” sözünün çoğulu olan <em>confetti</em>'den gelir. Online Etymology Dictionary'ye göre <em>confetto</em>, Latince <em>conficere</em> “hazırlamak” fiilinden gelir; bu fiil de <em>com</em> ile <em>facere</em> “yapmak” birleşimidir.</p><p>Hikâyenin en şaşırtıcı kısmı İtalyan karnavallarında geçer. Etymonline'a göre eskiden karnavalda insanlar birbirine gerçek şekerlemeler atarmış. Soylular pahalı şekeri atmayı sürdürürken halk, daha çok kişinin katılabileceği ucuz bir oyun için kireçten ya da alçıdan küçük topaklara geçmiş; bu topaklar giysilerde beyaz izler bırakırmış. İngilizcede kelime 1815'te bu alçı topakları için kaydedilmiştir.</p><p>XIX. yüzyılın başında İngiltere'de gelenek düğünlere taşındı ve topakların yerini küçük kâğıt parçaları aldı; 1846'da kâğıt parçalarına da “confetti” deniyordu. Bugün havaya saçtığımız renkli kâğıtlar, bir şeker yağmurunun hatırasıdır.</p>",
+   "d": "Yeni yıl kutlamasında salonu konfetiler kapladı. Takım kupayı kaldırınca stada konfeti yağdı.",
+   "yanlis": "“Konfetti” yazımı İtalyancadır; Türkçede tek t ile “konfeti” yazılır.",
+   "akraba": [
+    "fatura",
+    "karnaval"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “confetti” maddesi (İt. confetto çoğulu < Lat. confectum < conficere, com + facere; karnaval şekerlemeleri, alçı topakları, 1815 ve 1846 tarihleri).",
+   "video": ""
+  },
+  {
+   "k": "karnaval",
+   "h": "kar·na·val",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "caro (et) + levare (kaldırmak)",
+   "a": "Hristiyan geleneğinde perhiz döneminden önce yapılan, kostümlü ve maskeli halk eğlencesi; mecazen büyük ve renkli şenlik.",
+   "o": "Fransızca carnaval kelimesinden gelir; bu da İtalyanca carnevale “etin kaldırılması” kelimesinden, Latince caro “et” ve levare “kaldırmak” sözlerinden türemiştir.",
+   "zincir": [
+    [
+     "Latince",
+     "caro “et” + levare “hafifletmek, kaldırmak”"
+    ],
+    [
+     "Eski Pisa İtalyancası",
+     "carnelevare “eti kaldırmak”"
+    ],
+    [
+     "İtalyanca",
+     "carnevale “perhizden önceki son gün”"
+    ],
+    [
+     "Fransızca",
+     "carnaval"
+    ],
+    [
+     "Türkçe",
+     "karnaval"
+    ]
+   ],
+   "hikaye": "<p>Rio'nun ya da Venedik'in renkli <strong>karnavalları</strong>, adını aslında bir yasaktan alır. Online Etymology Dictionary'ye göre kelime İtalyanca <em>carnevale</em>'den, onun eski Pisa biçimi <em>carnelevare</em> “eti kaldırmak” sözünden gelir. Bu söz Latince <em>caro</em> “et” ile <em>levare</em> “hafifletmek, kaldırmak” kelimelerinden oluşur.</p><p>Hristiyan geleneğinde Paskalya'dan önce gelen kırk günlük perhiz döneminde et yenmezdi. Perhize girmeden önceki günler, etin sofradan kaldırılmadan önceki son eğlence zamanıydı. Kelime, bu sınırın adı oldu; sonra o sınırın hemen öncesindeki taşkın kutlamaların.</p><p>Yaygın bir başka açıklamaya göre kelime Latince <em>carne vale</em> “elveda et!” sözünden gelir. Etymonline bu açıklamayı anar ama benimsemez; kelimenin asıl kaynağı “eti kaldırmak” anlamındaki biçimdir. Kelime İngilizcede 1590'larda genel olarak “şenlik, cümbüş” anlamını da kazanmıştır.</p><p>Türkçeye Fransızca <em>carnaval</em> biçiminden giren kelime, bugün yalnız dinî takvimle ilgili bir şenliği değil, her türlü renkli ve kalabalık kutlamayı anlatmak için de kullanılır.</p>",
+   "d": "Venedik Karnavalı'nda herkes maske takıyordu. Kitap fuarı adeta bir renk karnavalına döndü.",
+   "yanlis": "“Karneval” yazımı Almancaya yakın bir biçimdir; Türkçede “karnaval” yazılır. Belirli bir şenliğin adı büyük harfle başlar: “Rio Karnavalı”.",
+   "akraba": [
+    "konfeti"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “carnival” maddesi (Fr. carnaval < İt. carnevale < Eski Pisa carnelevare “eti kaldırmak”, Lat. caro + levare; “carne vale” açıklaması halk etimolojisi olarak anılır).",
+   "video": "",
+   "aile": ""
+  },
+  {
+   "k": "faiz",
+   "h": "fa·iz",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "√fyḍ (taşmak, akmak)",
+   "aile": "√fyḍ",
+   "a": "Borç verilen ya da bankaya yatırılan para karşılığında, belli bir oran üzerinden alınan ya da ödenen ek para.",
+   "o": "Arapça fāʾiḍ “taşan, artan, fazla” kelimesinden gelir; bu kelime fāḍa “taşmak” fiilinin etken ortacıdır ve feyiz ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√fyḍ “taşmak, akmak”"
+    ],
+    [
+     "Arapça",
+     "fāḍa “taştı” → fāʾiḍ “taşan, artan, fazla”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "fāʾiz “artan para, faiz”"
+    ],
+    [
+     "Türkçe",
+     "faiz"
+    ]
+   ],
+   "hikaye": "<p>Bankadaki paranın üstüne eklenen <strong>faiz</strong>, kelimenin aslında bir taşmadır. Wiktionary'ye göre Osmanlı Türkçesindeki <em>fāʾiz</em>, Arapça <em>fāʾiḍ</em> “fazla, artan” kelimesinden alınmıştır; bu da <em>fāḍa</em> “taşmak” fiilinin etken ortacıdır. Yani faiz, kelime kelime “taşan”dır: Ana paranın kabından taşan kısım.</p><p>Aynı kök, sözlüğümüzdeki <em>feyiz</em> kelimesinde de yaşar. Feyiz “bolluk, bereket, manevî aydınlanma” demektir ve o da “taşmak, dolup akmak” fikrinden doğar. Nehirlerin taştığı sel için kullanılan <em>feyezan</em> da aynı ailedendir. Bir yanda manevî bir bolluk, bir yanda borcun üzerine binen ek para: İkisi de bir kabın taşmasıdır.</p><p>İlginç olan şu: Arapçada ve İslam hukukunda borç üzerinden alınan fazlalık için kullanılan asıl terim <em>ribâ</em>'dır. TDV İslâm Ansiklopedisi'nin belirttiği gibi Türkçede “faiz” genellikle <em>ribâ</em> ile eş anlamlı kabul edilir; ama Türkçenin seçtiği kelime, fazlalığı bir taşma olarak gören <em>fāʾiḍ</em> olmuştur.</p>",
+   "d": "Kredinin faiz oranı düştü. Bu hesap yıllık faiz getiriyor.",
+   "yanlis": "Kelime iki hecedir ve a ile i ayrı söylenir: “fa·iz”; “fayız” söylenişi ölçünlü değildir.",
+   "akraba": [
+    "feyiz",
+    "feyezan"
+   ],
+   "kaynak": "Wiktionary, Osmanlı Türkçesi “فائض” (fāʾiz) maddesi (Ar. fāʾiḍ “fazla, artan”, fāḍa “taşmak” fiilinin etken ortacı, √fyḍ); TDV İslâm Ansiklopedisi, “Faiz” maddesi (faiz ile ribâ ilişkisi).",
+   "video": ""
+  },
+  {
+   "k": "nüfus",
+   "h": "nü·fus",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√nfs (nefes, can)",
+   "aile": "√nfs",
+   "a": "Bir ülkede, bir yerleşim yerinde ya da bir ailede yaşayan insanların bütünü ve sayısı.",
+   "o": "Arapça nafs “can, kişi” kelimesinin çoğulu olan nufūs “canlar, kişiler” sözünden gelir; nefes ve nefis ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√nfs “nefes almak; can”"
+    ],
+    [
+     "Arapça",
+     "nafs “can, ruh, kişi”"
+    ],
+    [
+     "Arapça (çoğul)",
+     "nufūs “canlar, kişiler”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "nüfûs “bir yerin halkı”"
+    ],
+    [
+     "Türkçe",
+     "nüfus"
+    ]
+   ],
+   "hikaye": "<p>Nüfus cüzdanında yazan <strong>nüfus</strong> kelimesi, aslında bir çoğuldur. TDV İslâm Ansiklopedisi'ne göre kelime, Arapça <em>nefs</em> kelimesinin çoğulu olan <em>nüfûs</em>'tur ve “nefis; ruh, can, hayat” anlamlarına gelir. Yani “bir ilin nüfusu” demek, kelime kelime “bir ilin canları” demektir.</p><p>Kelimenin ailesi sözlüğümüzde kalabalıktır: Ciğerlerimize çektiğimiz <em>nefes</em>, insanın benliği olan <em>nefis</em>, çok güzel anlamındaki <em>enfes</em> ve okullardaki <em>teneffüs</em> aynı <em>n-f-s</em> kökünden gelir. Eski dünyada nefes almak ile canlı olmak aynı şeydi; her nefes alan bir “can”dı. Nüfus da nefes alan bu canların toplamıdır.</p><p>Osmanlı'da düzenli nüfus sayımı geç başladı. TDV İslâm Ansiklopedisi'ne göre Yeniçeri Ocağı'nın kaldırılmasının ardından ilk kez 1830 sonlarında bir sayım yapılmış ve bu sayımda yalnız erkek nüfus tespit edilmiştir.</p><p>Bugün nüfus sayımları bütün bireyleri kapsar; ama kelime hâlâ her birimizi tek tek “bir can” olarak sayar.</p>",
+   "d": "Şehrin nüfusu her yıl artıyor. Bebeği nüfusa kaydettirdiler. Nüfus cüzdanının yerini kimlik kartı aldı.",
+   "yanlis": "“Nufüs”, “nüfüs” ya da “nufus” yazımları yanlıştır; doğrusu “nüfus”tur. “Nüfuz” (etki, söz geçirme) ile karıştırılmamalıdır.",
+   "akraba": [
+    "nefes",
+    "nefis",
+    "enfes",
+    "teneffüs"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Nüfus” maddesi (Ar. nefs'in çoğulu nüfûs; ilk Osmanlı sayımı 1830 sonları).",
+   "video": ""
+  },
+  {
+   "k": "kampanya",
+   "h": "kam·pan·ya",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Toplum ve hukuk",
+   "kok": "campus (tarla, düz alan)",
+   "aile": "campus",
+   "a": "Belli bir amaca ulaşmak için bir süre boyunca düzenli olarak yürütülen çalışmalar bütünü; indirimli satış dönemi.",
+   "o": "Türkçeye İtalyanca campagna ya da Fransızca campagne “açık kır, düzlük” kelimesinden geçmiştir; ikisi de Latince campus “tarla, düz alan” kelimesinden türeyen Geç Latince campania'dan gelir.",
+   "zincir": [
+    [
+     "Latince",
+     "campus “tarla, düz alan”"
+    ],
+    [
+     "Geç Latince",
+     "campania “düz arazi, kır”"
+    ],
+    [
+     "İtalyanca / Fransızca",
+     "campagna / campagne “açık kır”; “ordunun sahaya çıktığı sefer dönemi”"
+    ],
+    [
+     "Türkçe",
+     "kampanya"
+    ]
+   ],
+   "hikaye": "<p>Bir indirim <strong>kampanyası</strong> ile bir savaş seferinin ne ortaklığı olabilir? Cevap, açık kırdadır. Online Etymology Dictionary'ye göre İngilizce <em>campaign</em> ve onun Avrupa dillerindeki kardeşleri, Geç Latince <em>campania</em> “düz arazi, kır” kelimesinden gelir; bu kelime de Latince <em>campus</em> “tarla” sözünden türemiştir.</p><p>Askerî anlamın hikâyesi çok somuttur. Eski ordular kışı karargâhlarında geçirir, yazın açık araziye, yani “kıra” çıkıp savaşırdı. Bir mevsim boyunca sahada yapılan bu harekâta da “kır” kelimesiyle ad verildi. Etymonline'a göre bu askerî anlam İngilizcede 1640'larda görülür; “bir amaç için sürdürülen yoğun çaba” anlamı 1790'da, seçim kampanyası anlamı ise 1809'da Amerika'da kaydedilmiştir.</p><p>Türkçede kelime bugün en çok mağaza vitrinlerinde karşımıza çıkar. Ama her kampanyada hâlâ o eski fikir yaşar: belli bir süre için sahaya çıkmak ve bir hedef için toplu bir çaba göstermek. İtalya'daki Campania bölgesinin adı da aynı “düz arazi” kelimesidir.</p>",
+   "d": "Belediye ağaçlandırma kampanyası başlattı. Mağazada yılbaşı kampanyası var. Seçim kampanyası resmen başladı.",
+   "yanlis": "“Kampanya” ile “kampana” (çan) karıştırılmamalıdır; “kampaniya” söylenişi yanlıştır.",
+   "akraba": [
+    "kamp",
+    "kampüs",
+    "şampanya",
+    "şampiyon"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “campaign” maddesi (Fr. campagne, İt. campagna < Geç Lat. campania < Lat. campus; askerî anlam 1640'lar, siyasi anlam 1809); Wiktionary, “campagna” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "kamp",
+   "h": "kamp",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "campus (tarla, düz alan)",
+   "aile": "campus",
+   "a": "Çadır ya da geçici barınaklarda kalınan yer; belli bir amaçla bir süre bir arada kalınan topluluk ya da yer.",
+   "o": "Fransızca camp kelimesinden gelir; bu da İtalyanca campo üzerinden Latince campus “açık alan, tarla, özellikle askerî talim alanı” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "campus “açık alan, tarla; askerî talim alanı”"
+    ],
+    [
+     "İtalyanca",
+     "campo “alan; ordugâh”"
+    ],
+    [
+     "Fransızca",
+     "camp “ordunun konakladığı yer”"
+    ],
+    [
+     "Türkçe",
+     "kamp"
+    ]
+   ],
+   "hikaye": "<p>Yaz tatilinde kurulan çadırlı <strong>kamp</strong>, kökünde bir askerî kelime taşır. Online Etymology Dictionary'ye göre kelime Fransızca <em>camp</em>'tan, o da İtalyanca <em>campo</em> üzerinden Latince <em>campus</em> “açık alan, düzlük, özellikle askerî talim alanı” kelimesinden gelir.</p><p>Etymonline'a göre İngilizcede kelime önce 1520'lerde “ordunun geçici olarak konakladığı yer” anlamında görülür. Askerlik dışı anlamlar 1550'lere doğru gelişir; ama zevk için, ihtiyaç olmadan kamp yapmak çok daha yenidir: “keyif için kamp yapma” anlamı 1865'te kaydedilmiştir. Yani bir zamanlar zorunluluk olan çadırda yaşamak, ancak XIX. yüzyılda bir tatil biçimine dönüşmüştür.</p><p>Türkçede bugün “kamp” hem doğada çadır kurmayı hem de sporcuların sezon öncesi bir araya geldiği hazırlık dönemini anlatır. Aynı Latince <em>campus</em>, üniversitelerin <em>kampüs</em>ünde, indirimlerin <em>kampanya</em>sında ve köpüklü <em>şampanya</em>nın adında da yaşar.</p>",
+   "d": "Hafta sonu gölün kıyısında kamp yaptık. Takım sezon öncesi kampa girdi.",
+   "yanlis": "“Kamp yapmak” doğru; “kamping” ise kamp yapılan alan için kullanılan ayrı bir kelimedir (Fr. camping).",
+   "akraba": [
+    "kampanya",
+    "kampüs",
+    "şampanya",
+    "kamping"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “camp” maddesi (Fr. camp < İt. campo < Lat. campus; askerî anlam 1520'ler, keyif için kamp 1865).",
+   "video": ""
+  },
+  {
+   "k": "kampüs",
+   "h": "kam·püs",
+   "t": "isim",
+   "koken_dil": "İngilizce",
+   "tema": "Toplum ve hukuk",
+   "kok": "campus (tarla, düz alan)",
+   "aile": "campus",
+   "a": "Bir üniversitenin binalarının, bahçelerinin ve sosyal tesislerinin bulunduğu alan.",
+   "o": "İngilizce campus kelimesinden gelir; bu da Latince campus “düz alan, tarla” kelimesinin, ilk kez Princeton'da üniversite arazisi için kullanılmasıyla doğan anlamdır.",
+   "zincir": [
+    [
+     "Latince",
+     "campus “düz alan, tarla”"
+    ],
+    [
+     "Amerikan İngilizcesi (1774)",
+     "campus “kolej arazisi”"
+    ],
+    [
+     "Türkçe",
+     "kampüs “üniversite yerleşkesi”"
+    ]
+   ],
+   "hikaye": "<p>Üniversite <strong>kampüsü</strong>, adını bir tarladan alır. Latince <em>campus</em> “düz alan, tarla” demektir. Online Etymology Dictionary'ye göre kelime “kolej arazisi” anlamında ilk kez 1774'te ve Princeton'da kullanılmıştır. Yani Latince bir tarım ve askerlik kelimesi, Amerika'da bir okulun bahçesinin adı olmuştur.</p><p>Bu seçim tesadüf değildir. Latincede <em>campus</em> yalnız tarla değil, Roma'daki geniş talim ve toplanma alanları için de kullanılırdı; geniş, açık ve ortak bir alan fikrini taşıyordu. Kolejlerin binalar arasındaki açık çimenlik alanlarına bu ad çok uydu.</p><p>Etymonline, <em>campus</em> kelimesinin kökeninin belirsiz olduğunu, Proto-İtalik <em>*kampo-</em> biçiminin ötesine güvenle gidilemediğini de not eder. Türkçede bu kelimenin karşılığı olarak <em>yerleşke</em> önerilmiştir. Aynı aileden <em>kamp</em>, <em>kampanya</em> ve <em>şampanya</em> da birer “düz alan” hikâyesi anlatır.</p><p>Türkçede kelimenin ikinci hecesindeki ünlü <em>ü</em>'ye dönmüş, kelime “kampüs” biçiminde yerleşmiştir.</p>",
+   "d": "Kampüste her bahar bir bilim şenliği düzenleniyor. Fakültemiz yeni kampüse taşındı.",
+   "yanlis": "“Kampus” yazımı da görülür; TDK yazımı “kampüs”tür. Ek alırken “kampüse, kampüste” olur.",
+   "akraba": [
+    "kamp",
+    "kampanya",
+    "şampanya",
+    "yerleşke"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “campus” maddesi (Lat. campus “düz alan, tarla”; 1774, Princeton; kökeni belirsiz, Proto-İtalik *kampo-).",
+   "video": ""
+  },
+  {
+   "k": "şampanya",
+   "h": "şam·pan·ya",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Yeme içme",
+   "kok": "campus (tarla, düz alan)",
+   "aile": "campus",
+   "a": "Kuzeydoğu Fransa'daki Champagne bölgesinde yapılan köpüklü şarap; genel olarak köpüklü şarap.",
+   "o": "Fransızca champagne kelimesinden gelir; “Champagne bölgesinin şarabı” anlamındaki vin de Champagne sözünün kısalmasıdır ve bölge adı “açık kır” demektir.",
+   "zincir": [
+    [
+     "Latince",
+     "campus “tarla, düz alan”"
+    ],
+    [
+     "Geç Latince",
+     "campania “düz arazi, kır”"
+    ],
+    [
+     "Eski Fransızca",
+     "champagne “kır, açık arazi”; Champagne (bölge adı)"
+    ],
+    [
+     "Fransızca",
+     "vin de Champagne → champagne “köpüklü şarap”"
+    ],
+    [
+     "Türkçe",
+     "şampanya"
+    ]
+   ],
+   "hikaye": "<p>Kutlamaların köpüklü içkisi <strong>şampanya</strong>, adını bir tarladan, daha doğrusu “düz bir kırdan” alır. Online Etymology Dictionary'ye göre kelime Fransızca <em>vin de Champagne</em> “Champagne'da yapılan şarap” sözünden gelir. Champagne, kuzeydoğu Fransa'da eski bir bölgedir ve adı “açık kır” demektir.</p><p>Bölge adı, Eski Fransızca <em>champagne</em> “kır, açık arazi” kelimesinden gelir; bu da Geç Latince <em>campania</em> “düz arazi” üzerinden Latince <em>campus</em> “tarla” sözüne uzanır. Etymonline, içki anlamının İngilizcede 1660'larda görüldüğünü, XVIII. yüzyılın sonlarına doğru ise her yerde yapılan köpüklü şaraplar için kullanılmaya başladığını yazar.</p><p>Böylece aynı Latince kelimeden iki çok farklı yol çıkar: Biri ordunun kıra çıktığı sefer, yani <em>kampanya</em>; öbürü kırda yetişen üzümden yapılan <em>şampanya</em>. Türkçede ikisi de yalnız bir harf farkıyla yan yana yaşar.</p>",
+   "d": "Yeni yılı bir kadeh şampanyayla karşıladılar. Şampiyon olan takım soyunma odasında şampanya patlattı.",
+   "yanlis": "“Şampayna” ya da “şampanye” söylenişleri yanlıştır; doğrusu “şampanya”dır.",
+   "akraba": [
+    "kampanya",
+    "kamp",
+    "kampüs"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “champagne” maddesi (vin de Champagne, 1660'lar; bölge adı “açık kır”) ve “campaign” maddesi (Eski Fr. champagne < Geç Lat. campania < Lat. campus).",
+   "video": ""
+  },
+  {
+   "k": "para",
+   "h": "pa·ra",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Meslek ve iş",
+   "kok": "pāra (parça)",
+   "aile": "pāra",
+   "a": "Mal ve hizmet alışverişinde değer ölçüsü olarak kullanılan metal ya da kâğıt araç; Osmanlı'da bir sikke birimi.",
+   "o": "Farsça pāre “parça, gümüş parçası” kelimesinden gelir; önce küçük bir sikkenin adı olmuş, zamanla bütün ödeme araçlarını anlatır hâle gelmiştir.",
+   "zincir": [
+    [
+     "Farsça",
+     "pāra / pāre “parça”"
+    ],
+    [
+     "Farsça",
+     "pāre “gümüş parçası, küçük sikke”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "para “kuruşun kırkta biri olan sikke”"
+    ],
+    [
+     "Türkçe",
+     "para “genel olarak ödeme aracı”"
+    ]
+   ],
+   "hikaye": "<p>Cüzdanındaki <strong>para</strong>, adını bir parçadan alır. TDV İslâm Ansiklopedisi'nin “Para” maddesine göre kelime, “parça, gümüş parçası” anlamına gelen Farsça <em>pâre</em>'den gelir ve zamanla bütün ödeme araçlarını kapsayan bir anlam kazanmıştır.</p><p>Osmanlı'da “para” önce belirli bir sikkenin adıydı. Aynı maddeye göre XVII. yüzyılın sonlarında para birimi “1 para = 3 akçe, 1 kuruş = 40 para” esasına bağlanmış, ilk gümüş kuruş da 1690'da basılmıştır. Yani bir zamanlar “para”, kuruşun kırkta biri olan küçük bir gümüş parçaydı. “Beş para etmez” deyimi, bu küçük sikkenin hatırasını bugün de taşır.</p><p>Küçük bir birimin adının bütün paranın genel adı olması şaşırtıcıdır. Türkçede “parçası” anlamı da kelimeden tamamen kopmamıştır: “Bin pare top atıldı” derken <em>pare</em>, aynı Farsça kelimenin “tane, parça” anlamıyla kullanılır. Kelimenin küçültme biçimi ise bugün her gün kullandığımız <em>parça</em>'dır.</p>",
+   "d": "Ay sonunda biraz para biriktirdim. Bu eski saat beş para etmez.",
+   "yanlis": "",
+   "akraba": [
+    "parça",
+    "pare"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Para” maddesi (Far. pâre “parça, gümüş parçası”; 1 para = 3 akçe, 1 kuruş = 40 para; ilk gümüş kuruş 1690).",
+   "video": ""
+  },
+  {
+   "k": "parça",
+   "h": "par·ça",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "pāra (parça)",
+   "aile": "pāra",
+   "a": "Bir bütünden ayrılmış ya da bir bütünü oluşturan kısım; bir müzik eseri.",
+   "o": "Farsça pārče kelimesinden gelir; “parça” anlamındaki pāre sözüne küçültme eki -če getirilerek türetilmiştir; yani “parçacık”tır.",
+   "zincir": [
+    [
+     "Farsça",
+     "pāre “parça”"
+    ],
+    [
+     "Farsça",
+     "pāre + -če (küçültme) → pārče “küçük parça; kumaş parçası”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "parça"
+    ],
+    [
+     "Türkçe",
+     "parça"
+    ]
+   ],
+   "hikaye": "<p>Her gün kullandığımız <strong>parça</strong> kelimesi, aslında bir küçültmedir. Küre Ansiklopedi'nin Nişanyan Sözlük ve TDK'ye dayanan maddesine göre kelime, Farsça <em>pārče</em>'den gelir; bu da “parça” anlamındaki <em>pāre</em>'ye küçültme eki <em>-če</em> getirilerek türetilmiştir. Yani “parça” kelime kelime “küçük parça, parçacık”tır.</p><p>Asıl şaşırtıcı ayrıntı, kökteki <em>pāre</em>'nin Türkçeye başka bir yoldan da girmiş olmasıdır: <em>para</em>. TDV İslâm Ansiklopedisi'ne göre “para” kelimesi de Farsça <em>pâre</em> “parça, gümüş parçası”ndan gelir. Böylece cebindeki <em>para</em> ile kırılan bir camın <em>parça</em>sı aynı kelimenin iki torunudur: Biri gümüşün küçük bir parçası olarak başladı, öbürü her şeyin küçük bir parçası olarak.</p><p>Türkçede kelimenin anlamı genişlemiştir: Bir müzik eserine “parça”, bir makinenin bileşenine “yedek parça” deriz. “Parça parça olmak”, “bir parçası olmak” gibi deyimler de kelimenin ne kadar köklendiğini gösterir.</p>",
+   "d": "Pastadan bir parça aldım. Bu albümdeki en sevdiğim parça ikinci şarkı. Arabanın yedek parçası bulunamadı.",
+   "yanlis": "“Parca” ya da “parçe” yazımları yanlıştır; doğrusu “parça”dır.",
+   "akraba": [
+    "para",
+    "pare",
+    "parçalamak"
+   ],
+   "kaynak": "Küre Ansiklopedi, “Parça” maddesi (Far. pārče < pāre + -če; kaynakça: Nişanyan Etimolojik Sözlük, TDK Güncel Türkçe Sözlük); TDV İslâm Ansiklopedisi, “Para” maddesi (Far. pâre).",
+   "video": ""
+  },
+  {
+   "k": "peçete",
+   "h": "pe·çe·te",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Yeme içme",
+   "kok": "pezza (bez parçası)",
+   "a": "Yemek sırasında ağzı ve elleri silmek için kullanılan kâğıt ya da kumaş parçası.",
+   "o": "İtalyanca pezzetta “küçük bez parçası” kelimesinden gelir; pezza “bez parçası, paçavra” sözüne küçültme eki -etta getirilmiştir.",
+   "zincir": [
+    [
+     "İtalyanca",
+     "pezza “bez parçası, paçavra”"
+    ],
+    [
+     "İtalyanca",
+     "pezza + -etta (küçültme) → pezzetta “küçük bez parçası”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "peçeta"
+    ],
+    [
+     "Türkçe",
+     "peçete"
+    ]
+   ],
+   "hikaye": "<p>Sofradaki <strong>peçete</strong>, adında hiç de zarif olmayan bir anlam taşır: “küçük paçavra.” Kelime İtalyanca <em>pezzetta</em>'dan gelir; Wiktionary'ye göre bu, <em>pezza</em> “bez parçası, paçavra” kelimesine küçültme eki <em>-etta</em> getirilerek türetilmiştir. Kelime Osmanlı Türkçesine <em>peçeta</em> biçiminde girmiş, oradan bugünkü <em>peçete</em>'ye ulaşmıştır.</p><p>Bu, aslında peçetenin ilk hâline çok uyar. Kâğıt peçeteler yaygınlaşmadan önce sofralarda ağız ve el silmek için kumaş parçaları kullanılırdı. Sıradan bir “bez parçası”, zamanla sofra adabının bir parçasına dönüştü; kelime yerinde kaldı, nesne inceldi.</p><p>Türkçedeki ses değişimi de dikkat çekicidir: İtalyancadaki <em>zz</em> sesi (yaklaşık “ts”), Türkçede <em>ç</em> sesine dönmüştür. Bugün kâğıt peçete, ıslak peçete gibi biçimleriyle kelime, kaynağındaki “paçavra” anlamından tamamen sıyrılmış, temizliğin ve özenin simgesi olmuştur.</p><p>Kısacası her yemekten sonra eline aldığın şey, adını sıradan bir bez parçasından alır.</p>",
+   "d": "Garson masaya kâğıt peçeteler bıraktı. Çantasında her zaman ıslak peçete taşır.",
+   "yanlis": "“Peşete” ya da “peçate” söylenişleri yanlıştır; doğrusu “peçete”dir.",
+   "akraba": [],
+   "kaynak": "Wiktionary, İtalyanca “pezzetta” maddesi (pezza + -etta “küçük paçavra”; Osm. peçeta ve Türkçe peçete alıntı olarak gösterilir).",
+   "video": "",
+   "aile": ""
+  }
+ ]
+}

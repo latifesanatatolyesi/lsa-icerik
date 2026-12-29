@@ -792,6 +792,14 @@
   {
    "slug": "mi-soru-eki-nasil-yazilir-okunur",
    "baslik": "Mi Soru Eki: Yazımı, Vurgusu ve Tonlaması"
+  },
+  {
+   "slug": "kisa-tiratlar-sinav-icin-oneriler",
+   "baslik": "Kısa Tiratlar: Sınava Uygun 14 Öneri ve Kesme Yöntemi"
+  },
+  {
+   "slug": "akici-konusma-nasil-olur",
+   "baslik": "Akıcı Konuşma Nasıl Olur? Takılmadan Konuşmanın 7 Yolu"
   }
  ],
  "tiratlar": [
@@ -809,6 +817,7 @@
   "Arzu Tramvayı | T. Williams",
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
   "Ayaktakımı Arasında (Satin) | Satin | Maksim Gorki",
+  "Ayı (Popova) | Yelena İvanovna Popova | Anton Çehov",
   "Bağdat Hatun | Bağdat Hatun | Güngör Dilmen",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
@@ -823,6 +832,7 @@
   "Bir Yaz Gecesi Rüyası (Titania) | Titania | William Shakespeare",
   "Biraz Gelir misiniz? | Aziz Nesin",
   "Bütün Oğullarım (Chris) | Chris Keller | Arthur Miller",
+  "Bütün Oğullarım (Joe Keller) | Joe Keller | Arthur Miller",
   "Cadı Kazanı (Abigail) | Abigail Williams | Arthur Miller",
   "Cadı Kazanı | John Proctor | Arthur Miller",
   "Caligula | Caligula | Albert Camus",
@@ -916,6 +926,7 @@
   "Kış Masalı | Hermione | William Shakespeare",
   "Lady Windermere'in Yelpazesi (Lady Windermere) | Lady Margaret Windermere | Oscar Wilde",
   "Long Day's Journey into Night (Edmund) | Edmund Tyrone | Eugene O'Neill",
+  "Long Day's Journey into Night (Mary) | Mary Tyrone | Eugene O'Neill",
   "Lysistrata | Aristophanes",
   "Macbeth (Kapıcı) | Kapıcı | William Shakespeare",
   "Macbeth (Lady Macbeth) | W. Shakespeare",
@@ -969,6 +980,7 @@
   "Tartuffe (Dorine) | Dorine | Molière",
   "Tartuffe | Orgon | Molière",
   "Taziye (Heja) | Heja | Murathan Mungan",
+  "Titus Andronicus (Aaron) | Aaron | William Shakespeare",
   "Troilus ve Cressida (Cressida) | Cressida | William Shakespeare",
   "Troyalı Kadınlar (Andromakhe) | Andromakhe | Euripides",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
@@ -1061,6 +1073,7 @@
   "Davet | Nâzım Hikmet Ran",
   "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
   "Duyum | Arthur Rimbaud",
+  "Dünyanın En Tuhaf Mahluku | Nâzım Hikmet Ran",
   "Düşman (L'Ennemi) | Charles Baudelaire",
   "Elif (İncecikten Bir Kar Yağar) | Karacaoğlan",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
@@ -1081,6 +1094,7 @@
   "Güzel Havalar | Orhan Veli Kanık",
   "Güzellik İçinde Yürür | Lord Byron",
   "Han Duvarları | Faruk Nafiz Çamlıbel",
+  "Hapiste Yatacak Olana Bazı Öğütler | Nâzım Hikmet Ran",
   "Hasretinden Prangalar Eskittim | Ahmed Arif",
   "Hatırla (Remember) | Christina Rossetti",
   "Hayatta Ben En Çok Babamı Sevdim | Can Yücel",
@@ -1101,6 +1115,7 @@
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Kızılağaç Kralı (Erlkönig) | Johann Wolfgang von Goethe",
+  "Kış Akşamı (Зимний вечер) | Aleksandr Puşkin",
   "Kış Gecesi (Зимняя ночь) | Boris Pasternak",
   "Lavinia | Özdemir Asaf",
   "Liliçka! (Лиличка!) | Vladimir Mayakovski",
@@ -1149,6 +1164,7 @@
   "Sone 130 (Sevgilimin gözleri hiç de güneşe benzemez) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
+  "Sone 60 (Dalgalar çakıllı kıyıya koştukça) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
   "Sone 71 (Ben öldüğümde benim için yas tutma artık) | William Shakespeare",
   "Sone 73 (Bende yılın o mevsimini görebilirsin) | William Shakespeare",
@@ -1268,6 +1284,7 @@
   "berber",
   "beyit",
   "beynelmilel",
+  "bezirgân",
   "biber",
   "bilge",
   "bilgi",
@@ -1348,10 +1365,12 @@
   "eşek hoşaftan ne anlar",
   "eşofman",
   "fahiş",
+  "faiz",
   "fak",
   "falan",
   "falso",
   "fantezi",
+  "fatura",
   "fener",
   "fenomen",
   "feraset",
@@ -1375,6 +1394,7 @@
   "gassal",
   "gazel",
   "gazete",
+  "gazino",
   "gazoz",
   "gebe",
   "gebermek",
@@ -1462,10 +1482,15 @@
   "kahvaltı",
   "kahve",
   "kalamar",
+  "kaldırım",
   "kalem",
   "kalfa",
+  "kalorifer",
   "kamara",
   "kamera",
+  "kamp",
+  "kampanya",
+  "kampüs",
   "kamus",
   "kanepe",
   "kanto",
@@ -1480,6 +1505,7 @@
   "karat",
   "karavan",
   "kardeş",
+  "karnaval",
   "karpuz",
   "kart",
   "karton",
@@ -1502,6 +1528,7 @@
   "kervansaray",
   "ketenpere",
   "keyfekeder",
+  "kibrit",
   "kilise",
   "kiraz",
   "kirpik",
@@ -1513,6 +1540,8 @@
   "komedi",
   "konak",
   "kondüktör",
+  "konferans",
+  "konfeti",
   "kongre",
   "konkordato",
   "konkur",
@@ -1690,6 +1719,7 @@
   "nutuk",
   "nâkil",
   "nüans",
+  "nüfus",
   "nükte",
   "nüktedan",
   "opera",
@@ -1710,14 +1740,17 @@
   "pantufla",
   "papatya",
   "papyon",
+  "para",
   "parasosyal",
   "parodi",
   "parola",
+  "parça",
   "pasaport",
   "pastırma",
   "patates",
   "patlıcan",
   "pavyon",
+  "pazar",
   "pazartesi",
   "pehlivan",
   "pembe",
@@ -1725,6 +1758,7 @@
   "perva",
   "peydah",
   "peyderpey",
+  "peçete",
   "peşkir",
   "pijama",
   "pişekâr",
@@ -1846,6 +1880,7 @@
   "tespih",
   "tetkik",
   "tevafuk",
+  "tezgâh",
   "tezkere",
   "teşekkür",
   "timsal",
@@ -1942,6 +1977,7 @@
   "ıstırap",
   "şahit",
   "şair",
+  "şampanya",
   "şampiyon",
   "şampuan",
   "şans",
@@ -1976,6 +2012,7 @@
   "atinali-timon",
   "ayak-bacak-fabrikasi-vatandas-1-vatandas",
   "ayaktakimi-arasinda-satin",
+  "ayi-popova-yelena-ivanovna-popova",
   "ayi-smirnov",
   "bagdat-hatun",
   "bebek-evi-nora",
@@ -1992,6 +2029,7 @@
   "bir-yaz-gecesi-ruyasi-titania",
   "biraz-gelir-misiniz-mateh",
   "butun-ogullarim-chris-chris-keller",
+  "butun-ogullarim-joe-keller",
   "cadi-kazani-abigail-abigail-williams",
   "cadi-kazani-john-proctor",
   "caligula",
@@ -2106,6 +2144,7 @@
   "kuru-gurultu-benedick",
   "lady-windermere-in-yelpazesi-lady-windermere-lady-margaret-windermere",
   "long-day-s-journey-into-night-edmund-edmund-tyrone",
+  "long-day-s-journey-into-night-mary-mary-tyrone",
   "lysistrata",
   "macbeth",
   "macbeth-kapici",
@@ -2171,6 +2210,7 @@
   "tartuffe",
   "tartuffe-dorine",
   "taziye-heja",
+  "titus-andronicus-aaron",
   "troilus-ve-cressida-cressida",
   "troyali-kadinlar-andromakhe",
   "tut-elimden-rovni",
@@ -2824,7 +2864,8 @@
   "√fyḍ": {
    "kok": "√fyḍ (taşmak, akmak)",
    "kelimeler": [
-    "feyiz"
+    "feyiz",
+    "faiz"
    ]
   },
   "√fḥş": {
@@ -2934,7 +2975,8 @@
   "dast": {
    "kok": "dast (el) + āvar (sahip)",
    "kelimeler": [
-    "düstur"
+    "düstur",
+    "tezgâh"
    ]
   },
   "√ḍyq": {
@@ -3177,7 +3219,9 @@
   "ferre": {
    "kok": "ferre (taşımak, getirmek)",
    "kelimeler": [
-    "referans"
+    "referans",
+    "kalorifer",
+    "konferans"
    ]
   },
   "legere": {
@@ -3540,7 +3584,8 @@
     "nefes",
     "teneffüs",
     "enfes",
-    "nefis"
+    "nefis",
+    "nüfus"
    ]
   },
   "√ṣrf": {
@@ -3894,6 +3939,36 @@
     "kısmet",
     "taksim"
    ]
+  },
+  "bāzār": {
+   "kok": "bāzār (çarşı, alışveriş yeri)",
+   "kelimeler": [
+    "pazar",
+    "bezirgân"
+   ]
+  },
+  "facere": {
+   "kok": "facere (yapmak)",
+   "kelimeler": [
+    "fatura",
+    "konfeti"
+   ]
+  },
+  "campus": {
+   "kok": "campus (tarla, düz alan)",
+   "kelimeler": [
+    "kampanya",
+    "kamp",
+    "kampüs",
+    "şampanya"
+   ]
+  },
+  "pāra": {
+   "kok": "pāra (parça)",
+   "kelimeler": [
+    "para",
+    "parça"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -3901,6 +3976,7 @@
   "Laban tekniği",
   "Meisner tekniği",
   "Shakespeare tiratları",
+  "akıcı konuşma",
   "alt metin",
   "artikülasyon nedir",
   "aruz ölçüsü nasıl okunur",
@@ -3928,6 +4004,7 @@
   "konservatuvar sınavında sorulan sorular",
   "konuşma metni nasıl yazılır",
   "konuşurken nefes kontrolü",
+  "kısa tiratlar",
   "kısaltmalar nasıl okunur",
   "metot oyunculuk",
   "mezuniyet konuşması",
