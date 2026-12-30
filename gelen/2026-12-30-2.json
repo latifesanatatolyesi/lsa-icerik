@@ -1,0 +1,848 @@
+{
+ "tarih": "2026-12-30",
+ "ozet": "30 Aralık ikinci paketi (2 yazı, 3 tirat, 4 şiir, 18 kelime). Yazılar: 'Doğal Oyunculuk Nasıl Yapılır? İnandırıcı Oynamanın 7 Yolu' (oyunculuk; anahtar 'doğal oyunculuk', yan ifadeler inandırıcı/yapmacık oyunculuk, kamera önünde doğal oyunculuk; Türkçe özel bir rakip sayfa çıkmadı, İngilizce StageMilk, Backstage, StarNow sayfaları genel ipucu listesinde kalıyor; bu yazı yapmacıklığın nedenlerini teşhis edip 7 yol, 5 egzersiz ve sahne/kamera tablosu veriyor; dış kaynak Royal Holloway Stanislavski sayfası) ve 'Diksiyon Çalışma Metinleri: 10 Örnek ve Yöntem' (diksiyon; rakipler boenstitu, turkedebiyati, iienstitu metinleri hangi beceriyi çalıştırdığını söylemeden sıralıyor; bu yazı her biri tek beceriyi hedefleyen LSA'nın yazdığı 10 kısa metin, çalışma notları, tablo ve haftalık plan veriyor; dış kaynak TDK noktalama sayfası). Tiratlar (telifsiz, LSA çevirisi): V. Henry / Koro (Prolog; İngilizce metin Gutenberg kaynaklı GitHub kopyası), Strindberg 'Güçlü Olan' / Bayan X (İsveççe metin DraCor/Dramawebben, Bonnier 1890 basımı), Çehov 'Kuğu Şarkısı' / Svetlovidov (I. sahne; Rusça Vikikaynak metni, RusDraCor kopyası). Telifli Vasıf Öngören 'Asiye Nasıl Kurtulur?' (Asiye) künyesi hazırlandı ama önerilen bölüm oyunda türkü olduğu ve ilk sahneleyen topluluğun adı kesinleşmediği için çıkarıldı; Türk telifsiz tirat için Namık Kemal 'Vatan yahut Silistre' ve Şinasi 'Şair Evlenmesi' metinleri bu ortamdan güvenilir kaynakta açılamadı. Bu yüzden bu pakette telifli ve Türk yazarlı tirat yok; sonraki çalışmalar dengelemeli. Şiirler: Baudelaire 'Karşılıklar (Correspondances)' (LSA çevirisi; Fransızca metin LiederNet/Victorian Web ile karşılaştırıldı), Yunus Emre 'Bir Kez Gönül Yıktın İse' (yaygın dört dörtlüklük okunuş; çevrim içi kaynaklarda 5–6 dörtlüklük ve söyleyiş farkı olan okunuşlar var, kaynak alanında belirtildi; bilimsel basımla karşılaştırılması önerilir), Langston Hughes 'Harlem' (Montage of a Dream Deferred, Henry Holt 1951; künye), Yahya Kemal 'Rindlerin Ölümü' (Kendi Gök Kubbemiz, 1961; künye). Kelimeler (Nişanyan Sözlük ve Etymonline): yeni 'oġur' ailesi (uğur, uğramak, uğraşmak), yeni '√ġrr' ailesi (gurur, mağrur); kalabalık, afakî, yılankavi, felek, fişteklemek (Instagram videolu; 'kışkırtmak' anlamı yaygın kullanımdan, köken Nişanyan'ın fişek maddesinden), şarlatan, maskot, jübile, sabotaj (takunya söylencesi ayrı tutuldu), paparazzi, vandal, tabu, kanibal. Instagram listesindeki diğer kelimelerin çoğunun kökeni Nişanyan'da belirsiz göründüğü ya da kaynak açılamadığı için eklenmedi; 'kapara' sözlükte 'kapora' olarak, 'velfecir' deyim olarak zaten var.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "dogal-oyunculuk-nasil-yapilir",
+   "title": "Doğal Oyunculuk Nasıl Yapılır? İnandırıcı Oynamanın 7 Yolu",
+   "anahtar": "doğal oyunculuk",
+   "excerpt": "Doğal oyunculuk nasıl yapılır? Yapmacıklığın nedenlerini, inandırıcı oynamanın 7 yolunu, 5 egzersizi ve sahne ile kamera farkını adım adım öğren.",
+   "body": "<p><strong>Doğal oyunculuk</strong>, seyircinin \"bu kişi şu an gerçekten bunu yaşıyor\" diye inandığı oyunculuktur; sırrı duyguyu göstermeye çalışmak değil, karakterin istediği bir şey için karşısındakine gerçekten bir şey yapmaktır. Bunun için repliği ezber melodisinden kurtarır, partnerini dinler, bedenini gevşetir ve verilen koşulları kendi gerçeğin gibi kurarsın. Aşağıda yapmacıklığın nereden geldiğini, adım adım yedi yolu ve evde yapabileceğin çalışmaları bulacaksın.</p>\n\n<h2>Doğal oyunculuk ne demek, ne demek değil?</h2>\n<p>\"Doğal\" sözü çoğu zaman \"gündelik hayattaki gibi\" diye anlaşılır. Oysa sahnede ya da kamera önünde hiçbir şey tamamen gündelik değildir: ışık, metin, seyirci ve tekrar eden provalar vardır. Doğallık, bu yapay ortamda davranışın <em>inandırıcı</em> olmasıdır.</p>\n<p>Bu yüzden doğal oyunculuk, kısık sesle, kımıldamadan, \"hiçbir şey yapmadan\" oynamak anlamına gelmez. Bir Shakespeare tiradı da büyük bir sahnede yüksek sesle söylenip son derece inandırıcı olabilir. Ölçü, üslubun büyüklüğü değil, söylenen her sözün arkasında gerçek bir düşünce ve ihtiyaç olup olmadığıdır.</p>\n<p>Bu anlayışın kökü büyük ölçüde Konstantin Stanislavski'ye uzanır. Moskova Sanat Tiyatrosu'nu Vladimir Nemiroviç-Dançenko ile birlikte kuran Stanislavski, oyuncunun duyguyu dışarıdan \"taklit etmesi\" yerine rolü deneyimlemesini savundu. Sistemin temel kavramlarını <a href=\"yazi-stanislavski-sistemi-nedir.html\">Stanislavski sistemi rehberimizde</a> ayrıntılı olarak bulabilirsin; Royal Holloway Üniversitesinin <a href=\"https://www.royalholloway.ac.uk/research-and-education/departments-and-schools/drama-and-theatre/teacherhubdrama-theatre-and-dance/konstantin-stanislavski\">Stanislavski kaynak sayfası</a> da İngilizce kısa bir çerçeve sunar.</p>\n\n<h2>Yapmacık oyunculuk nereden gelir?</h2>\n<p>Doğal oynamanın ilk adımı, seni yapaylığa iten alışkanlıkları tanımaktır. Derslerde en sık gördüğümüz kaynaklar şunlar:</p>\n<ul>\n<li><strong>Sonucu oynamak:</strong> \"Burada üzgünüm\" diye düşünüp üzgün görünmeye çalışmak. Seyirci duygunun kendisini değil, duyguyu gösterme çabasını görür.</li>\n<li><strong>Ezber melodisi:</strong> Repliği aynada ya da yatakta yüzlerce kez aynı tonla tekrar etmek. Cümle bir süre sonra düşünceden değil, kas hafızasındaki bir şarkıdan çıkar.</li>\n<li><strong>Sırayı beklemek:</strong> Partner konuşurken onu dinlemek yerine kendi repliğini zihinde hazırlamak. Böylece cevap, duyulan söze değil önceden verilmiş bir karara dayanır.</li>\n<li><strong>Kendini izlemek:</strong> Oynarken bir yandan \"nasıl görünüyorum?\" diye kendine dışarıdan bakmak. Dikkat ikiye bölündüğünde beden kasılır, ses yükselir ya da düzleşir.</li>\n<li><strong>Fazla açıklamak:</strong> Her kelimeye ayrı bir vurgu, her duyguya ayrı bir el hareketi eklemek. Gerçek hayatta insanlar duygularını çoğu zaman gizlemeye çalışır; açıklamaz.</li>\n</ul>\n<p>Bu hataların ortak noktası şudur: Oyuncunun dikkati karşısındaki insanda ve amacında değil, kendi üzerindedir. Aşağıdaki yolların hepsi dikkati yeniden dışarıya, sahnenin içine taşımak için vardır.</p>\n\n<h2>İnandırıcı oyunculuk için 7 yol</h2>\n\n<h3>1. Duyguyu değil eylemi oyna</h3>\n<p>Her repliğin arkasına \"Bu sözle karşımdakine ne yapmak istiyorum?\" sorusunu koy. Cevabı bir eylem fiiliyle yaz: ikna etmek, suçlamak, yatıştırmak, sınamak, kışkırtmak, yalvarmak. \"Üzgün olmak\" oynanmaz; \"onu gitmekten vazgeçirmek\" oynanır. Duygu, bu eylemin önüne çıkan engelden kendiliğinden doğar.</p>\n\n<h3>2. Verilen koşulları kendi gerçeğin gibi kur</h3>\n<p>Kimsin, neredesin, saat kaç, az önce ne oldu, bu odaya neden geldin? Stanislavski'nin \"sihirli eğer\" diye bilinen sorusu burada işe yarar: \"Ben bu koşullarda olsaydım ne yapardım?\" Koşullar ne kadar somut olursa (soğuk bir kış sabahı, uykusuz bir gece, kapıda bekleyen biri) bedenin o kadar az \"rol yapar\".</p>\n\n<h3>3. Gerçekten dinle</h3>\n<p>Partnerinin her cümlesini ilk kez duyuyormuş gibi dinle ve cevabını ondan aldığın şeye göre ver. Aynı replik, partnerin o akşamki söyleyişine göre küçük farklarla çıkar; doğallık tam da bu küçük farklardadır. Sanford Meisner'ın tekrar egzersizi bu beceriyi geliştirmek için tasarlanmıştır; adımlarını <a href=\"yazi-meisner-teknigi-nedir.html\">Meisner tekniği yazımızda</a>, dinlemenin sahnedeki yerini de <a href=\"yazi-partnerle-calismak-dinlemek.html\">partnerle çalışma rehberinde</a> okuyabilirsin.</p>\n\n<h3>4. Ezberi melodisiz yap</h3>\n<p>Metni ezberlerken anlamı ve sırayı öğren, tonu sabitleme. Bunun için replikleri ilk günlerde düz, tonsuz ve hızlı bir sesle tekrarlayabilirsin (İngiliz tiyatrosunda \"Italian run\" denen, metnin hızlı ve tonsuz geçilmesi buna yakındır). Ton, provada partnerle ve koşullarla karşılaşınca bulunur.</p>\n\n<h3>5. Bedeni gevşet, nefesi serbest bırak</h3>\n<p>Kasılmış omuz, kilitli diz ve tutulan nefes, en iyi niyetli oyunu bile yapay gösterir. Sahneye çıkmadan önce boynunu, omuzlarını ve çeneni yokla; nefesin göğüste sıkışmışsa karın bölgesine indir. Gevşek bir beden, impulsları (ani istek ve tepkileri) engellemeden izler. Nefesin desteğiyle ilgili çalışmalar için <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimize</a> göz atabilirsin.</p>\n\n<h3>6. Fiziksel eylemi gerçekten yap</h3>\n<p>Karakter çay dolduruyorsa çayı gerçekten doldur; bir mektup okuyorsa satırları gerçekten oku. Gerçek bir görev, dikkatini \"nasıl görünüyorum\" kaygısından alır ve davranışa kendi ritmini verir. Pandomim gerektiren durumlarda bile nesnenin ağırlığını, sıcaklığını ve boyutunu ayrıntılı biçimde hayal et.</p>\n\n<h3>7. Düşünceyi cümleden önce başlat</h3>\n<p>Gerçek hayatta önce düşünür, sonra konuşuruz; bazen de cümlenin ortasında fikir değiştiririz. Her replikten önce karakterin aklından geçen düşünceyi (iç monoloğu) bil. Repliğin altında söylenmeyen bir anlam varsa onu da çalış; bunun yolu <a href=\"yazi-alt-metin-nedir-oyunculuk.html\">alt metin rehberimizde</a> anlatılıyor.</p>\n\n<h2>Doğal oynamak için 5 egzersiz</h2>\n<ol>\n<li><strong>Gündelik cümle testi:</strong> Tiradından bir cümle seç. Önce onu bir arkadaşına kafede söylüyormuş gibi kendi sözlerinle anlat, sonra hemen metindeki haliyle söyle. İki söyleyiş arasındaki mesafe, yapaylığın ne kadar olduğunu gösterir.</li>\n<li><strong>Eylem fiili değiştirme:</strong> Aynı repliği üç farklı fiille söyle: önce \"yatıştırmak\", sonra \"suçlamak\", sonra \"sınamak\". Cümle aynı kalır ama ses, beden ve tempo kendiliğinden değişir.</li>\n<li><strong>Gözlem defteri:</strong> Bir hafta boyunca otobüste, markette, ailende gördüğün küçük davranışları yaz: biri haber beklerken ne yapar, biri yalan söylerken nereye bakar? Bu notlar, karakter kurarken başvuracağın gerçek bir arşiv olur.</li>\n<li><strong>Kayıt ve sessiz izleme:</strong> Tiradını telefonla kaydet, sonra sesi kapatıp izle. Yüz ve beden, sözler olmadan da düşünceyi anlatıyor mu? Ardından yalnız sesi dinle. Sesin analizinde <a href=\"konusma-analizi.html\">konuşma analizi aracımızdan</a> da yararlanabilirsin.</li>\n<li><strong>Nesneyle sahne:</strong> Hiç konuşmadan iki dakikalık bir an kur: bir mektubu açmak, bir dolapta bir şey aramak. Amacın ve engelin belli olsun. Sözsüz anda inandırıcı olabilen oyuncu, sözlü anda da daha az zorlanır.</li>\n</ol>\n\n<h2>Sahnede ve kamera önünde doğal oyunculuk</h2>\n<p>İnandırıcılığın ilkesi iki ortamda da aynıdır, ama ölçeği farklıdır. Kısa bir karşılaştırma:</p>\n<table>\n<tr><th>Konu</th><th>Sahne</th><th>Kamera önü</th></tr>\n<tr><td>Ses</td><td>Salonun son sırasına ulaşmalı; destekli ama bağırmasız</td><td>Mikrofon yakındır; konuşma sesine yakın</td></tr>\n<tr><td>Beden</td><td>Hareket uzaktan okunacak kadar net</td><td>Küçük hareketler bile büyük görünür</td></tr>\n<tr><td>Yüz</td><td>Bedenin bütünüyle birlikte okunur</td><td>Yakın planda düşünce gözlerden okunur</td></tr>\n<tr><td>Tekrar</td><td>Her akşam baştan sona, sürekli</td><td>Parça parça, çoğu zaman sırasız çekim</td></tr>\n</table>\n<p>Kamera önünde yapmacıklık çok daha çabuk fark edilir; sahnede ise fazla küçültülmüş bir oyun seyirciye ulaşmaz. Ayrıntılar için <a href=\"yazi-kamera-onu-ve-sahne-oyunculugu-farki.html\">kamera önü ile sahne oyunculuğu arasındaki farklar</a> yazımıza bakabilirsin.</p>\n\n<h2>Konservatuvar sınavında doğallık neden önemli?</h2>\n<p>Yetenek sınavlarında jüri çoğu zaman kusursuz bir gösteri değil, düşünen, dinleyen ve anda kalabilen bir aday görmek ister. Bu yüzden tiradını ağlamak ya da bağırmak üzerine değil, karakterin bir ihtiyacı üzerine kur. Jüri seni durdurup farklı bir yönlendirme verirse (ör. \"Şimdi aynı metni fısıldayarak söyle\"), bunu ezberlenmiş tonu bırakıp yeni koşula açık olup olmadığını görmek için yapıyor olabilir.</p>\n<p>Sınav aşamaları, istenen tirat ve şiir sayısı ya da süre gibi kurallar okuldan okula ve yıldan yıla değişir; bunlar için mutlaka başvurduğun okulun güncel kılavuzuna bak. Kendine uygun bir metin aramak için <a href=\"tiratlar.html\">tirat arşivimizi</a> kullanabilir, hazırlık sürecini birlikte planlamak istersen <a href=\"konservatuvar.html\">Konservatuvara Hazırlık eğitimimizi</a> inceleyebilirsin. Sahne deneyimi kazanmak isteyen yetişkinler için <a href=\"oyunculuk.html\">Temel Oyunculuk ve Kamera Önü Oyunculuk</a> derslerimiz de var.</p>\n<p>Latife Sanat Atölyesi'nde her öğrenciye aynı reçeteyi vermiyoruz: Kiminin yapaylığı sesinden, kiminin bedeninden, kiminin dinlememesinden gelir. Haftada bir saatlik ders ve dersler arasında her gün kısa bir çalışma, bu alışkanlıkları fark edip değiştirmek için iyi bir ritimdir. Ön görüşme için <a href=\"kayit.html\">kayıt sayfamızdan</a> bize yazabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Doğal oyunculuk yetenek mi, öğrenilebilir mi?</h3>\n<p>Bazı insanlar kamerada ya da sahnede baştan daha rahat olabilir, ama inandırıcı oynamak büyük ölçüde öğrenilen bir beceridir. Dinlemek, eylem oynamak ve bedeni gevşetmek düzenli çalışmayla gelişir.</p>\n<h3>Doğal oynamak için kısık sesle mi konuşmalıyım?</h3>\n<p>Hayır. Doğallık sesin yüksekliğiyle değil, sözün arkasındaki düşüncenin gerçekliğiyle ilgilidir. Sahnede sesinin salona ulaşması gerekir; destekli ve net bir ses de son derece doğal olabilir.</p>\n<h3>Yapmacık oynadığımı nasıl anlarım?</h3>\n<p>Kendini kaydedip izlediğinde repliklerin aynı melodiyle çıkıyorsa, partnerin ne söylerse söylesin cevabın değişmiyorsa ya da duyguyu yüzünle \"gösterdiğini\" hissediyorsan yapaylık başlamış demektir. Bir eğitmenin dışarıdan gözü bunu en hızlı fark ettiren yoldur.</p>\n<h3>Ezberlenmiş bir tirat nasıl doğal söylenir?</h3>\n<p>Metni tonsuz ezberle, her cümleye bir eylem fiili ver ve karşında konuştuğun kişiyi somut olarak hayal et. Her provada o kişinin tepkisini biraz farklı hayal etmek, söyleyişin kalıplaşmasını önler.</p>\n<h3>Doğal oyunculuk için hangi teknik en iyisi?</h3>\n<p>Tek bir doğru teknik yoktur. Stanislavski'nin eylem ve verilen koşullar anlayışı, Meisner'ın dinleme çalışmaları ve Mihail Çehov'un imgeleme dayalı yöntemi farklı oyunculara farklı kapılar açar. Önemli olan, kendi alışkanlıklarını tanıyıp sana uyan araçları seçmektir.</p>\n",
+   "kapak": "gorsel/dogal-oyunculuk-nasil-yapilir.jpg"
+  },
+  {
+   "slug": "diksiyon-calisma-metinleri",
+   "title": "Diksiyon Çalışma Metinleri: 10 Örnek ve Yöntem",
+   "anahtar": "diksiyon çalışma metinleri",
+   "excerpt": "Diksiyon çalışma metinleri: ünlü, ünsüz, nefes, vurgu, tonlama ve ikna için 10 özgün metin, her birinin çalışma yöntemi ve haftalık plan.",
+   "body": "<p><strong>Diksiyon çalışma metinleri</strong>, her biri belirli bir beceriyi hedefleyen kısa sesli okuma parçalarıdır: biri ünlüleri açar, biri ünsüz kümelerini netleştirir, biri nefesi uzun cümleye yaymayı öğretir. Bir metinden verim almanın yolu onu bir kez hızlıca okumak değil; önce anlamak, işaretlemek, yavaş ve sonra anlamıyla okumak, kaydedip dinlemektir. Aşağıda LSA'nın derslerde kullandığı mantıkla yazılmış 10 özgün metin ve her biriyle nasıl çalışacağını bulacaksın.</p><h2>Diksiyon çalışma metni neden işe yarar?</h2><p>Tekerlemeler ağzı ısıtır ama günlük konuşmaya pek benzemez. Gerçek konuşmada cümleler uzar, anlam değişir, duygu araya girer. Kısa bir metin ise tekerlemenin kas çalışmasıyla gerçek konuşmanın anlam yükünü bir araya getirir.</p><p>Diksiyonu yalnız doğru telaffuz olarak görmüyoruz. Bir metni okurken önce ne hissettiğini fark etmen, sonra bunu nefes, beden, artikülasyon, vurgu ve tonlamayla karşındakine taşıman gerekir. Metin çalışması bu beş unsuru aynı anda ama kontrollü biçimde çalıştırır. Tekerleme tarafını merak ediyorsan <a href=\"yazi-tekerlemelerle-artikulasyon-calismasi.html\">tekerlemelerle artikülasyon çalışması</a> yazımıza da göz atabilirsin.</p><h2>Bir metinle nasıl çalışılır? 6 adımlık yöntem</h2><p>Aşağıdaki metinlerin her birine aynı sırayla yaklaş. Bir metin için 10–15 dakika yeterlidir.</p><ol><li><strong>Sessiz oku ve anla.</strong> Metni önce içinden oku. Kim konuşuyor, kime, ne istiyor? Anlamını bilmediğin kelime varsa sözlükten bak; <a href=\"sozluk.html\">LSA Sözlük</a> kelimelerin kökenini ve doğru kullanımını da gösterir.</li><li><strong>İşaretle.</strong> Kısa durakları tek eğik çizgiyle (/), nefes alacağın yerleri çift eğik çizgiyle (//) göster. Vurgulamak istediğin kelimenin altını çiz. Noktalama işaretleri sana yol gösterir; <a href=\"https://tdk.gov.tr/icerik/yazim-kurallari/noktalama-isaretleri-aciklamalar/\">Türk Dil Kurumunun noktalama açıklamalarında</a> da belirtildiği gibi bu işaretlerin bir görevi duraklama noktalarını belirlemek ve okumayı kolaylaştırmaktır.</li><li><strong>Artikülasyon turu.</strong> Metni normal hızının yarısıyla, her heceyi tamamlayarak oku. Abartılı ağız hareketleri bu turda serbest.</li><li><strong>Anlam turu.</strong> Şimdi normal hızda, birine anlatır gibi oku. Hedef artık tek tek sesler değil, düşüncenin karşıya geçmesidir.</li><li><strong>Kaydet ve dinle.</strong> Telefonla kaydet, bir gün sonra dinle. Yutulan hece, düşen cümle sonu ya da gereksiz es var mı, not al. Kaydını <a href=\"konusma-analizi.html\">konuşma analizi aracında</a> da inceleyebilirsin.</li><li><strong>Ertesi gün tekrar et.</strong> Aynı metni birkaç gün üst üste oku. Ezberlemeye çalışma; tanıdık metinde dikkatin seslerden anlama kayar, asıl gelişim orada başlar.</li></ol><p>Derslerde en sık gördüğümüz hata, metni anlamadan sesli okumaya başlamak. Anlamı oturmamış bir cümle ne kadar net söylenirse söylensin inandırıcı olmaz.</p><h2>Hangi metin neyi çalıştırır? Kısa tablo</h2><table><tr><th>Metin</th><th>Hedef</th><th>Dikkat noktası</th></tr><tr><td>1. Ünlü yolu</td><td>Ünlülerin netliği</td><td>Çene ve dudak açıklığı</td></tr><tr><td>2. Kırk yıllık dost</td><td>Ünsüz kümeleri</td><td>Kelime sonundaki ünsüzü bitirmek</td></tr><tr><td>3. Liman</td><td>R ve L sesleri</td><td>Dil ucunun yeri</td></tr><tr><td>4. Tek nefeste</td><td>Nefes dağıtımı</td><td>Virgülde sessiz nefes</td></tr><tr><td>5. Kim gelecek?</td><td>Cümle vurgusu</td><td>Anlamın vurguyla değişmesi</td></tr><tr><td>6. Geldin</td><td>Tonlama</td><td>Aynı kelime, farklı niyet</td></tr><tr><td>7. Duyuru</td><td>Hız ve es</td><td>Bilgiyi tane tane vermek</td></tr><tr><td>8. Akşam üstü</td><td>Ulama</td><td>Kelimeleri anlamı bozmadan bağlamak</td></tr><tr><td>9. Mektup</td><td>Duygu geçişi</td><td>Sesin renginin değişmesi</td></tr><tr><td>10. Bir dakika</td><td>İkna</td><td>Cümle sonunu düşürmeden bitirmek</td></tr></table><h2>Artikülasyon için diksiyon çalışma metinleri</h2><h3>Metin 1: Ünlü yolu</h3><blockquote><p>Ağustos akşamıydı. Ömür ile Ümit, üzüm bağından dönerken ıhlamur kokusu ince yolu doldurdu. Uzakta bir otobüs durdu, iki yaşlı adam indi. Kimse konuşmadı; yalnız ağaçların arasından ılık bir esinti geçti.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Türkçenin sekiz ünlüsü (a, e, ı, i, o, ö, u, ü) bu metinde sık sık geçiyor. Önce yalnız ünlüleri söyleyerek oku (\"a-u-o a-a-ı-ı…\"), sonra metnin tamamına dön. \"Ö\" ve \"ü\"de dudakları öne yuvarla, \"a\"da çeneyi rahatça aç. Ünlüler net olduğunda ses daha kolay taşınır.</p><h3>Metin 2: Kırk yıllık dost</h3><blockquote><p>Kırk yıllık dostum ilk kez sırtını döndü. Üst kattan alt kata indi, kalbini kırdığım için renk vermeden kapıyı çarptı. Şimdi bu sessizlikte tek bir cümle arıyorum: \"Haklıydın, ben yanıldım.\"</p></blockquote><p><strong>Nasıl çalışılır:</strong> \"Kırk\", \"ilk\", \"sırt\", \"üst\", \"alt\", \"kalp\", \"renk\" gibi kelimeler iki ünsüzle biter. Konuşmada en çok bu sonlar kaybolur. Her kelimenin son ünsüzünü duyulur biçimde bitir ama arkasına \"ı\" ya da \"e\" gibi bir ünlü ekleme. Kelime yutma alışkanlığın varsa <a href=\"yazi-kelimeleri-yutarak-konusmak.html\">kelimeleri yutarak konuşmak</a> yazımız bu metinle birlikte iyi bir çalışma olur.</p><h3>Metin 3: Liman</h3><blockquote><p>Sabahın erken saatinde limanda sıralanmış kırmızı kayıklar hafifçe sallanıyordu. Balıkçılar ağlarını toplarken bir yandan da hararetle tartışıyordu. Biri \"Rüzgâr dönerse yola çıkmayız.\" dedi, öteki gülerek \"Rüzgâr da biz de alışığız.\" diye karşılık verdi.</p></blockquote><p><strong>Nasıl çalışılır:</strong> R sesinde dil ucu üst dişlerin hemen arkasındaki çıkıntıya hafifçe dokunur; L sesinde dil ucu orada daha uzun kalır ve hava dilin yanlarından akar. Metni önce yalnız R'li kelimeleri vurgulayarak, sonra yalnız L'li kelimeleri vurgulayarak oku. Kelime sonundaki R'yi (\"rüzgâr\", \"der\", \"var\" gibi) yutmadan ama hışırtıya dönüştürmeden söylemeye çalış. \"Rüzgâr\" kelimesindeki düzeltme işareti de okunuşa ipucu verir: g'nin ince okunacağını gösterir. Bu işaretin işlevlerini <a href=\"yazi-sapkali-harfler-duzeltme-isareti.html\">şapkalı harfler</a> yazımızda bulabilirsin.</p><h2>Nefes, vurgu ve tonlama için metinler</h2><h3>Metin 4: Tek nefeste</h3><blockquote><p>Bu şehre ilk geldiğimde ne bir tanıdığım, ne kalacak bir yerim, ne de yarın ne yapacağıma dair bir fikrim vardı; yine de vapurdan indiğim o soğuk sabah, martıların sesini, simitçinin bağırışını ve iskelenin tahtalarında yankılanan adımlarımı duyunca, nedenini bilmeden, burada kalacağımı anladım.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Bu tek ve uzun bir cümledir. Amaç onu tek nefeste okumak değil, nefesi cümleye eşit dağıtmaktır. Noktalı virgülde ve uygun virgüllerde kısa, sessiz nefes al; cümlenin sonuna doğru sesin sönmesin. Nefes yerlerini nasıl seçeceğini <a href=\"yazi-durak-ve-es-nerede-nefes-alinir.html\">durak ve es: nerede nefes alınır</a> yazımızda ayrıntılı anlattık.</p><h3>Metin 5: Kim gelecek?</h3><blockquote><p>Bu akşam provaya ben geleceğim.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Cümleyi dört kez oku; her seferinde vurguyu başka bir kelimeye ver ve anlamın nasıl değiştiğini fark et:</p><ul><li><strong>Bu akşam</strong> provaya ben geleceğim. (Yarın değil, bu akşam.)</li><li>Bu akşam <strong>provaya</strong> ben geleceğim. (Yemeğe değil, provaya.)</li><li>Bu akşam provaya <strong>ben</strong> geleceğim. (Başkası değil, ben.)</li><li>Bu akşam provaya ben <strong>geleceğim</strong>. (Kararlıyım, geleceğim.)</li></ul><p>Türkçede düz bir cümlede vurgu genellikle yüklemden hemen önceki öğeye düşer. Vurguyu taşıdıkça öğelerin yerini de değiştirerek dene. Konunun kuralları için <a href=\"yazi-vurgu-nedir-kelime-ve-cumle-vurgusu.html\">kelime ve cümle vurgusu</a> yazımızı okuyabilirsin.</p><h3>Metin 6: Geldin</h3><blockquote><p>Geldin.<br>Geldin mi?<br>Geldin!<br>Geldin…</p></blockquote><p><strong>Nasıl çalışılır:</strong> Dört satırı dört farklı niyetle söyle: bilgi veriyorsun, şaşırıyorsun, seviniyorsun, kırgınsın. Sonra aynı kelimeyi sitem, alay ve rahatlama niyetiyle dene. Yalnız ses perdesini değil, nefesini ve yüz ifadeni de değiştir; tonlama bedenden ayrı çalışmaz. Kısa bir tirat ya da şiir parçasında aynı çalışmayı yapmak istersen <a href=\"siir-bul.html\">şiir bulma aracından</a> bir şiir seçebilirsin.</p><h2>Hız, akıcılık ve ifade için metinler</h2><h3>Metin 7: Duyuru</h3><blockquote><p>Değerli ziyaretçilerimiz, kütüphanemizin okuma salonu bugün saat on sekizde kapanacaktır. Ödünç aldığınız kitapları giriş katındaki iade masasına bırakabilirsiniz. Yarın sabah dokuzda başlayacak sesli okuma etkinliğine katılmak isteyenler, isimlerini danışmaya yazdırabilir. İyi akşamlar dileriz.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Bu kurgusal bir çalışma metnidir. Duyuru dinleyen biri bilgiyi bir kez duyar; saat, yer ve yapılacak iş tane tane gelmelidir. Her bilgiden sonra kısa bir es ver. Hızlı konuşma alışkanlığın varsa metni bir dakikaya yaymayı dene ve <a href=\"yazi-hizli-konusma-nasil-yavaslatilir.html\">hızlı konuşma nasıl yavaşlatılır</a> yazımızdaki önerileri bu metinde uygula.</p><h3>Metin 8: Akşam üstü</h3><blockquote><p>Akşam üstü eve erken geldim. Annem ile Ayşe ablam mutfakta oturmuş, eski albümleri açmışlardı. Bir an kapıda durdum, onları izledim.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Ünsüzle biten bir kelimeden sonra ünlüyle başlayan kelime gelince, konuşmada ikisi bağlanır: \"akşa-müstü\", \"anne-mi-le\", \"bi-ran\". Bu bağlanmaya ulama denir. Virgül gibi bir duraktan sonra ise ulama yapılmaz: \"oturmuş, eski\" arasında kısa bir es vardır. Önce kelimeleri tek tek ayırarak, sonra ulamayla oku ve farkı dinle. Ulamanın anlamı bozduğu yerleri ayırt etmeyi <a href=\"yazi-ulama-nedir.html\">ulama nedir</a> yazımızda anlattık.</p><h3>Metin 9: Mektup</h3><blockquote><p>Sevgili kardeşim, sana bu satırları yazarken pencerenin önünde oturuyorum. Dışarıda sakin bir yağmur var. Biliyor musun, dün eski defterimi buldum; içinde birlikte çizdiğimiz o tuhaf haritayı gördüm ve güldüm, gerçekten çok güldüm. Sonra birden sustum, çünkü o haritadaki yerlerin çoğuna hiç gitmedik. Belki bu yaz gideriz, ne dersin?</p></blockquote><p><strong>Nasıl çalışılır:</strong> Metin sakin başlıyor, neşeye dönüyor, bir an hüzünleniyor ve umutla bitiyor. Her geçişte ses rengin değişsin ama abartıya kaçmasın. Duyguyu \"yapmaya\" çalışma; o anı gerçekten hatırlayan biri gibi oku. Diksiyonun merkezinde ifade vardır: dinleyici kelimeden çok, kelimenin arkasındaki duyguyu duyar.</p><h3>Metin 10: Bir dakika</h3><blockquote><p>Size yalnız bir dakikamı ayırmanızı istiyorum. Bu projeyi üç aydır üzerinde düşünerek hazırladık. Mükemmel olduğunu söylemiyorum; ama sorunun ne olduğunu biliyoruz, nasıl çözeceğimizi de biliyoruz. Bize bir deneme süresi verin, sonucu birlikte değerlendirelim.</p></blockquote><p><strong>Nasıl çalışılır:</strong> Bu metin ikna içindir. İkna eden konuşmada cümle sonları düşmez, sorumuş gibi yükselmez; sakin ve kararlı biter. Her cümlenin son kelimesini sona kadar söyle, ardından kısa bir es ver ve karşındakinin gözüne bak. Bu metni bir iş toplantısında, bir aile konuşmasında ve bir arkadaşına söyler gibi üç ayrı biçimde dene. Arkadaş, iş, özel hayat, aile ve kendimizle konuşma; etkili konuşma bu beş kanalın hepsinde işe yarar.</p><h2>Diksiyon çalışma metinleriyle haftalık plan</h2><p>Metinleri bir günde bitirmeye çalışma. Az ama düzenli çalışma, uzun ve seyrek çalışmadan daha kalıcı iz bırakır.</p><ul><li><strong>1. ve 2. gün:</strong> Metin 1, 2 ve 3. Artikülasyon turunu uzun tut.</li><li><strong>3. ve 4. gün:</strong> Metin 4, 5 ve 6. Her gün bir okumayı kaydet.</li><li><strong>5. ve 6. gün:</strong> Metin 7, 8 ve 9. Anlam turuna ağırlık ver.</li><li><strong>7. gün:</strong> Metin 10'u üç farklı ortamı düşünerek oku; haftanın ilk ve son kaydını karşılaştır.</li></ul><p>Her güne iki dakikalık bir ısınmayla başla: birkaç yavaş nefes, dudak titretme, çene gevşetme. Sesin zorlanıyor ya da boğazında yanma hissediyorsan o gün çalışmayı kısa tut ve sesini dinlendir.</p><p>Metinler sana bir başlangıç verir ama herkesin takıldığı yer farklıdır. Birinin zorluğu nefes, bir başkasınınki cümle sonu ya da heyecandır. Bu yüzden LSA'da herkese aynı reçeteyi vermiyoruz; haftada bir saatlik derste nereden çalışacağını birlikte belirliyoruz, dersler arasında da her gün kısa bir temasla metinlere dönmeni öneriyoruz. <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimi</a> sayfasından program hakkında bilgi alabilir, <a href=\"kayit.html\">kayıt formunu</a> doldurarak bizimle iletişime geçebilirsin.</p><h2>Sık sorulan sorular</h2><h3>Diksiyon çalışma metinleri nereden bulunur?</h3><p>Bu yazıdaki on metinle başlayabilirsin. Sonrasında sevdiğin bir romandan kısa paragraflar, gazete köşe yazıları ya da şiirler kullanabilirsin. Sahne metni istersen <a href=\"tiratlar.html\">tirat arşivimizde</a> sınavlarda okunan tiratları ve künyelerini bulursun. Önemli olan metnin seni zorlayan sesleri ve senin anlamını kavrayabileceğin bir içeriği taşımasıdır.</p><h3>Diksiyon için günde ne kadar sesli okumak gerekir?</h3><p>Herkes için tek bir süre yoktur. Çoğu kişi için günde 10–15 dakikalık düzenli çalışma, haftada bir kez yapılan uzun bir çalışmadan daha verimlidir. Sesin yorulmaya başladığında ara ver.</p><h3>Tekerleme mi, metin mi daha faydalı?</h3><p>İkisi farklı işe yarar. Tekerleme belirli sesleri ve ağız kaslarını hızlıca çalıştırır; metin ise bu netliği anlam, nefes ve duyguyla birleştirir. Çalışmaya kısa bir tekerlemeyle başlayıp bir metinle devam etmek iyi bir düzendir.</p><h3>Metinleri kalemle mi okumalıyım?</h3><p>Artikülasyon turunda bir kez kalemle, ardından kalemsiz okumak dil ve dudak hareketlerini fark etmene yardım eder. Kalemi dişlerinin arasında zorlamadan tut ve süreyi kısa tut. Ayrıntılar için <a href=\"yazi-kalem-egzersizi-diksiyon.html\">kalem egzersizi</a> yazımıza bakabilirsin.</p><h3>İlerlediğimi nasıl anlarım?</h3><p>Aynı metnin haftanın başındaki ve sonundaki kaydını karşılaştır. Yutulan hecelerin azalması, cümle sonlarının duyulması, nefesin daha az bölünmesi ilerlemenin işaretidir. Kendi kulağın yetmediğinde bir eğitmenin geri bildirimi neyin değiştiğini daha net gösterir.</p>",
+   "kapak": "gorsel/diksiyon-calisma-metinleri.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "V. Henry (Koro)",
+   "karakter": "Koro (Chorus)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Life of King Henry the Fifth (V. Henry), oyunun açılışındaki Prolog; Koro'nun “O for a Muse of fire, that would ascend” sözleriyle başlayan konuşması. Prolog 1600 tarihli quarto basımda yoktur, ilk kez 1623'te First Folio'da yer alır. İngilizce metin, Project Gutenberg kaynaklı oyun metninin GitHub'daki kopyasıyla (martin-gorner/tensorflow-rnn-shakespeare deposundaki kinghenryv.txt) karşılaştırılmıştır; konuşma kesintisiz ve tam olarak çevrilmiştir. Bu kopyadaki “divide on man” yazımı, yaygın basımlardaki “divide one man” okunuşuna göre çevrilmiştir. Çeviri dizeleri satır satır izler, ölçü korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Kral Henry ve Hostes Quickly tiratları da vardır.",
+   "baglam": "Bu konuşma oyunun ilk sözleridir; önünde hiçbir sahne yoktur. Koro boş sahneye çıkar, seyirciye doğrudan seslenir ve birazdan anlatılacak hikâyeyi duyurur: İngiltere Kralı V. Henry'nin Fransa'ya açtığı savaş ve 1415'teki Agincourt Muharebesi. Koro, küçük bir tahta tiyatronun iki krallığı, orduları ve yılları sahneye sığdıramayacağını itiraf eder ve seyirciden eksik kalanı hayal gücüyle tamamlamasını ister. “Tahtadan bu O”, oyunun oynandığı yuvarlak tahta tiyatro binasına yapılan bir göndermedir.",
+   "ipucu": "Bu bir karakterden çok bir ev sahibinin konuşmasıdır: Karşında rakip yok, seyirci var; jüriyi seyirci olarak kabul et ve onlarla göz teması kur. Konuşma iki hareketten oluşur. İlk dört dizede bir hayalin peşinden koşarsın: Ses yükselir, “ateşten” ve “en parlak” sözlerinde nefesi yukarıda tut. “Ama bağışlayın” ile birden yere inersin; tempo düşer, ses alçakgönüllü bir sıcaklığa geçer. Ardından gelen sorular (“alabilir mi”, “sığdırabilir miyiz”) gerçek sorulardır; her birinden sonra kısa bir duraksama ver, seyircinin cevabını bekler gibi. “Düşünün ki”, “Tamamlayın”, “Bölün”, “Düşünün” gibi emirlerle seyirciyi oyuna davet edersin; her emri ayrı bir el uzatma gibi düşün. At toynaklarını anlattığın dizede imgeyi gerçekten gör, sesin onu taşısın. Son iki dizede yavaşla ve selam verir gibi bitir. Koro rolünü kadın ya da erkek her oyuncu üstlenebilir; uzun cümleleri nefes noktalarına bölmeyi önceden işaretle.",
+   "metin": "<p>Ah, ateşten bir esin perisi olsaydı keşke,<br>Hayal gücünün en parlak göğüne yükselen!<br>Sahne yerine bir krallık, oynamak için prensler,<br>Kabaran bu sahneyi seyretmek için hükümdarlar!<br>O zaman savaşçı Harry, tam da kendisi gibi,<br>Savaş tanrısı Mars'ın duruşuna bürünürdü; ayaklarının dibinde<br>Tasmalı tazılar gibi kıtlık, kılıç ve ateş<br>Buyruk bekleyerek sinerdi. Ama bağışlayın, ey soylu seyirciler,<br>Bu değersiz tahta iskelenin üstünde<br>Böylesine büyük bir konuyu ortaya koymaya cüret eden<br>Bizim gibi sönük, sıradan ruhları:<br>Bu horoz dövüşü meydanı alabilir mi<br>Fransa'nın uçsuz bucaksız ovalarını? Ya da sığdırabilir miyiz<br>Tahtadan bu O'nun içine, Agincourt'da<br>Havayı bile korkutan o miğferleri?<br>Ah, bağışlayın! Nasıl ki eğri büğrü bir rakam<br>Küçücük bir yerde bir milyona tanıklık edebilir,<br>Bırakın biz de, bu büyük hesapta birer sıfır olarak,<br>Sizin hayal gücünüzün kuvvetini işletelim.<br>Düşünün ki bu duvarların kuşağı içine<br>Şimdi iki güçlü krallık kapatılmış;<br>Yükseğe dikilmiş, burun buruna gelen alınlarını<br>Dar ve tehlikeli bir deniz birbirinden ayırıyor.<br>Eksiklerimizi düşüncelerinizle tamamlayın;<br>Bir adamı bin parçaya bölün<br>Ve hayalinizde koca bir ordu kurun.<br>Atlardan söz ettiğimizde onları gördüğünüzü düşünün,<br>Gururlu toynaklarını onları karşılayan toprağa basarken;<br>Çünkü krallarımızı şimdi süsleyecek olan sizin düşüncelerinizdir:<br>Onları oradan oraya taşıyın, zamanların üstünden atlayın,<br>Nice yılın başarısını<br>Bir kum saatine sığdırın. Bu eksiği gidermek için<br>Beni bu tarihe Koro olarak kabul edin;<br>Bir ön söz gibi alçakgönüllü sabrınızı dilerim:<br>Oyunumuzu nazikçe dinleyin, iyilikle yargılayın.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Güçlü Olan (Bayan X)",
+   "karakter": "Bayan X",
+   "yazar": "August Strindberg",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Uzun",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İsveççe aslından)",
+   "kaynak": "August Strindberg, Den starkare. En scen (Güçlü Olan), tek perdelik, tek sahnelik oyun; ilk kez 1889'da Kopenhag'da Dagmar Tiyatrosu'nda oynandı, Tryckt och otryckt II (Stockholm: Bonnier, 1890, s. 261–271) içinde basıldı. İsveççe metin, bu basımı esas alan Dramawebben metninin DraCor (SweDraCor) projesindeki TEI kopyasıyla (GitHub, dracor-org/swedracor deposu, strindberg-den-starkare.xml) karşılaştırılmıştır. Seçilen bölüm, Bayan X'in ayağa fırlayıp “Hvarför tiger du?” (Neden susuyorsun?) diye sorduğu yerden “tar emot dina tributer!” sözlerine kadar kesintisizdir; araya giren sahne yönergeleri kısaltılarak verilmiştir. Asıldaki Mälaren Gölü ve Saltsjön (Stockholm önündeki deniz) adları, sahnede anlaşılır olsun diye “göl” ve “deniz” diye çevrilmiştir. Strindberg 1912'de öldüğü için metin telifsizdir. Sitede yazarın Matmazel Julie tiradı da vardır.",
+   "baglam": "Noel arifesinde, kadınlara ayrılmış bir kafenin köşesinde iki tiyatro oyuncusu karşılaşır: evli Bayan X ile bekâr Bayan Y (Amelie). Oyun boyunca yalnız Bayan X konuşur; Bayan Y bir kez bile ağzını açmaz, yalnızca gazete okur, güler, bakar. Bayan X önce kocası Bob'a aldığı lale işlemeli terlikleri gösterip onunla alay eder, sonra Amelie'yi Noel akşamı eve davet eder. Konuştukça geçmişteki küçük ayrıntılar yerine oturmaya başlar ve kocasıyla Amelie arasında bir şey olduğunu sezer. Tirat, bu sezginin kesinliğe dönüştüğü andır.",
+   "ipucu": "Bu tiradın zorluğu ve güzelliği, karşındaki kişinin hiç konuşmamasıdır: Bayan Y'nin her susuşu sana bir cevap gibi gelmeli. Onu sahnede somut bir noktaya, bir sandalyeye yerleştir ve konuşmanın tamamını ona yönelt. İlk bölüm bir sorgudur; soruları hızlandırarak art arda sor. “Sus!” ile anlayış gelir: “bu yüzden” tekrarlarını bir dedektifin delilleri dizmesi gibi kur, her birinde ses biraz daha keskinleşsin. Elmadaki kurt, yılan ve dev yengeç imgelerinde Bayan X'in kendi içinde boğulduğunu hisset; nefesi kısalt, cümleleri sıkıştır. “Nefret ediyorum” üçlemesini üç kez aynı şiddette değil, her seferinde farklı bir renkte söyle. Son paragrafta öfke küçümsemeye döner: Sesi indir, yavaşla, “fare kapanı” ve “haraçlarını” sözlerini bir hakaret gibi tart. Terlikleri ve eşyaları taşıma hareketlerini sade tut; asıl hareket yüzünde ve sesinde.",
+   "metin": "<p>Neden susuyorsun? Bunca zamandır tek kelime etmedin; yalnızca beni oturtup konuşturdun! Oturdun, gözlerinle bütün bu düşünceleri içimden çözüp çıkardın; kozasındaki ham ipek gibi orada yatan düşünceleri… düşünceleri, belki de şüpheleri… Dur bakayım. Nişanını neden bozdun? O olaydan sonra neden bir daha evimize ayak basmadın? Bu akşam bize neden gelmek istemiyorsun?</p><p><em>(Bayan Y konuşmak ister gibi bir hareket yapar.)</em></p><p>Sus! Bir şey söylemene gerek yok, çünkü artık her şeyi kendim anlıyorum! Demek bu yüzdenmiş, bu yüzden, bu yüzden! Evet! Şimdi bütün hesaplar tutuyor! Demek öyle! Öf, seninle aynı masada oturmak istemiyorum! <em>(Eşyalarını öbür masaya taşır.)</em></p><p>Demek bu yüzden nefret ettiğim laleleri onun terliklerine işlemem gerekiyordu, çünkü sen laleleri severdin! Bu yüzden <em>(terlikleri yere fırlatır)</em> yazları göl kıyısında oturacaktık, çünkü sen denize dayanamazdın; bu yüzden oğlumun adı Eskil olacaktı, çünkü senin babanın adı Eskil'di; bu yüzden senin renklerini giyecek, senin yazarlarını okuyacak, senin sevdiğin yemekleri yiyecek, senin içtiklerini içecektim. Senin çikolatanı mesela! Bu yüzden… Ah, Tanrım, düşündükçe korkunç geliyor, korkunç! Her şey, her şey senden bana geçti, tutkuların bile! Ruhun benimkinin içine elmadaki kurt gibi girdi; yedi, yedi, kazdı, kazdı, sonunda geriye yalnızca kabuk ve biraz kara toz kaldı! Senden kaçmak istedim ama kaçamadım; kara gözlerinle bir yılan gibi uzanıp beni büyüledin. Kanatlarımın yalnızca beni aşağı çekmek için açıldığını hissettim; ayaklarım bağlı, suyun içindeydim ve ellerimle ne kadar güçlü kulaç atarsam kendimi o kadar derine itiyordum, aşağı, aşağı, sonunda dibe battım. Orada sen, beni kıskaçlarınla yakalamak için dev bir yengeç gibi bekliyordun. Ve şimdi işte oradayım!</p><p>Öf, senden nasıl nefret ediyorum, nefret ediyorum, nefret ediyorum! Ama sen, sen yalnızca oturup susuyorsun; sakin, umursamaz. Ay ister büyüsün ister küçülsün, ister Noel olsun ister yılbaşı, başkaları ister mutlu olsun ister mutsuz, hiç umurunda değil; ne nefret edebiliyorsun ne sevebiliyorsun. Bir fare deliğinin başındaki leylek gibi kıpırdamadan duruyorsun. Avını kendin yakalayamazdın, peşine düşemezdin ama onu bekleyip yorabilirdin! Burada, köşende oturuyorsun (biliyor musun, senin yüzünden buraya fare kapanı diyorlar) ve birinin başı derde girmiş mi, biri sıkıntıya düşmüş mü, biri tiyatrodan kovulmuş mu diye gazetelerini okuyorsun. Burada oturup kurbanlarını gözlüyorsun, bir kılavuz kaptanın gemi kazalarını hesapladığı gibi şansını hesaplıyorsun, haraçlarını topluyorsun!</p>",
+   "_yazar_olum": 1912
+  },
+  {
+   "ad": "Kuğu Şarkısı (Svetlovidov)",
+   "karakter": "Vasiliy Vasilyiç Svetlovidov",
+   "yazar": "Anton Çehov",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Rusça aslından)",
+   "kaynak": "Anton Çehov, Лебединая песня (Kalhas) / Kuğu Şarkısı, tek perdelik dramatik etüt; 1886 sonu ile 1887 başında yazıldı, ilk kez 1887'de “Sezon” derlemesinde “Kalhas” adıyla yayımlandı. Seçilen bölüm, oyunun I. sahnesinin tamamıdır: Svetlovidov'un sahnede tek başına olduğu, “Вот так фунт!” sözleriyle başlayıp suflör Nikita İvanıç'ın görünmesine kadar süren konuşma. Rusça metin, Çehov'un Tam Eserler'ini (cilt 11, s. 205–215) kaynak gösteren Vikiteka (Rusça Wikisource) metninin RusDraCor projesindeki kopyasıyla (GitHub, lehkost/RusDraCor deposu) karşılaştırılmıştır; konuşma tam olarak çevrilmiştir. Asıldaki “ağzımda on iki dil geceliyor” deyimi (1812 istilasına göndermeyle) “on iki ordu konaklamış” diye verilmiştir. Çehov 1904'te öldüğü için metin telifsizdir.",
+   "baglam": "Taşrada orta halli bir tiyatro, gece, oyun bitmiş. Altmış sekiz yaşındaki komedi oyuncusu Svetlovidov, kendi benefis gecesinden, yani hasılatı kendisine ayrılan onur gösteriminden sonra kulisteki odasında içkiden sızıp kalmıştır. Hâlâ rolünün kostümünü, Offenbach'ın Güzel Helena operetindeki kâhin Kalhas'ın kıyafetini giymektedir. Elinde mumla odasından çıkar, boş ve karanlık tiyatroda kilitli kaldığını anlar. Seslendiği hizmetliler çoktan gitmiştir; sahnede yalnızdır.",
+   "ipucu": "Tirat bir kahkahayla başlar ve korkuyla biter; aradaki yolculuk sarhoş bir neşeden yaşlılığın ve ölümün farkına varmaya uzanır. Başta kendi kendine gülen, kendini azarlayan bir adamı oyna; seslenişleri (Yegorka! Petruşka!) gerçekten boş bir salona bağırır gibi uzat ve her birinden sonra gelmeyen cevabı dinle. Duraklamalar Çehov'un yazdığı duraklamalardır, onları doldur: Bu sessizliklerde düşünce değişir. “Yaşlılık…” ile başlayan bölümde ses ve tempo düşer; şişenin dibindeki tortu imgesini acı bir şakaya dönüştür. Rampaya yürüdüğün anda seyirci salonunu ilk kez görür gibi bak: Karanlık salon bir mezara dönüşür, burada sesin fısıltıya yaklaşabilir. Son kısımda kendini toplayıp kaçma isteği büyür; cümleler kısalır, hareket hızlanır. Yaşlılığı titrek bir sesle değil, ağır bir beden ve yorgun bir nefesle göster; Svetlovidov hâlâ bir oyuncudur ve kendini seyretmekten vazgeçmez.",
+   "metin": "<p>Hay aksi! İşe bak! Kulisteki odada uyuyakalmışım! Oyun çoktan bitmiş, herkes tiyatrodan gitmiş, ben de hiçbir şey olmamış gibi horul horul uyuyorum. Ah, seni moruk, seni moruk! Seni yaşlı köpek! Demek o kadar kafayı çekmişsin ki oturduğun yerde uyuyakalmışsın! Akıllı adam! Aferin sana, canım. <em>(Bağırır.)</em> Yegorka! Yegorka, şeytan! Petruşka! Uyuyakalmışlar şeytanlar, yüz şeytan bir de cadı çarpsın sizi! Yegorka! <em>(Tabureyi kaldırır, üstüne oturur, mumu yere koyar.)</em> Ses yok… Yalnız yankı cevap veriyor… Yegorka'yla Petruşka bugün gayretleri için benden üçer ruble aldılar; şimdi köpeklerle arasan bulamazsın onları… Gitmişler, alçaklar, herhalde tiyatroyu da kilitlemişler… <em>(Başını sallar.)</em> Sarhoşum! Of! Benefis gecem diye bugün içime ne kadar şarap, ne kadar bira akıttım, Tanrım! Bütün vücudum içki kokuyor, ağzımda sanki on iki ordu konaklamış… İğrenç…</p><p><em>(Duraklama.)</em></p><p>Saçma… Yaşlı budala içip sarhoş olmuş, neye sevindiğini kendisi de bilmiyor… Of, Tanrım!.. Belim ağrıyor, kafam çatlıyor, tir tir titriyorum, içim de bir mahzen gibi soğuk ve karanlık. Sağlığına acımıyorsan bari yaşlılığına acı, Soytarı İvanıç…</p><p><em>(Duraklama.)</em></p><p>Yaşlılık… Ne kadar kıvırırsan kıvır, ne kadar yiğitlik taslarsan tasla, ne kadar maskaralık edersen et, hayat yaşandı bitti… Altmış sekiz yıl uçtu gitti, saygılar! Geri getiremezsin… Şişede ne varsa içildi, dibinde azıcık kaldı… Bir tortu kaldı… İşte böyle… İşler böyle, Vasyuşa… İstesen de istemesen de ölü rolünün provasına başlamanın vakti geldi. Ölüm anacık uzakta değil… <em>(Önüne bakar.)</em> Kırk beş yıldır sahnedeyim ama tiyatroyu geceleyin galiba ilk kez görüyorum… Evet, ilk kez… Tuhaf ama, kurt kapsın… <em>(Sahnenin önüne, ışıklara yaklaşır.)</em> Hiçbir şey görünmüyor… Suflör kulübesi biraz seçiliyor… şu loca, nota sehpası… gerisi zifiri karanlık! Kapkara, dipsiz bir çukur; ölümün kendisinin saklandığı bir mezar gibi… Brr!.. Soğuk! Salondan şömine bacası gibi rüzgâr esiyor… Ruh çağırmanın tam yeri burası! Ürkütücü, kahretsin… Sırtımda karıncalar dolaşmaya başladı… <em>(Bağırır.)</em> Yegorka! Petruşka! Neredesiniz, şeytanlar? Aman Tanrım, ne diye şeytanın adını anıp duruyorum? Ah, Tanrım, bırak bu sözleri, bırak içkiyi; yaşlandın artık, ölme vaktin geldi… Altmış sekizinde insanlar sabah duasına gider, ölüme hazırlanır, sen ise… Ah, Tanrım! Pis sözler, sarhoş surat, bu soytarı kostümü… Bakmaya bile dayanamıyorum! Hemen gidip giyineyim… Ürkütücü! Böyle bütün gece burada oturursam korkudan ölürüm… <em>(Kendi odasına doğru gider.)</em></p>",
+   "_yazar_olum": 1904
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Karşılıklar (Correspondances)",
+   "sair": "Charles Baudelaire",
+   "yil": "1857 (Les Fleurs du mal)",
+   "donem": "Dünya şiiri",
+   "tema": "Doğa",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Fransızca aslından)",
+   "kaynak": "Charles Baudelaire, “Correspondances” (“La Nature est un temple où de vivants piliers” dizesiyle başlar). Les Fleurs du mal'in “Spleen et Idéal” bölümündeki dördüncü şiirdir; kitap ilk kez 1857'de Paris'te Poulet-Malassis et de Broise tarafından basıldı (LiederNet Archive'daki künyeye göre 1857 baskısında s. 19–20). Fransızca metin, Victorian Web'deki metinle kelime kelime karşılaştırılmıştır; LiederNet künyesi metni 1861 baskısı ve 1868 Michel Lévy Œuvres complètes ile de denetlediğini belirtir. On dört dizelik bir sonedir (iki dörtlük, iki üçlük); çeviri dize sayısını, kıta düzenini ve ikinci üçlüğün birinci üçlüğe bağlanan tek cümlesini korur, ölçü ve uyak korunmamıştır. Sembolizmin kurucu metinlerinden sayılır. Baudelaire 1867'de öldüğü için metin telifsizdir. Sitede şairin “Albatros”, “Düşman”, “Sarhoş Olun” ve “Yabancı” şiirleri de vardır.",
+   "ipucu": "Bu sone bir tapınağa girer gibi başlar: İlk dizeyi acele etmeden, sesini alçak ve geniş tutarak söyle; “tapınaktır” sözünden sonra kısa bir es ver. İlk dörtlükte orman insanı izler; “tanıdık bakışlarla” sözünü hafif bir ürpertiyle, sanki biri arkandaymış gibi ver. İkinci dörtlük tek bir uzun cümledir ve asıl sözü son dizede söyler: Nefesini dörtlüğün başında al, “gece kadar, ışık kadar” sözlerinde sesi aç ve “Kokular, renkler ve sesler” sayımını üç ayrı renk gibi, her birine küçük bir vurgu koyarak söyle. Birinci üçlükte iki tür koku karşı karşıya gelir: “taze”, “yumuşak”, “yeşil” sözlerini açık ve aydınlık, uzun çizgiden sonra gelen “bozulmuş, zengin ve zafer dolu” sözlerini ağır ve koyu söyle. Son üçlük birinci üçlüğün devamıdır; arada durup cümleyi koparma. “Amber, misk, aselbent ve tütsü” sayımında tempoyu yavaşlat, son dizeyi esrimenin içinden, sesini yükseltmeden ama genişleterek bitir.",
+   "sozluk": "simge = bir düşünceyi ya da duyguyu temsil eden nesne, işaret\nobua = çift kamışlı, tahta nefesli bir çalgı\nmuzaffer / zafer dolu = utkun, galip\namber = ispermeçet balinasından elde edilen, güzel kokulu madde\nmisk = misk geyiğinden elde edilen keskin kokulu madde\naselbent = tütsü ve ilaç yapımında kullanılan güzel kokulu bir ağaç reçinesi\ntütsü = yakıldığında güzel koku veren madde, buhur\nesrime = kendinden geçme, vecd",
+   "metin": "Doğa bir tapınaktır; orada canlı sütunlar\nKimi zaman bulanık sözler bırakır dudaklarından;\nİnsan oradan simgelerin ormanları içinden geçer,\nO ormanlar onu tanıdık bakışlarla süzer.\n\nUzaklarda birbirine karışan uzun yankılar gibi,\nKaranlık ve derin bir birliğin içinde,\nGece kadar, ışık kadar uçsuz bucaksız,\nKokular, renkler ve sesler birbirine cevap verir.\n\nKokular vardır, çocuk teni gibi taze,\nObua gibi yumuşak, çayırlar gibi yeşil,\n— Ve başkaları, bozulmuş, zengin ve zafer dolu,\n\nSonsuz şeylerin genişliğini taşıyan,\nAmber, misk, aselbent ve tütsü gibi;\nRuhun ve duyuların esrimelerini şakıyan.",
+   "_yazar_olum": 1867
+  },
+  {
+   "ad": "Bir Kez Gönül Yıktın İse",
+   "sair": "Yunus Emre",
+   "yil": "13.–14. yüzyıl",
+   "donem": "Halk şiiri",
+   "tema": "İnanç ve tasavvuf",
+   "ton": "Didaktik",
+   "sure": "Kısa",
+   "bicim": "Hece ölçüsü",
+   "sinav": "Diksiyon çalışması, Okul gösterisi, Konservatuvar sınavı",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "",
+   "kaynak": "Yunus Emre, “Bir kez gönül yıktın ise” dizesiyle başlayan ilahi; 8'li hece ölçüsüyle (4+4) yazılmış dörtlüklerden oluşur ve son dörtlükte şairin adı geçer. Yunus Emre'nin şiirleri yüzyıllarca el yazmalarında ve halk ağzında yaşadığı için bu şiirin de farklı okunuşları vardır. Buradaki dört dörtlüklük metin, Eğitim Sistem sitesinin “Bir kez gönül yıktın ise – Yunus Emre” sayfasındaki okunuşa birebir uyar. Onedio ve Bilim Şenliği sitelerindeki metinlerle karşılaştırıldığında ilk dörtlük ve son dörtlüğün ilk iki ve son dizeleri aynıdır; bu kaynaklarda ek dörtlükler (“Bir gönülü yaptın ise…”, “Erden sana nazar ola…”) ve “oldur” yerine “odur”, “metâları” yerine “metâların” gibi söyleyiş farkları bulunur. Bilimsel basım için Mustafa Tatçı ya da Abdülbaki Gölpınarlı'nın Yunus Emre Divanı yayımlarına bakılabilir. Şair 14. yüzyılın başlarında öldüğü için metin telifsizdir; _yazar_olum alanındaki yıl yalnız telif denetimi için yaklaşık bir değerdir. Sitede Yunus Emre'nin başka şiirleri de vardır.",
+   "ipucu": "Bu şiir bir öğüttür ama vaaz değil: Karşındaki tek bir kişiye, sakin ve kararlı bir sesle söylenir. İlk iki dize şiirin bütün iddiasıdır; “gönül” ve “yıktın” sözlerini vurgulu söyle, “namaz değil” sözünü sert değil, kesin bir yargı gibi bitir. Her dörtlüğün son dizesindeki “değil” bir yankı gibi döner; her seferinde aynı tonda söylersen tekdüzeleşir, o yüzden ilkinde yargı, ikincisinde uyarı, üçüncüsünde müjde, sonuncusunda gurur duyulsun. İkinci dörtlükteki “Yol oldur ki”, “Göz oldur ki”, “Er oldur” tekrarlarını basamak basamak yükselt, “alçakta dura” sözünde sesi bilerek indir. 8'li hece ölçüsünde dördüncü heceden sonraki durağı hisset ama dizeyi orada kırma; her dörtlükten önce sakin bir nefes al. Son dörtlükte Yunus kendi sözünü bal ile yağa, gevhere benzetir: Burada ses ısınır, son dize gülümseyerek ama tane tane biter.",
+   "sozluk": "gönül yıkmak = birini kırmak, incitmek\nyetmiş iki millet = bütün dinler ve inanç toplulukları\nelin yüzün yumak = abdest aldırmak, arındırmak\noldur = odur (eski söyleyiş)\nHak = Allah; doğru olan\ner = olgun, ermiş kişi\ner eteğin tutmak = olgun bir kişiye bağlanıp yolundan gitmek\nçatmak = burada: (söz) bir araya getirmek, düzmek\nmetâ = mal, satılık eşya\ngevher = mücevher, değerli taş",
+   "metin": "Bir kez gönül yıktın ise\nBu kıldığın namaz değil\nYetmiş iki millet dahi\nElin yüzün yumaz değil\n\nYol oldur ki doğru vara\nGöz oldur ki Hakk'ı göre\nEr oldur alçakta dura\nYüceden bakan göz değil\n\nDoğru yola gittin ise\nEr eteğin tuttun ise\nBir hayır da ettin ise\nBirine bindir az değil\n\nYunus bu sözleri çatar\nSanki balı yağa katar\nHalka metâları satar\nYükü gevherdir tuz değil",
+   "_yazar_olum": 1320
+  },
+  {
+   "ad": "Harlem (Dream Deferred)",
+   "sair": "Langston Hughes",
+   "yil": "1951 (Montage of a Dream Deferred)",
+   "donem": "Dünya şiiri",
+   "tema": "Umut ve direnç",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Oyunculuk seçmesi, Diksiyon çalışması, Konservatuvar sınavı",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Langston Hughes, “Harlem” (“Dream Deferred” adıyla da bilinir). Şairin 1951'de New York'ta Henry Holt yayınevinden çıkan Montage of a Dream Deferred adlı şiir kitabında yer alır (Encyclopedia.com'daki kitap maddesi ve Poetry Foundation'ın şiir rehberi). Kısa, on bir dizelik, büyük ölçüde sorulardan kurulu bir şiirdir. Lorraine Hansberry, 1959'da Broadway'de sahnelenen A Raisin in the Sun (Güneşte Bir Kuru Üzüm) oyununun adını bu şiirden almış ve şiiri oyunun epigrafı olarak kullanmıştır (Poetry Foundation). Türkçe çevirisinin künyesini bu çalışmada doğrulayamadık; çalışmadan önce güvenilir bir basılı çeviri ya da İngilizce aslını bul. Hughes 1967'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin “Anneden Oğula” şiiri de vardır.",
+   "ipucu": "Şiir, ertelenen bir düşün ne olacağını soran tek bir soruyla açılır ve neredeyse tamamen sorulardan oluşur; bu yüzden bir tartışmayı değil, içten içe büyüyen bir öfkeyi okuyorsun. İlk soruyu düz ve sakin, gerçekten cevap arar gibi sor. Ardından gelen benzetmeler (güneşte kuruyan, irinlenen, kokuşan, şekerlenen şeyler) her biri ayrı bir görüntüdür: Her birinden önce kısa bir es ver, her birini biraz daha sert ve somut söyle; tiksinti sesinde duyulsun ama abartma. Sondan bir önceki bölümde ses ağırlaşır ve yavaşlar; bir yükün altında ezilir gibi söyle. Son dize aslında italik yazılmıştır ve şiirin bütün gerilimi orada boşalır: Önce derin bir nefes al, bir an sus, sonra son soruyu bağırmadan, ama patlamanın eşiğinde bir yoğunlukla söyle. Bütün şiir bir dakikadan kısa sürer; kısalığı acele etmeni değil, her kelimeyi tartmanı gerektirir.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1967
+  },
+  {
+   "ad": "Rindlerin Ölümü",
+   "sair": "Yahya Kemal Beyatlı",
+   "yil": "Kendi Gök Kubbemiz (1961)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Aruz ölçüsü",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Yahya Kemal Beyatlı, “Rindlerin Ölümü”. Şairin ölümünden sonra 1961'de İstanbul Fetih Cemiyeti yayınları arasında (Yahya Kemal Enstitüsü) basılan Kendi Gök Kubbemiz adlı şiir kitabının “Yol Düşüncesi” bölümünde yer alır (turkedebiyati.org'daki Kendi Gök Kubbemiz maddesi; yayın yılı ve yayınevi biyografiler.com kitap künyesiyle de doğrulanmıştır). Kitaptaki şiirler 1921–1957 arasında dergi ve gazetelerde yayımlanmış şiirlerdir; bu şiirin ilk yayımlandığı dergiyi bu çalışmada doğrulayamadık. Şiir aruz ölçüsüyle yazılmıştır. Yahya Kemal 1958'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin “Açık Deniz”, “Akıncı”, “Mehlika Sultan”, “Sessiz Gemi” ve “Süleymaniye'de Bayram Sabahı” şiirleri de vardır.",
+   "ipucu": "Başlıktaki “rind”, dünyaya bağlanmayan, gönlü hür, kendi bildiği yoldan giden kişidir; şiiri okurken ölüme bu tavrın gözünden bak. Yas tutar gibi ağırlaştırılmış, koyu bir ses yerine yumuşak, ılık ve dingin bir ton dene; anlamı ve imgeleri güvenilir bir baskıdan okuyup kendin çıkar. Aruz ölçüsünde uzun heceleri (özellikle uzun okunan ünlüleri) hafifçe uzatarak hissettir ama şarkı söyler gibi sündürme; Yahya Kemal'in dizeleri konuşma doğallığıyla akar. Nefes yerlerini cümle sonlarına göre işaretle, dizenin ortasında soluk alma; kıtalar arasında kısa ve sakin bir nefes al. Son kıtada tempoyu biraz yavaşlat, son dizeyi alçak ama aydınlık bir sesle, bir sırrı paylaşır gibi bitir. Çalışmadan önce metni güvenilir bir Kendi Gök Kubbemiz baskısından al ve eski kelimelerin anlamlarını mutlaka öğren.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1958
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "uğur",
+   "h": "u·ğur",
+   "t": "isim",
+   "koken_dil": "Türkçe",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "oġur / uġur (denk gelme, rastlantı)",
+   "aile": "oġur",
+   "video": "",
+   "a": "Talih, şans; iyi bir şeyin habercisi sayılan durum. “Uğurlar olsun” sözünde olduğu gibi yolculuk, gidiş.",
+   "o": "Eski Türkçe oġur / uġur kelimesinden gelir; bu söz önce “denk gelme, rastlantı” ve “belli bir zaman, vakit” anlamındaydı, “talih” anlamı ise Oğuzcaya özgü bir gelişmedir.",
+   "zincir": [
+    [
+     "Eski Uygurca (900 öncesi)",
+     "oġur / uġur “denk gelme, rastlantı; vakit”"
+    ],
+    [
+     "Kaşgarlı Mahmud, Dîvânu Lugâti't-Türk (1077)",
+     "uġur, Oğuzcada “talih, şans”"
+    ],
+    [
+     "Türkçe",
+     "uğur “talih, iyi işaret”"
+    ]
+   ],
+   "hikaye": "<p><strong>Uğur</strong> deyince aklına dört yapraklı yonca, uğur böceği ya da cebinde taşıdığın küçük bir nesne gelebilir. Oysa kelimenin ilk anlamında büyü ya da şans yoktu. Nişanyan Sözlük'e göre Eski Türkçe <em>oġur / uġur</em> önce “denk gelme, rastlantı” ve “belli bir zaman, vakit” demekti.</p><p>“Talih” anlamı ise Oğuzlara özgüdür. Kaşgarlı Mahmud, 1077'de tamamladığı <em>Dîvânu Lugâti't-Türk</em>'te bu anlamın Oğuzcada kullanıldığını kaydeder. Mantığı kolayca sezebilirsin: Doğru zamanda doğru şeye denk gelmek, zaten şans değil midir?</p><p>Kelime o kadar sevilmiş ki komşu dillere de geçmiş. Nişanyan, Yunancadaki <em>ğurlís</em> “uğurlu” ve <em>ğursúzis</em> “uğursuz” sözlerinin Türkçeden alındığını yazar. Aynı kökün iki şaşırtıcı akrabası daha var: Bir yere <em>uğramak</em> da bir işle <em>uğraşmak</em> da bu “denk gelme” fikrinden doğmuştur. Yani bir dahaki sefere birine “Uğurlar olsun!” dediğinde, aslında ona güzel rastlantılar diliyorsun.</p>",
+   "d": "Bu kolye bana uğur getirdi. Misafirlerimizi kapıdan uğurladık. Türevleri: uğurlu, uğursuz, uğur böceği, uğurlamak, uğruna.",
+   "yanlis": "",
+   "akraba": [
+    "uğurlu",
+    "uğursuz",
+    "uğur böceği",
+    "uğurlamak",
+    "uğruna",
+    "uğramak",
+    "uğraşmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “uğur” maddesi (Eski Türkçe oġur/uġur; Uygurca metinler 900 öncesi, Kaşgarî 1077; Yunanca γουρλής, γουρσούζης Türkçeden alıntı)."
+  },
+  {
+   "k": "uğramak",
+   "h": "uğ·ra·mak",
+   "t": "fiil",
+   "koken_dil": "Türkçe",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "oġur / uġur (denk gelme, rastlantı)",
+   "aile": "oġur",
+   "video": "",
+   "a": "Bir yere yolu üzerindeyken kısa süreliğine gitmek; bir duruma maruz kalmak (bozguna uğramak, sekteye uğramak).",
+   "o": "Eski Türkçe oġra- / uġra- “rastlamak, karşılaşmak, bir şeye doğru gitmek” fiilinden gelir; bu fiil de uġur “denk gelme, rastlantı” isminden türetilmiştir.",
+   "zincir": [
+    [
+     "Eski Türkçe",
+     "uġur “denk gelme, rastlantı”"
+    ],
+    [
+     "Eski Uygurca (1000 öncesi)",
+     "oġra- / uġra- “rastlamak, karşılaşmak”"
+    ],
+    [
+     "Kutadgu Bilig (1069)",
+     "uġra-"
+    ],
+    [
+     "Türkçe",
+     "uğramak"
+    ]
+   ],
+   "hikaye": "<p>“Akşam sana bir uğrarım” dediğinde ne kastettiğini herkes bilir: kısa bir ziyaret. Ama <strong>uğramak</strong> fiilinin kökünde ziyaret değil, karşılaşma vardır. Nişanyan Sözlük'e göre Eski Türkçe <em>oġra- / uġra-</em> “rastlamak, karşılaşmak, bir şeye doğru gitmek” anlamındaydı ve <em>uġur</em> “denk gelme, rastlantı” isminden türetilmişti.</p><p>Kelime çok eskidir: Uygurca metinlerde, Yusuf Has Hâcib'in 1069 tarihli <em>Kutadgu Bilig</em>'inde ve Kaşgarlı Mahmud'un sözlüğünde geçer. Bugün de iki yüzünü birlikte taşır. Bir yandan dostunun evine uğrarsın, öte yandan biri “bozguna uğrar”, bir iş “sekteye uğrar”. İkinci kullanımda insan bir şeye gider gibi değil, bir şey ona çarpar gibidir; ama ortak fikir yine “denk gelmek”tir.</p><p>Sıkça uğradığın yere <em>uğrak</em> denmesi de buradandır. Kısacası bir kafeye uğradığında, dilin gözünde oraya “denk geliyorsun”; tıpkı <em>uğur</em> kelimesinin ilk anlamındaki gibi.</p>",
+   "d": "Eve dönerken fırına uğradım. Proje beklenmedik bir gecikmeye uğradı. “Bize de uğra!” davetinde fiil yönelme hâli (-e) ister.",
+   "yanlis": "",
+   "akraba": [
+    "uğur",
+    "uğrak",
+    "uğraşmak",
+    "bozguna uğramak",
+    "sekteye uğramak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “uğra-” maddesi (Eski Türkçe oġra-/uġra- < uġur +(g)A-; Uigurica 1000 öncesi, Kutadgu Bilig 1069, Kaşgarî 1077)."
+  },
+  {
+   "k": "uğraşmak",
+   "h": "uğ·raş·mak",
+   "t": "fiil",
+   "koken_dil": "Türkçe",
+   "tema": "Meslek ve iş",
+   "kok": "oġur / uġur (denk gelme, rastlantı)",
+   "aile": "oġur",
+   "video": "",
+   "a": "Bir işle meşgul olmak, bir şeyi başarmak için emek harcamak; biriyle didişmek, çekişmek.",
+   "o": "Eski Türkçe uġraş- “karşılıklı gelmek, rastlaşmak” fiilinden gelir; bu, uġra- “rastlamak” fiiline karşılıklılık bildiren -ş- ekinin getirilmesiyle kurulmuştur.",
+   "zincir": [
+    [
+     "Eski Türkçe",
+     "uġur “denk gelme, rastlantı”"
+    ],
+    [
+     "Eski Türkçe",
+     "uġra- “rastlamak, karşılaşmak”"
+    ],
+    [
+     "Kaşgarlı Mahmud (1077)",
+     "uġraş- “karşılıklı gelmek, rastlaşmak”"
+    ],
+    [
+     "Türkçe",
+     "uğraşmak “emek vermek; didişmek”"
+    ]
+   ],
+   "hikaye": "<p>Bir rol üzerinde saatlerce <strong>uğraştığında</strong> kendini bir çabanın içinde hissedersin. Kelimenin ilk hâli ise çok daha sakindi. Nişanyan Sözlük, Eski Türkçe <em>uġraş-</em> fiilinin “karşılıklı gelmek, rastlaşmak” anlamına geldiğini ve Kaşgarlı Mahmud'un 1077 tarihli sözlüğünde kaydedildiğini yazar.</p><p>Fiilin yapısı bir Türkçe dersi gibidir. Kökte <em>uġur</em> “denk gelme” vardır; ondan <em>uġra-</em> “rastlamak” türer; sonuna karşılıklılık bildiren <em>-ş-</em> eki gelince <em>uġraş-</em> “birbirine rastlamak” olur. Aynı ek <em>görüşmek, bakışmak, konuşmak</em> fiillerinde de karşına çıkar.</p><p>Kaynak, “rastlaşmak”tan “emek vermek” anlamına nasıl geçildiğini ayrıntılı anlatmaz. Ama bugünkü kullanımda iz hâlâ görünür: Biriyle uğraşmak, onunla karşı karşıya gelip didişmektir. Bir işle uğraşmak da belki o işle yüz yüze gelip onu bırakmamaktır. Kelimeden türeyen <em>uğraşı</em> ise boş zamanında severek yaptığın işin adıdır. Kaşgarlı Mahmud'dan bu yana dokuz yüzyılı aşan bir yolculuk bu.</p>",
+   "d": "Bu tiradı ezberlemek için bütün hafta uğraştım. Çocuklar bütün gün birbiriyle uğraştı. Türevi: uğraşı “hobi, meşguliyet”.",
+   "yanlis": "",
+   "akraba": [
+    "uğur",
+    "uğramak",
+    "uğraş",
+    "uğraşı"
+   ],
+   "kaynak": "Nişanyan Sözlük, “uğraş-” maddesi (Eski Türkçe uġraş- “karşılıklı gelmek, rastlaşmak” < uġra- +Iş- < oġur; Kaşgarî 1077, Ferec ba'd eş-şidde 1451 öncesi, Meninski 1680)."
+  },
+  {
+   "k": "gurur",
+   "h": "gu·rur",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√ġrr (aldatmak, görüntüyle kandırmak)",
+   "aile": "√ġrr",
+   "video": "",
+   "a": "Kişinin kendine duyduğu saygı ve onur; aşırısında büyüklenme, kibir.",
+   "o": "Arapça √ġrr kökünden ġurūr “aldatma, aldanma” kelimesinden gelir; bu, ġarra “aldattı, görüntüyle kandırdı” fiilinin mastarıdır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ġarra “aldattı, görüntüyle kandırdı”"
+    ],
+    [
+     "Arapça",
+     "ġurūr “aldatma, aldanma”"
+    ],
+    [
+     "Türkçe",
+     "gurur “onur; kibir”"
+    ]
+   ],
+   "hikaye": "<p>Bugün <strong>gurur</strong> çoğu zaman olumlu bir duygudur: Ödül alan bir öğrencinin ailesi gurur duyar, kendi emeğinle başardığın bir iş seni gururlandırır. Kelimenin Arapçadaki aslı ise bambaşka bir şey söyler. Nişanyan Sözlük'e göre Arapça <em>ġurūr</em> “aldatma, aldanma” demektir ve <em>ġarra</em> “aldattı, görüntüyle kandırdı” fiilinden türemiştir.</p><p>Bu bağı düşününce kelime bir anda derinleşir. Kibir, insanın kendi görüntüsüne aldanmasıdır: Olduğundan büyük göründüğüne inanır. Aynı kökten gelen <em>mağrur</em> kelimesi de harfiyen “aldatılmış, kanmış” anlamındadır.</p><p>Türkçede kelime zamanla iki yöne açılmıştır. “Gururu kırıldı” derken kişinin onurundan söz ederiz; “gururundan yanına yaklaşılmıyor” derken kibrinden. Sahnede bir karakterin gururunu oynarken bu ikisini ayırmak işini kolaylaştırır: Onur dik durur, kibir ise biraz da kendini kandırır. Sesinde hangisini taşıdığını seyirci hemen duyar. Onuru oynarken nefesin sakin ve derin, kibri oynarken ise biraz daha yukarıda ve gergin olabilir.</p>",
+   "d": "Kızının mezuniyetinde gururla alkışladı. Gururuna yediremedi. “Gurur duymak, gururlanmak, gururlu” en yaygın kullanımlarıdır.",
+   "yanlis": "",
+   "akraba": [
+    "mağrur",
+    "gururlu",
+    "gururlanmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “gurur” maddesi (Arapça ġurūr “aldatma, aldanma”, ġarra fiilinin fuˁūl kalıbında mastarı, √ġrr)."
+  },
+  {
+   "k": "mağrur",
+   "h": "mağ·rur",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√ġrr (aldatmak, görüntüyle kandırmak)",
+   "aile": "√ġrr",
+   "video": "",
+   "a": "Kendini beğenmiş, gururlu, kibirli.",
+   "o": "Arapça maġrūr “aldatılmış, kanmış” kelimesinden gelir; bu, ġarra “aldattı” fiilinin edilgen sıfat-fiilidir ve “kendini beğenmiş” anlamı Farsça ile Türkçeye özgüdür.",
+   "zincir": [
+    [
+     "Arapça",
+     "ġarra “aldattı”"
+    ],
+    [
+     "Arapça",
+     "maġrūr “aldatılmış, kanmış”"
+    ],
+    [
+     "Âşık Paşa, Garib-nâme (1330)",
+     "mağrur"
+    ],
+    [
+     "Türkçe",
+     "mağrur “kendini beğenmiş”"
+    ]
+   ],
+   "hikaye": "<p>Romanlarda sık karşılaşırsın: “Mağrur bir bakışla başını çevirdi.” <strong>Mağrur</strong> bu cümlelerde başı dik, kendinden emin, biraz da soğuk bir insanı anlatır. Ama Arapçadaki aslı, bu kendinden emin hâlle neredeyse alay eder.</p><p>Nişanyan Sözlük'e göre Arapça <em>maġrūr</em> “aldatılmış, kanmış” demektir. <em>Ġarra</em> “aldattı” fiilinin edilgen sıfat-fiilidir; yani <em>mektup</em> “yazılmış” ya da <em>malum</em> “bilinen” kelimeleriyle aynı kalıptandır. Sözlük, “kendini beğenmiş” anlamının Arapçada değil, Farsçada ve Türkçede geliştiğini özellikle not eder. Türkçedeki ilk kayıtlardan biri Âşık Paşa'nın 1330 tarihli <em>Garib-nâme</em>'sidir.</p><p>Dil, burada küçük bir ahlak dersi saklıyor gibi: Mağrur insan, aslında kendi büyüklüğüne kanmış insandır. Aynı kökten gelen <em>gurur</em> kelimesi de aslında “aldanma” anlamını taşır. Bu iki kelimeyi yan yana koyduğunda, kibrin bir tür kendini kandırma olduğu fikri sözlüğün içinden çıkıverir. Bir karakteri mağrur oynarken de bu ayrıntıyı hatırla: Mağrur insan güçlü görünür ama içinde bir yanılgı taşır.</p>",
+   "d": "Mağrur tavırları yüzünden pek arkadaşı yoktu. Mağrur bir edayla salondan çıktı.",
+   "yanlis": "“Mağdur” ile karıştırılır: Mağrur “kendini beğenmiş”, mağdur ise “haksızlığa uğramış” demektir.",
+   "akraba": [
+    "gurur",
+    "gururlu"
+   ],
+   "kaynak": "Nişanyan Sözlük, “mağrur” maddesi (Arapça maġrūr “aldatılmış, kanmış”, ġarra fiilinin mafˁūl kalıbı, √ġrr; “kendini beğenmiş” anlamı Farsça ve Türkçeye özgü; Âşık Paşa 1330, Meninski 1680)."
+  },
+  {
+   "k": "kalabalık",
+   "h": "ka·la·ba·lık",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "ġalaba(t) (üstünlük, çokluk)",
+   "aile": "",
+   "video": "",
+   "a": "Bir yerde toplanmış çok sayıda insan; sıfat olarak “çok kişinin bulunduğu”.",
+   "o": "Arapça ġalaba(t) “üstünlük, çoğunluk” kelimesine Türkçe -lık eki getirilerek kurulan ğalebelik biçiminden gelir; ilk anlamı “sayıca üstünlük”tü.",
+   "zincir": [
+    [
+     "Arapça",
+     "ġalaba(t) “üstünlük, çoğunluk, kalabalık”"
+    ],
+    [
+     "Osmanlı Türkçesi (1451 öncesi)",
+     "ğalebelik “sayıca üstünlük, görece çokluk”"
+    ],
+    [
+     "Türkçe",
+     "kalabalık “çok sayıda insan”"
+    ],
+    [
+     "İsveççe (1713)",
+     "kalabalik “karmaşa, kargaşa”"
+    ]
+   ],
+   "hikaye": "<p><strong>Kalabalık</strong> kelimesi tamamen Türkçe gibi görünür, değil mi? Nişanyan Sözlük ise başka bir hikâye anlatır: Kelime, Arapça <em>ġalaba(t)</em> “üstünlük, çoğunluk” sözüne Türkçe <em>-lık</em> ekinin getirilmesiyle oluşan <em>ğalebelik</em> biçiminden gelir. Bu yazılış 20. yüzyıla kadar korunmuştur. <em>Galebe çalmak</em> “üstün gelmek” deyimindeki <em>galebe</em> de aynı kelimedir.</p><p>İlk anlam “görece çokluk, sayıca üstünlük”tü; yani bir tarafın ötekinden kalabalık olması. Sözlük, bu görelilik fikrinin zamanla kaybolduğunu belirtir. Bugün ortada bir karşılaştırma yoksa da “çok kalabalık” deriz.</p><p>Asıl şaşırtıcı ayrıntı İsveç'te. Nişanyan'a göre İsveç Kralı XII. Karl ile Osmanlı askerleri arasında Bender'de yaşanan çatışmanın ardından kelime 1713'te İsveççeye <em>kalabalik</em> biçiminde ve “karmaşa, kargaşa” anlamıyla girmiş, oradan Fince ve Norveççeye de geçmiştir. Sahneye çıkmadan önce kulis kalabalıksa, artık İsveççe de söylenebilen bir şeyden yakındığını bilirsin. Kelimenin “kuru kalabalık” deyimindeki hâli de ilk anlamına ilginç bir gönderme yapar: Sayıca çokluk, her zaman üstünlük demek değildir.</p>",
+   "d": "Konser çıkışında büyük bir kalabalık vardı. Kalabalık bir aileden geliyor. “Kuru kalabalık”: işe yaramayan, sadece yer kaplayan topluluk.",
+   "yanlis": "",
+   "akraba": [
+    "galebe",
+    "galebe çalmak",
+    "kuru kalabalık",
+    "kalabalıklaşmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kalabalık” maddesi (ğalebelik < Arapça ġalaba(t) +lIk; Ferec ba'd eş-şidde 1451 öncesi, Meninski 1680; İsveççe kalabalik 1713, Bender olayı)."
+  },
+  {
+   "k": "afakî",
+   "h": "a·fa·kî",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Sık karıştırılanlar",
+   "kok": "√ʾfq (ufuk)",
+   "aile": "",
+   "video": "",
+   "a": "Dayanağı olmayan, havada kalan, boş (afakî konuşmak); felsefede “nesnel, dış dünyaya ait”.",
+   "o": "Arapça ufuq “ufuk” kelimesinin çoğulu āfāq “ufuklar, evren, dünya” sözüne Türkçede nispet eki -î getirilerek kurulmuştur.",
+   "zincir": [
+    [
+     "Arapça",
+     "ufuq “ufuk”"
+    ],
+    [
+     "Arapça",
+     "āfāq “ufuklar; evren, dış dünya”"
+    ],
+    [
+     "Âşık Paşa, Garib-nâme (1330)",
+     "afakî"
+    ],
+    [
+     "Türkçe",
+     "afakî “mesnetsiz, havai; nesnel”"
+    ]
+   ],
+   "hikaye": "<p>Biri “Bunlar hep afakî laflar” dediğinde, konuşulanların ayağının yere basmadığını anlatır. Peki bu kelimenin “ufuk” ile ne ilgisi var? Nişanyan Sözlük'e göre <strong>afakî</strong>, Arapça <em>ufuq</em> “ufuk” kelimesinin çoğulu <em>āfāq</em> “ufuklar, evren, dünya” sözüne nispet eki getirilerek kurulmuştur. Yani harfiyen “ufuklara ait”tir.</p><p>Şaşırtıcı olan, Türkçede birbirine neredeyse zıt iki anlam taşımasıdır. Felsefe dilinde <em>āfāq</em> dış dünya, nesnel alan demekti ve kişinin iç dünyasını anlatan <em>enfüs</em> kelimesinin karşıtıydı. Bu yüzden afakî “nesnel” anlamına gelir. Günlük dilde ise “havai, mesnetsiz” anlamı baskındır: Ufuklarda dolaşan, yere inmeyen söz.</p><p>Kelime Türkçede eskidir; Nişanyan ilk kayıtlardan birini Âşık Paşa'nın 1330 tarihli <em>Garib-nâme</em>'sinde gösterir. Bir konuşma hazırlarken bu kelimeyi aklında tut: İkna etmek istiyorsan, sözünü afakî bırakma; somut bir örnekle yere indir. Dinleyici, ufka değil, elle tutulur bir şeye tutunmak ister.</p>",
+   "d": "Toplantıda afakî konuşmalar yapıldı, hiçbir karar çıkmadı. Felsefede: afakî (nesnel) ve enfüsî (öznel) bilgi.",
+   "yanlis": "“Ufku geniş, vizyon sahibi” anlamında kullanılmaz; günlük dilde olumsuz bir sözdür: “dayanaksız, havai”.",
+   "akraba": [
+    "ufuk",
+    "afak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “afaki” maddesi (Arapça āfāq, ufuq kelimesinin afˁāl kalıbında çoğulu, √ʾfq, +î; Âşık Paşa 1330, Latifî 1546, Kamus-ı Türkî 1900)."
+  },
+  {
+   "k": "yılankavi",
+   "h": "yı·lan·ka·vi",
+   "t": "sıfat",
+   "koken_dil": "Türkçe",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "yılan + kav (deri, kabuk)",
+   "aile": "",
+   "video": "",
+   "a": "Yılan gibi kıvrıla kıvrıla uzanan, dolambaçlı, eğri büğrü.",
+   "o": "Türkçe yılan kavı “yılanın (dökülen) derisi” tamlamasından gelir; kav burada “deri, kabuk, kepek” demektir.",
+   "zincir": [
+    [
+     "Eski Türkçe",
+     "yılan “yılan” + kav “(dökülen) deri, kabuk, kepek”"
+    ],
+    [
+     "Hayâtü'l-Hayvân çevirisi (1427)",
+     "yılan kavı “yılanın deri gömleği”"
+    ],
+    [
+     "Türkçe",
+     "yılankavi “kıvrıla kıvrıla giden”"
+    ]
+   ],
+   "hikaye": "<p>“Yılankavi bir yoldan köye çıktık.” <strong>Yılankavi</strong> kulağa Farsça ya da Arapça bir eklemeyle süslenmiş gibi gelir; sondaki <em>-i</em>, <em>askerî, millî</em> kelimelerindeki nispet ekini andırır. Oysa Nişanyan Sözlük bu izlenimin yanlış olduğunu açıkça not eder: Kelime tamamen Türkçedir ve bir isim tamlamasıdır.</p><p>Kaynağı <em>yılan kavı</em>, yani “yılanın derisi”dir. <em>Kav</em> burada “dökülen deri, kabuk, kepek” anlamındadır. Yılanın değiştirdiği bu ince deriye halk dilinde <em>yılan gömleği</em> de denir. Nişanyan'ın gösterdiği en eski kayıt, 1427 tarihli bir <em>Hayâtü'l-Hayvân</em> çevirisidir.</p><p>Kaynak, “yılan derisi”nden “dolambaçlı” anlamına geçişi ayrıca anlatmaz. Ama yerde kıvrım kıvrım uzanan bir yılan gömleğini gözünün önüne getirmen yeter. Sondaki <em>-i</em>'nin bir iyelik eki olduğunu bilmek, kelimeyi doğru yazmana da yardım eder: Düzeltme işareti almaz. Kelimeyi söylerken de hecelere eşit ağırlık ver: yı·lan·ka·vi.</p>",
+   "d": "Dere, vadinin içinde yılankavi bir çizgi çiziyordu. Yılankavi bir merdivenden kuleye çıktık.",
+   "yanlis": "Sondaki -i nispet eki değil, tamlamadaki iyelik ekidir; bu yüzden “yılankavî” diye düzeltme işaretiyle yazılmaz.",
+   "akraba": [
+    "yılan",
+    "kav",
+    "yılan gömleği"
+   ],
+   "kaynak": "Nişanyan Sözlük, “yılankavi” maddesi (yılan kavı “yılan derisi” tamlamasından; kav “deri, kabuk, kepek”; Mehmed bin Süleyman, Hayâtü'l-Hayvân tercümesi 1427, Lehce-i Osmanî 1876; nispet eki sanılması yaygın hata)."
+  },
+  {
+   "k": "felek",
+   "h": "fe·lek",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "√flk (dönmek, çark)",
+   "aile": "",
+   "video": "",
+   "a": "Talih, kader, kısmet; şiir dilinde gökyüzü, dönen gök kubbe.",
+   "o": "Arapça falak “çark, teker; yıldızların döndüğü gök küresi; talih” kelimesinden gelir; bu da Aramice-Süryanice pelekā “çark, iğ çarkı” sözüne dayanır.",
+   "zincir": [
+    [
+     "Aramice / Süryanice",
+     "pelekā “çark, iğ çarkı”"
+    ],
+    [
+     "Arapça",
+     "falak “çark, teker; dönen gök küresi; talih”"
+    ],
+    [
+     "Türkçe",
+     "felek “kader, talih; gökyüzü”"
+    ]
+   ],
+   "hikaye": "<p>Türküler <strong>felek</strong>ten şikâyetle doludur: Felek insana oyun oynar, sillesini vurur, dostu düşmandan ayırır. Bu kelimenin içinde aslında bir makine saklıdır. Nişanyan Sözlük'e göre Arapça <em>falak</em> önce “çark, teker” demektir; sonra yıldızların üzerinde döndüğü düşünülen gök küresini, en sonunda da “talih, kader”i anlatır.</p><p>Kelimenin daha eski hâli de bir çarktır: Sözlük, Arapçanın onu Aramice-Süryanice <em>pelekā</em> “çark, iğ çarkı” kelimesinden aldığını yazar. Yani kaderi dönen bir çarka benzetmek, kelimenin yapısında zaten vardır. “Felek” deyince gökyüzünün dönüşü, insanın talihinin dönüşüyle bir olur.</p><p><em>Çarkıfelek</em> sözü bu yüzden çift dikiştir: Hem Farsça <em>çark</em> hem Arapça <em>felek</em> “dönen çark”ı anlatır. “Feleğin çemberinden geçmiş” birinin çok şey yaşamış olması da bu dönen çarkın içinden geçmiş olmasıdır. Bir türküyü okurken “felek” kelimesine bu dönen çarkı düşünerek vurgu verirsen, sözün ağırlığı kendiliğinden artar.</p>",
+   "d": "Felek bize bu kez gülmedi. Deyimler: feleğin çemberinden geçmek, felekten bir gece çalmak, feleğin sillesini yemek.",
+   "yanlis": "",
+   "akraba": [
+    "çarkıfelek",
+    "feleğin çemberinden geçmek",
+    "felekten bir gece çalmak"
+   ],
+   "kaynak": "Nişanyan Sözlük, “felek” maddesi (Arapça falak, faˁal kalıbı, √flk: 1. çark, teker 2. dönen gök küresi 3. talih; Aramice-Süryanice pelekā “çark, iğ çarkı”)."
+  },
+  {
+   "k": "fişteklemek",
+   "h": "fiş·tek·le·mek",
+   "t": "fiil",
+   "koken_dil": "Farsça",
+   "tema": "Halk dili ve argo",
+   "kok": "fişān (saçan, serpen)",
+   "aile": "",
+   "video": "https://www.instagram.com/reel/C_fzgBrtEaX/",
+   "a": "Halk ağzında birini bir şey yapması için kışkırtmak, gaza getirmek, harekete geçirmek.",
+   "o": "Nişanyan Sözlük, fiştekle- biçimini fişek maddesine bağlar; fişek de Farsça fişān “saçan, serpen” ve fişāndan “saçmak, serpmek” fiiline dayanır.",
+   "zincir": [
+    [
+     "Farsça",
+     "fişāndan / afşāndan “saçmak, serpmek”"
+    ],
+    [
+     "Farsça",
+     "fişān “saçan”"
+    ],
+    [
+     "Türkçe (1555 öncesi)",
+     "fişek “barut kâğıdı, kurşun”"
+    ],
+    [
+     "Türkçe, halk ağzı",
+     "fişteklemek “kışkırtmak, gaza getirmek”"
+    ]
+   ],
+   "hikaye": "<p>“Kim fiştekledi bunu?” Biri birden coşup bir işe girişince bu soruyu sorarız. <strong>Fişteklemek</strong> argo gibi dursa da arkasında oldukça renkli bir köken vardır. Nişanyan Sözlük, <em>fiştekle-</em> biçimini <em>fişek</em> maddesine gönderir.</p><p><em>Fişek</em> ise Farsçadan gelir: Sözlüğe göre Farsça <em>fişān</em> “saçan” sözüne ve <em>fişāndan / afşāndan</em> “saçmak, serpmek” fiiline dayanır. Kelime Türkçede 1555'ten önce yazılmış bir eserde kayda geçmiştir. Nişanyan, kelimenin büyük olasılıkla Türkçede bu Farsça fiilden üretildiğini, sondaki ekin ise henüz açıklanamadığını da dürüstçe belirtir.</p><p>Bu bağ akılda kalınca imge kendiliğinden canlanır: Birini fişteklemek, onu ateşlenmiş bir <em>havai fişek</em> gibi yerinden fırlatmaktır. <em>Deli fişek</em> deyimi de aynı enerjiyi anlatır. Kelime, Farsçadan gelen bir ismin Türkçede ne kadar canlı bir fiile dönüşebileceğini gösteren güzel bir örnektir.</p>",
+   "d": "Arkadaşları fiştekleyince sahneye çıkıp şarkı söyledi.",
+   "yanlis": "",
+   "akraba": [
+    "fişek",
+    "havai fişek",
+    "deli fişek",
+    "fişeklik"
+   ],
+   "kaynak": "Nişanyan Sözlük, “fişek” maddesi (Farsça fişān < fişāndan/afşāndan “saçmak, serpmek”; Edirneli Nazmî 1555 öncesi, Evliya Çelebi 1665; türevleri deli fişek, fişekle-, havai fişek; fiştekle- bu maddeye gönderir)."
+  },
+  {
+   "k": "şarlatan",
+   "h": "şar·la·tan",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "ciarlare (gevezelik etmek)",
+   "aile": "",
+   "video": "",
+   "a": "Bilgisi ya da yeteneği olmadığı hâlde varmış gibi gösterip insanları kandıran kimse.",
+   "o": "Fransızca charlatan kelimesinden gelir; bu da İtalyanca ciarlare “gevezelik etmek” fiilinden türeyen ciarlatano “sahte hekim, üfürükçü” sözüne dayanır.",
+   "zincir": [
+    [
+     "İtalyanca",
+     "ciarla “sohbet, gevezelik”"
+    ],
+    [
+     "İtalyanca",
+     "ciarlare “gevezelik etmek, laf ebeliği yapmak”"
+    ],
+    [
+     "İtalyanca",
+     "ciarlatano “sahte hekim, üfürükçü”"
+    ],
+    [
+     "Fransızca",
+     "charlatan “meydan satıcısı, geveze”"
+    ],
+    [
+     "Türkçe",
+     "şarlatan"
+    ]
+   ],
+   "hikaye": "<p><strong>Şarlatan</strong> kelimesi, ne söylediğinden çok nasıl söylediğiyle insanları etkileyen birini anlatır. Kökeni de tam olarak bunu söyler. Online Etymology Dictionary'ye göre kelime Fransızca <em>charlatan</em> “meydan satıcısı, geveze” sözünden gelir; o da İtalyanca <em>ciarlatano</em> “sahte hekim”den. İtalyanca kelimenin kökünde <em>ciarlare</em> “gevezelik etmek” fiili vardır.</p><p>Daha da geriye gidince sevimli bir ayrıntıyla karşılaşırsın. Etymonline, <em>ciarla</em> “sohbet, gevezelik” sözünün belki de ördeklerin vaklamasını taklit eden bir yansıma olduğunu, ancak bunun bir olasılık olduğunu belirtir. İngilizcede de sahte hekime bugün hâlâ <em>quack</em>, yani “vak vak” denir.</p><p>Bir diksiyon atölyesi için bu kelime küçük bir uyarıdır. İyi konuşmak güçlü bir araçtır; insanı dinleten de ikna eden de odur. Şarlatanı ayıran şey, bu gücü içi boş bir sözün hizmetine vermesidir. Senin hedefin ise sağlam bir içeriği etkili bir sesle buluşturmak olsun.</p>",
+   "d": "Kendini uzman diye tanıtan bu kişi tam bir şarlatan çıktı. Türevi: şarlatanlık.",
+   "yanlis": "",
+   "akraba": [
+    "şarlatanlık"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “charlatan” maddesi (1610'lar; Fransızca charlatan < İtalyanca ciarlatano < ciarlare “to prate, babble” < ciarla, belki ördek vaklamasının taklidi)."
+  },
+  {
+   "k": "maskot",
+   "h": "mas·kot",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "mascotte (uğur tılsımı)",
+   "aile": "",
+   "video": "",
+   "a": "Bir takımı, kurumu ya da etkinliği simgeleyen ve uğur getirdiğine inanılan hayvan, kişi ya da figür.",
+   "o": "Fransızca mascotte “büyücü tılsımı, uğur getiren şey” kelimesinden gelir; kelimeyi yaygınlaştıran, Edmond Audran'ın 1880 tarihli La Mascotte opereti olmuştur.",
+   "zincir": [
+    [
+     "Oksitanca (Provence)",
+     "masco “cadı” (Etymonline'a göre muhtemel bağ)"
+    ],
+    [
+     "Fransızca",
+     "mascotte “büyücü tılsımı, uğur getiren şey”"
+    ],
+    [
+     "Fransızca opera sahnesi (1880)",
+     "La Mascotte (Edmond Audran)"
+    ],
+    [
+     "İngilizce (1881)",
+     "mascot “uğur, tılsım”"
+    ],
+    [
+     "Türkçe",
+     "maskot"
+    ]
+   ],
+   "hikaye": "<p>Stadyumlarda zıplayan dev kostümlü figürleri görünce <strong>maskot</strong> kelimesinin bir opera sahnesinden geldiğini tahmin etmezsin. Online Etymology Dictionary'ye göre kelime önce “uğur getiren tılsım” anlamındaydı ve Fransızca <em>mascotte</em> “büyücü tılsımı” sözünden geliyordu.</p><p>Kelimeyi geniş kitlelere taşıyan şey bir müzikli tiyatro eseriydi: Edmond Audran'ın 1880'de sahnelenen <em>La Mascotte</em> opereti. Eserin ardından kelime 1881'de İngilizcede kayda geçti; 1889'a gelindiğinde spor takımlarını temsil eden hayvanlar için de kullanılıyordu.</p><p>Fransızca kelimenin daha eski kökeni kesin değildir. Etymonline, onu Provence dilindeki <em>masco</em> “cadı” sözüyle ilişkilendirir ve <em>maske</em> kelimesiyle bir bağ olabileceğini de anar; ancak bunlar olasılık olarak sunulur. Kesin olan şu: Bugün bir festivalin ya da takımın maskotunu gördüğünde, bir zamanlar tiyatro sahnesinde şöhret bulmuş bir “uğur tılsımı”na bakıyorsun. Kelimenin kendisi de bir anlamda tiyatronun dünyaya bıraktığı küçük bir armağandır.</p>",
+   "d": "Kulübün maskotu maç öncesi çocuklarla fotoğraf çektirdi. Festivalin maskotu bir martı olarak seçildi.",
+   "yanlis": "",
+   "akraba": [
+    "maskotluk"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “mascot” maddesi (1881 “uğur, tılsım”; Fransızca mascotte; Provence dilinde masco “cadı” ile muhtemel bağ; Audran'ın 1880 tarihli La Mascotte opereti; 1889'dan itibaren spor takımı hayvanları)."
+  },
+  {
+   "k": "jübile",
+   "h": "jü·bi·le",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "yōbhēl (koç boynuzu)",
+   "aile": "",
+   "video": "",
+   "a": "Bir sanatçının ya da sporcunun meslek hayatını tamamlayıp seyirciye veda ettiği tören; bir kuruluşun ya da meslek hayatının ellinci yılı.",
+   "o": "Fransızca jubilé kelimesinden gelir; bu da Geç Latince iubilaeus ve Yunanca yoluyla İbranice yobhel “koç; koç boynuzu borazan” sözüne dayanır.",
+   "zincir": [
+    [
+     "İbranice",
+     "yobhel “koç; koç boynuzundan borazan”"
+    ],
+    [
+     "Yunanca",
+     "iobelos, iabelaios"
+    ],
+    [
+     "Geç Latince",
+     "iubilaeus “jübile yılı” (iubilare “sevinçle bağırmak” etkisiyle)"
+    ],
+    [
+     "Eski Fransızca",
+     "jubileu “jübile; yıl dönümü; sevinç”"
+    ],
+    [
+     "Türkçe",
+     "jübile"
+    ]
+   ],
+   "hikaye": "<p>Bir futbolcunun son maçı ya da usta bir oyuncunun veda gecesi için “jübile yaptı” deriz. <strong>Jübile</strong> kelimesinin kökünde ise bir hayvan ve bir müzik aleti vardır. Online Etymology Dictionary'ye göre kelime İbranice <em>yobhel</em> sözüne dayanır: harfiyen “koç”, ardından “koç boynuzundan yapılmış borazan”.</p><p>Eski Ahit'te bu borazan, her elli yılda bir kutlanan özel yılın başladığını duyururdu. Etymonline, bu yılda kölelerin özgürlüğüne kavuştuğunu ve toprakların eski sahiplerine döndüğünü anlatır. Kelime Yunancaya ve Geç Latinceye <em>iubilaeus</em> olarak geçti.</p><p>Latincede ilginç bir karışma yaşandı: Kelimenin biçimi, aslında hiçbir akrabalığı olmayan <em>iubilare</em> “sevinçle bağırmak” fiiline benzetildi. Böylece borazanın sesi bir sevinç çığlığına dönüştü. Ellinci yıl fikri uzun süre kelimeye eşlik etti. Türkçede ise bugün en çok sahneye ve sahaya veda anlamında kullanılır; bir koç boynuzunun sesiyle başlayan yolculuk, alkışlarla biter.</p>",
+   "d": "Usta oyuncu, kırk yıllık sahne hayatını bir jübile gecesiyle noktaladı. Kaleci jübilesini memleketinde yaptı.",
+   "yanlis": "“Jubile” diye yazılmaz; doğrusu ü ile “jübile”dir.",
+   "akraba": [
+    "jübile yılı",
+    "jübile yapmak"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “jubilee” maddesi (Eski Fransızca jubileu < Geç Latince iubilaeus < Yunanca iabelaios, iobelos < İbranice yobhel “koç, koç boynuzu borazan”; iubilare “sevinçle bağırmak” ile biçimce karışma)."
+  },
+  {
+   "k": "sabotaj",
+   "h": "sa·bo·taj",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Meslek ve iş",
+   "kok": "sabot (tahta ayakkabı)",
+   "aile": "",
+   "video": "",
+   "a": "Bir işi, düzeni ya da girişimi bilerek bozma, engelleme; bir tesise kasıtlı zarar verme.",
+   "o": "Fransızca sabotage kelimesinden gelir; bu, büyük olasılıkla “işi yüzüne gözüne bulaştırmak, tak tak gürültüyle yürümek” anlamındaki saboter fiiline, o da sabot “tahta ayakkabı” sözüne dayanır.",
+   "zincir": [
+    [
+     "Fransızca",
+     "sabot “tahta ayakkabı, takunya”"
+    ],
+    [
+     "Fransızca",
+     "saboter “işi berbat etmek; gürültüyle yürümek”"
+    ],
+    [
+     "Fransızca (1903 dolayı)",
+     "sabotage “işçilerin işverenin malına kasıtlı zararı”"
+    ],
+    [
+     "Türkçe",
+     "sabotaj"
+    ]
+   ],
+   "hikaye": "<p><strong>Sabotaj</strong> kelimesinin içinde bir ayakkabı saklıdır: Fransızca <em>sabot</em>, yani tahta ayakkabı, takunya. Online Etymology Dictionary'ye göre kelime Fransızcada 1903 dolayında, işçilerin işverenin malına bilerek zarar vermesi anlamında kullanılmaya başlandı; İngilizceye 1907'de geçti.</p><p>Yaygın bir söylenceye göre grevdeki işçiler tahta ayakkabılarını makinelerin dişlilerine fırlatarak üretimi durdururdu. Hikâye çok çekicidir ama Etymonline bunun kelimenin köken bilgisiyle desteklenmediğini vurgular. Sözlüğe göre asıl köprü <em>saboter</em> fiilidir ve bu fiil büyük olasılıkla “bir işi beceriksizce yapmak, berbat etmek” ya da “takunyayla tak tak yürümek” anlamındaydı.</p><p>Askerî anlamdaki “düşmanın işini bilerek bozma” ise Birinci Dünya Savaşı yıllarında yerleşti. Gündelik dilde de sıkça kullanırız: Kendi hedeflerini erteleyerek “kendini sabote etmek” gibi. Belki de en iyi çare, takunyalarını çıkarıp işe yeniden başlamaktır. Kelimenin kökündeki takunyayı hatırlamak, bu ciddi sözü biraz da gülümseyerek kullanmanı sağlar.</p>",
+   "d": "Fabrikadaki arızanın bir sabotaj olduğu anlaşıldı. Erteleme alışkanlığıyla kendi başarısını sabote ediyor. Fiili: sabote etmek.",
+   "yanlis": "",
+   "akraba": [
+    "sabotajcı",
+    "sabote etmek"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “sabotage” maddesi (Fransızca sabotage 1903 dolayı, İngilizce 1907; saboter “bungle; walk noisily” < sabot “tahta ayakkabı”; makineye ayakkabı atma hikâyesinin köken bilgisiyle desteklenmediği; askerî anlam I. Dünya Savaşı)."
+  },
+  {
+   "k": "paparazzi",
+   "h": "pa·pa·raz·zi",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "Paparazzo (film karakteri)",
+   "aile": "",
+   "video": "",
+   "a": "Ünlüleri izinsiz ve ısrarla izleyip fotoğraflayan serbest fotoğrafçı ya da bu fotoğrafçılar topluluğu.",
+   "o": "İtalyanca paparazzi, Federico Fellini'nin 1959 tarihli filmindeki serbest fotoğrafçı karakterin soyadı olan Paparazzo'nun çoğuludur.",
+   "zincir": [
+    [
+     "İtalyanca soyadı",
+     "Paparazzo (Calabria'da yaygın olduğu söylenen bir soyadı)"
+    ],
+    [
+     "Fellini'nin filmi (1959)",
+     "Paparazzo “serbest fotoğrafçı karakter”"
+    ],
+    [
+     "İtalyanca / İngilizce (1961)",
+     "paparazzi “ünlülerin peşindeki fotoğrafçılar”"
+    ],
+    [
+     "Türkçe",
+     "paparazzi"
+    ]
+   ],
+   "hikaye": "<p>Bazı kelimeler sözlükte değil, sinemada doğar. <strong>Paparazzi</strong> de bunlardan biridir. Online Etymology Dictionary'ye göre kelime, Federico Fellini'nin 1959 tarihli filmindeki serbest fotoğrafçı karakterin soyadı olan <em>Paparazzo</em>'dan gelir. İtalyancada sondaki <em>-i</em> çoğul ekidir; yani tek bir fotoğrafçı aslında bir “paparazzo”dur.</p><p>İşin ilginç yanı, soyadın filmde özel bir anlam taşımamasıdır. Etymonline, adın Calabria bölgesinde yaygın bir soyadı olduğunun söylendiğini, Fellini'nin bu adı da bir seyahat kitabında geçen Coriolano Paparazzo adlı bir otel sahibinden aldığının anlatıldığını belirtir. Kelime İngilizcede 1961'den itibaren ünlüleri kovalayan fotoğrafçılar için kullanılmaya başlandı.</p><p>Bir film karakterinin adı bütün bir mesleğin lakabına dönüşmüş. Kamera önü oyunculukla ilgilenen biri için güzel bir hatırlatma: Bir karakter iyi yazılır ve iyi oynanırsa, adı filmden taşar, dile yerleşir. Fellini'nin bir yan karakteri bugün dünyanın pek çok dilinde yaşıyor.</p>",
+   "d": "Ünlü oyuncu, havalimanında paparazzilerden kaçmaya çalıştı. Tek bir fotoğrafçı için İtalyancada “paparazzo” denir.",
+   "yanlis": "",
+   "akraba": [
+    "paparazzo"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “paparazzi” maddesi (1961; Fellini'nin 1959 filmindeki serbest fotoğrafçının soyadı Paparazzo; Calabria'da yaygın olduğu söylenen ad; bir seyahat kitabındaki otel sahibi Coriolano Paparazzo)."
+  },
+  {
+   "k": "vandal",
+   "h": "van·dal",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "Vandali (Vandallar)",
+   "aile": "",
+   "video": "",
+   "a": "Güzel, değerli ya da kamuya ait şeyleri bilerek veya bilgisizce tahrip eden kimse.",
+   "o": "Fransızca vandale yoluyla, 455'te Roma'yı yağmalayan Germen kavmi Vandalların adından (Latince Vandalus, çoğulu Vandali) gelir.",
+   "zincir": [
+    [
+     "Latince",
+     "Vandalus, çoğ. Vandali “Vandal kavmi”"
+    ],
+    [
+     "İngilizce (1660'lar)",
+     "vandal “güzel ve değerli olanı bilerek yok eden”"
+    ],
+    [
+     "Fransızca (1794)",
+     "vandalisme (Abbé Grégoire)"
+    ],
+    [
+     "Türkçe",
+     "vandal, vandalizm"
+    ]
+   ],
+   "hikaye": "<p>Bir parktaki heykele zarar verene <strong>vandal</strong> deriz. Kelime aslında bir halkın adıdır. Online Etymology Dictionary'ye göre Vandallar, 455'te Geiserich önderliğinde Roma'yı yağmalayan bir Germen kavmiydi. “Güzel ve değerli olanı bilerek yok eden” anlamı İngilizcede 1660'larda ortaya çıktı.</p><p><em>Vandalizm</em> kelimesinin ise doğum tarihi ve babası bellidir. Etymonline'a göre Blois piskoposu Abbé Grégoire, 1794'te Fransız Devrimi sırasında sanat eserlerinin yağmalanıp tahrip edilmesini kınayan raporunda Fransızca <em>vandalisme</em> sözünü üretti.</p><p>İşin en şaşırtıcı yanı, Vandalların bu kötü şöhreti tam olarak hak etmemiş olabileceğidir. Etymonline'ın aktardığı 1926 tarihli bir <em>Encyclopaedia Britannica</em> metnine göre Roma yağması, onları “amaçsız tahripçiler” diye damgalamak için yeterli bir dayanak sunmaz; bu ün, daha çok başka olaylardan doğmuş olabilir. Yani bir kavmin adı, yüzyıllardır biraz da haksız bir lakap olarak dolaşıyor.</p>",
+   "d": "Vandallar tarihî çeşmenin taşlarını kırmış. Kamu malına zarar vermek bir vandallıktır. İsmi: vandalizm.",
+   "yanlis": "",
+   "akraba": [
+    "vandalizm",
+    "vandallık",
+    "Endülüs"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “vandal” ve “vandalism” maddeleri (Latince Vandalus/Vandali; Roma yağması 455; mecaz anlam 1660'lar; vandalisme 1794, Abbé Grégoire; 1926 Encyclopaedia Britannica notu; Andalusia < al-Andalus, muhtemelen *Vandalicia)."
+  },
+  {
+   "k": "tabu",
+   "h": "ta·bu",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Toplum ve hukuk",
+   "kok": "tapu (kutsal, yasak)",
+   "aile": "",
+   "video": "",
+   "a": "Bir toplumda dokunulması, konuşulması ya da yapılması yasak sayılan şey; sorgulanamayan kural.",
+   "o": "Fransızca tabou yoluyla, Polinezya dillerindeki tapu “kutsal, dokunulmaz, yasak” kelimesinden gelir; Avrupa dillerine Kaptan Cook'un 1777'de yayımlanan yolculuk anlatısıyla girmiştir.",
+   "zincir": [
+    [
+     "Ön Okyanusya dili (yeniden kurulmuş)",
+     "*tabu “kutsal, yasak”"
+    ],
+    [
+     "Tonga dili / Polinezya dilleri",
+     "tapu, ta-bu “kutsal, dokunulmaz”"
+    ],
+    [
+     "İngilizce (1777, Cook)",
+     "taboo “kutsal, yasak”"
+    ],
+    [
+     "Türkçe",
+     "tabu"
+    ]
+   ],
+   "hikaye": "<p><strong>Tabu</strong>, Türkçeye Avrupa dilleri üzerinden gelmiş ama aslında dünyanın öbür ucundan, Büyük Okyanus adalarından yola çıkmış bir kelimedir. Online Etymology Dictionary'ye göre kelime ilk kez 1777'de Kaptan James Cook'un Pasifik yolculuğunu anlatan kitabında kayda geçti ve “kutsal, dokunulmaz, yasak, lanetli” anlamına geliyordu.</p><p>Kaynak bir ayrıntıyı da dürüstçe not eder: Bazı İngilizce kaynaklar kelimeyi Tonga dilinde <em>ta</em> “işaret” ve <em>bu</em> “özellikle” sözlerine ayırır; ancak bu bir halk etimolojisi olabilir. Dil bilimcilerin yeniden kurduğu biçim Ön Polinezyaca <em>*tapu</em>'dur. Hawaii dilindeki <em>kapu</em>, Tahiti ve Maori dillerindeki <em>tapu</em> aynı ailedendir.</p><p>Şaşırtıcı bir başka nokta: Kelimenin isim ve fiil olarak kullanımı, yani “bir şeyi tabu ilan etmek”, Polinezya dillerinden değil, Cook'un anlatısıyla İngilizceden çıkmıştır. Bugün “Bu konu ailemizde tabudur” derken, iki yüz yılı aşkın bir yolculuğu tek kelimede taşıyorsun.</p>",
+   "d": "Parayı konuşmak, birçok ailede hâlâ bir tabu. Bu oyun, dönemin tabularını sahneye taşıdı.",
+   "yanlis": "",
+   "akraba": [
+    "tabulaşmak"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “taboo” maddesi (1777, Cook, A Voyage to the Pacific Ocean; Tongaca ta-bu açıklamasının halk etimolojisi olabileceği; Ön Polinezyaca *tapu < Ön Okyanusyaca *tabu; Hawaii kapu, Tahiti ve Maori tapu)."
+  },
+  {
+   "k": "kanibal",
+   "h": "ka·ni·bal",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Yer ve isimler",
+   "kok": "Caniba (Karayip halkının adı)",
+   "aile": "",
+   "video": "",
+   "a": "İnsan eti yiyen kimse, yamyam; mecazen kendi türüne zarar veren.",
+   "o": "Fransızca cannibale yoluyla İspanyolca caníbal sözünden gelir; bu da Kristof Kolomb'un Karayip halkının kendine verdiği adı yazıya geçirdiği Caniba biçimine dayanır.",
+   "zincir": [
+    [
+     "Karayip dilleri",
+     "kalino / karina (halkın kendine verdiği ad)"
+    ],
+    [
+     "Kolomb'un kayıtları",
+     "Caniba"
+    ],
+    [
+     "İspanyolca",
+     "caníbal / caribal “vahşi, yamyam”"
+    ],
+    [
+     "Fransızca (1515'e kadar)",
+     "cannibale"
+    ],
+    [
+     "Türkçe",
+     "kanibal"
+    ]
+   ],
+   "hikaye": "<p><strong>Kanibal</strong> kelimesi bir halkın adından ve bir yanlış anlamadan doğmuştur. Online Etymology Dictionary'ye göre Kristof Kolomb, Karayip halkının kendine verdiği adı <em>Caniba</em> diye kaydetti. Bu adın bugünkü yazımları <em>kalino</em> ya da <em>karina</em> biçimindedir.</p><p>Kolomb Asya'ya ulaştığını kanıtlamak istiyordu. Etymonline'a göre bu yüzden adı, bu insanların Büyük Han'ın tebaası olduğu biçiminde yorumladı. Sonraki yazarlar kelimeyi bu kez Latince <em>canis</em> “köpek” sözüyle ilişkilendirdi ve bu tesadüfi benzerlik 16. yüzyıl köken araştırmacılarının hoşuna gitti. Gerçek bir akrabalık ise yoktur.</p><p>Aynı halk adının öteki biçimi, <em>Carib</em>, bize çok tanıdık bir yer adı da bırakmıştır: <em>Karayipler</em>. Shakespeare'in <em>Fırtına</em> oyunundaki Caliban karakterinin adı da Etymonline'a göre bu kelimenin harfleri yer değiştirmiş bir biçimine dayanır. Bir dahaki <em>Fırtına</em> okumanda Caliban'ın adına bu gözle bak. Türkçede aynı anlamda daha çok <em>yamyam</em> kelimesini kullanırız; kanibal ise bilimsel ve mecaz anlatımlarda öne çıkar.</p>",
+   "d": "Belgeselde kanibal olduğu iddia edilen kabilelerle ilgili efsaneler ele alındı. Mecaz: Şirket, kendi ürününü kanibalize eden bir kampanya yaptı. Türkçe karşılığı: yamyam.",
+   "yanlis": "",
+   "akraba": [
+    "kanibalizm",
+    "Karayipler",
+    "Caliban"
+   ],
+   "kaynak": "Online Etymology Dictionary (Etymonline), “cannibal” maddesi (1550'ler; İspanyolca canibal/caribal < Caniba, Kolomb'un Karayiplilerin adına verdiği biçim; Büyük Han yorumu; Latince canis ile sonradan kurulan ilişki; Fransızcada 1515; Caliban ve Carib)."
+  }
+ ]
+}
