@@ -1,0 +1,130 @@
+{
+ "tarih": "2026-12-30",
+ "incelenen": [
+  "uğur",
+  "uğramak",
+  "uğraşmak",
+  "gurur",
+  "mağrur",
+  "kalabalık",
+  "afakî",
+  "yılankavi",
+  "felek",
+  "fişteklemek",
+  "şarlatan",
+  "maskot",
+  "jübile",
+  "sabotaj",
+  "paparazzi",
+  "vandal",
+  "tabu",
+  "kanibal",
+  "bikini",
+  "kardigan",
+  "limuzin",
+  "denim",
+  "marmelat",
+  "nikotin",
+  "galvaniz",
+  "dizel",
+  "jakuzi",
+  "tül",
+  "atlet",
+  "konyak",
+  "pastörize",
+  "sempati",
+  "empati",
+  "antipati",
+  "müzik",
+  "müze",
+  "mozaik",
+  "bilet",
+  "bülten",
+  "sosis",
+  "piyano",
+  "akordeon",
+  "şovenizm",
+  "kriz",
+  "ekonomi",
+  "ekoloji",
+  "maraton",
+  "virüs",
+  "bravo",
+  "kupon"
+ ],
+ "bulgular": [
+  {
+   "kelime": "tabu",
+   "adres": "tabu",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "o alanı kelimenin Avrupa dillerine “Kaptan Cook'un 1777'de yayımlanan yolculuk anlatısıyla” girdiğini, hikâye de “1777'de … kitabında kayda geçti” diyor. 1777, Cook'un üçüncü yolculuğunda Tonga'da kelimeyi kaydettiği yıldır; o yolculuğun resmî anlatısı A Voyage to the Pacific Ocean ise Cook'un ölümünden sonra, 1784'te Londra'da yayımlandı.",
+   "oneri": "1777'yi kayıt yılı, 1784'ü yayım yılı olarak ayır.",
+   "kaynaklar": [
+    "Princeton University Library, “Cook's Third Voyage” (A Voyage to the Pacific Ocean, Londra 1784; Tonga'da 1777)",
+    "Merriam-Webster / Wiktionary, “taboo” (ilk tanıklık 1777)"
+   ],
+   "alanlar": {
+    "o": "Fransızca tabou yoluyla, Polinezya dillerindeki tapu “kutsal, dokunulmaz, yasak” kelimesinden gelir; kelimeyi Kaptan Cook 1777'de Tonga'da kaydetmiş, 1784'te yayımlanan yolculuk anlatısı da Avrupa dillerine taşımıştır.",
+    "hikaye": "<p><strong>Tabu</strong>, Türkçeye Avrupa dilleri üzerinden gelmiş ama aslında dünyanın öbür ucundan, Büyük Okyanus adalarından yola çıkmış bir kelimedir. Online Etymology Dictionary'ye göre kelime İngilizcede ilk kez 1777'de, Kaptan James Cook'un üçüncü yolculuğunda Tonga adalarında tuttuğu kayıtlarda geçer ve “kutsal, dokunulmaz, yasak, lanetli” anlamına gelir. Bu yolculuğun anlatısı <em>A Voyage to the Pacific Ocean</em>, Cook'un ölümünden sonra, 1784'te yayımlandı ve kelimeyi Avrupa'ya tanıttı.</p><p>Kaynak bir ayrıntıyı da dürüstçe not eder: Bazı İngilizce kaynaklar kelimeyi Tonga dilinde <em>ta</em> “işaret” ve <em>bu</em> “özellikle” sözlerine ayırır; ancak bu bir halk etimolojisi olabilir. Dil bilimcilerin yeniden kurduğu biçim Ön Polinezyaca <em>*tapu</em>'dur. Hawaii dilindeki <em>kapu</em>, Tahiti ve Maori dillerindeki <em>tapu</em> aynı ailedendir.</p><p>Şaşırtıcı bir başka nokta: Kelimenin isim ve fiil olarak kullanımı, yani “bir şeyi tabu ilan etmek”, Polinezya dillerinden değil, Cook'un anlatısıyla İngilizceden çıkmıştır. Bugün “Bu konu ailemizde tabudur” derken, iki yüz yılı aşkın bir yolculuğu tek kelimede taşıyorsun.</p>"
+   }
+  },
+  {
+   "kelime": "afakî",
+   "adres": "afaki",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "o alanı nispet ekinin āfāq'a “Türkçede” getirildiğini söylüyor. Āfāqī (آفاقيّ) Arapçada kurulmuş bir kelimedir (İslam fıkhında mîkāt sınırı dışında oturanlar için de kullanılan bir Arapça terim); Türkçeye hazır biçimde geçmiştir. Hikâyede bu sorun yok.",
+   "oneri": "“Türkçede” ifadesini çıkar; kelimenin Arapçada āfāq'a nispet ekiyle kurulduğunu yaz.",
+   "kaynaklar": [
+    "TDV İslâm Ansiklopedisi, “Âfâkî” maddesi (Arapça ufuk kelimesinin çoğulu âfâka nisbet eki getirilerek yapılmış; fıkıhta mîkāt dışında oturanlar)",
+    "Wiktionary, “afaki” (Osmanlıca آفاقی < Arapça آفَاقِيّ ʔāfāqiyy; yardımcı kaynak)"
+   ],
+   "alanlar": {
+    "o": "Arapça āfāqī “ufuklara ait, dış dünyaya ait” kelimesinden gelir; bu, ufuq “ufuk” kelimesinin çoğulu āfāq sözüne Arapçada nispet eki -ī getirilerek kurulmuştur."
+   }
+  },
+  {
+   "kelime": "şarlatan",
+   "adres": "sarlatan",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "İtalyanca ciarlatano'nun biçimini, “Cerretolu” anlamındaki cerretano etkilemiştir: Meydanlarda ilaç satan sahte hekimlerin çoğunun Umbria'daki Cerreto köyünden geldiği söylenir ve cerretano “üfürükçü” anlamı kazanmış, ciarlare “gevezelik etmek” ile karışarak ciarlatano olmuştur. Hikâyeye doğrulanmış, şaşırtıcı bir halka ekler.",
+   "oneri": "Hikâyeye Cerreto köyü ve cerretano ayrıntısını içeren bir paragraf ekle; zincire cerretano adımını ekle.",
+   "kaynaklar": [
+    "Merriam-Webster, Word of the Day “charlatan” (3 Haziran 2014): cerretano “inhabitant of Cerreto”, ciarlare etkisiyle ciarlatano",
+    "Online Etymology Dictionary, “charlatan” (ciarlatano < ciarlare; cerretano etkisi)"
+   ],
+   "alanlar": {
+    "hikaye": "<p><strong>Şarlatan</strong> kelimesi, ne söylediğinden çok nasıl söylediğiyle insanları etkileyen birini anlatır. Kökeni de tam olarak bunu söyler. Online Etymology Dictionary'ye göre kelime Fransızca <em>charlatan</em> “meydan satıcısı, geveze” sözünden gelir; o da İtalyanca <em>ciarlatano</em> “sahte hekim”den. İtalyanca kelimenin kökünde <em>ciarlare</em> “gevezelik etmek” fiili vardır.</p><p>Kelimenin bir de coğrafi gizli ortağı var. Merriam-Webster'a göre İtalya'da meydanlarda ilaç satan sahte hekimlerin pek çoğunun Umbria'daki Cerreto köyünden geldiği söylenirdi ve “Cerretolu” anlamındaki <em>cerretano</em> “üfürükçü hekim” demeye başladı. Bu satıcılar müşteri toplamak için durmadan konuştuğundan kelime <em>ciarlare</em> “gevezelik etmek” fiiline yaslandı ve biçimi <em>ciarlatano</em>ya döndü. Yani şarlatan, bir köy adıyla bir gevezelik fiilinin buluşmasıdır.</p><p>Daha da geriye gidince sevimli bir ayrıntıyla karşılaşırsın. Etymonline, <em>ciarla</em> “sohbet, gevezelik” sözünün belki de ördeklerin vaklamasını taklit eden bir yansıma olduğunu, ancak bunun bir olasılık olduğunu belirtir. İngilizcede de sahte hekime bugün hâlâ <em>quack</em>, yani “vak vak” denir.</p><p>Bir diksiyon atölyesi için bu kelime küçük bir uyarıdır. İyi konuşmak güçlü bir araçtır; insanı dinleten de ikna eden de odur. Şarlatanı ayıran şey, bu gücü içi boş bir sözün hizmetine vermesidir. Senin hedefin ise sağlam bir içeriği etkili bir sesle buluşturmak olsun.</p>",
+    "zincir": [
+     [
+      "İtalyanca",
+      "ciarla “sohbet, gevezelik”"
+     ],
+     [
+      "İtalyanca",
+      "ciarlare “gevezelik etmek, laf ebeliği yapmak”"
+     ],
+     [
+      "İtalyanca",
+      "cerretano “Cerretolu; (meydanlarda) sahte hekim”"
+     ],
+     [
+      "İtalyanca",
+      "ciarlatano “sahte hekim, üfürükçü” (ciarlare + cerretano)"
+     ],
+     [
+      "Fransızca",
+      "charlatan “meydan satıcısı, geveze”"
+     ],
+     [
+      "Türkçe",
+      "şarlatan"
+     ]
+    ]
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-30.json"
+}
