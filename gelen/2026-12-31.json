@@ -1,0 +1,606 @@
+{
+ "tarih": "2026-12-31",
+ "ozet": "31 Aralık ilk paketi (2 yazı, 4 tirat, 4 şiir, 11 kelime). Yazılar: 'Absürt Tiyatro Nedir?' (oyunculuk teknikleri; anahtar 'absürt tiyatro nedir'; rakip sayfalar (turkedebiyati.org, haber siteleri) tanım ve isim listesinde kalıyor; bu yazı akımın Esslin ve Camus kökenini, özellik listesini, epik tiyatroyla karşılaştırma tablosunu, oyuncu ve diksiyon çalışması önerilerini ve sitedeki absürt tiratlara bağlantıyı veriyor; dış kaynak Britannica) ve 'Sunumda Göz Teması Nasıl Kurulur?' (sunum ve iş iletişimi; rakip sayfalar (AhaSlides vb.) genel beden dili listesi; bu yazı 'bir düşünce, bir kişi' yöntemi, 7 adım, salon/toplantı/online tablosu ve kademeli çalışma planı veriyor). Tiratlar: telifsiz iki Shakespeare tiradı LSA çevirisiyle (IV. Henry 2. Bölüm, III.1 Kral Henry'nin uyku tiradı; Julius Caesar II.2 Calpurnia), telifli iki künye (Orhan Asena, Fadik Kız, Fadik: bilgiler Esra Şen'in Türkbilig 2008/15 makalesine dayanır; Peter Shaffer, Equus, Dysart: yapım bilgileri Wikipedia). Şiirler: telifsiz Elizabeth Barrett Browning 'How do I love thee?' (Sonnets from the Portuguese 43) ve Tennyson 'Crossing the Bar' LSA çevirisiyle; telifli künye Ahmed Arif 'Ay Karanlık' (Hasretinden Prangalar Eskittim, 1968) ve Nâzım Hikmet 'Seviyorum Seni' (Bütün Şiirleri, YKY). Kelimeler: para ve hesap temalı bir küme (banka, çek, iflas, müflis, sigorta, cebir, algoritma) ile satranç, şah mat, mevsim, kiremit; yeni aileler 'šāh' (şah mat, çek), '√fls' (iflas, müflis), 'banca', '√wsm', '√cbr', 'kéramos'. Kaynaklar: Etymonline, TDV İslâm Ansiklopedisi, Nişanyan, Wiktionary. instagram.txt'te kalan kelimeler (tirşik, paçoz, gundi, çipil vb.) kökenleri tartışmalı ya da kaynakta doğrulanamadığı için bu pakette eklenmedi; kapara ve velfecir sözlükteki 'kapora' ve 'gözleri velfecri okumak' kayıtlarıyla örtüştüğü için atlandı.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "absurt-tiyatro-nedir",
+   "title": "Absürt Tiyatro Nedir? Özellikleri, Oyunları ve Oyunculuğu",
+   "anahtar": "absürt tiyatro nedir",
+   "excerpt": "Absürt tiyatro nedir? Özellikleri, Beckett ve Ionesco gibi temsilcileri, epik tiyatrodan farkı ve bu oyunlarda oyunculuğun incelikleri bu rehberde.",
+   "body": "<p><strong>Absürt tiyatro nedir?</strong> Kısaca: İnsan varoluşunun anlamsız, amaçsız ve iletişimin çoğu zaman imkânsız göründüğü duygusunu, bu anlamsızlığı anlatarak değil sahnede doğrudan yaşatarak gösteren tiyatro anlayışıdır. Absürt tiyatro, 1950'lerde Samuel Beckett ve Eugène Ionesco gibi yazarların oyunlarıyla öne çıktı; olay örgüsü dağılır, diyalog döngüye girer, karakterler bekler ve tekrar eder. Bu yazıda absürt tiyatronun özelliklerini, temsilcilerini ve bir oyuncu olarak bu oyunlara nasıl yaklaşacağını bulacaksın.</p>\n\n<h2>Absürt tiyatro nereden çıktı?</h2>\n<p>\"Absürt tiyatro\" adı, oyun yazarlarının kendilerine taktığı bir ad değildir. Eleştirmen Martin Esslin, 1961'de yayımlanan <em>The Theatre of the Absurd</em> adlı kitabında farklı ülkelerden yazarların oyunlarını bu başlık altında topladı. Beckett, Ionesco, Arthur Adamov ve Jean Genet birbirinden habersiz çalışıyordu ama oyunlarında ortak bir dünya duygusu vardı.</p>\n<p>Esslin bu adı büyük ölçüde Albert Camus'nün 1942'de yayımladığı <em>Sisifos Söyleni</em> denemesinden ödünç aldı. Camus, insanın anlam arayışıyla dünyanın sessizliği arasındaki uçurumu \"absürt\" diye adlandırmıştı. İki dünya savaşının, yıkılan inançların ve kitlesel ölümlerin ardından bu duygu Avrupa'da çok tanıdıktı.</p>\n<p>Ama önemli bir fark var: Camus ve Sartre absürdü mantıklı, düzenli cümlelerle ve geleneksel bir oyun yapısıyla tartışır. Absürt tiyatro yazarları ise anlamsızlığı biçimin kendisine taşır. Oyun düzensiz, dil bozuk, zaman belirsiz olur. Seyirci anlamsızlığı dinlemez, onu yaşar.</p>\n<p>Akımın genel bir çerçevesi için <a href=\"https://www.britannica.com/art/Theatre-of-the-Absurd\">Encyclopaedia Britannica'nın absürt tiyatro maddesine</a> de göz atabilirsin.</p>\n\n<h2>Absürt tiyatronun özellikleri</h2>\n<p>Her absürt oyun farklıdır, ama çoğunda aşağıdaki özelliklerin birkaçını bir arada görürsün:</p>\n<ul>\n<li><strong>Dağılan olay örgüsü:</strong> Klasik giriş, gelişme, sonuç yapısı yoktur. Oyun çoğu zaman başladığı yerde biter ya da döngüye girer.</li>\n<li><strong>Döngüsel zaman:</strong> Günler birbirine benzer, olaylar tekrar eder. <em>Godot'yu Beklerken</em>'in iki perdesi neredeyse aynı akışı izler.</li>\n<li><strong>İletişimsizlik:</strong> Karakterler konuşur ama birbirine ulaşamaz. Diyalog bilgi aktarmaz; sessizliği doldurur.</li>\n<li><strong>Bozulan dil:</strong> Klişeler, anlamsız tekrarlar, birbirini tutmayan cümleler. Ionesco'nun <em>Kel Şarkıcı</em>'sında konuşma sonunda hecelere ve seslere dağılır.</li>\n<li><strong>Belirsiz mekân ve kimlik:</strong> Bir yol kenarı, bir ağaç, boş bir oda. Karakterlerin geçmişi, mesleği ya da nerede olduğu net değildir.</li>\n<li><strong>Trajikomik ton:</strong> En karanlık durum bile güldürür; en komik an bile ürpertir. Palyaço gösterisi ile ölüm düşüncesi yan yana durur.</li>\n<li><strong>Somut sahne imgeleri:</strong> Kumla gömülen bir kadın, gergedana dönüşen bir kasaba, çöp bidonunda yaşayan yaşlılar. Fikir, bir sahne görüntüsüne dönüşür.</li>\n</ul>\n\n<h3>Absürt tiyatro ile epik tiyatro arasındaki fark</h3>\n<p>İki akım da yanılsamacı, \"gerçeğin aynısı\" tiyatroya karşı çıkar. Ama amaçları farklıdır. Brecht'in epik tiyatrosu seyirciyi uyandırıp toplumu değiştirmeye çağırır; dünya açıklanabilir ve değiştirilebilirdir. Absürt tiyatro ise bir açıklama ya da çözüm önermez. Ayrıntılar için <a href=\"yazi-epik-tiyatro-nedir-brecht.html\">epik tiyatro rehberimize</a> bakabilirsin.</p>\n<table>\n<tr><th>Ölçüt</th><th>Epik tiyatro</th><th>Absürt tiyatro</th></tr>\n<tr><td>Dünyaya bakış</td><td>Değiştirilebilir, açıklanabilir</td><td>Anlamı belirsiz, açıklamaya direnir</td></tr>\n<tr><td>Seyirciden beklenen</td><td>Eleştirel düşünmek, karar vermek</td><td>Durumu yaşamak, kendi anlamını aramak</td></tr>\n<tr><td>Dil</td><td>Açık, tartışmacı</td><td>Bozulan, döngüye giren</td></tr>\n<tr><td>Örnek</td><td><em>Cesaret Ana ve Çocukları</em></td><td><em>Godot'yu Beklerken</em></td></tr>\n</table>\n\n<h2>Absürt tiyatronun temsilcileri ve önemli oyunları</h2>\n<p>Esslin'in kitabından bu yana aşağıdaki yazarlar ve oyunlar akımın çekirdeği sayılır:</p>\n<ul>\n<li><strong>Samuel Beckett:</strong> <em>Godot'yu Beklerken</em> (ilk sahnelenişi Paris, 1953), <em>Oyunun Sonu</em>, <em>Mutlu Günler</em>, <em>Krapp'ın Son Bandı</em>.</li>\n<li><strong>Eugène Ionesco:</strong> <em>Kel Şarkıcı</em>, <em>Ders</em>, <em>Sandalyeler</em>, <em>Gergedanlar</em>.</li>\n<li><strong>Arthur Adamov</strong> ve <strong>Jean Genet:</strong> Esslin'in akıma dahil ettiği Fransızca yazan iki yazar; Genet'nin <em>Hizmetçiler</em>'i oyun içinde oyun kurgusuyla bilinir.</li>\n<li><strong>Harold Pinter:</strong> Özellikle <em>Doğum Günü Partisi</em> gibi ilk oyunlarında gündelik konuşmanın altındaki tehdidi kullanır.</li>\n<li><strong>Edward Albee:</strong> <em>Hayvanat Bahçesi Masalı</em> ile Amerikan tiyatrosunda absürde yakın bir dil kurdu.</li>\n</ul>\n<p>Türk tiyatrosunda da bu akımın izleri görülür. Örneğin Melih Cevdet Anday'ın <em>Mikado'nun Çöpleri</em> oyunu, iletişimsizlik ve döngü temalarıyla absürt tiyatroyla birlikte anılır. Bu oyunlardan seçilmiş sahneleri, künyeleri ve çalışma notlarıyla <a href=\"tiratlar.html\">tirat arşivimizde</a> bulabilirsin: Lucky, Vladimir, Winnie, Bérenger ve Jerry'nin konuşmaları orada.</p>\n\n<h2>Absürt tiyatroda oyunculuk nasıl yapılır?</h2>\n<p>Derslerde en sık gördüğümüz hata şudur: Oyuncu \"bu oyun anlamsız\" diye düşünür ve metni anlamsız oynar. Sonuç, seyirci için gerçekten anlamsız ve sıkıcı bir gösteri olur. Oysa absürt karakter kendi dünyasında son derece ciddidir. Vladimir için Godot'yu beklemek bir hayat meselesidir.</p>\n<h3>1. Karakterin ihtiyacını gerçek tut</h3>\n<p>Dünya anlamsız olabilir ama karakterin istediği şey somuttur: beklemek, hatırlamak, birine ulaşmak, zamanı doldurmak. Her sahnede \"şu an ne istiyorum?\" sorusunu sor. <a href=\"yazi-alt-metin-nedir-oyunculuk.html\">Alt metin çalışması</a> burada çok işe yarar; söylenen sözün altında hep başka bir ihtiyaç akar.</p>\n<h3>2. Ritmi ve sessizliği ciddiye al</h3>\n<p>Beckett metinlerinde duraklar ve sessizlikler yazarın talimatıdır. Bir es, bir cümle kadar anlam taşır. Duraklamayı \"boşluk\" olarak değil, karakterin bir şey düşündüğü, vazgeçtiği ya da korktuğu an olarak doldur.</p>\n<h3>3. Tekrarları aynı oynama</h3>\n<p>Absürt oyunlarda aynı cümle defalarca gelir. <em>Godot'yu Beklerken</em>'de gitmek isteyen Estragon'a Vladimir'in bekledikleri kişiyi hatırlattığı kısa alışveriş, oyun boyunca neredeyse aynı sözlerle tekrarlanır. Her tekrarda karakterin içindeki durum biraz değişir: umut, sıkıntı, alay, çaresizlik. Tekrarları farklı renklerle oynamak, seyirciyi döngünün içine çeker.</p>\n<h3>4. Bedeni ve nesneyi kullan</h3>\n<p>Ayakkabı, şapka, çanta, kum tepesi... Absürt tiyatroda nesneler karakterin dünyaya tutunma yollarıdır. Winnie'nin çantasındaki her eşya bir ritüeldir. Nesneyle kurduğun ilişkiyi ayrıntılı ve kesin çalış; palyaço kesinliği bu oyunların gizli dilidir.</p>\n<h3>5. Komediden korkma</h3>\n<p>Trajikomik ton, iki ucu aynı anda taşımayı ister. Güldürü anını kaçırırsan oyun ağırlaşır; dramı kaçırırsan oyun skeçe döner. Komik zamanlamayı çalışırken bile karakterin acısını unutma.</p>\n\n<h2>Diksiyon açısından absürt metin çalışmak</h2>\n<p>Absürt metinler, diksiyon çalışması için de zengin bir alandır. Dil bozulduğunda, sözcüklerin ses değeri öne çıkar. Bu yüzden:</p>\n<ol>\n<li><strong>Artikülasyonu kusursuz tut.</strong> Lucky'nin uzun ve noktalamasız konuşması gibi metinlerde sözcük sonlarını yutarsan anlam tamamen kaybolur.</li>\n<li><strong>Nefes planı yap.</strong> Noktalama az olduğunda nefes yerlerini sen belirlemelisin. Metni önce yavaş okuyup nefes noktalarını işaretle.</li>\n<li><strong>Tonlama ile çeşitlilik yarat.</strong> Klişe cümleleri düz okumak yerine her birine farklı bir tonlama dene; aynı sözün beş farklı anlama gelebildiğini göreceksin.</li>\n<li><strong>Tempoyu bilinçli değiştir.</strong> Hızlanan diyalogla donup kalan sessizlik arasındaki karşıtlık, sahnenin gerilimini kurar.</li>\n</ol>\n<p>Bu çalışmaların temelini <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimizde</a>, sahne yorumunu ise <a href=\"oyunculuk.html\">oyunculuk derslerimizde</a> birlikte kuruyoruz.</p>\n\n<h2>Konservatuvar sınavında absürt tirat seçmek</h2>\n<p>Absürt oyunlardan tirat seçmek cesur bir tercihtir ve iyi hazırlanırsa jüride akılda kalır. Ancak bazı riskleri vardır. Metin bağlamından koparıldığında anlaşılmaz görünebilir. Bu yüzden seçtiğin parçanın içinde net bir dramatik durum olmalı: Bir karakter bir şey istiyor, bir engelle karşılaşıyor ve bir şey değişiyor.</p>\n<p>Lucky'nin \"düşünme\" konuşması teknik açıdan çok zorludur; Winnie'nin monologları ise sınırlı hareketle büyük bir iç dünya kurmayı ister. Seçim yapmadan önce <a href=\"yazi-konservatuvar-sinavi-icin-tirat-secimi.html\">konservatuvar sınavı için tirat seçimi rehberimizi</a> okumanı öneririz. Sınav koşulları okuldan okula değiştiği için başvuracağın okulun güncel kılavuzuna mutlaka bakmalısın.</p>\n<p>Hazırlık sürecinde birebir destek istersen <a href=\"konservatuvar.html\">Konservatuvara Hazırlık programımızı</a> inceleyebilir, <a href=\"kayit.html\">kayıt sayfasından</a> bizimle iletişime geçebilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Absürt tiyatronun kurucusu kimdir?</h3>\n<p>Absürt tiyatronun tek bir kurucusu yoktur. Beckett, Ionesco, Adamov ve Genet gibi yazarlar 1950'lerde birbirinden bağımsız çalıştı. Onları bu ad altında toplayan, 1961'de yayımlanan kitabıyla eleştirmen Martin Esslin'dir.</p>\n<h3>Absürt tiyatronun en ünlü oyunu hangisidir?</h3>\n<p>En çok bilinen örnek Samuel Beckett'ın <em>Godot'yu Beklerken</em> oyunudur. Vladimir ve Estragon'un hiç gelmeyen Godot'yu beklemesi, akımın simgesi hâline gelmiştir. Ionesco'nun <em>Kel Şarkıcı</em> ve <em>Gergedanlar</em> oyunları da çok sık sahnelenir.</p>\n<h3>Absürt tiyatro ile varoluşçuluk aynı şey mi?</h3>\n<p>Hayır. İkisi aynı dönemin düşünce iklimini paylaşır ve Camus'nün \"absürt\" kavramı ortak bir kaynaktır. Ancak varoluşçu yazarlar düşüncelerini düzenli bir dille tartışırken absürt tiyatro anlamsızlığı biçimin, dilin ve yapının kendisiyle gösterir.</p>\n<h3>Absürt tiyatroda karakterler neden anlamsız konuşur?</h3>\n<p>Çünkü bu oyunlar dilin insanları birbirine ulaştırmakta yetersiz kaldığını göstermek ister. Karakterler konuşur ama gerçekten iletişim kuramaz. Oyuncu için bu, cümlelerin anlamsız oynanacağı anlamına gelmez; her sözün arkasında bir ihtiyaç aranmalıdır.</p>\n<h3>Absürt tiyatro komedi midir, trajedi mi?</h3>\n<p>İkisi birden. Absürt tiyatronun tonu trajikomiktir: Palyaço oyunları, kelime şakaları ve gülünç durumlar, ölüm, yalnızlık ve bekleyiş gibi ağır temalarla iç içe geçer. Beckett <em>Godot'yu Beklerken</em> için \"trajikomedi\" alt başlığını kullanmıştır.</p>\n",
+   "kapak": "gorsel/absurt-tiyatro-nedir.jpg"
+  },
+  {
+   "slug": "sunumda-goz-temasi-nasil-kurulur",
+   "title": "Sunumda Göz Teması Nasıl Kurulur? 7 Pratik Yöntem",
+   "anahtar": "sunumda göz teması",
+   "excerpt": "Sunumda göz teması nasıl kurulur? Salonda, toplantıda ve online sunumda dinleyiciyle bağ kurmanı sağlayacak 7 pratik yöntem ve çalışma planı.",
+   "body": "<p><strong>Sunumda göz teması</strong> kurmanın en etkili yolu, salonu taramak yerine tek tek insanlara bakmak ve her birine bir düşünceyi tamamlayacak kadar, yani yaklaşık bir cümle boyunca gözünü ayırmamaktır. Böylece dinleyiciler sana değil, kendileriyle konuşan birine bakıyormuş gibi hisseder. Bu yazıda göz temasının neden işe yaradığını, yedi pratik yöntemi, kalabalık salonda ve online toplantıda nasıl uygulanacağını ve sık yapılan hataları bulacaksın.</p>\n\n<h2>Sunumda göz teması neden bu kadar önemli?</h2>\n<p>Konuşurken gözlerin, sesinden önce ulaşır. Dinleyici senin ona baktığını hissettiğinde, söylediğin şeyin kendisi için söylendiğini düşünür. Göz teması kurmayan bir konuşmacı ise ne kadar iyi hazırlanmış olursa olsun \"kendi kendine konuşan\" biri gibi algılanır.</p>\n<p>Göz teması üç şeyi birden yapar:</p>\n<ul>\n<li><strong>Güven kurar:</strong> Doğrudan bakış, söylediğinin arkasında durduğunu gösterir.</li>\n<li><strong>Dikkati tutar:</strong> Bakışın değdiği kişi, o anda telefonuna dönmekte zorlanır.</li>\n<li><strong>Sana geri bildirim verir:</strong> Başını sallayan, kaşını kaldıran, sıkılan yüzleri görürsün; temponu ve anlatımını buna göre ayarlarsın.</li>\n</ul>\n<p>Son madde çoğu zaman unutulur. Göz teması yalnız dinleyiciye bir şey vermek değil, ondan bilgi almaktır. İyi bir konuşmacı salonu \"okur\".</p>\n\n<h2>Göz teması kurmanın 7 pratik yöntemi</h2>\n<h3>1. Bir düşünce, bir kişi</h3>\n<p>Bakışını bir kişiye ver ve bir cümleyi ya da kısa bir düşünceyi o kişiye tamamla. Sonra başka birine geç. Bu, gözlerin sürekli kaçmasını da, tek bir kişiye takılıp kalmayı da önler. Çalışırken metnini düşünce birimlerine böl; her birimin sonunda bakışını değiştir.</p>\n<h3>2. Salonu bölgelere ayır</h3>\n<p>Salonu zihninde sol, orta ve sağ; ön ve arka olarak bölümlere ayır. Her bölgeden bir ya da iki \"dost yüz\" seç. Konuşma boyunca bu bölgeler arasında düzensiz bir sırayla dolaş. Hep aynı sırayla dönersen bakışın bir saat sarkacı gibi mekanikleşir.</p>\n<h3>3. Taramak yerine durmak</h3>\n<p>Derslerde en sık gördüğümüz hata, gözlerin kalabalığın üstünden sürekli kaymasıdır. Bu, dışarıdan heyecan ve kaçış gibi görünür. Bakışın bir yüzde durmalı, orada bir an \"yerleşmeli\". Durmak, göz temasını gerçek kılan şeydir.</p>\n<h3>4. Cümlenin sonunu birine teslim et</h3>\n<p>Cümlenin en önemli kısmı çoğu zaman sonudur. Ana mesajı söylerken gözlerin slaytta, tavanda ya da notlarında olmasın. Önemli cümleyi bitirirken mutlaka bir dinleyicinin gözündesin. <a href=\"yazi-vurgu-nedir-kelime-ve-cumle-vurgusu.html\">Cümle vurgusu</a> ile göz teması birleştiğinde mesaj çok daha net yerleşir.</p>\n<h3>5. Notlara bak, sonra konuş</h3>\n<p>Not kullanmak ayıp değildir. Sorun, okurken konuşmaktır. Kural basit: Notuna bak, cümleyi aklına al, başını kaldır, sonra söyle. Bu küçük duraklama dinleyiciye düşünceli ve sakin görünür. Okumaya başladığın an göz temasın kopar.</p>\n<h3>6. Slaytla yarışma</h3>\n<p>Slayt arkandaysa ona dönüp okumak cazip gelir. Slaydı yalnız gösterir, ona kısa bir bakış atar ve hemen salona dönersin. Slaytları kendine hatırlatıcı olarak değil, dinleyiciye destek olarak hazırla; ayrıntılar için <a href=\"yazi-sunum-nasil-hazirlanir.html\">sunum hazırlama rehberimize</a> bakabilirsin.</p>\n<h3>7. Arka sıraları unutma</h3>\n<p>Ön sıralar daha yakın ve daha rahattır; konuşmacılar farkında olmadan onlara oynar. Arka sıradakiler ise kendilerini dışarıda hisseder. Bakışını bilinçli olarak arka sıralara ve köşelere de taşı. Uzaktaki birine bakarken çevresindeki birkaç kişi de kendisine bakıldığını hisseder.</p>\n\n<h2>Kalabalık salonda, küçük toplantıda ve online sunumda göz teması</h2>\n<table>\n<tr><th>Ortam</th><th>Ne yapmalı?</th><th>Nelerden kaçınmalı?</th></tr>\n<tr><td>Büyük salon</td><td>Bölgelere bak, uzaktaki gruplara bakışını yerleştir, ışık gözünü alıyorsa ön sıraların hemen üstüne odaklan</td><td>Yalnız ön sıraya ya da yalnız yöneticilere bakmak</td></tr>\n<tr><td>Küçük toplantı (5–10 kişi)</td><td>Herkese en az bir kez doğrudan bak, söz alan kişiyi dinlerken ona dön</td><td>Tek bir kişiye kilitlenmek, karar vericiye sürekli bakmak</td></tr>\n<tr><td>Online sunum</td><td>Önemli cümlelerde kameranın merceğine bak, kamerayı göz hizasına yerleştir</td><td>Ekrandaki kendi görüntünü izlemek, sürekli başka pencereye bakmak</td></tr>\n</table>\n<h3>Online sunumda göz teması nasıl kurulur?</h3>\n<p>Online toplantıda dinleyicinin gözüne bakmak, ekrandaki yüzüne değil kameraya bakmak demektir. Bu başta tuhaf gelir; çünkü kameraya bakarken karşındakinin tepkisini göremezsin. Çözüm dengedir: Önemli cümlelerde ve açılışla kapanışta kameraya, soru beklerken ve dinlerken ekrana bak. Kamerayı göz hizasına getirmek ve sunum notlarını kameranın hemen altına yerleştirmek işi kolaylaştırır. Ses ve görüntü ayarları için <a href=\"yazi-online-toplantilarda-ses-ve-goruntu.html\">online toplantılarda ses ve görüntü yazımıza</a> göz atabilirsin.</p>\n\n<h2>Göz teması kuramıyorsan: nedenler ve çözümler</h2>\n<p>Göz teması kurmakta zorlanmak çok yaygındır ve çoğu zaman heyecanla ilgilidir. İnsanların yüzüne bakınca yargılandığını hissedebilir, ne söyleyeceğini unutacağından korkabilirsin. Bu korku üzerinde çalışmak için <a href=\"yazi-topluluk-onunde-konusma-korkusu.html\">topluluk önünde konuşma korkusu rehberimiz</a> iyi bir başlangıçtır.</p>\n<p>Kademeli bir çalışma planı işe yarar:</p>\n<ol>\n<li><strong>Evde, aynada:</strong> Kısa bir paragrafı kendi gözlerine bakarak söyle. Bakışını kaçırdığın anları fark et.</li>\n<li><strong>Nesnelerle:</strong> Odanın farklı köşelerine üç nesne koy. Her cümleyi bir nesneye \"söyle\"; bakışını cümle bitene kadar ayırma.</li>\n<li><strong>Bir kişiyle:</strong> Bir arkadaşına iki dakikalık bir konu anlat; sadece bakışı değil, onun tepkisini de izle.</li>\n<li><strong>Küçük grupla:</strong> Üç dört kişiye aynı konuyu anlat ve \"bir düşünce, bir kişi\" kuralını uygula.</li>\n<li><strong>Kayıtla:</strong> Kendini videoya çek. Bakışının nerede kaçtığını, hangi cümlelerde yere indiğini izle.</li>\n</ol>\n<p>Şunu da unutma: Bazı kültürlerde ve bazı kişiler için uzun süreli doğrudan bakış rahatsız edici olabilir. Amaç dinleyiciyi zorlamak değil, onunla bağ kurmaktır; bakışın sıcak ve kısa duraklarla ilerlemeli.</p>\n\n<h2>Göz teması, ses ve beden: birlikte çalışır</h2>\n<p>Göz teması tek başına bir teknik değil, iletişimin bir parçasıdır. Bakışını bir dinleyiciye verdiğinde bedenin de ona hafifçe döner, sesin ona göre ayarlanır. Uzaktaki birine bakarken sesin doğal olarak daha fazla taşınır. Bu yüzden göz temasını beden dili ve ses çalışmasıyla birlikte ele almak gerekir. <a href=\"yazi-sunumda-beden-dili.html\">Sunumda beden dili yazımızda</a> duruş ve jest önerilerini bulabilirsin.</p>\n<p>Atölyede <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitiminde</a> göz temasını nefes, vurgu ve tonlama çalışmalarıyla birlikte ele alıyoruz. Konuşmanı kaydederek ilerlemeni izlemek istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> deneyebilir, birebir çalışmak için <a href=\"kayit.html\">kayıt sayfasından</a> bize ulaşabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n<h3>Sunumda bir kişiye ne kadar süre bakılmalı?</h3>\n<p>Kesin bir süre yerine ölçü olarak bir düşünceyi kullan: Bir cümleyi ya da kısa bir fikri tamamlayana kadar aynı kişiye bak, sonra başka birine geç. Bu genellikle birkaç saniyedir ve hem doğal hem de rahatsız etmeyecek bir süredir.</p>\n<h3>Göz teması kuramıyorum, alnına bakmak işe yarar mı?</h3>\n<p>Uzak mesafede kişinin alnına ya da kaşlarının arasına bakmak dinleyiciye göz teması gibi görünebilir ve başlangıçta heyecanı azaltır. Ama asıl amaç gerçek teması kademeli olarak kurmaktır; yakın mesafede bu yöntem fark edilir.</p>\n<h3>Sunumda karar vericiye mi bakmalıyım?</h3>\n<p>Karar verici önemlidir ama yalnız ona bakmak hem onu rahatsız eder hem de diğer dinleyicileri dışarıda bırakır. Önemli cümlelerde ona bak, ama bakışını salonun geneline de dağıt.</p>\n<h3>Online sunumda kameraya mı ekrana mı bakmalıyım?</h3>\n<p>İkisine de. Açılış, kapanış ve önemli mesajlarda kameraya bak ki dinleyici gözüne bakıldığını hissetsin. Soru beklerken ve dinlerken ekrana bakarak tepkileri izle.</p>\n<h3>Not okurken göz teması nasıl korunur?</h3>\n<p>Notuna bakıp cümleyi aklına al, başını kaldır ve sonra söyle. Okurken konuşmak yerine bakmak ve konuşmak arasında kısa bir es bırakmak, hem göz temasını korur hem de daha sakin görünmeni sağlar.</p>\n",
+   "kapak": "gorsel/sunumda-goz-temasi-nasil-kurulur.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "IV. Henry, 2. Bölüm (Kral Henry)",
+   "karakter": "Kral Henry (IV. Henry)",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Second Part of King Henry the Fourth (yazılışı yaklaşık 1597–1598; ilk basım 1600 Quarto, ardından 1623 First Folio), III. Perde, 1. Sahne: “How many thousand of my poorest subjects / Are at this hour asleep!” diye başlayan ve “Uneasy lies the head that wears a crown” dizesiyle biten uyku tiradı. Çeviri İngilizce aslından, dize düzeni korunarak yapılmıştır; ölçü ve uyak korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Lady Percy, I. bölümden Falstaff, Hotspur ve Prens Hal, ayrıca V. Henry'den Kral Henry (oğul) vardır; bu, baba IV. Henry'nin tiradıdır.",
+   "baglam": "Gece yarısı, Westminster sarayı. Tahtı zorla ele geçirmiş olan yaşlı ve hasta Kral Henry, gecelik entarisiyle yalnızdır; ülkede isyan sürmektedir ve kral günlerdir uyuyamamaktadır. Bir uşağı Surrey ve Warwick kontlarını çağırmaya gönderir, mektupları okumalarını istediğini söyler ve odada tek başına kalır. Konuşma, yanıt beklemeyen bir yakarış olarak uykunun kendisine yöneltilir.",
+   "ipucu": "Bu bir yakınma değil, uykuya yapılan bir sitem ve neredeyse bir duadır. İlk iki dizede kral pencereden uyuyan şehre bakıyormuş gibi kurulsun; “Kaç bin” sözünü hayretle, “uyuyor” fiilini kıskançlıkla söyle. Ardından “Ey uyku, ey tatlı uyku” hitabıyla sesin yumuşar, karşında gerçekten bir varlık varmış gibi konuş. Tiradın ortasındaki fırtınalı deniz imgesi tek ve uzun bir cümledir: Nefes planını önceden yap, dalgaların büyüyüşünü tempoyu ve sesi adım adım yükselterek ver, “ölümün kendisi bile uyanır” sözünde zirveye çık. Sonra keskin bir dönüşle sesi indir: “bir krala esirger misin?” sorusu öfke değil yorgunluktur. Son dize ünlü bir atasözüne dönüşmüştür; onu vecize gibi süsleme, kendi omuzlarındaki ağırlığı duyarak, sade ve alçak bir sesle bitir. Yaşlı bir kralı taklit etmek için sesini çatlatma; yaşı, bedenin ağırlığıyla ve duraklarla göster.",
+   "metin": "<p>Kaç bin yoksul tebaam benim<br>Şu saatte uyuyor! Ey uyku, ey tatlı uyku,<br>Doğanın yumuşak dadısı, nasıl ürküttüm seni ki<br>Artık göz kapaklarımı ağırlaştırmıyor,<br>Duyularımı unutuşa batırmıyorsun?<br>Neden uyku, dumanlı kulübelerde,<br>Rahatsız hasırların üstünde uzanmayı,<br>Vızıldayan gece sinekleriyle ninnilenmeyi seçersin de<br>Büyüklerin mis kokulu odalarında,<br>Pahalı ihtişamın sayvanları altında,<br>En tatlı ezgilerle uyutulmayı istemezsin?<br>Ey ağır kanlı tanrı, neden aşağılıkların yanına<br>İğrenç yataklara uzanır da kralın döşeğini<br>Bir nöbet saatine, bir tehlike çanına çevirirsin?<br>Yüksek ve baş döndüren direğin tepesinde<br>Miço çocuğun gözlerini mühürler, beynini<br>Kaba, buyurgan dalgaların beşiğinde sallarsın;<br>Rüzgârların baskınında,<br>Azgın dalgaları tepelerinden yakalayıp<br>Canavar başlarını kıvıran ve sağır eden bir gürültüyle<br>Kaygan bulutlara asan rüzgârların ortasında,<br>Öyle ki o kargaşada ölümün kendisi bile uyanır.<br>Sen, ey kayırıcı uyku, böylesine hoyrat bir saatte<br>Islak miço çocuğuna huzurunu verebilirsin de<br>En sakin, en durgun gecede,<br>Bütün araç gerece, bütün imkânlara rağmen<br>Bir krala mı esirgersin onu? Öyleyse mutlu olun, ey küçükler, yatın!<br>Taç taşıyan baş rahat yatmaz.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Julius Caesar (Calpurnia)",
+   "karakter": "Calpurnia",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Tragedy of Julius Caesar (ilk sahnelenişi 1599; ilk basım 1623 First Folio), II. Perde, 2. Sahne: Calpurnia'nın “Caesar, I never stood on ceremonies, / Yet now they fright me” diye başlayan konuşması. Çeviri İngilizce aslından, dize düzeni korunarak yapılmıştır; ölçü korunmamıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Brutus, Cassius, Antonius ve Portia vardır; Calpurnia yeni bir karakterdir. Konuşma kısadır; sınavda süreyi tamamlamak istersen aynı sahnede Sezar'ın yanıtından sonra gelen iki kısa konuşmasını (“dilenciler öldüğünde kuyruklu yıldız görünmez” sözü ve diz çöküp yalvardığı bölüm) kendi baskından ekleyebilirsin.",
+   "baglam": "Mart'ın on beşinden önceki fırtınalı gece. Roma'da korkunç alametler görülmüş, Calpurnia uykusunda üç kez “Yardım edin, Sezar'ı öldürüyorlar!” diye bağırmıştır. Sabah olduğunda Sezar, uyarılara aldırmadan senatoya gitmeye hazırlanmaktadır ve “Sezar çıkacak” der. Calpurnia, hayatında ilk kez kehanetlere ve alametlere sığınarak kocasını evde tutmaya çalışır.",
+   "ipucu": "Calpurnia batıl inançlı biri değildir ve bunu ilk cümlede kendisi söyler; korkusunun gücü buradan gelir. İlk iki dizeyi, kendine bile itiraf etmekte zorlandığı bir şeyi söyler gibi, sesini kontrol ederek söyle. Sonra nöbetçilerin anlattıklarını aktarırken her imgeyi gerçekten görüyormuş gibi kur: dişi aslan, açılan mezarlar, bulutlarda savaşan askerler, Capitol'e yağan kan. Bu liste hızlanarak ve yükselerek ilerler; her yeni imge bir öncekinden daha korkunç olsun. Ama Sezar'ı korkutmak için abartma, çünkü o abartıya güler. Asıl hedefin onu ikna etmek. Son iki dizede listeyi bırakıp doğrudan kocana dön: “Ey Sezar!” hitabında dur, “Korkuyorum onlardan” sözünü ise çıplak, savunmasız bir itiraf gibi söyle. Bu, kraliçe gibi değil, kocasını kaybetmekten korkan bir kadın gibi biten bir konuşmadır.",
+   "metin": "<p>Sezar, hiçbir zaman alametlere önem vermedim,<br>Ama şimdi korkutuyorlar beni. İçeride biri var,<br>Bizim duyup gördüklerimiz bir yana,<br>Nöbetçilerin gördüğü en korkunç şeyleri anlatıyor.<br>Sokakların ortasında bir dişi aslan doğurmuş;<br>Mezarlar ağzını açmış, ölülerini bırakmış;<br>Yalımlar saçan azgın savaşçılar bulutların üstünde,<br>Saf saf, bölük bölük, tam savaş düzeninde dövüşmüş,<br>Kan çiselemiş Capitol'ün üstüne;<br>Savaşın gürültüsü havada çarpışmış,<br>Atlar kişnemiş, can veren adamlar inlemiş,<br>Hayaletler sokaklarda çığlık çığlığa ulumuş.<br>Ey Sezar! Bunlar alışılmışın çok ötesinde,<br>Ve korkuyorum onlardan.</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Fadik Kız (Fadik)",
+   "karakter": "Fadik",
+   "yazar": "Orhan Asena",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Orhan Asena, Fadik Kız. Esra Şen'in “Orhan Asena'nın Tarihsel Olmayan Piyeslerinde Kadın” makalesinin (Türkbilig, 2008/15, s. 78–93) kaynakçasında oyunun basımı “Fadik Kız, Kent Yayınları, İstanbul, 1966” olarak verilir; oyun daha sonra yazarın Toplu Oyunları 4 cildinde (Kocaoğlan ve Ölümü Yaşamak ile birlikte) yeniden basılmıştır. Aynı makaleye göre oyun Ankara'nın Altındağ semtinde geçer. Çalışılacak bölüm, oyunun son sahnesinde Fadik'in yıllar sonra karşısına çıkan Ali'yi tanıdığı ve onunla yüzleştiği konuşmadır; Fadik'in sözlerini partnerin replikleri olmadan tek kişilik bir parça olarak çalışıp çalışamayacağını kendi baskından kontrol et; bölümün sınırlarını ve uzunluğunu çalışacağın baskıdan kontrol et, güncel basım için yayınevi kataloğuna bak. Orhan Asena 2001'de öldüğü için metin telif koruması altındadır; metinden alıntı yapılmamıştır. Sitede yazarın Hürrem Sultan ve Simavnalı Şeyh Bedreddin oyunları da vardır.",
+   "baglam": "Fadik, köyünden yoksul bir kızdır; babasına karşı gelerek sevdiği Ali ile kaçar ve evlenir. Ali zamanla onu aldatır, Fadik'i çocuklarıyla birlikte kapı dışarı eder. Parasız ve kimsesiz kalan Fadik, bir avukatın, Şeref Haksever'in yönlendirmesiyle düşkünlüğe sürüklenir ama yıllarca Ali'nin bir gün gelip onu kurtaracağını bekler. Sonunda Ali karşısına çıktığında Fadik onu tanır ve bunu yüzüne söyler; bu yüzleşme oyunun trajik sonunu hazırlar.",
+   "ipucu": "Bu konuşma bir yalvarış değil, yıllar boyunca biriktirilmiş bir hesaplaşmadır; ama altında hâlâ söndürülememiş bir sevgi vardır. Fadik'i yalnız acıyla değil, onurla oyna: Başına gelenleri anlatırken kendine acıma, olanları yüzüne vurur gibi say. Ali'yi tanıdığı ilk an konuşmanın kıvılcımıdır; o anı sessiz bir duraklamayla, bakışla kur, ilk sözü ancak ondan sonra söyle. Asena'nın dili halk konuşmasına yakındır; ağız taklidine kaçmadan, ünlüleri açık ve tam söyleyerek yalın bir Türkçeyle konuş. Konuşma ilerledikçe öfke ile özlem arasında gidip gel; bu iki rengi aynı cümlede bile yan yana duyurabilirsin. Oyunun sonunu bildiğin için sahneyi kaderine boyun eğmiş biri gibi oynama: Fadik bu konuşmada hâlâ bir şey bekler ve bu umut sahneyi canlı tutar.",
+   "metin": "",
+   "_yazar_olum": 2001
+  },
+  {
+   "ad": "Equus (Dysart)",
+   "karakter": "Martin Dysart",
+   "yazar": "Peter Shaffer",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Peter Shaffer, Equus. Oyun ilk kez 1973'te Londra'da Royal National Theatre'da, John Dexter'ın yönetiminde sahnelendi; Dysart'ı Alec McCowen, Alan Strang'i Peter Firth oynadı (Wikipedia, “Equus (play)”). İngilizce metnin yaygın basımlarından biri Simon & Schuster'ın 2005 baskısıdır. Çalışılacak konuşma oyunun açılışındaki monologdur: Dysart seyirciye doğrudan seslenir, Alan Strang vakasını tanıtır ve kendi mesleğine dair kuşkularını açar. Türkçe çevirisi için güncel yayınevi kataloglarına ya da tiyatro kitaplıklarına bak. Peter Shaffer 2016'da öldüğü için metin telif koruması altındadır; metinden alıntı yapılmamıştır.",
+   "baglam": "Oyun, Güney İngiltere'deki Rokeby Psikiyatri Hastanesi'nde çalışan çocuk psikiyatrı Martin Dysart'ın seyirciyle konuşmasıyla açılır. On yedi yaşındaki Alan Strang, çalıştığı ahırda altı atın gözlerini çelik bir şişle kör etmiştir ve bir sulh hâkimi olan Hesther Salomon onu Dysart'a getirmiştir. Dysart, vakayı tanıtırken bir yandan da yıllardır sürdürdüğü işin anlamını sorgulamaya başlar; açılış monoloğu oyunun bütün sorularını seyirciye ilk elden açar.",
+   "ipucu": "Dysart bir anlatıcıdır ama tarafsız değildir: Hem bir uzman gibi vakayı açıklar hem de içten içe kendi hayatının boşluğuyla yüzleşir. Monoloğu bir ders gibi değil, uykusuz bir gecenin sonunda yapılan bir itiraf gibi kur. Seyirciyle doğrudan göz teması kurduğun bir konuşma olduğu için dördüncü duvarı kaldır; karşındakileri jüri değil, sırrını paylaştığın birkaç kişi gibi gör. Dysart'ın cümleleri zeki, kuru ve yer yer alaycıdır; bu zekâyı acısını saklamak için kullanır. Bu yüzden duygusallığa kaçma, ironik tonla çaresizlik arasındaki ince çizgide kal. Bilimsel terimleri ve uzun cümleleri akıcı ama aceleci olmadan söyle; düşüncenin konuşurken doğduğunu göster. Konuşmanın sonuna doğru sorular çoğalır: Onları retorik değil, gerçekten yanıtını bilmediğin sorular olarak sor.",
+   "metin": "",
+   "_yazar_olum": 2016
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Nasıl mı Seviyorum Seni? (Sonnets from the Portuguese 43)",
+   "sair": "Elizabeth Barrett Browning",
+   "yil": "1850 (Sonnets from the Portuguese)",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "Elizabeth Barrett Browning, Sonnets from the Portuguese, 43. sone (“How do I love thee? Let me count the ways.” dizesiyle başlar). Sone dizisi şairin Poems (Londra: Chapman & Hall, 1850) kitabının ikinci baskısında yayımlandı; şair soneleri, sonradan evleneceği Robert Browning'e kur yapıldığı yıllarda yazmıştı. On dört dizelik bir Petrarca sonesidir. Çeviri İngilizce aslından yapılmış, dize sayısı ve “seviyorum seni” tekrarı korunmuş, ölçü ve uyak korunmamıştır. Şair 1861'de öldüğü için metin telifsizdir. Sitede şairin ilk şiiridir.",
+   "ipucu": "Şiir bir soruyla başlar ve hemen bir sayıma dönüşür; her “Seviyorum seni” yeni bir maddedir. Bu tekrarları aynı tonda okursan şiir bir listeye döner. Her birine farklı bir renk ver: Ruhun derinliğini anlatan ilk tekrar geniş ve yavaş, gündelik ihtiyaçlardan söz eden ikincisi sade ve yakın, “özgürce” ve “saf bir yürekle” dizeleri daha kararlı ve dik olsun. Dokuzuncu dizeden sonra geçmişe dönülür: eski acılar, çocukluk inancı, yitik azizler. Burada sesin hafifçe kararır, tempo yavaşlar. Son iki dizede şiir bütün bir ömrü toplar ve ölümün ötesine uzanır; “Ve Tanrı dilerse” sözünden önce kısa bir es ver, son dizeyi abartısız, sessiz bir kesinlikle bitir. Uzun cümleler dize sonlarında bitmez; nefesi noktalama işaretlerinde al.",
+   "sozluk": "lütuf = iyilik, bağış; burada ilahi ya da kusursuz güzellik",
+   "metin": "Nasıl mı seviyorum seni? Sayayım bir bir.\nSeviyorum seni ruhumun erişebildiği\nDerinliğe, genişliğe, yüksekliğe dek, gözden ırak\nVarlığın ve kusursuz lütfun sınırlarını yoklarken.\nSeviyorum seni her günün en sessiz\nİhtiyacı ölçüsünde, güneşte ve mum ışığında.\nSeviyorum seni özgürce, insanlar hak için çabaladıkça.\nSeviyorum seni saf bir yürekle, onlar övgüden yüz çevirdikçe.\nSeviyorum seni eski acılarımda harcadığım\nTutkuyla, çocukluğumun inancıyla.\nSeviyorum seni yitik azizlerimle birlikte\nYitirdim sandığım bir sevgiyle. Seviyorum seni\nBütün ömrümün soluğuyla, gülüşleriyle, gözyaşlarıyla! Ve Tanrı dilerse,\nÖlümden sonra daha da çok seveceğim seni.",
+   "_yazar_olum": 1861
+  },
+  {
+   "ad": "Sığlığı Aşarken (Crossing the Bar)",
+   "sair": "Alfred Tennyson",
+   "yil": "1889 (Demeter and Other Poems)",
+   "donem": "Dünya şiiri",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Oyunculuk seçmesi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "Alfred, Lord Tennyson, “Crossing the Bar” (“Sunset and evening star” dizesiyle başlar). Şair şiiri 1889'da, seksen yaşındayken yazdı; şiir aynı yıl Demeter and Other Poems (Londra: Macmillan, 1889) kitabında yayımlandı. Tennyson, şiirin bütün şiir kitaplarının sonuna konmasını istemiştir. Dört dizelik dört bentten oluşur. Çeviri İngilizce aslından yapılmış, bent ve dize düzeni korunmuş, ölçü ve uyak korunmamıştır. Tennyson 1892'de öldüğü için metin telifsizdir. Sitede şairin ilk şiiridir.",
+   "ipucu": "Şiir ölümü bir korku olarak değil, sakin bir yolculuk olarak anlatır; liman ağzındaki kum seddini geçip açık denize çıkan bir gemi gibi. Bu yüzden ağıt gibi okuma. İlk ve üçüncü bentler kısa sözcüklerle, ünlemlerle açılır: “Gün batımı, akşam yıldızı” ile “Alacakaranlık, akşam çanı” birbirinin yankısıdır; ikisini de görüntüyü gözünün önüne getirerek, yavaş ve aydınlık söyle. İkinci bent tek ve uzun bir dalga gibidir; nefesini önceden al ve bendi durmadan, uyuyan bir gelgitin ağır hareketiyle akıt. Son bentte ses en dingin hâline gelir; “Kılavuzumu yüz yüze görmeyi umuyorum” dizesi şiirin umududur, onu içten ama abartısız söyle. Son dizeden sonra hemen kıpırdama; sessizliği birkaç saniye tut.",
+   "sozluk": "sığlık = (burada) liman ya da ırmak ağzındaki kum seddi; gemilerin açık denize çıkarken aştığı sığ engel\nkılavuz = gemiyi limandan çıkaran ya da yöneten yol gösterici",
+   "metin": "Gün batımı, akşam yıldızı,\nVe bana açık bir çağrı!\nSığlıkta hiç inilti olmasın\nBen denize açılırken,\n\nÖyle bir gelgit olsun ki akarken uyuyor gibi,\nSese ve köpüğe sığmayacak kadar dolu,\nSınırsız derinden gelmiş olan\nYeniden evine dönerken.\n\nAlacakaranlık, akşam çanı,\nVe ardından karanlık!\nHiç veda hüznü olmasın\nBen gemiye binerken;\n\nÇünkü Zamanın ve Mekânın sınırlarından\nSu beni uzaklara götürse de\nKılavuzumu yüz yüze görmeyi umuyorum\nSığlığı aştığımda.",
+   "_yazar_olum": 1892
+  },
+  {
+   "ad": "Ay Karanlık",
+   "sair": "Ahmed Arif",
+   "yil": "Hasretinden Prangalar Eskittim (1968)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Orta",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Oyunculuk seçmesi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Ahmed Arif, “Ay Karanlık”. Şairin tek şiir kitabı Hasretinden Prangalar Eskittim'de (Bilgi Yayınevi, 1968) yer alır; Habertürk'teki kitap tanıtım yazısında şiir, kitaptaki şiirler arasında anılır. Kitabın yılı Kültür ve Turizm Bakanlığı'nın şair sayfasından doğrulanmıştır. Şiir, sevgiliye seslenen bir aşk şiiridir; “Ay karanlık” sözü bentlerin sonunda nakarat gibi döner. Ahmed Arif 1991'de öldüğü için şiir telifli; metinden alıntı yapılmamıştır. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Şiir bir sevgiliye, özellikle de onun gözlerine yapılmış bir yakarıştır; ama yumuşak bir aşk şiiri değil, özlemle öfkenin, arzuyla yalnızlığın iç içe geçtiği yakıcı bir sesleniştir. Mavi gözler, rüzgâr, ateş ve aysız gece gibi imgeleri birer resim olarak değil, konuşanın bedeninde hissettiği şeyler olarak söyle. Konuşanı çevreleyen düşmanca, iki yüzlü insanlardan söz edilen yerlerde sesin sertleşsin, sevgiliye dönüldüğünde yeniden yumuşasın. Nakarat gibi dönen “Ay karanlık” sözü her seferinde aynı söylenmemeli: İlk geçtiğinde bir tespit, ortada bir yakınma, sonda ise neredeyse bir çaresizlik olsun. Şiirin sonundaki son ricadan sonra nakaratı alçak sesle ve yavaşlatarak bitir. Ahmed Arif'in dili türküye yakındır; kelimeleri kendi baskından kontrol et, ağız taklidine kaçmadan ünlüleri açık söyle.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1991
+  },
+  {
+   "ad": "Seviyorum Seni",
+   "sair": "Nâzım Hikmet Ran",
+   "yil": "Bütün Şiirleri (Yapı Kredi Yayınları)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Serbest",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Nâzım Hikmet, “Seviyorum Seni”. Şiir, şairin bütün şiirlerini toplayan Yapı Kredi Yayınları baskısındaki Bütün Şiirleri cildinde yer alır. Randy Blasing ve Mutlu Konuk'un İngilizce çevirisi “Loving You” adıyla The American Poetry Review'un 31. cilt 1. sayısında yayımlanmıştır. Üç bentlik serbest ölçülü kısa bir şiirdir; her bent aynı benzetme kalıbıyla açılır ve son dize tek başına durur. Nâzım Hikmet 1963'te öldüğü için şiir telifli; metinden alıntı yapılmamıştır. Sitede şairin başka şiirleri de vardır.",
+   "ipucu": "Bu şiirde aşk büyük sözlerle değil, gündelik bedensel duyumlarla anlatılır: sade bir yiyecek, ateşli bir gecede duyulan susuzluk, özenle açılan bir paket, deniz üstünde ilk uçuş, İstanbul'a inen akşam. Her benzetmeyi bir anı gibi, o anı yeniden yaşıyormuş gibi söyle; sesin süsten arınmış, sıcak ve yakın olsun. Her bent aynı kalıpla açıldığı için açılışları aynı tonda okursan şiir tekdüzeleşir; ilkini sakin, ikincisini daha heyecanlı, üçüncüsünü özlemle dolu söyle. İstanbul'un akşamına dair imgede şairin uzaktan duyduğu hasreti hissettir. Son dize tek başına durur ve bütün şiiri yaşıyor olmanın sevincine bağlar; ondan önce kısa bir es ver ve son dizeyi gülümseyerek, alçak ama dolu bir sesle bitir.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1963
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "satranç",
+   "h": "sat·ranç",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Sanskritçe catur-aṅga “dört bölüklü (ordu)”",
+   "aile": "",
+   "a": "İki kişiyle, 64 kareli bir tahta üzerinde, şah, vezir, kale, fil, at ve piyonlarla oynanan strateji oyunu.",
+   "o": "Sanskritçe catur-aṅga “dört bölüklü ordu” sözünden Orta Farsça çatrang, oradan Arapça şaṭranc biçimiyle Türkçeye geçmiştir.",
+   "zincir": [
+    [
+     "Sanskritçe",
+     "catur-aṅga “dört bölüklü (ordu)”"
+    ],
+    [
+     "Orta Farsça",
+     "çatrang “satranç oyunu”"
+    ],
+    [
+     "Arapça",
+     "şaṭranc"
+    ],
+    [
+     "Türkçe",
+     "satranç"
+    ]
+   ],
+   "hikaye": "<p><strong>Satranç</strong> masa başında oynanan sessiz bir oyun gibi görünür ama adı bir savaş meydanından gelir. TDV İslâm Ansiklopedisi'ne göre kelimenin en güçlü açıklaması Sanskritçe <em>catur-aṅga</em> “dört unsur, dört bölük” sözüdür. Eski Hint ordusu dört bölükten oluşurdu: filler, atlılar, savaş arabaları ve yaya askerler.</p><p>Oyun Hindistan'dan İran'a geçtiğinde adı Orta Farsçada <em>çatrang</em> oldu. Arapçada p ve ç sesleri olmadığı için kelime <em>şaṭranc</em> biçimine büründü ve Türkçeye bu yolla ulaştı. Tahtadaki taşlar da hâlâ o eski orduyu hatırlatır: <em>fil</em> gerçekten bir fildir, <em>at</em> atlı askerdir, <em>piyon</em> ise Latince “yaya” anlamındaki bir kökten gelen yaya askerdir.</p><p>Aynı ansiklopedi Farsça “altı renk” ya da “sekiz renk” anlamına gelen sözlerle yapılmış başka açıklamalar da bulunduğunu not eder; ama en çok kabul gören görüş Sanskritçe kökendir. Yani bir dahaki sefere tahtayı kurarken aslında küçük bir Hint ordusunu dizdiğini düşünebilirsin.</p>",
+   "d": "Akşamları dedemle satranç oynarız. Mecazen: Bu toplantı tam bir satranç oyunuydu. Türevleri: satranççı, satranç tahtası.",
+   "yanlis": "“Santranç” ya da “satranş” yanlıştır; doğrusu satranç.",
+   "akraba": [
+    "şah mat",
+    "fil (satranç taşı)",
+    "satranççı"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Satranç” maddesi (Sanskritçe catur anga → Farsça çet-reng → Arapça şatranc; diğer açıklamalar); Nişanyan Sözlük, “satranç” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "şah mat",
+   "h": "şah mat",
+   "t": "deyim",
+   "koken_dil": "Farsça",
+   "tema": "Halk dili ve argo",
+   "kok": "Farsça šāh “kral”",
+   "aile": "šāh",
+   "a": "Satrançta şahın kaçacak yeri kalmadan alınması, oyunun bitişi; mecazen birinin karşı konulamaz biçimde yenilgiye uğratılması.",
+   "o": "Farsça ve Arapçada kullanılan şāh māt sözünden gelir; şāh “kral” demektir, māt ise “öldü” ya da “şaşkın, çaresiz kaldı” diye yorumlanır.",
+   "zincir": [
+    [
+     "Farsça",
+     "šāh “kral”"
+    ],
+    [
+     "Farsça / Arapça",
+     "şāh māt “şah öldü / şah çaresiz kaldı”"
+    ],
+    [
+     "Türkçe",
+     "şah mat “oyun bitti, yenildin”"
+    ]
+   ],
+   "hikaye": "<p>Satranç oyununda rakibine <strong>şah mat</strong> dediğinde, bin yılı aşkın bir sözü tekrarlıyorsun. Farsça <em>šāh</em> “kral” demektir ve satrancın en önemli taşının adıdır. TDV İslâm Ansiklopedisi deyimi <em>şâh mâte</em> “şah öldü” diye açıklar.</p><p>Ancak burada ilginç bir ayrıntı var: Satrançta şah hiçbir zaman tahtadan alınmaz, yani aslında “ölmez”. Bu yüzden bazı etimologlar Farsçadaki <em>māt</em> sözünün “şaşkın, çaresiz, ne yapacağını bilmez” anlamına dikkat çeker ve deyimi “şah çaresiz kaldı” diye okur. İki yorum da aynı sahneyi anlatır: Kralın kıpırdayacak yeri kalmamıştır.</p><p>Deyim oyunla birlikte Avrupa'ya da gitti. İngilizcedeki <em>checkmate</em> da İslâm Ansiklopedisi'nin belirttiği gibi bu sözden gelir. Üstelik aynı <em>šāh</em> kelimesi, aşağıda göreceğin gibi, bankada kullandığımız <em>çek</em> kelimesinin de uzak atasıdır.</p><p>Türkçede deyim satranç tahtasının dışına da taşmıştır: Bir tartışmada karşı tarafı susturan kesin bir kanıt için de “şah mat etti” denir.</p>",
+   "d": "Üç hamlede şah mat etti. Mecazen: Yeni kanıtla avukat karşı tarafı şah mat etti. “Şah” yalnız da kullanılır: “Şah çekmek.”",
+   "yanlis": "",
+   "akraba": [
+    "şah",
+    "şahane",
+    "çek",
+    "satranç"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Satranç” maddesi (şâh mâte “şah öldü”, İngilizce checkmate); Etymonline, “check” ve “shah” maddeleri (Farsça shah “kral”).",
+   "video": ""
+  },
+  {
+   "k": "çek",
+   "h": "çek",
+   "t": "isim",
+   "koken_dil": "İngilizce",
+   "tema": "Meslek ve iş",
+   "kok": "Farsça šāh “kral” (satranç yoluyla)",
+   "aile": "šāh",
+   "a": "Bir bankaya, hesap sahibinin yazdığı tutarın ödenmesi için verilen yazılı emir; banka çeki.",
+   "o": "Fransızca chèque yoluyla İngilizce cheque/check sözünden gelir; bu kelime satrançtaki “şah” uyarısından doğmuş, “kontrol, denetim” anlamı üzerinden banka belgesinin adı olmuştur.",
+   "zincir": [
+    [
+     "Farsça",
+     "šāh “kral, satrançta şah”"
+    ],
+    [
+     "Ortaçağ Latincesi",
+     "scaccus “satranç taşı”"
+    ],
+    [
+     "Eski Fransızca",
+     "eschec “satranç; şah”"
+    ],
+    [
+     "İngilizce (14. yy)",
+     "check “şah çekmek, durdurmak”"
+    ],
+    [
+     "İngilizce (1798)",
+     "check / cheque “bankaya ödeme emri”"
+    ],
+    [
+     "Fransızca → Türkçe",
+     "chèque → çek"
+    ]
+   ],
+   "hikaye": "<p>Cüzdanındaki <strong>çek</strong> yaprağı ile satranç tahtası arasında bir akrabalık olduğunu tahmin eder miydin? Etymonline'a göre İngilizce <em>check</em> kelimesi 14. yüzyılda satrançta “şahı tehdit etmek” anlamında kullanılıyordu. Bu söz Eski Fransızca <em>eschec</em>, Ortaçağ Latincesi <em>scaccus</em> yoluyla Arapça ve Farsça <em>şāh</em> “kral” kelimesine dayanır.</p><p>Şaha “şah!” demek, onun hareketini durdurmak demekti. Kelime zamanla “durdurmak, denetlemek, kontrol etmek” anlamını kazandı. Sahteciliği önlemek için koçanıyla karşılaştırılan banka belgesi de 18. yüzyılın sonunda bu adı aldı. Etymonline, bu gelişmede “hazine” anlamındaki <em>exchequer</em> kelimesinin etkisi olabileceğini de not eder; o kelime de satranç tahtası anlamındaki Eski Fransızca <em>eschequier</em> sözünden gelir.</p><p>Türkçeye Fransızca <em>chèque</em> yoluyla gelen kelime, bugün ödeme belgesinin adıdır. Yani bir çek imzaladığında, farkında olmadan Pers kralına küçük bir selam gönderiyorsun.</p><p>Türkçede kelime “açık çek vermek” deyimiyle mecazen “sınırsız yetki, koşulsuz güvence” anlamı da kazanmıştır.</p>",
+   "d": "Kiranın ilk taksitini çekle ödedi. Türevleri ve kalıplar: çek defteri, karşılıksız çek, açık çek. Mecazen: “Bu işe açık çek veremem.”",
+   "yanlis": "Bankadaki “çek” ile “çekmek” fiili farklı kelimelerdir; aynı kökten değildir.",
+   "akraba": [
+    "şah mat",
+    "şah",
+    "çek defteri"
+   ],
+   "kaynak": "Etymonline, “check” maddesi (satranç anlamı 14. yy; Eski Fransızca eschequier, eschec; Ortaçağ Latincesi scaccus; Arapça ve Farsça shah; banka anlamı 1798, exchequer etkisi); Nişanyan Sözlük, “çek” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "banka",
+   "h": "ban·ka",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "İtalyanca banca “sıra, tezgâh”",
+   "aile": "banca",
+   "a": "Para yatırma, saklama, kredi verme ve ödeme gibi para işlemlerini yapan kuruluş.",
+   "o": "İtalyanca banca “oturulan sıra, tezgâh” kelimesinden gelir; Ortaçağ İtalya'sında sarrafların para alışverişini sokakta kurdukları tezgâhlarda yapmasından bu anlamı almıştır.",
+   "zincir": [
+    [
+     "Germence (Langobardca)",
+     "*bank “sıra, sedir”"
+    ],
+    [
+     "İtalyanca",
+     "banca “sıra, tezgâh; sarraf tezgâhı”"
+    ],
+    [
+     "İtalyanca",
+     "banca “para kuruluşu”"
+    ],
+    [
+     "Türkçe",
+     "banka"
+    ]
+   ],
+   "hikaye": "<p>Bugün <strong>banka</strong> deyince cam kapılı, güvenlikli binalar aklına gelir. Oysa kelimenin ilk anlamı çok daha mütevazıdır: bir tahta sıra. İtalyanca <em>banca</em> “oturulan sıra, tezgâh” demekti ve İtalyancaya Germen dillerinden geçmişti.</p><p>Ortaçağ'da Floransa, Venedik ve Cenova gibi ticaret şehirlerinde sarraflar paralarını meydanlarda kurdukları tezgâhların üstünde değiştirir, borç verir, hesap tutardı. Zamanla tezgâhın adı, o tezgâhın başında yapılan işe ve sonra bu işi yapan kuruluşa geçti.</p><p>Bu tezgâhın bir de üzücü hikâyesi var. İngilizcedeki <em>bankrupt</em> “iflas etmiş” kelimesi İtalyanca <em>banca rotta</em> “kırık tezgâh” sözünden gelir; borcunu ödeyemeyen sarrafın tezgâhının kırıldığı anlatılır. Türkçedeki park <em>bankı</em> ile para <em>bankası</em> da aslında aynı tahta sıranın iki torunudur.</p><p>Türkçede kelime bugün hem para kuruluşunun adıdır hem de kan bankası, veri bankası gibi kalıplarda “bir şeyin toplanıp saklandığı yer” anlamında kullanılır.</p>",
+   "d": "Maaşı her ay bankaya yatıyor. Türevleri: bankacı, bankacılık, bankamatik. Mecazen: kan bankası, veri bankası.",
+   "yanlis": "",
+   "akraba": [
+    "bank (oturulan sıra)",
+    "banko",
+    "bankacı",
+    "banker"
+   ],
+   "kaynak": "Nişanyan Sözlük, “banka” maddesi (İtalyanca banca “sıra, tezgâh”); Etymonline, “bank (n.1)” ve “bankrupt” maddeleri (İtalyanca banca “tezgâh”, banca rotta “kırık tezgâh”).",
+   "video": ""
+  },
+  {
+   "k": "iflas",
+   "h": "if·las",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "Arapça f-l-s, fels “bakır para”",
+   "aile": "√fls",
+   "a": "Borçlarını ödeyemez duruma gelme; hukukta borçlunun ödeme gücünü yitirdiğinin mahkemece karara bağlanması. Mecazen tam bir başarısızlık.",
+   "o": "Arapça iflās kelimesinden gelir; kelime fels “küçük bakır para, mangır” kökünden türemiştir ve “altını gümüşü bitip yalnız bozuk paraya kalmak” anlamını taşır.",
+   "zincir": [
+    [
+     "Arapça",
+     "fels “bakır para, mangır”"
+    ],
+    [
+     "Arapça",
+     "iflās “bozuk paraya kalmak, varlığı tükenmek”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "iflâs “borcunu ödeyememe”"
+    ],
+    [
+     "Türkçe",
+     "iflas"
+    ]
+   ],
+   "hikaye": "<p><strong>İflas</strong> kelimesi büyük şirketlerin, ağır mahkeme kararlarının dünyasına aittir. Ama kökü cebindeki en küçük paraya uzanır. TDV İslâm Ansiklopedisi'ne göre Arapça <em>fels</em>, altın ve gümüş dışındaki bakır, tunç gibi madenlerden basılan küçük para demektir.</p><p><em>İflās</em> ise kelimenin tam anlamıyla “fels'e kalmak” demektir: Altını gümüşü tükenmiş, elinde yalnızca bozukluk kalmış olmak. Türkçede “meteliğe kurşun atmak”, “beş parasız kalmak” derken kurduğumuz mantığın aynısıdır.</p><p>Aynı kökten gelen <em>müflis</em> de iflas etmiş kişi demektir. Ansiklopedi, fıkıh dilinde müflisin borçlarını ödeyemediği hâkim kararıyla belirlenen borçlu olduğunu belirtir. Yani gündelik dildeki “iflas ettim” sözü ile hukuktaki iflas aynı şey değildir: Hukukta iflas için mahkeme kararı gerekir. Kelimenin kendisi ise hep aynı küçük bakır paranın hikâyesini anlatır.</p><p>Kelime mecaz olarak da çok kullanılır: Bir planın, bir düşüncenin ya da bir yöntemin iflası, onun bütünüyle çöktüğünü anlatır.</p>",
+   "d": "Şirket ağır borçlar yüzünden iflas etti. Mecazen: Bu plan tam bir iflas oldu. Kalıplar: iflas etmek, iflas bayrağı çekmek, iflasın eşiğinde.",
+   "yanlis": "“İflaz” yanlıştır; doğrusu iflas.",
+   "akraba": [
+    "müflis",
+    "fels"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “İflâs” maddesi (fels “altın ve gümüş dışındaki madenlerden basılan küçük para”; iflâs “serveti tükenip bozukluğa muhtaç kalmak”; müflis); Nişanyan Sözlük, “iflas” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "müflis",
+   "h": "müf·lis",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "Arapça f-l-s, fels “bakır para”",
+   "aile": "√fls",
+   "a": "İflas etmiş, borçlarını ödeyemeyen (kimse); hukukta iflasına mahkemece karar verilmiş borçlu.",
+   "o": "Arapça muflis kelimesinden gelir; iflas ile aynı fels “bakır para” kökünden türemiş, “bozuk paraya kalmış kişi” demektir.",
+   "zincir": [
+    [
+     "Arapça",
+     "fels “bakır para”"
+    ],
+    [
+     "Arapça",
+     "muflis “iflas etmiş, bozuk paraya kalmış”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "müflis"
+    ],
+    [
+     "Türkçe",
+     "müflis “iflas etmiş”"
+    ]
+   ],
+   "hikaye": "<p><strong>Müflis</strong>, bugün daha çok hukuk metinlerinde ve eski romanlarda karşına çıkan bir kelime. Ama yapısı çok şeffaftır. Arapçada bir kökün başına <em>mu-</em> getirmek, çoğu zaman o işi yapan ya da o duruma düşen kişiyi anlatır. <em>Muflis</em> de <em>iflās</em> durumuna düşmüş kişidir.</p><p>İki kelimenin ortak kökü <em>fels</em>, TDV İslâm Ansiklopedisi'nin açıkladığı gibi altın ve gümüş dışındaki madenlerden basılan küçük paradır. Yani müflis, sözlük anlamıyla “elinde yalnız bakır mangırlar kalmış kişi”dir.</p><p>Ansiklopedi, fıkıh dilinde müflisin, borçlarını ödeyemediği hâkim tarafından karara bağlanmış borçlu olduğunu belirtir. Osmanlı ticaret hayatında bu kelime ağır bir damga gibiydi; bir tüccarın “müflis” sayılması, ona kredi açılmaması demekti. Bugün de Türk hukukunda “müflis” terimi, iflasına karar verilmiş borçlu için kullanılmaya devam eder.</p><p>Gündelik konuşmada ise kelime yerini çoğunlukla “iflas etmiş” sözüne bırakmıştır.</p>",
+   "d": "Mahkeme şirketin müflis olduğuna karar verdi. Eski bir romandan: Müflis tüccar alacaklılarından kaçıyordu. İsim olarak da kullanılır: müflisin alacaklıları.",
+   "yanlis": "“Müfliz” yanlıştır; doğrusu müflis.",
+   "akraba": [
+    "iflas",
+    "fels"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “İflâs” maddesi (fels; müflis “borçlarını ödeyemediği hâkim tarafından karara bağlanan borçlu”); Nişanyan Sözlük, “iflas” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "sigorta",
+   "h": "si·gor·ta",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Meslek ve iş",
+   "kok": "Latince securus “kaygısız, güvende”",
+   "aile": "",
+   "a": "Belli bir prim karşılığında, olası bir zararın güvence altına alınması; bu işi yapan kuruluş. Elektrik devresini aşırı akıma karşı koruyan parça.",
+   "o": "Venedikçe ve İtalyanca sicurtà “güvence, sigorta” kelimesinden gelir; bu söz Latince securitas “güvenlik” ve securus “kaygısız” sözlerine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "sē- “-sız” + cūra “kaygı” → securus “kaygısız”"
+    ],
+    [
+     "Latince",
+     "securitas “güvenlik”"
+    ],
+    [
+     "Venedikçe / İtalyanca",
+     "sicurtà “güvence, sigorta”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "sigorta"
+    ],
+    [
+     "Türkçe",
+     "sigorta"
+    ]
+   ],
+   "hikaye": "<p><strong>Sigorta</strong> poliçesi imzalarken aslında bir “kaygısızlık” satın alıyorsun. Kelime Osmanlı Türkçesine Venedikçe ya da İtalyanca <em>sicurtà</em> “güvence” sözünden geçmiştir. Bu söz Latince <em>securitas</em> “güvenlik” kelimesinden gelir; onun kökündeki <em>securus</em> ise <em>sē-</em> “-sız” ve <em>cūra</em> “kaygı, özen” parçalarından oluşur.</p><p>Kelimenin Akdeniz'den gelmesi tesadüf değildir. Deniz ticaretinde geminin ve yükün batma tehlikesine karşı güvence vermek, Ortaçağ İtalyan ticaret şehirlerinin geliştirdiği bir uygulamaydı. Venedik ve Cenova ile ticaret yapan Osmanlı limanlarında kelime bu yolla dolaşıma girdi.</p><p>Türkçede elektrik tesisatındaki küçük parçaya da sigorta deriz. O da devreyi aşırı akımdan koruyarak bir “güvence” işi görür. Aynı Latince kökün akrabalarını İngilizce <em>security</em> ve <em>sure</em>, Fransızca <em>sûr</em> kelimelerinde de görebilirsin.</p><p>“Sigortaları atmak” deyimi de bu elektrik anlamından doğmuştur: Aşırı yüklenen insan, tıpkı devre gibi, birden kesilir.</p>",
+   "d": "Arabasını kaza riskine karşı sigortalattı. Elektrikler gidince sigortayı kontrol et. Mecazen: “Sigortaları attı” (çok sinirlendi). Türevleri: sigortalı, sigortacı, sigortasız.",
+   "yanlis": "“Sigorto” ya da “sigurta” yanlıştır; doğrusu sigorta.",
+   "akraba": [
+    "sigortalı",
+    "sigortacı",
+    "sigortalamak"
+   ],
+   "kaynak": "Wiktionary (kaikki.org dökümü), Osmanlı Türkçesi “سیغورطه” maddesi (İtalyanca/Venedikçe sicurtà < Latince securitas < securus); Nişanyan Sözlük, “sigorta” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "mevsim",
+   "h": "mev·sim",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Doğa ve hayvanlar",
+   "kok": "Arapça w-s-m “damgalamak, işaretlemek”",
+   "aile": "√wsm",
+   "a": "Yılın iklim bakımından ayrıldığı dört bölümünden her biri; bir şeyin en çok görüldüğü ya da yapıldığı dönem.",
+   "o": "Arapça mawsim “işaretli zaman; panayır, hac dönemi” kelimesinden gelir; kelime “damgalamak, işaret koymak” anlamındaki w-s-m kökündendir ve İngilizcedeki monsoon kelimesinin de atasıdır.",
+   "zincir": [
+    [
+     "Arapça",
+     "w-s-m “damgalamak, işaretlemek”"
+    ],
+    [
+     "Arapça",
+     "mawsim “belirli zaman; panayır, hac mevsimi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "mevsim “yılın dönemi”"
+    ],
+    [
+     "Türkçe",
+     "mevsim"
+    ]
+   ],
+   "hikaye": "<p><strong>Mevsim</strong> deyince ilkbahar, yaz, sonbahar ve kış aklına gelir. Oysa Arapça <em>mawsim</em> ilk olarak gökyüzüyle değil takvimle ilgiliydi: “Damgalamak, işaret koymak” anlamındaki <em>w-s-m</em> kökünden türemiş, “belirlenmiş, işaretlenmiş zaman” demekti. Bu söz özellikle belli zamanlarda kurulan panayırlar ve hac dönemi için kullanılırdı.</p><p>Kelimenin en şaşırtıcı yolculuğu Hint Okyanusu'nda gerçekleşti. Arap denizcileri, yönü yılın belli dönemlerinde değişen rüzgârlara da <em>mawsim</em> diyordu; çünkü gemilerin ne zaman yola çıkacağını bu “mevsim” belirliyordu. Portekizli denizciler kelimeyi <em>monção</em> diye aldılar, oradan da İngilizceye <em>monsoon</em> olarak geçti.</p><p>Yani Hindistan'ın ünlü muson yağmurları ile senin “yaz mevsimi” dediğin şey aynı kelimenin iki ucudur. Muson, aslında “mevsim rüzgârı”dır.</p><p>Türkçede mevsim, “incir mevsimi”, “düğün mevsimi” gibi kalıplarda o eski “belirli bir işin zamanı” anlamını hâlâ korur.</p>",
+   "d": "En sevdiğim mevsim sonbahar. Mecazen: incir mevsimi, düğün mevsimi, tatil mevsimi. Türevleri: mevsimlik, mevsimsel, mevsimsiz.",
+   "yanlis": "",
+   "akraba": [
+    "mevsimlik",
+    "mevsimsel",
+    "muson"
+   ],
+   "kaynak": "Etymonline, “monsoon” maddesi (Portekizce monção < Arapça mawsim “mevsim”); Nişanyan Sözlük, “mevsim” maddesi (Arapça mawsim, wasm “damgalama”).",
+   "video": ""
+  },
+  {
+   "k": "cebir",
+   "h": "ce·bir",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "Arapça c-b-r “kırığı sarmak, düzeltmek; zorlamak”",
+   "aile": "√cbr",
+   "a": "1. Matematikte bilinmeyenleri harf ve simgelerle gösterip denklemlerle çözen dal. 2. Zor, zorlama: cebir kullanmak.",
+   "o": "Arapça cabr “kırığı sarma, eksiği tamamlama; zorlama” kelimesinden gelir; matematik anlamı Hârizmî'nin 9. yüzyılda yazdığı el-cebr ve'l-mukābele kitabının adından doğmuştur.",
+   "zincir": [
+    [
+     "Arapça",
+     "c-b-r “kırık kemiği sarmak, onarmak; zorlamak”"
+    ],
+    [
+     "Arapça (9. yy, Hârizmî)",
+     "el-cebr ve'l-mukābele “tamamlama ve dengeleme (hesabı)”"
+    ],
+    [
+     "Ortaçağ Latincesi",
+     "algebra"
+    ],
+    [
+     "Osmanlı Türkçesi → Türkçe",
+     "cebir “zor; matematik dalı”"
+    ]
+   ],
+   "hikaye": "<p>Okulda <strong>cebir</strong> dersine girerken bir kemikçiyle aynı kelimeyi paylaştığını bilir miydin? Etymonline'a göre Arapça <em>cabr</em> “kırık parçaları birleştirme” demektir ve “birleştirmek, sağlamlaştırmak” anlamındaki köke dayanır.</p><p>9. yüzyılda Bağdat'ta çalışan matematikçi Muhammed bin Musa el-Hârizmî, denklemleri çözmek için kullandığı yöntemleri bir kitapta topladı. Kitabın adı, eksi terimleri karşı tarafa taşıyıp denklemi “tamamlama” anlamındaki <em>el-cebr</em> ile “dengeleme” anlamındaki <em>el-mukābele</em> sözlerini içeriyordu. Kitap 12. yüzyılda Latinceye çevrildi ve <em>algebra</em> kelimesi Avrupa'ya yayıldı. Etymonline, kelimenin 15. ve 16. yüzyıl İngilizcesinde ve Ortaçağ Latincesinde “kırıkçılık, kemik sarma” anlamında da kullanıldığını not eder.</p><p>Türkçede bir şaşırtıcı ayrıntı daha var: “Cebir kullanmak” (zor kullanmak) ile matematikteki cebir aynı kelimedir. <em>Mecbur</em> ve <em>cebren</em> de bu kökten gelir.</p><p>Bütün bu kelimelerdeki ortak düşünce aynıdır: Bir şeyi dışarıdan bir kuvvetle yerine oturtmak.</p>",
+   "d": "Bu dönem cebir dersinde ikinci dereceden denklemleri işliyoruz. Hukuk dilinde: Cebir ve şiddet kullanılarak işlenen suç. Türevleri: cebirsel, cebren, cebrî.",
+   "yanlis": "",
+   "akraba": [
+    "cebren",
+    "cebrî",
+    "mecbur",
+    "icbar",
+    "cebirsel"
+   ],
+   "kaynak": "Etymonline, “algebra” maddesi (Arapça al-jabr “kırık parçaların birleşmesi”, jabara “birleştirmek, sağlamlaştırmak”; Hârizmî'nin kitabı; 15–16. yy “kemik sarma” anlamı); Nişanyan Sözlük, “cebir” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "algoritma",
+   "h": "al·go·rit·ma",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "Hârizmî (el-Ḫwārizmī) adı",
+   "aile": "",
+   "a": "Bir sorunu çözmek ya da bir işi yapmak için izlenen, sonlu ve belirli adımlar dizisi; özellikle bilgisayar programlarının dayandığı yöntem.",
+   "o": "Fransızca algorithme yoluyla Ortaçağ Latincesi algorismus sözünden gelir; bu söz 9. yüzyıl matematikçisi el-Hârizmî'nin adının bozulmuş bir Latince biçimidir.",
+   "zincir": [
+    [
+     "Arapça (9. yy)",
+     "el-Ḫwārizmī “Harezmli” (matematikçinin lakabı)"
+    ],
+    [
+     "Ortaçağ Latincesi",
+     "algorismus “Arap rakamlarıyla hesap”"
+    ],
+    [
+     "Eski Fransızca (13. yy)",
+     "algorisme"
+    ],
+    [
+     "Fransızca",
+     "algorithme"
+    ],
+    [
+     "Türkçe",
+     "algoritma"
+    ]
+   ],
+   "hikaye": "<p>Telefonundaki uygulamaların sana ne göstereceğine karar veren <strong>algoritma</strong>, adını bir insandan alır. 9. yüzyılda Bağdat'ta çalışan Muhammed bin Musa el-Hârizmî, adını Orta Asya'daki Harezm bölgesinden alan bir matematikçiydi. Onun hesap üzerine yazdıkları Latinceye çevrildiğinde Avrupa, Hint-Arap rakamlarıyla ve onluk sistemle tanıştı.</p><p>Etymonline'a göre Latince çevirilerde <em>el-Hârizmî</em> adı <em>algorismus</em> diye bozuldu ve bu söz önce “Arap rakamlarıyla hesap yapma yöntemi” anlamına geldi. Eski Fransızcada <em>algorisme</em> oldu. Sonradan Yunanca <em>arithmos</em> “sayı” kelimesine yanlışlıkla benzetilince araya bir <em>-th-</em> girdi ve bugünkü <em>algorithme</em> biçimi doğdu.</p><p>Kelimenin anlamı zamanla “herhangi bir hesaplama yöntemi”ne genişledi ve 20. yüzyılın ortasından itibaren bilgisayarla özdeşleşti. Bir bakıma her algoritma, bin iki yüz yıl önce yaşamış bir matematikçiye yazılmış küçük bir ithaftır.</p><p>Türkçeye Fransızcadan geçen kelime, bugün gündelik konuşmanın bile parçası olmuştur.</p>",
+   "d": "Arama motoru sonuçları bir algoritmaya göre sıralar. Kalıplar: sıralama algoritması, algoritma kurmak. Türevi: algoritmik.",
+   "yanlis": "“Algoritim” ya da “algorithma” yanlıştır; doğrusu algoritma.",
+   "akraba": [
+    "algoritmik",
+    "cebir"
+   ],
+   "kaynak": "Etymonline, “algorithm” ve “algebra” maddeleri (Ortaçağ Latincesi algorismus < al-Khwarizmi; Eski Fransızca algorisme; Yunanca arithmos ile karıştırılma; 20. yy ortasından bilgisayar anlamı).",
+   "video": ""
+  },
+  {
+   "k": "kiremit",
+   "h": "ki·re·mit",
+   "t": "isim",
+   "koken_dil": "Yunanca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Yunanca kéramos “çömlekçi kili, toprak kap”",
+   "aile": "kéramos",
+   "a": "Pişmiş topraktan yapılan, çatı örtüsü olarak kullanılan yassı ya da oluklu levha.",
+   "o": "Ortaçağ Yunancası keramídi(on) “kiremit” kelimesinden gelir; bu söz kéramos “çömlekçi kili, pişmiş toprak” kelimesinin küçültme biçimidir ve seramik ile aynı köktendir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "kéramos “çömlekçi kili; toprak kap”"
+    ],
+    [
+     "Eski Yunanca",
+     "keramís, keramídion “küçük pişmiş toprak parça, kiremit”"
+    ],
+    [
+     "Ortaçağ Yunancası",
+     "keramídi “kiremit”"
+    ],
+    [
+     "Türkçe",
+     "kiremit"
+    ]
+   ],
+   "hikaye": "<p>Evlerin üstünü kaplayan kırmızı <strong>kiremit</strong>, mutfaktaki seramik kâseyle kardeştir. Kelime Ortaçağ Yunancası <em>keramídi</em> sözünden Türkçeye geçmiştir. Bu söz, Eski Yunanca <em>kéramos</em> “çömlekçi kili, pişmiş toprak kap” kelimesinden türemiş bir küçültme biçimidir; yani kelime anlamıyla “küçük pişmiş toprak parçası” demektir.</p><p>Aynı <em>kéramos</em> kökünden Yunanca <em>keramikós</em> “çömlekçiliğe ait” sıfatı da türemiştir. Bu sıfat Fransızcaya <em>céramique</em> olarak geçti ve Türkçeye <em>seramik</em> diye geldi. Kiremit halk ağzında yüzyıllar önce yerleşirken seramik çok daha yeni bir alıntıdır; bu yüzden iki kelime birbirine benzemez.</p><p>Atina'nın antik çömlekçiler mahallesinin adı da <em>Kerameikos</em> idi. Yani bir çatıya baktığında, Antik Yunan çömlekçilerinin tezgâhından kalma bir kelimeyi görüyorsun.</p><p>Kiremidin bugün de pişmiş topraktan yapılması, kelimenin kökündeki çömlekçi kilinin hâlâ yerinde durduğunu gösterir.</p>",
+   "d": "Fırtına çatıdaki kiremitleri uçurdu. Kalıplar: kiremit rengi, kiremit çatı, kiremitte balık (kiremit üzerinde pişirilen yemek).",
+   "yanlis": "“Keremit” ya da “kiremid” yanlıştır; doğrusu kiremit.",
+   "akraba": [
+    "seramik",
+    "kiremitçi"
+   ],
+   "kaynak": "Nişanyan Sözlük, “kiremit” maddesi (Ortaçağ Yunancası keramídi(on) < Eski Yunanca kéramos “çömlekçi kili”); Etymonline, “ceramic” maddesi (Yunanca keramos “çömlekçi kili”, keramikos).",
+   "video": ""
+  }
+ ]
+}

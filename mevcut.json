@@ -824,6 +824,14 @@
   {
    "slug": "turk-tiratlari-sinav-icin-oneriler",
    "baslik": "Türk Tiratları: Yerli Oyunlardan 22 Sınav Önerisi"
+  },
+  {
+   "slug": "absurt-tiyatro-nedir",
+   "baslik": "Absürt Tiyatro Nedir? Özellikleri, Oyunları ve Oyunculuğu"
+  },
+  {
+   "slug": "sunumda-goz-temasi-nasil-kurulur",
+   "baslik": "Sunumda Göz Teması Nasıl Kurulur? 7 Pratik Yöntem"
   }
  ],
  "tiratlar": [
@@ -871,9 +879,11 @@
   "Don Juan | Don Juan | Molière",
   "Doña Rosita la Soltera (Rosita) | Rosita | Federico García Lorca",
   "Elektra (Sophokles) | Elektra | Sophokles",
+  "Equus (Dysart) | Martin Dysart | Peter Shaffer",
   "Eski Fotoğraflar (Erkek) | Erkek | Dinçer Sümer",
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
   "Eşeğin Gölgesi (Mansur) | Mansur | Haldun Taner",
+  "Fadik Kız (Fadik) | Fadik | Orhan Asena",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
@@ -920,10 +930,12 @@
   "IV. Henry, 1. Bölüm (Falstaff) | Falstaff | William Shakespeare",
   "IV. Henry, 1. Bölüm (Hotspur) | Hotspur (Henry Percy) | William Shakespeare",
   "IV. Henry, 1. Bölüm (Prens Hal) | Prens Hal (Henry, Galler Prensi) | William Shakespeare",
+  "IV. Henry, 2. Bölüm (Kral Henry) | Kral Henry (IV. Henry) | William Shakespeare",
   "IV. Henry, 2. Bölüm (Lady Percy) | Lady Percy | William Shakespeare",
   "Iphigénie (Klytaimnestra) | Klytaimnestra (Clytemnestre) | Jean Racine",
   "Jan Dark | Jeanne d'Arc | George Bernard Shaw",
   "Julius Caesar (Brutus) | Brutus | William Shakespeare",
+  "Julius Caesar (Calpurnia) | Calpurnia | William Shakespeare",
   "Julius Caesar (Cassius) | Cassius | William Shakespeare",
   "Julius Caesar (Portia) | Portia | William Shakespeare",
   "Julius Caesar | W. Shakespeare",
@@ -1072,6 +1084,7 @@
   "Anneme Mektup (Письмо матери) | Sergey Yesenin",
   "Anıt (Я памятник себе воздвиг нерукотворный…) | Aleksandr Puşkin",
   "Atlının Şarkısı | Federico García Lorca",
+  "Ay Karanlık | Ahmed Arif",
   "Ay Romansı, Ay (Romance de la luna, luna) | Federico García Lorca",
   "Ayrılış | Orhan Veli Kanık",
   "Aysel Git Başımdan | Attilâ İlhan",
@@ -1171,6 +1184,7 @@
   "Merdiven | Ahmet Haşim",
   "Mona Roza | Sezai Karakoç",
   "Mutlu Aşk Yoktur | Louis Aragon",
+  "Nasıl mı Seviyorum Seni? (Sonnets from the Portuguese 43) | Elizabeth Barrett Browning",
   "Ne Hayıflanıyorum, Ne Çağırıyorum, Ne Ağlıyorum (Не жалею, не зову, не плачу…) | Sergey Yesenin",
   "Ne İçindeyim Zamanın | Ahmet Hamdi Tanpınar",
   "Nergisler | William Wordsworth",
@@ -1196,6 +1210,7 @@
   "Sarhoş Olun | Charles Baudelaire",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sevgi Duvarı | Can Yücel",
+  "Seviyorum Seni | Nâzım Hikmet Ran",
   "Seçilmemiş Yol (The Road Not Taken) | Robert Frost",
   "Sisler Bulvarı | Attilâ İlhan",
   "Sizi Sevdim | Aleksandr Puşkin",
@@ -1217,6 +1232,7 @@
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Söz Ola Kese Savaşı | Yunus Emre",
   "Süleymaniye'de Bayram Sabahı | Yahya Kemal Beyatlı",
+  "Sığlığı Aşarken (Crossing the Bar) | Alfred Tennyson",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
@@ -1297,6 +1313,7 @@
   "aktör",
   "alabanda",
   "alarm",
+  "algoritma",
   "alkol",
   "alkış",
   "allame",
@@ -1325,6 +1342,7 @@
   "balkon",
   "balo",
   "banal",
+  "banka",
   "barbar",
   "barbunya",
   "baskül",
@@ -1358,6 +1376,7 @@
   "börtü böcek",
   "bülten",
   "cami",
+  "cebir",
   "cehennem",
   "cimcime",
   "cuma",
@@ -1524,6 +1543,7 @@
   "hülya",
   "hısım",
   "ifade",
+  "iflas",
   "ihtimal",
   "ihtiyar",
   "iktidar",
@@ -1603,6 +1623,7 @@
   "kibrit",
   "kilise",
   "kiraz",
+  "kiremit",
   "kirpik",
   "kitabe",
   "kitap",
@@ -1735,6 +1756,7 @@
   "mest",
   "methiye",
   "metres",
+  "mevsim",
   "meyhane",
   "meymenet",
   "meze",
@@ -1770,6 +1792,7 @@
   "mücrim",
   "müddet",
   "müderris",
+  "müflis",
   "mühlet",
   "mükemmeliyetçi",
   "mülteci",
@@ -1902,6 +1925,7 @@
   "sandviç",
   "saniye",
   "sarhoş",
+  "satranç",
   "saye",
   "selam",
   "sempati",
@@ -1917,6 +1941,7 @@
   "sevecen",
   "seyahat",
   "seyran",
+  "sigorta",
   "silüet",
   "simit",
   "sirk",
@@ -2057,6 +2082,7 @@
   "çarşamba",
   "çarşı",
   "çay",
+  "çek",
   "çeyrek",
   "çikolata",
   "çil yavrusu gibi dağılmak",
@@ -2081,6 +2107,7 @@
   "ıskarta",
   "ıspanak",
   "ıstırap",
+  "şah mat",
   "şahit",
   "şair",
   "şampanya",
@@ -2155,10 +2182,12 @@
   "dona-rosita-la-soltera-rosita",
   "dugun-sarkisi-kadin",
   "elektra-sophokles",
+  "equus-dysart-martin-dysart",
   "esegin-golgesi-mansur",
   "eski-fotograflar-erkek",
   "eski-fotograflar-kadin",
   "evlenme-agafya-tihonovna",
+  "fadik-kiz-fadik",
   "faust",
   "fehim-pasa-konagi-rasim-baba",
   "ferhad-ile-sirin-ferhad",
@@ -2215,12 +2244,14 @@
   "iv-henry-1-bolum-falstaff",
   "iv-henry-1-bolum-hotspur-hotspur-henry-percy",
   "iv-henry-1-bolum-prens-hal-prens-hal-henry-galler-prensi",
+  "iv-henry-2-bolum-kral-henry-kral-henry-iv-henry",
   "iv-henry-2-bolum-lady-percy",
   "iv-murat-sultan-murat",
   "ivanov-nikolay-alekseyevic-ivanov",
   "jan-dark-jeanne-d-arc",
   "julius-caesar-antonius",
   "julius-caesar-brutus",
+  "julius-caesar-calpurnia",
   "julius-caesar-cassius",
   "julius-caesar-portia",
   "kadin-oyunlari-ulrike",
@@ -4166,6 +4197,44 @@
     "gurur",
     "mağrur"
    ]
+  },
+  "šāh": {
+   "kok": "Farsça šāh “kral”",
+   "kelimeler": [
+    "şah mat",
+    "çek"
+   ]
+  },
+  "banca": {
+   "kok": "İtalyanca banca “sıra, tezgâh”",
+   "kelimeler": [
+    "banka"
+   ]
+  },
+  "√fls": {
+   "kok": "Arapça f-l-s, fels “bakır para”",
+   "kelimeler": [
+    "iflas",
+    "müflis"
+   ]
+  },
+  "√wsm": {
+   "kok": "Arapça w-s-m “damgalamak, işaretlemek”",
+   "kelimeler": [
+    "mevsim"
+   ]
+  },
+  "√cbr": {
+   "kok": "Arapça c-b-r “kırığı sarmak, düzeltmek; zorlamak”",
+   "kelimeler": [
+    "cebir"
+   ]
+  },
+  "kéramos": {
+   "kok": "Yunanca kéramos “çömlekçi kili, toprak kap”",
+   "kelimeler": [
+    "kiremit"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4173,6 +4242,7 @@
   "Laban tekniği",
   "Meisner tekniği",
   "Shakespeare tiratları",
+  "absürt tiyatro nedir",
   "akıcı konuşma",
   "alt metin",
   "artikülasyon nedir",
@@ -4225,6 +4295,7 @@
   "sunum nasıl bitirilir",
   "sunum nasıl hazırlanır",
   "sunuma nasıl başlanır",
+  "sunumda göz teması",
   "sunumda soru cevap",
   "telefonda etkili konuşma",
   "tez savunması nasıl yapılır",
