@@ -840,6 +840,10 @@
   {
    "slug": "serbest-siir-nasil-okunur",
    "baslik": "Serbest Şiir Nasıl Okunur? Dize, Es ve 7 Adım"
+  },
+  {
+   "slug": "masal-nasil-okunur",
+   "baslik": "Masal Nasıl Okunur? Çocuğa Sesli Okumanın 7 Yolu"
   }
  ],
  "tiratlar": [
@@ -978,6 +982,7 @@
   "Kış Masalı (Perdita) | Perdita | William Shakespeare",
   "Kış Masalı | Hermione | William Shakespeare",
   "Lady Windermere'in Yelpazesi (Lady Windermere) | Lady Margaret Windermere | Oscar Wilde",
+  "Le Cid (Don Diègue) | Don Diègue | Pierre Corneille",
   "Long Day's Journey into Night (Edmund) | Edmund Tyrone | Eugene O'Neill",
   "Long Day's Journey into Night (Mary) | Mary Tyrone | Eugene O'Neill",
   "Lysistrata | Aristophanes",
@@ -1061,6 +1066,7 @@
   "Vişne Bahçesi (Ranevskaya) | Ranevskaya | Anton Çehov",
   "Vişne Bahçesi (Trofimov) | Trofimov | Anton Çehov",
   "Windsor'un Şen Kadınları (Bayan Page) | Bayan Page (Mistress Page) | William Shakespeare",
+  "Yahudi Kadın (Judith Keith) | Judith Keith | Bertolt Brecht",
   "Yanlışlık (Martha) | Martha | Albert Camus",
   "Yanlışlıklar Komedyası | Adriana | William Shakespeare",
   "Yaşlı Kadının Ziyareti | Claire Zachanassian | Friedrich Dürrenmatt",
@@ -1079,6 +1085,7 @@
  ],
  "siirler": [
   "15. Şiir (Me gustas cuando callas) | Pablo Neruda",
+  "24 Eylül 1945 (Saat 21-22 Şiirleri) | Nâzım Hikmet Ran",
   "Abbas | Cahit Sıtkı Tarancı",
   "Adiloş Bebenin Ninnisi | Ahmed Arif",
   "Ah Ben! Ah Hayat! (O Me! O Life!) | Walt Whitman",
@@ -1214,6 +1221,7 @@
   "Paris Geceleri (Paris at night) | Jacques Prévert",
   "Parlak Yıldız (Bright Star) | John Keats",
   "Peygamber (Пророк) | Aleksandr Puşkin",
+  "Portekiz Denizi (Mar Português) | Fernando Pessoa",
   "Requiem (Реквием) | Anna Ahmatova",
   "Rindlerin Ölümü | Yahya Kemal Beyatlı",
   "Rüya İçinde Rüya (A Dream Within a Dream) | Edgar Allan Poe",
@@ -1321,6 +1329,7 @@
   "ahtapot",
   "ajitasyon",
   "ak",
+  "akademi",
   "akordeon",
   "akort",
   "akrobat",
@@ -1394,6 +1403,7 @@
   "cami",
   "cebir",
   "cehennem",
+  "cep",
   "cimcime",
   "cuma",
   "cürüm",
@@ -1410,6 +1420,7 @@
   "dekor",
   "deli",
   "demagoji",
+  "demokrasi",
   "denim",
   "derbi",
   "ders",
@@ -1418,6 +1429,7 @@
   "diksiyon",
   "dinlemek",
   "dinlenmek",
+  "dinozor",
   "dinç",
   "diploma",
   "dirayet",
@@ -1494,6 +1506,7 @@
   "galat-ı meşhur",
   "galvaniz",
   "gassal",
+  "gaz",
   "gazel",
   "gazete",
   "gazino",
@@ -1524,6 +1537,7 @@
   "halis",
   "hamile",
   "hamle",
+  "hamur",
   "harita",
   "hasbihâl",
   "hasım",
@@ -1544,6 +1558,8 @@
   "hikâye",
   "hile-i hud'a",
   "hindi",
+  "hipodrom",
+  "hipopotam",
   "his",
   "hissikablelvuku",
   "hitabet",
@@ -1569,6 +1585,7 @@
   "internet",
   "iskele",
   "israf",
+  "istikamet",
   "istisna",
   "itibarıyla",
   "jakuzi",
@@ -1576,6 +1593,7 @@
   "jenerik",
   "jest",
   "jilet",
+  "jimnastik",
   "jübile",
   "jüri",
   "kabza",
@@ -1603,6 +1621,7 @@
   "kanibal",
   "kanto",
   "kanun",
+  "kaos",
   "kapora",
   "kaptan",
   "kara",
@@ -1623,6 +1642,7 @@
   "katalog",
   "katil",
   "kavat",
+  "kavim",
   "kavuk",
   "kaygı",
   "kayyum",
@@ -1701,6 +1721,7 @@
   "kırmızı",
   "kısmet",
   "kıyafet",
+  "kıyamet",
   "lacivert",
   "laf",
   "lafız",
@@ -1715,6 +1736,7 @@
   "limuzin",
   "linç",
   "lira",
+  "lise",
   "lobi",
   "lobut",
   "loca",
@@ -1734,10 +1756,12 @@
   "mahbup",
   "mahcup",
   "mahkeme",
+  "mahmur",
   "mahsur",
   "mahsus",
   "mahzen",
   "mahzun",
+  "makam",
   "maklube",
   "makyaj",
   "malihülya",
@@ -1801,6 +1825,7 @@
   "muhasebe",
   "muhatap",
   "muhtar",
+  "mukavemet",
   "mumya",
   "murdar",
   "musahabe",
@@ -1808,6 +1833,7 @@
   "mutabık",
   "muzaffer",
   "muzır",
+  "muşamba",
   "mübalağa",
   "mücrim",
   "müddet",
@@ -1860,6 +1886,7 @@
   "palavra",
   "palyaço",
   "pamuk",
+  "pandemi",
   "pandomim",
   "panik",
   "pankart",
@@ -2137,6 +2164,7 @@
   "şahit",
   "şair",
   "şal",
+  "şamdan",
   "şampanya",
   "şampiyon",
   "şampuan",
@@ -2318,6 +2346,7 @@
   "kuru-gurultu-beatrice",
   "kuru-gurultu-benedick",
   "lady-windermere-in-yelpazesi-lady-windermere-lady-margaret-windermere",
+  "le-cid-don-diegue",
   "long-day-s-journey-into-night-edmund-edmund-tyrone",
   "long-day-s-journey-into-night-mary-mary-tyrone",
   "lysistrata",
@@ -2420,6 +2449,7 @@
   "visne-bahcesi-trofimov",
   "windsor-un-sen-kadinlari-bayan-page-bayan-page-mistress-page",
   "woyzeck",
+  "yahudi-kadin-judith-keith",
   "yangin-yerinde-orkideler-nuri",
   "yanlislik-martha",
   "yanlisliklar-komedyasi-adriana",
@@ -2990,7 +3020,12 @@
   "√qwm": {
    "kok": "√qwm (ayağa kalkmak, ayakta durmak)",
    "kelimeler": [
-    "kayyum"
+    "kayyum",
+    "kıyamet",
+    "makam",
+    "istikamet",
+    "mukavemet",
+    "kavim"
    ]
   },
   "√ḍrr": {
@@ -4282,6 +4317,41 @@
     "emir",
     "memur"
    ]
+  },
+  "√şmʿ": {
+   "kok": "√şmʿ (mum)",
+   "kelimeler": [
+    "muşamba",
+    "şamdan"
+   ]
+  },
+  "kháos": {
+   "kok": "kháos (boşluk, açılmış derinlik)",
+   "kelimeler": [
+    "kaos",
+    "gaz"
+   ]
+  },
+  "híppos": {
+   "kok": "híppos (at) + drómos (koşu yeri)",
+   "kelimeler": [
+    "hipodrom",
+    "hipopotam"
+   ]
+  },
+  "dêmos": {
+   "kok": "dêmos (halk) + krátos (güç, iktidar)",
+   "kelimeler": [
+    "demokrasi",
+    "pandemi"
+   ]
+  },
+  "√χmr": {
+   "kok": "√χmr (mayalanmak; şarap)",
+   "kelimeler": [
+    "mahmur",
+    "hamur"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4322,6 +4392,7 @@
   "konuşurken nefes kontrolü",
   "kısa tiratlar",
   "kısaltmalar nasıl okunur",
+  "masal nasıl okunur",
   "metot oyunculuk",
   "mezuniyet konuşması",
   "mi soru eki",
