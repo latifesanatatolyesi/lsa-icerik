@@ -832,6 +832,14 @@
   {
    "slug": "sunumda-goz-temasi-nasil-kurulur",
    "baslik": "Sunumda Göz Teması Nasıl Kurulur? 7 Pratik Yöntem"
+  },
+  {
+   "slug": "italyanca-kokenli-kelimeler",
+   "baslik": "İtalyanca Kökenli Kelimeler: Denizden Sahneye 50 Örnek"
+  },
+  {
+   "slug": "serbest-siir-nasil-okunur",
+   "baslik": "Serbest Şiir Nasıl Okunur? Dize, Es ve 7 Adım"
   }
  ],
  "tiratlar": [
@@ -897,6 +905,7 @@
   "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
   "Geyikler Lanetler | Murathan Mungan",
   "Geçen Yaz Birdenbire (Catharine) | Catharine Holly | Tennessee Williams",
+  "Gizli Oturum (Estelle) | Estelle Rigault | Jean-Paul Sartre",
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
   "Gizli Oturum (Inès) | Inès Serrano | Jean-Paul Sartre",
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
@@ -966,6 +975,7 @@
   "Kızgın Damdaki Kedi (Maggie) | Maggie | Tennessee Williams",
   "Kış Masalı (Leontes) | Leontes, Sicilya Kralı | William Shakespeare",
   "Kış Masalı (Paulina) | Paulina | William Shakespeare",
+  "Kış Masalı (Perdita) | Perdita | William Shakespeare",
   "Kış Masalı | Hermione | William Shakespeare",
   "Lady Windermere'in Yelpazesi (Lady Windermere) | Lady Margaret Windermere | Oscar Wilde",
   "Long Day's Journey into Night (Edmund) | Edmund Tyrone | Eugene O'Neill",
@@ -1041,6 +1051,7 @@
   "Vanya Dayı (Voynitski) | Voynitski (Vanya Dayı) | Anton Çehov",
   "Vanya Dayı (Yelena) | Yelena Andreyevna | Anton Çehov",
   "Vanya Dayı | Anton Çehov",
+  "Venedik Taciri (Bassanio) | Bassanio | William Shakespeare",
   "Venedik Taciri (Portia) | Portia | William Shakespeare",
   "Venedik Taciri (Shylock) | Shylock | William Shakespeare",
   "Verona'nın İki Beyefendisi (Julia) | Julia | William Shakespeare",
@@ -1128,6 +1139,7 @@
   "Dünyanın En Tuhaf Mahluku | Nâzım Hikmet Ran",
   "Düşman (L'Ennemi) | Charles Baudelaire",
   "Elif (İncecikten Bir Kar Yağar) | Karacaoğlan",
+  "Endülüs'te Raks | Yahya Kemal Beyatlı",
   "Ey Kaptan! Kaptanım! | Walt Whitman",
   "Ey Melek-Sîmâ (Sana redifli gazel) | Fuzûlî",
   "Eğer | Rudyard Kipling",
@@ -1137,6 +1149,7 @@
   "Generalim, Tankınız Ne Güçlü | Bertolt Brecht",
   "Geyikli Gece | Turgut Uyar",
   "Gezginin Gece Şarkısı | Johann Wolfgang von Goethe",
+  "Geçen Bir Kadına (À une passante) | Charles Baudelaire",
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
   "Gitar | Federico García Lorca",
   "Göklerin Örtülerini Diler (He Wishes for the Cloths of Heaven) | W. B. Yeats",
@@ -1182,6 +1195,7 @@
   "Memleket İsterim | Cahit Sıtkı Tarancı",
   "Mendilimde Kan Sesleri | Edip Cansever",
   "Merdiven | Ahmet Haşim",
+  "Mesaj (Le Message) | Jacques Prévert",
   "Mona Roza | Sezai Karakoç",
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Nasıl mı Seviyorum Seni? (Sonnets from the Portuguese 43) | Elizabeth Barrett Browning",
@@ -1230,6 +1244,7 @@
   "Sone 73 (Bende yılın o mevsimini görebilirsin) | William Shakespeare",
   "Sone XVII (Yüz Aşk Sonesi) | Pablo Neruda",
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
+  "Su Kasidesi (seçme beyitler) | Fuzûlî",
   "Söz Ola Kese Savaşı | Yunus Emre",
   "Süleymaniye'de Bayram Sabahı | Yahya Kemal Beyatlı",
   "Sığlığı Aşarken (Crossing the Bar) | Alfred Tennyson",
@@ -1321,6 +1336,7 @@
   "alto",
   "alâmet",
   "amatör",
+  "amiral",
   "antipati",
   "aptal",
   "arefe",
@@ -1433,6 +1449,7 @@
   "elmas",
   "emanet",
   "embesil",
+  "emir",
   "emoji",
   "empati",
   "enayi",
@@ -1676,6 +1693,7 @@
   "köpek",
   "kös",
   "kösele",
+  "köşk",
   "küf",
   "kürdan",
   "küsur",
@@ -1718,6 +1736,7 @@
   "mahkeme",
   "mahsur",
   "mahsus",
+  "mahzen",
   "mahzun",
   "maklube",
   "makyaj",
@@ -1749,6 +1768,7 @@
   "mektup",
   "melankoli",
   "melodi",
+  "memur",
   "mendil",
   "mendirek",
   "meret",
@@ -1906,6 +1926,7 @@
   "rutin",
   "rüya",
   "sabotaj",
+  "sabun",
   "sabır",
   "safir",
   "safsata",
@@ -1946,6 +1967,7 @@
   "simit",
   "sirk",
   "skeç",
+  "sofa",
   "sohbet",
   "soprano",
   "sos",
@@ -1994,7 +2016,10 @@
   "tente",
   "tenzih",
   "teori",
+  "tercüman",
+  "tercüme",
   "terlik",
+  "tersane",
   "terzi",
   "tesadüf",
   "tespih",
@@ -2008,6 +2033,7 @@
   "tiyatro",
   "toksik",
   "tornavida",
+  "torpil",
   "torun",
   "trajedi",
   "traktör",
@@ -2110,6 +2136,7 @@
   "şah mat",
   "şahit",
   "şair",
+  "şal",
   "şampanya",
   "şampiyon",
   "şampuan",
@@ -2205,6 +2232,7 @@
   "gecen-yaz-birdenbire-catharine-catharine-holly",
   "gergedanlar-berenger",
   "geyikler-lanetler-cudana",
+  "gizli-oturum-estelle-estelle-rigault",
   "gizli-oturum-garcin",
   "gizli-oturum-ines-ines-serrano",
   "godot-yu-beklerken-lucky",
@@ -2269,6 +2297,7 @@
   "kis-masali-hermione",
   "kis-masali-leontes-leontes-sicilya-krali",
   "kis-masali-paulina",
+  "kis-masali-perdita",
   "kiz-kurusu-gul-hanim",
   "kizgin-damdaki-kedi-big-daddy-big-daddy-pollitt",
   "kizgin-damdaki-kedi-brick-brick-pollitt",
@@ -2376,6 +2405,7 @@
   "vanya-dayi-sonya",
   "vanya-dayi-voynitski-voynitski-vanya-dayi",
   "vanya-dayi-yelena-yelena-andreyevna",
+  "venedik-taciri-bassanio",
   "venedik-taciri-launcelot-gobbo",
   "venedik-taciri-portia",
   "venedik-taciri-shylock",
@@ -2757,7 +2787,8 @@
    "kelimeler": [
     "mağaza",
     "magazin",
-    "hazine"
+    "hazine",
+    "mahzen"
    ]
   },
   "tabula": {
@@ -3311,7 +3342,8 @@
     "sanat",
     "zanaat",
     "sınai",
-    "sunî"
+    "sunî",
+    "tersane"
    ]
   },
   "√crm": {
@@ -4235,6 +4267,21 @@
    "kelimeler": [
     "kiremit"
    ]
+  },
+  "√trcm": {
+   "kok": "√trcm (çevirmek, açıklamak)",
+   "kelimeler": [
+    "tercüman",
+    "tercüme"
+   ]
+  },
+  "√ʾmr": {
+   "kok": "√ʾmr (buyurmak)",
+   "kelimeler": [
+    "amiral",
+    "emir",
+    "memur"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4286,6 +4333,7 @@
   "pandomim nedir",
   "psikolojik jest",
   "sayılar nasıl okunur",
+  "serbest şiir nasıl okunur",
   "ses projeksiyonu",
   "ses titremesi",
   "ses ısıtma egzersizleri",
@@ -4311,6 +4359,7 @@
   "ünlü düşmesi",
   "İnce L nasıl okunur",
   "İstiklal Marşı nasıl okunur",
+  "İtalyanca kökenli kelimeler",
   "şapkalı harfler",
   "şiir dinletisi",
   "şiir nasıl ezberlenir",

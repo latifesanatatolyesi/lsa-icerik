@@ -1,0 +1,638 @@
+{
+ "tarih": "2026-12-31",
+ "ozet": "31 Aralık ikinci paketi (2 yazı, 3 tirat, 4 şiir, 12 kelime). Yazılar: 'İtalyanca Kökenli Kelimeler' (Türkçe ve kelime kökenleri; anahtar 'İtalyanca kökenli kelimeler'; rakip sayfalar kısa liste veriyor, bu yazı kelimeleri denizcilik, ticaret, mutfak, sahne ve gündelik hayat alanlarına ayırıyor, ses değişimlerini ve telaffuz hatalarını açıklıyor; bütün köken bilgileri sitedeki LSA Sözlük maddeleriyle uyumlu; Kahane-Tietze'nin The Lingua Franca in the Levant (1958) çalışması anılıyor; dış kaynak TDK) ve 'Serbest Şiir Nasıl Okunur?' (şiir çalışma yöntemi; sitedeki hece ve aruz yazılarını tamamlıyor; rakip sayfalar (turkedebiyati.org vb.) tanım ve tarihte kalıyor, sesli okumaya değinmiyor; bu yazı dize aşımı, ritim kaynakları tablosu ve 7 adımlık yöntem veriyor; dış kaynak TDV İslâm Ansiklopedisi). Tiratlar: telifsiz iki Shakespeare tiradı LSA çevirisiyle (Kış Masalı IV.4 Perdita'nın çiçek konuşması; Venedik Taciri III.2 Bassanio'nun sandık konuşması), telifli bir künye (Sartre, Gizli Oturum, Estelle, 5. sahne). Hazırlanan Hamlet (Ophelia), Cimri (Harpagon) ve Turan Oflazoğlu'nun IV. Murat'ı sitede zaten bulunduğu (tirat_adresleri) için çıkarıldı; yerine bu çalışmada künyesi ve tirat bölümü yeterince doğrulanabilen bir Türk oyunu bulunamadığından paket 3 tiratla gönderildi; bir sonraki çalışma Türk tiyatrosundan tamamlamalı. Şiirler: telifsiz Fuzûlî 'Su Kasidesi' ilk sekiz beyit (okunuş Tarih Okulu Dergisi 2022/56'daki Erdem-Çakın makalesine dayanır) ve Baudelaire 'À une passante' LSA çevirisiyle; telifli künye Yahya Kemal 'Endülüs'te Raks' (Kendi Gök Kubbemiz, 1961) ve Prévert 'Le Message' (Paroles, 1946). Kelimeler: yeni aileler '√ʾmr' (amiral, emir, memur) ve '√trcm' (tercüman, tercüme); mahzen '√χzn', tersane '√ṣnʿ' ailesine bağlandı; ayrıca torpil, köşk, sofa, şal, sabun. Kaynaklar: TDV İslâm Ansiklopedisi, Merriam-Webster, Dictionary.com, Wiktionary, Wikipedia. Nişanyan Sözlük bu çalışmada erişilemediği için instagram.txt'teki kalan kelimeler (kallavi, şamar, sünepe, yosma, zibidi, daniska, pısırık, bön vb.) kökenleri güvenilir kaynakta doğrulanamadığından eklenmedi; kallavi için TDV'nin kavuk maddesi kelimenin kendi kökenini vermiyor. Yahya Kemal 1958'de öldüğü için şiirleri 2028 başına kadar teliflidir.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "italyanca-kokenli-kelimeler",
+   "title": "İtalyanca Kökenli Kelimeler: Denizden Sahneye 50 Örnek",
+   "anahtar": "İtalyanca kökenli kelimeler",
+   "excerpt": "İtalyanca kökenli kelimeler Türkçeye nasıl girdi? Fırtınadan bankaya 50 örnek, ses değişimleri ve sık yapılan telaffuz hatalarıyla rehber.",
+   "body": "<p><strong>İtalyanca kökenli kelimeler</strong> Türkçeye büyük ölçüde Venedik ve Ceneviz tüccarları, Akdeniz denizcileri ve liman şehirleri aracılığıyla girdi; bugün banka, fırtına, iskele, salata, palyaço, opera gibi yüzlercesini farkında olmadan her gün kullanıyoruz. Bu kelimelerin çoğu Türkçenin ses düzenine o kadar uymuştur ki kökenleri ancak bir sözlüğe bakınca ortaya çıkar. Doğru telaffuz için de kural basit: İtalyanca söyleyişi değil, Türkçedeki yerleşik biçimi esas al.</p>\n\n<p>Bu yazıda İtalyanca kelimelerin Türkçeye hangi yollardan geldiğini, denizden mutfağa, çarşıdan sahneye alan alan 50 örneği, seslerin Türkçede nasıl değiştiğini ve derslerde en sık duyduğumuz telaffuz hatalarını bulacaksın. Her örneğin hikâyesini merak edersen <a href=\"sozluk.html\">LSA Sözlük'teki köken maddelerine</a> bakabilirsin.</p>\n\n<h2>İtalyanca kelimeler Türkçeye nasıl girdi?</h2>\n\n<p>Fransızcadan gelen kelimelerin büyük kısmı 19. yüzyılda kitaplar, gazeteler ve okullar yoluyla geldi. İtalyancadan gelenlerin yolu ise çok daha eskidir ve kitaptan çok limandan geçer. Venedik ve Cenova yüzyıllarca Doğu Akdeniz'in ticaretini elinde tuttu; İstanbul'da Galata Cenevizlilerin, Venedik'te Fondaco dei Turchi Osmanlı tüccarlarının yaşadığı ve ticaret yaptığı yerdi. Gemilerde, gümrüklerde ve çarşılarda farklı dillerden insanlar anlaşmak için ortak bir konuşma dili kullandı.</p>\n\n<p>Bu ortak dilin denizcilik sözleri o kadar yaygınlaştı ki Henry Kahane, Renée Kahane ve Andreas Tietze'nin klasik çalışması <em>The Lingua Franca in the Levant</em> (1958), Türkçedeki İtalyanca ve Yunanca kökenli denizcilik terimlerini tek bir büyük kitapta toplar. Türkçedeki İtalyanca kelimelerin önemli bir bölümü bu kitabın konusu olan dünyadan gelir: rüzgârlar, yelkenler, komutlar, limanlar.</p>\n\n<p>İkinci büyük dalga sahneden ve müzikten geldi. 19. yüzyılda İstanbul'a gelen İtalyan opera ve tiyatro toplulukları, beraberlerinde sahnenin ve müziğin sözlerini de getirdi. Üçüncü dalga ise mutfaktan ve gündelik hayattan: Salamdan salçaya, pek çok kelime yiyecekle birlikte sofraya oturdu.</p>\n\n<h2>Denizcilik kökenli İtalyanca kelimeler</h2>\n\n<p>Türkçenin deniz sözlüğü İtalyanca kelimelerle doludur. Bunların bir kısmı gemide bağırılan komutlardır; kısa, keskin ve uzaktan duyulacak biçimde.</p>\n\n<ul>\n<li><strong>Fırtına:</strong> Venedikçe <em>fortuna</em> “deniz fırtınası”. Latincede kelime “talih, kader” demekti; denizci için talihin en korkulan yüzü fırtınaydı.</li>\n<li><strong>İskele:</strong> Latince <em>scala</em> “merdiven” kelimesinin İtalyanca ve Rumca biçimlerinden.</li>\n<li><strong>Pusula:</strong> İtalyanca <em>bussola</em> “küçük kutu”; ibrenin yerleştirildiği tahta kutunun adı.</li>\n<li><strong>Kaptan:</strong> İtalyanca <em>capitano</em>; kökü Latince <em>caput</em> “baş”.</li>\n<li><strong>Rota:</strong> İtalyanca <em>rotta</em> “gemi yolu”.</li>\n<li><strong>Kamara:</strong> İtalyanca <em>camera</em> “oda”.</li>\n<li><strong>Fora, mayna, alabanda:</strong> Gemide verilen komutlar: “dışarı!”, “indir!”, “yana, bordaya!”. Bugün “alabanda” hâlâ ani bir dönüşü, “fora” açılmayı anlatır.</li>\n<li><strong>Bora:</strong> Venedikçe <em>bora</em> “sert kuzey rüzgârı”.</li>\n<li><strong>Tulumba:</strong> İtalyanca <em>tromba</em>; gemilerde su çekme borusu.</li>\n</ul>\n\n<p>Bu kelimelerin ortak özelliği, Türkçede tamamen yerleşmiş olmalarıdır. “Fırtına”yı kimse yabancı bir kelime gibi duymaz. Derslerde bu örnekleri sık kullanırız, çünkü bir kelimenin ses yapısının yüzyıllar içinde ne kadar değişebileceğini çok iyi gösterirler.</p>\n\n<h2>Ticaret ve para dilindeki İtalyanca kelimeler</h2>\n\n<p>Akdeniz ticaretinin dili İtalyancaydı ve paranın, sözleşmenin, gümrüğün kelimeleri de bu dilden geldi.</p>\n\n<ul>\n<li><strong>Banka:</strong> İtalyanca <em>banca</em> “sıra, tezgâh”; sarrafların para alışverişi yaptığı tezgâh.</li>\n<li><strong>Lira:</strong> İtalyanca <em>lira</em>; Latince <em>libra</em> “terazi, ağırlık birimi”.</li>\n<li><strong>Fatura:</strong> İtalyanca <em>fattura</em> “yapım, yapılış”.</li>\n<li><strong>Sigorta:</strong> Venedikçe ve İtalyanca <em>sicurtà</em> “güvence”.</li>\n<li><strong>Tarife:</strong> İtalyanca <em>tariffa</em> “gümrük bildirgesi”; ilginç biçimde İtalyanca bu kelimeyi Arapça <em>taʿrīf</em> “bildirme” kelimesinden almıştır.</li>\n<li><strong>Kapora:</strong> İtalyanca <em>caparra</em> “ön ödeme”.</li>\n<li><strong>Konkordato:</strong> İtalyanca <em>concordato</em> “uzlaşma”.</li>\n<li><strong>Pasaport:</strong> İtalyanca <em>passaporto</em>; “geç” ve “liman, geçit” sözlerinin birleşimi.</li>\n<li><strong>Karantina:</strong> Venedik ağzında <em>quarantena</em> “kırk günlük süre”; salgın zamanlarında gemilerin limanda bekletildiği süre.</li>\n</ul>\n\n<h2>Mutfaktaki İtalyanca kökenli kelimeler</h2>\n\n<p>Mutfağın İtalyanca kelimeleri arasında küçük bir aile dikkat çeker: Hepsinin kökünde Latince <em>sal</em> “tuz” vardır.</p>\n\n<table>\n<tr><th>Kelime</th><th>İtalyanca kaynağı</th><th>Asıl anlamı</th></tr>\n<tr><td>salata</td><td>(in)salata</td><td>tuzlanmış yeşillik</td></tr>\n<tr><td>salam</td><td>salame</td><td>tuzlanmış et</td></tr>\n<tr><td>salça</td><td>salsa</td><td>sos, tuzlu karışım</td></tr>\n<tr><td>salamura</td><td>salamoia / salamóra</td><td>tuzlu suya yatırma</td></tr>\n</table>\n\n<p>Bu dört kelimeyi yan yana gördüğünde aynı kökün Türkçede ne kadar farklı yerlere dağıldığını fark edersin. Mutfaktan başka örnekler de var: <strong>lokanta</strong> (İtalyanca <em>locanda</em> “han, aşevi”), <strong>peçete</strong> (<em>pezzetta</em> “küçük bez parçası”), <strong>çikolata</strong> (İtalyanca <em>cioccolata</em>, aslı Orta Amerika'dan) ve <strong>damacana</strong> (<em>damigiana</em>).</p>\n\n<h2>Sahne ve müzik dilinde İtalyanca kelimeler</h2>\n\n<p>Diksiyon ve oyunculuk derslerinde en çok sevdiğimiz bölüm burasıdır, çünkü sahnenin ve sesin kelimelerinin büyük kısmı İtalyancadır. Ses türleri neredeyse tümüyle İtalyanca adlarla anılır:</p>\n\n<ul>\n<li><strong>Soprano:</strong> <em>sopra</em> “üstte”; en yüksek kadın sesi.</li>\n<li><strong>Alto</strong> ve <strong>kontralto:</strong> <em>alto</em> “yüksek”, <em>contra</em> “karşı”.</li>\n<li><strong>Tenor:</strong> Latince <em>tenere</em> “tutmak”; çok sesli müzikte ana ezgiyi tutan ses.</li>\n<li><strong>Opera:</strong> İtalyanca <em>opera</em> “iş, eser”.</li>\n<li><strong>Piyano:</strong> <em>pianoforte</em> “yumuşak ve güçlü”; hem hafif hem güçlü çalınabilen çalgı.</li>\n<li><strong>Kanto:</strong> <em>canto</em> “şarkı”; İstanbul'un eski kanto sahneleri buradan adını alır.</li>\n<li><strong>Kumpanya:</strong> <em>compagnia</em> “topluluk”; kökünde “ekmeğini paylaşan arkadaş” vardır.</li>\n<li><strong>Palyaço:</strong> <em>pagliaccio</em>; <em>paglia</em> “saman” kelimesinden.</li>\n<li><strong>Bravo:</strong> İtalyancada “cesur, gözü pek” anlamındadır; sahnede alkışın sözü oldu.</li>\n<li><strong>Balo:</strong> <em>ballo</em> “dans”; bale ile aynı köktendir.</li>\n</ul>\n\n<p>Sahne terimlerinin kökenlerine daha yakından bakmak istersen <a href=\"yazi-tiyatro-terimlerinin-kokenleri.html\">tiyatro terimlerinin kökenleri yazımızda</a> perde, kulis, dekor ve sufle gibi kelimelerin hikâyesini bulabilirsin.</p>\n\n<h2>Gündelik hayattaki İtalyanca kökenli kelimeler</h2>\n\n<p>Son grup en şaşırtıcı olanlardır, çünkü bu kelimelerin yabancı olduğunu çoğumuz hiç düşünmeyiz:</p>\n\n<ul>\n<li><strong>Berber:</strong> İtalyanca <em>barbiere</em>, Venedik ağzında <em>barbièr</em>; kökü Latince <em>barba</em> “sakal”.</li>\n<li><strong>Avukat:</strong> İtalyanca <em>avvocato</em>; Latince <em>advocatus</em> “yardıma çağrılan”.</li>\n<li><strong>Tabela:</strong> İtalyanca <em>tabella</em> “küçük levha”.</li>\n<li><strong>Tente:</strong> İtalyanca <em>tenda</em> “perde, gölgelik”.</li>\n<li><strong>Gazino:</strong> İtalyanca <em>casino</em> “küçük ev”.</li>\n<li><strong>Korna:</strong> İtalyanca <em>corna</em>; kökü Latince <em>cornu</em> “boynuz”.</li>\n<li><strong>Tornavida:</strong> <em>tornavite</em> “vida döndüren”.</li>\n<li><strong>Iskarta:</strong> İtalyanca <em>scarto</em> “elenmiş, atılmış”.</li>\n<li><strong>Lonca</strong> ve <strong>loca:</strong> ikisi de İtalyanca <em>loggia</em> ile ilişkilidir.</li>\n<li><strong>Konfeti:</strong> <em>confetti</em> “şekerlemeler”; eskiden karnavallarda atılan küçük şekerler.</li>\n</ul>\n\n<h2>İtalyanca sesler Türkçede nasıl değişti?</h2>\n\n<p>Bu kelimelerin Türkçeleşmesi rastgele olmadı. Birkaç düzenli değişim, telaffuzlarını da açıklar.</p>\n\n<ol>\n<li><strong>Başta iki ünsüz yan yana gelmez.</strong> Türkçe kelime başında “sk-, st-” gibi ünsüz öbeklerini sevmez ve önlerine bir ünlü ekler: <em>scala</em> → iskele, <em>scarto</em> → ıskarta.</li>\n<li><strong>Ünlü uyumu devreye girer.</strong> Kelime Türkçeleştikçe ünlüler birbirine uyar: <em>fortuna</em> → fırtına, <em>barbiere</em> → berber.</li>\n<li><strong>Çift ünsüzler teke iner.</strong> İtalyancadaki uzun ünsüzler Türkçede kısalır: <em>fattura</em> → fatura, <em>banca</em> → banka.</li>\n<li><strong>Son ünlü değişebilir ya da düşebilir.</strong> <em>salame</em> → salam, <em>capitano</em> → kaptan.</li>\n<li><strong>Vurgu çoğu zaman son hecede değildir.</strong> Türkçe kelimelerde vurgu genellikle son hecededir, ama alıntı kelimelerin çoğu kendi vurgusunu korur: <em>lokanta</em> ve <em>sigorta</em>da vurgu ikinci hecede, <em>banka</em>da ilk hecededir. Vurguyu son heceye taşımak kelimeyi kulağa yabancı getirir.</li>\n</ol>\n\n<p>Bu değişimler Türkçenin genel ses kurallarıdır. Ünlü düşmesi, ünlü türemesi ve vurgu konularında daha ayrıntılı bilgi için <a href=\"yazi-yer-adlarinda-vurgu.html\">yer adlarında vurgu</a> ve <a href=\"yazi-fransizca-kokenli-kelimeler.html\">Fransızca kökenli kelimeler</a> yazılarımıza da bakabilirsin.</p>\n\n<h2>En sık yapılan telaffuz ve yazım hataları</h2>\n\n<p>Derslerde İtalyanca kökenli kelimelerde en sık karşılaştığımız hatalar şunlar:</p>\n\n<ul>\n<li><strong>“Tornovida” değil, “tornavida”.</strong> Kelime “vida döndüren” anlamındaki <em>tornavite</em>'den gelir; ikinci hecede a vardır.</li>\n<li><strong>“Konfetti” değil, “konfeti”.</strong> İtalyancadaki çift t Türkçede teke iner.</li>\n<li><strong>Kamara ile kamerayı karıştırmak:</strong> Gemideki oda <em>kamara</em>, çekim aracı <em>kamera</em>dır. İlginç biçimde ikisi de Latince <em>camera</em> “oda” kelimesine dayanır.</li>\n<li><strong>Vurguyu son heceye taşımak:</strong> “lokantá”, “sigortá” gibi söyleyişler kulağa yapay gelir; yerleşik söyleyişi dinle.</li>\n<li><strong>Müzik terimlerini İtalyanca gibi okumak:</strong> Türkçe bir cümlede “soprano”yu, “tenor”u İtalyanca vurgu ve tonlamayla süslemek yapay durur; Türkçeleşmiş biçimi Türkçe söyle.</li>\n</ul>\n\n<p>Bir kelimenin doğru yazımından emin değilsen <a href=\"https://sozluk.gov.tr/\">TDK Güncel Türkçe Sözlük</a> en güvenilir başvuru kaynağıdır; kelimenin yanında kökeni de kısaltmayla yazılıdır.</p>\n\n<h2>Beş dakikalık sesli okuma çalışması</h2>\n\n<p>Bu kelimeleri ezberlemenin en eğlenceli yolu, onları cümle içinde yüksek sesle söylemektir. Aşağıdaki cümleleri önce yavaş, sonra normal hızda oku ve kendini kaydet:</p>\n\n<ol>\n<li>Kaptan pusulaya baktı, rotayı değiştirdi ve “Alabanda!” diye bağırdı.</li>\n<li>Fırtına dinince gemi iskeleye yanaştı ama karantina yüzünden kimse inemedi.</li>\n<li>Lokantada salata, salam ve salçalı makarna vardı; peçeteler tabelanın altındaydı.</li>\n<li>Soprano, tenor ve kontralto aynı operada sahneye çıktı; kumpanya ayakta alkışlandı.</li>\n<li>Bankaya gidip faturayı ödedi, sonra sigortanın tarifesini sordu.</li>\n</ol>\n\n<p>Kaydını dinlerken ünsüz öbeklerine (“sk”, “st”) ve uzun cümlelerde nefesini nerede aldığına dikkat et. Sesini dinleyip geri bildirim almak istersen <a href=\"konusma-analizi.html\">konuşma analizi aracımızı</a> deneyebilir, düzenli çalışmak istersen <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimize</a> göz atabilirsin. Derslere katılmak için <a href=\"kayit.html\">kayıt sayfasından</a> bize ulaşabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Türkçede kaç tane İtalyanca kökenli kelime var?</h3>\n<p>Kesin bir sayı vermek zordur, çünkü sayı hangi sözlüğe ve hangi kelimelerin sayıldığına göre değişir; eskimiş denizcilik terimleri katıldığında liste çok uzar. Güncel kullanımdaki kelimelerin kökenini TDK Güncel Türkçe Sözlük'teki köken notlarından tek tek kontrol edebilirsin.</p>\n\n<h3>İtalyanca kökenli kelimeler neden çoğunlukla denizcilikle ilgili?</h3>\n<p>Çünkü İtalyan şehir devletleri, özellikle Venedik ve Cenova, yüzyıllarca Doğu Akdeniz ticaretine hâkimdi. Gemilerde ve limanlarda kullanılan ortak dilin sözleri Türkçeye geçti; bu yüzden rüzgâr, yelken ve komut adlarının çoğu İtalyancadır.</p>\n\n<h3>Fırtına kelimesi gerçekten İtalyanca mı?</h3>\n<p>Evet. Fırtına, Venedik ağzındaki <em>fortuna</em> “deniz fırtınası” kelimesinden gelir. Kelimenin Latincedeki asıl anlamı “talih, kader”dir; denizciler için talihin en tehlikeli hâli fırtına olduğu için anlam bu yöne kaymıştır.</p>\n\n<h3>İtalyanca kökenli kelimeler İtalyanca gibi mi okunmalı?</h3>\n<p>Hayır. Türkçeleşmiş kelimeler Türkçe cümlede Türkçenin ses kurallarıyla okunur: banka, berber, fatura. İtalyanca söyleyiş yalnızca İtalyanca özel adlarda ve henüz Türkçeleşmemiş müzik terimlerinde düşünülebilir.</p>\n\n<h3>Bir kelimenin İtalyanca mı Fransızca mı olduğunu nasıl anlarım?</h3>\n<p>Ses ipuçları yardımcı olabilir: -a ile biten kelimeler (banka, fatura, tabela) çoğu zaman İtalyanca, -ör, -aj, -syon ile bitenler çoğu zaman Fransızcadır. Ama bu yalnızca bir eğilimdir; kesin bilgi için sözlükteki köken notuna bakmak gerekir. Yöntem için <a href=\"yazi-kelime-kokeni-nasil-bulunur.html\">kelime kökeni nasıl bulunur yazımızı</a> okuyabilirsin.</p>",
+   "kapak": "gorsel/italyanca-kokenli-kelimeler.jpg"
+  },
+  {
+   "slug": "serbest-siir-nasil-okunur",
+   "title": "Serbest Şiir Nasıl Okunur? Dize, Es ve 7 Adım",
+   "anahtar": "serbest şiir nasıl okunur",
+   "excerpt": "Serbest şiir nasıl okunur? Dize sonu ile cümle sonunu ayırmayı, esleri ve nefesi planlamayı 7 adımlık sesli okuma yöntemiyle öğren.",
+   "body": "<p><strong>Serbest şiir nasıl okunur</strong> sorusunun kısa cevabı şu: Serbest şiirde ölçü ve düzenli uyak olmadığı için ritmi dize sonları, cümle yapısı ve anlam taşır; okurken önce cümleleri bul, sonra şairin dizeyi nerede kestiğine bak ve bu kesiklerde çok kısa, anlamlı esler ver. Serbest şiir düzyazı gibi okunmaz; ama hece ya da aruz şiiri gibi tıkır tıkır da okunmaz. Dengenin adı dize bilincidir.</p>\n\n<p>Bu yazıda serbest şiirin ne olduğunu, okuyucuya hangi zorlukları çıkardığını, dize sonu ile cümle sonu arasındaki farkı ve sesli okuma için 7 adımlık bir çalışma yöntemini bulacaksın. Konservatuvar sınavında, bir şiir dinletisinde ya da diksiyon dersinde serbest şiir okuyacaksan bu adımlar sana yol gösterir.</p>\n\n<h2>Serbest şiir nedir?</h2>\n\n<p>Serbest şiir, belli bir ölçüye (hece ya da aruz) ve düzenli bir uyak şemasına bağlı olmadan yazılan şiirdir. Dizelerin uzunluğu birbirinden farklı olabilir; bir dize tek kelime, bir sonraki dize uzun bir cümle olabilir. Bentlerin satır sayısı da şairin tercihine kalır.</p>\n\n<p>Ama serbest şiir “kuralsız” şiir değildir. Ölçünün yerine başka düzen araçları geçer: tekrarlar, paralel cümleler, ses benzerlikleri, kelime seçimi ve en önemlisi dize kesimi. Şair her satırı bilinçli olarak bir yerde bitirir; o kesik okuyucuya bir şey söyler.</p>\n\n<p>Türk şiirinde serbest şiirin kapısını en güçlü biçimde Nâzım Hikmet açtı. TDV İslâm Ansiklopedisi'nin <a href=\"https://islamansiklopedisi.org.tr/nazim-hikmet\">Nâzım Hikmet maddesi</a>, şairin 1920'lerden başlayarak geleneksel ölçüleri bırakıp yeni bir şiir dili kurduğunu anlatır. 1940'larda Orhan Veli, Oktay Rifat ve Melih Cevdet Anday'ın Garip akımı ölçüyü ve uyağı büsbütün bıraktı. Bugün sınavlarda ve dinletilerde okunan Türkçe şiirlerin büyük kısmı serbest şiirdir.</p>\n\n<h2>Serbest şiiri okumak neden zordur?</h2>\n\n<p>Ölçülü şiirde ritim okuyucuyu taşır. <a href=\"yazi-hece-olcusu-nasil-okunur.html\">Hece ölçüsüyle yazılmış bir şiirde</a> duraklar, <a href=\"yazi-aruz-olcusu-nasil-okunur.html\">aruzlu bir şiirde</a> uzun ve kısa heceler okuyuşa iskelet olur. Serbest şiirde bu iskelet yoktur; ritmi okuyucunun kurması gerekir.</p>\n\n<p>Derslerde serbest şiirde en sık gördüğümüz iki hata birbirinin tam tersidir:</p>\n\n<ul>\n<li><strong>Düzyazı gibi okumak:</strong> Dize sonlarını yok sayıp şiiri bir gazete haberi gibi akıtmak. Şairin kurduğu bütün vurgular kaybolur.</li>\n<li><strong>Her dize sonunda durmak:</strong> Her satırın sonunda aynı uzunlukta bir es verip sesi aynı biçimde düşürmek. Şiir kesik kesik, mekanik bir hâl alır ve dinleyen anlamı takip edemez.</li>\n</ul>\n\n<p>Doğru okuyuş bu ikisinin arasındadır. Bunun için önce şiirdeki iki farklı birimi ayırt etmen gerekir: cümle ve dize.</p>\n\n<h2>Dize sonu ile cümle sonu arasındaki fark</h2>\n\n<p>Serbest şiirde bir cümle birkaç dizeye yayılabilir, bir dize de birkaç kısa cümle taşıyabilir. Okuyuşun sırrı, bu iki birimin nerede örtüştüğünü ve nerede ayrıştığını görmektir.</p>\n\n<h3>Cümle ile dize aynı yerde bitiyorsa</h3>\n\n<p>Dize bir cümleyi tamamlıyorsa orada gerçek bir duruş vardır. Ses düşer, kısa bir es verilir ve gerekiyorsa nefes alınır. Bu dizeler şiirin “taşıyıcı sütunları” gibidir.</p>\n\n<h3>Cümle bir sonraki dizeye taşıyorsa</h3>\n\n<p>Buna edebiyatta <strong>dize aşımı</strong> denir: Anlam bir dizede bitmez, sonraki dizeye akar. Burada iki yanlıştan kaçın: Sesi düşürüp cümleyi bitmiş gibi göstermek ya da dize sonunu hiç duyurmamak. Yapılacak şey, sesi askıda bırakarak çok kısa bir es vermektir. Dinleyen hem cümlenin devam ettiğini hem de şairin o kelimeyi bilinçli olarak öne çıkardığını hisseder.</p>\n\n<p>Kendi kurduğumuz bir örnekle görelim:</p>\n\n<blockquote>Sabah erkenden çıktım<br>evden<br>ve bir daha dönmedim.</blockquote>\n\n<p>“Evden” tek başına bir dize olduğu için ağırlık kazanır. Bunu “Sabah erkenden çıktım evden ve bir daha dönmedim” diye tek solukta okursan şairin vurguladığı ayrılık kaybolur. Her dize sonunda sesi düşürürsen de cümle parçalanır. Doğrusu: “çıktım” sonrasında sesi askıda bırakmak, “evden”i kısa bir esle tek başına göstermek, “dönmedim”de ise sesi tam düşürmek.</p>\n\n<h2>Serbest şiir okurken ritmi nereden bulursun?</h2>\n\n<p>Ölçü olmadığında ritmin kaynakları şunlardır. Şiire bakarken bunları tek tek işaretle:</p>\n\n<table>\n<tr><th>Ritim kaynağı</th><th>Nasıl tanırsın?</th><th>Okuyuşta ne yaparsın?</th></tr>\n<tr><td>Tekrar</td><td>Aynı kelime ya da kalıp birkaç dizenin başında ya da sonunda döner.</td><td>Her tekrarı aynı söyleme; tonu, hızı ya da yoğunluğu adım adım değiştir.</td></tr>\n<tr><td>Paralel yapı</td><td>Benzer kuruluşlu cümleler art arda gelir.</td><td>Paralel cümleleri eşit uzunlukta eslerle ayır; listeyi tırmanan bir çizgiyle kur.</td></tr>\n<tr><td>Kısa dize</td><td>Tek kelimelik ya da çok kısa satırlar.</td><td>Kelimeye ağırlık ver, öncesinde ya da sonrasında kısa bir es bırak.</td></tr>\n<tr><td>Uzun dize</td><td>Satırın sonuna kadar akan uzun cümleler.</td><td>Nefesini önceden hazırla, dizeyi bölmeden akıt.</td></tr>\n<tr><td>Boşluk ve bent arası</td><td>Bentler arasındaki boş satırlar.</td><td>Daha uzun bir es ver; yeni bent yeni bir düşünce ya da sahnedir.</td></tr>\n</table>\n\n<p>Noktalama işaretleri de önemli ipuçlarıdır, ama Garip şiiri gibi bazı şiirlerde noktalama azdır ya da hiç yoktur. Bu durumda cümle sınırlarını anlamdan sen bulmak zorundasın.</p>\n\n<h2>Serbest şiir için 7 adımlık sesli okuma yöntemi</h2>\n\n<ol>\n<li><strong>Sessiz oku ve anla.</strong> Şiiri birkaç kez sessizce oku. Kim konuşuyor, kime sesleniyor, ne istiyor? Bu sorulara cevap vermeden sesli okumaya geçme.</li>\n<li><strong>Cümleleri bul.</strong> Şiiri bir kâğıda düzyazı gibi yaz ve cümle sınırlarını işaretle. Böylece hangi dizelerin bir cümleyi bitirdiğini, hangilerinin taşıdığını görürsün.</li>\n<li><strong>Dize kesimlerini işaretle.</strong> Asıl metne dön. Cümle biten dize sonlarına uzun bir çizgi (//), taşan dize sonlarına kısa bir çizgi (/) koy.</li>\n<li><strong>Vurgulanacak kelimeleri seç.</strong> Her cümlede anlamı taşıyan bir ya da iki kelimeyi altını çizerek belirle. Dize başı ve dize sonundaki kelimeler genellikle şairin öne çıkardıklarıdır. Vurgu konusunda temel bilgi için <a href=\"yazi-vurgu-nedir-kelime-ve-cumle-vurgusu.html\">kelime ve cümle vurgusu yazımıza</a> bakabilirsin.</li>\n<li><strong>Nefes yerlerini planla.</strong> Nefesi uzun çizgilerde al; kısa çizgilerde yalnızca es ver. Uzun dizelerden önce nefesini hazırla. <a href=\"yazi-durak-ve-es-nerede-nefes-alinir.html\">Durak ve es üzerine yazımız</a> bu adımda işini kolaylaştırır.</li>\n<li><strong>Tempoyu değiştir.</strong> Serbest şiirin en büyük gücü tempo değişimidir. Kısa dizelerde yavaşla, uzun ve akışkan dizelerde hızlan; en önemli ânı sessizlikle hazırla.</li>\n<li><strong>Kaydet ve dinle.</strong> Kendi okuyuşunu kaydet ve kâğıda bakmadan dinle. Anlamı takip edebiliyor musun? Dize kesimleri duyuluyor mu, yoksa şiir düzyazıya mı döndü? Gerekirse işaretlerini düzelt.</li>\n</ol>\n\n<h2>Konservatuvar sınavında serbest şiir okumak</h2>\n\n<p>Serbest şiir, sınavda hem fırsat hem risktir. Fırsattır, çünkü ölçünün sınırlamaları olmadığı için şiiri bir karakterin konuşması gibi, içten ve doğal bir sesle söyleyebilirsin. Risktir, çünkü yapı zayıf kurulursa okuyuş dağınık ve hedefsiz duyulur.</p>\n\n<p>Sınav için serbest şiir seçerken şunlara dikkat et:</p>\n\n<ul>\n<li>Şiirde bir konuşan ve bir dinleyen olsun; birine seslenen şiirler sahnede daha canlı durur.</li>\n<li>Şiirde bir değişim ânı bulunsun: bir karar, bir itiraf, bir dönüş.</li>\n<li>Uzunluğu okulun istediği süreye uysun; güncel kuralları okulun kılavuzundan kontrol et.</li>\n<li>Telaffuzu zor kelimeleri önceden çalış; serbest şiirde ritim seni kurtarmaz, her kelime açık duyulmalıdır.</li>\n</ul>\n\n<p>Seçim konusunda daha fazla öneri için <a href=\"yazi-sinav-icin-siir-secimi.html\">sınav için şiir seçimi yazımıza</a>, örnek şiirler için <a href=\"siir-bul.html\">Şiir Bul aracımıza</a> bakabilirsin. Sınava birebir hazırlanmak istersen <a href=\"konservatuvar.html\">Konservatuvara Hazırlık</a> eğitimimizde şiir çalışması programın önemli bir parçasıdır; derslere katılmak için <a href=\"kayit.html\">kayıt sayfasını</a> kullanabilirsin.</p>\n\n<h2>Serbest şiirde en sık yapılan hatalar</h2>\n\n<ul>\n<li><strong>Her dize sonunda sesi düşürmek:</strong> Okuyuşu tekdüze ve parçalı yapar. Sesi yalnızca cümle bittiğinde düşür.</li>\n<li><strong>Dize aşımını görmemek:</strong> Şairin vurgu için kestiği yerleri yok saymak, şiiri düzyazıya çevirir.</li>\n<li><strong>Doğallık adına özensizlik:</strong> Serbest şiirin gündelik dili, artikülasyonu gevşetmek için bir bahane değildir. Her ünsüz açık, her kelime sonu net olmalı.</li>\n<li><strong>Duyguyu sesle göstermeye çalışmak:</strong> Serbest şiirdeki duygu çoğu zaman sade sözcüklerin içindedir. Bağırmak ya da ağlamaklı bir tona girmek yerine anlamı açık ve içten söyle.</li>\n<li><strong>Sessizliği kullanmamak:</strong> Ölçünün olmadığı yerde es, en güçlü ifade aracıdır. Bent aralarında ve önemli dizelerden önce cesurca sus.</li>\n</ul>\n\n<p>Genel şiir okuma ilkelerini bir arada görmek istersen <a href=\"yazi-siir-nasil-okunur.html\">şiir nasıl okunur yazımız</a> iyi bir başlangıç noktasıdır. Bütün bu çalışmaların temelinde nefes, artikülasyon ve vurgu vardır; bunları sistemli biçimde geliştirmek için <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimize</a> göz atabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Serbest şiirde her dize sonunda durmak gerekir mi?</h3>\n<p>Her dize sonunda aynı uzunlukta durmak gerekmez. Cümle bitiyorsa daha belirgin bir duruş ve ses düşüşü, cümle sonraki dizeye taşıyorsa sesi askıda bırakan çok kısa bir es yeterlidir. Dize sonunu tamamen yok saymak ise şairin kurduğu vurguyu kaybettirir.</p>\n\n<h3>Serbest şiir ile düzyazı şiir arasındaki fark nedir?</h3>\n<p>Serbest şiir dizelere bölünür ve dize kesimi şiirin anlamının bir parçasıdır. Düzyazı şiir ise satırlara bölünmeden, paragraf düzeninde yazılır; ritmini cümle yapısından ve tekrarlardan alır. Okurken serbest şiirde dize kesimlerini, düzyazı şiirde cümle ve paragraf yapısını izlersin.</p>\n\n<h3>Serbest şiir konservatuvar sınavı için uygun mu?</h3>\n<p>Evet, sınavlarda sık okunan şiirlerin önemli bir kısmı serbest şiirdir. Önemli olan şiirin bir konuşanı, bir dinleyeni ve bir değişim ânı olması, süresinin de okulun istediği sınıra uymasıdır. Okulların şiir konusundaki güncel kuralları için ilgili okulun sınav kılavuzuna bakmalısın.</p>\n\n<h3>Noktalama işareti olmayan bir şiirde nerede durulur?</h3>\n<p>Noktalama yoksa durakları anlamdan çıkarırsın. Şiiri önce düzyazı gibi yazıp cümle sınırlarını işaretle, sonra dize kesimleriyle karşılaştır. Cümle sonlarında daha uzun, dize aşımlarında daha kısa es ver.</p>\n\n<h3>Serbest şiir okurken ses tonu nasıl olmalı?</h3>\n<p>Doğal konuşma sesine yakın ama sahneye taşınmış bir ses en iyisidir. Şiir kime sesleniyorsa ona konuşur gibi oku; tonu yapay biçimde yükseltme ya da şarkı söyler gibi uzatma. Tekdüzeliği önlemek için tonu değil, temponu ve eslerini değiştir.</p>",
+   "kapak": "gorsel/serbest-siir-nasil-okunur.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Kış Masalı (Perdita)",
+   "karakter": "Perdita",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Winter's Tale (Kış Masalı; yaklaşık 1610–1611, ilk basım 1623 First Folio), IV. Perde, 4. Sahne: Perdita'nın “Now, my fair'st friend, / I would I had some flowers o' the spring” diye başlayan çiçek konuşması. Çeviri İngilizce aslından, dize düzeni korunarak yapılmıştır; ölçü korunmamıştır. Konuşma Florizel'in “Ne, bir ölü gibi mi?” sorusuyla kesilir; istersen Perdita'nın bu soruya verdiği kısa cevabı kendi baskından ekleyebilirsin. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Hermione, Leontes ve Paulina vardır; Perdita yeni bir karakterdir.",
+   "baglam": "Sicilya Kralı Leontes'in bebekken terk ettirdiği kızı Perdita, Bohemya'da bir çoban tarafından büyütülmüştür ve kim olduğunu bilmez. Bohemya Kralı'nın oğlu Florizel ona âşıktır. Koyun kırkımı şenliğinde Perdita ev sahibeliği yapar ve konuklara mevsimin çiçeklerini dağıtır. Kılık değiştirmiş iki yaşlı konuğa kış çiçeklerini verdikten sonra gençlere ve sevdiği adama döner; ama elinde onlara yakışacak bahar çiçekleri yoktur.",
+   "ipucu": "Bu konuşma bir yokluk üzerine kuruludur: Perdita'nın sıraladığı çiçeklerin hiçbiri elinde değildir. Her çiçeği adını söylerken yaratıyormuş gibi gör; adlar birer resim olsun. Konuşmanın ilk dizeleri ev sahibesi olarak Florizel'e ve kızlara seslenir, sonra Proserpina'ya yapılan çağrıyla bir anda mitolojik bir dünyaya açılır: Burada sesi büyüt ama abartma. Nergisler, menekşeler, çuhaçiçekleri listesi bir nefeste değil, her biri kendi küçük hikâyesiyle ilerlemeli. Son iki dizede sevgiliye dönüş var: “sevgili dostumu baştan başa bunlarla örtmeye” sözünü bir genç kızın utangaç ama cesur itirafı gibi söyle. Perdita köylü bir kız gibi yetişmiştir ama doğuştan bir soyluluğu vardır; sesi sade ve sıcak, duruşu dik olsun.",
+   "metin": "<p>Şimdi, en güzel dostum,<br>Keşke senin gün vaktine yakışacak<br>Birkaç bahar çiçeğim olsaydı; seninkine de, seninkine de,<br>Siz ki genç dallarınızda hâlâ<br>Kızlığınızı büyütüyorsunuz. Ey Proserpina,<br>Şimdi o çiçekler olsaydı, korkudan düşürdüğün<br>Dis'in arabasından! Nergisler,<br>Kırlangıç gelmeye cesaret edemeden gelen<br>Ve Mart rüzgârlarını güzellikleriyle büyüleyen;<br>Soluk menekşeler, ama Juno'nun göz kapaklarından<br>Ya da Venüs'ün soluğundan daha tatlı; solgun çuhaçiçekleri,<br>Parlak Phoebus'u bütün gücüyle göremeden<br>Evlenmeden ölen; kızlarda pek sık görülen bir dert bu;<br>Gözü pek yaban çuhaları ve<br>Ağlayan gelin; her türden zambak,<br>Süsen de onlardan biri! Ah, bunlar bende yok,<br>Size çelenk örmek için, bir de sevgili dostumu<br>Baştan başa bunlarla örtmek için!</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Venedik Taciri (Bassanio)",
+   "karakter": "Bassanio",
+   "yazar": "William Shakespeare",
+   "donem": "Klasik",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Orta",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İngilizce aslından)",
+   "kaynak": "William Shakespeare, The Merchant of Venice (Venedik Taciri; yaklaşık 1596–1597, ilk basım 1600 Quarto), III. Perde, 2. Sahne: Bassanio'nun sandık seçerken söylediği “So may the outward shows be least themselves” diye başlayan konuşma. Çeviri İngilizce aslından, dize düzeni korunarak yapılmıştır; ölçü korunmamıştır. Süsü tehlikeli bir denize benzeten bölümde bir buçuk dize (“the beauteous scarf / Veiling an Indian beauty”) çeviride çıkarılmıştır. Shakespeare 1616'da öldüğü için metin telifsizdir. Sitede aynı oyundan Portia, Shylock ve Launcelot Gobbo vardır; Bassanio yeni bir karakterdir.",
+   "baglam": "Portia'nın babası, kızıyla evlenmek isteyenler için bir sınav bırakmıştır: altın, gümüş ve kurşundan üç sandık. Portia'nın resmini taşıyan sandığı seçen onunla evlenecek, yanlış seçen ise ömür boyu evlenmeyeceğine yemin edecektir. Fas Prensi altını, Aragon Prensi gümüşü seçmiş ve kaybetmiştir. Portia'ya âşık olan Bassanio, arkadaşı Antonio'nun onun için Shylock'a borçlanmasıyla Belmont'a gelmiştir; Portia da ona içten içe âşıktır. Müzik eşliğinde sandıkların karşısına geçer.",
+   "ipucu": "Bu konuşma yüksek sesle düşünmektir: Bassanio kararını konuşurken verir. Bu yüzden bir ders anlatır gibi değil, adım adım bir sonuca yaklaşıyormuş gibi kur. Konuşma bir dizi örnekle ilerler: hukuk, din, sahte kahramanlar, satın alınmış güzellik. Her örneği yeni bir kanıt gibi sun ve her birinde sesin biraz daha emin olsun. “Güzelliğe bak” ile başlayan bölümde ince bir alay vardır; ama kaba değil, zarif. Sandıklara döndüğün yer konuşmanın doruğudur: Önce altına, sonra gümüşe, sonra kurşuna gerçekten bak ve her birine ayrı bir tavırla seslen. Son dizede kararını verirsin; “İşte seçimimi yapıyorum” sözünden önce küçük bir es bırak, çünkü bu, hayatını değiştirecek bir an. Arkada seni izleyen ve konuşamayan Portia'yı da hisset.",
+   "metin": "<p>Demek ki dış görünüş, özünden en uzak olandır:<br>Dünya hep süsle aldatılır.<br>Hukukta hangi dava vardır ki, ne kadar kirli ve çürük olsa da,<br>Tatlı bir sesle tatlandırılınca<br>Kötülüğün yüzünü örtmesin? Dinde<br>Hangi lanetli yanılgı vardır ki, ağırbaşlı bir alın<br>Onu kutsayıp bir ayetle onaylamasın,<br>Çirkinliğini güzel süslerle gizlemesin?<br>Hiçbir kötülük o kadar saf değildir ki<br>Dışına bir erdem işareti takınmasın.<br>Nice korkak vardır, yürekleri kumdan merdivenler kadar<br>Sahte olduğu hâlde çenelerinde<br>Herkül'ün ve kaşları çatık Mars'ın sakallarını taşır;<br>İçleri aransa ciğerleri süt gibi beyaz çıkar;<br>Bunlar yiğitliğin yalnızca kılını takınır,<br>Korkulur görünmek için! Güzelliğe bak,<br>Göreceksin ki tartıyla satın alınır;<br>Bu da doğada bir mucize yaratır:<br>En çok takanı en hafif yapar.<br>Rüzgârla öyle şuh oyunlar oynayan<br>O kıvırcık, yılan gibi altın lüleler de<br>Sözde güzelliğin üstünde, çoğu zaman<br>İkinci bir başın çeyizi çıkar;<br>Onları yetiştiren kafatası mezardadır.<br>Demek ki süs, çok tehlikeli bir denizin<br>Aldatıcı kıyısıdır; tek sözle,<br>Kurnaz zamanların en bilgeleri tuzağa düşürmek için<br>Giyindiği sahte doğruluktur. Bu yüzden, sen, gösterişli altın,<br>Midas'ın katı yemeği, seni istemem;<br>Seni de istemem, sen, elden ele dolaşan<br>Solgun, bayağı köle; ama sen, sen yoksul kurşun,<br>Bir şey vaat etmekten çok gözdağı veren,<br>Senin solgunluğun beni bütün belagatten çok etkiliyor;<br>İşte seçimimi yapıyorum: Sonu sevinç olsun!</p>",
+   "_yazar_olum": 1616
+  },
+  {
+   "ad": "Gizli Oturum (Estelle)",
+   "karakter": "Estelle Rigault",
+   "yazar": "Jean-Paul Sartre",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Jean-Paul Sartre, Huis clos (Türkçede Gizli Oturum ya da Kapalı Kapılar adıyla bilinir). Tek perdelik, beş sahnelik oyun ilk kez 1944'te Paris'te sahnelendi. Fransızca metni Gallimard'ın Folio dizisinde Les Mouches (Sinekler) ile birlikte yayımlanır. Çalışılacak bölüm 5. sahnededir: Estelle, yeryüzünde arkadaşı Olga'nın, kendisine bir zamanlar âşık olan Pierre ile dans ettiğini “görür”, Olga'nın onun sırlarını Pierre'e anlattığını duyar ve olanlara karşılık vermeye çalışır. Konuşma Garcin ile Inès'in kısa araya girmeleriyle bölünür; bunları çıkararak tek kişilik bir parça hâline getirip getiremeyeceğini kendi baskından kontrol et. Türkçe çevirisi için güncel yayınevi kataloğuna bak. Sartre 1980'de öldüğü için metin telif koruması altındadır; metinden alıntı yapılmamıştır. Sitede aynı oyundan Garcin ve Inès vardır; Estelle yeni bir karakterdir.",
+   "baglam": "Garcin, Inès ve Estelle ölmüş ve aynasız, penceresiz, kapısı dışarıdan kilitli bir salona kapatılmıştır; cehennem budur. Estelle önce bir yanlışlıkla orada olduğunu ileri sürer, ama sonunda zengin ve yaşlı kocasını aldattığını, sevgilisinden olan bebeğini göle attığını ve sevgilisinin bunun üzerine kendini vurduğunu itiraf eder. Ölüler bir süre yeryüzünde olanları görebilmektedir; Estelle, kendisinin yokluğunda hayatın onsuz sürdüğüne tanık olur.",
+   "ipucu": "Estelle için en büyük işkence unutulmaktır: Aynası yoktur, kendini ancak başkalarının bakışında görebilir. Dans sahnesini gerçekten görüyormuş gibi kur; gözlerin salonun duvarında değil, uzakta, yeryüzünde bir dans salonunda olsun. Pierre'e seslenirken hem sitem hem baştan çıkarma vardır; Olga'ya karşı kıskançlık ve öfke. Görüntü yavaş yavaş silinir ve Estelle sesini duyuramadığını fark eder: Konuşmanın sonuna doğru sesini yükselt ama karşılık alamamanın çaresizliği büyüsün. Kibarlık ve süs onun zırhıdır; zırh çatladıkça ses daha çiğ ve korkmuş hâle gelsin.",
+   "_yazar_olum": 1980
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Su Kasidesi (seçme beyitler)",
+   "sair": "Fuzûlî",
+   "yil": "16. yüzyıl (Türkçe Divan)",
+   "donem": "Divan şiiri",
+   "tema": "İnanç ve tasavvuf",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Aruz ölçüsü",
+   "sinav": "Diksiyon çalışması, Konservatuvar sınavı, Okul gösterisi",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "",
+   "kaynak": "Fuzûlî, “Kasîde Der-Na't-i Hazret-i Nebevî” (Su Kasidesi): Hz. Muhammed'i öven bir na'ttır ve her beytin sonunda “su” redifi döner. Fuzûlî'nin Türkçe Divanı'nda yer alır. Burada kasidenin ilk sekiz beyti verilmiştir; okunuş, Sibel Üst Erdem ve Mehmet Burak Çakın'ın “Fuzûlî'nin Su Kasidesini Hadikatü's-Süedâ ile Yeniden Okumak” makalesindeki (Tarih Okulu Dergisi, 2022, 15/56, s. 748–771) metne dayanır; yaygın okunuşa uyması için “odlare” yerine “odlara”, “virsün” yerine “versün” gibi küçük ses uyarlamaları yapılmıştır. Kasidenin tamamını okumak istersen Fuzûlî Divanı'nın bilimsel bir basımını kullan. Fuzûlî 1556'da öldüğü için metin telifsizdir. Sitede şairin iki gazeli daha vardır.",
+   "ipucu": "Su Kasidesi aruzla yazılmıştır ve her beyit “su” sözüyle biter; bu redif şiirin nabzıdır. Redifi her seferinde aynı tonla vurgulama, yoksa okuyuş tekdüzeleşir; kimi beyitte gözyaşı, kimi beyitte bahçe suyu, kimi beyitte hastaya verilen su olduğunu düşünerek rengini değiştir. Uzun ünlüleri (çâre, âb, dîvâr, gülzâr) hafifçe uzat ama şarkı söylemeye kaçma. Her beyit kendi içinde tamamlanan bir düşüncedir: Birinci dizede bir durum kur, ikinci dizede onu açıkla ya da şaşırtıcı bir gerekçeyle bağla. İlk beyitte göze seslenildiğini unutma; şiir bir yakarıştır, bu yüzden sesi yükseltmek yerine içtenliği koru. Beyitler arasında kısa bir es ver, dize ortasında ise anlam gerektirmedikçe durma.",
+   "sozluk": "eşk = gözyaşı\nod = ateş\nkim = ki, çünkü\naceb yoh = şaşılmaz\nn'ola = ne olur, şaşılır mı\nbu denlü = bu kadar\nâb-gûn = su renginde, mavi\ngünbed-i devvâr = dönen kubbe, gökyüzü\nmuhît = kuşatan, çevreleyen\nzevk-i tîğ = kılıcın verdiği zevk (kılıç, divan şiirinde sevgilinin bakışı ya da kaşı için de kullanılır)\nçâk çâk = yarık yarık, parça parça\nmürûr = geçip gitme\nrahne = gedik, yarık\nvehm = korku, kuruntu\ndil-i mecrûh = yaralı gönül\npeykân = okun ucundaki demir temren\nihtiyât = sakınma, tedbir\nyâre = yaralı (kimse)\nbâğbân = bahçıvan\ngülzâr = gül bahçesi\ntek = gibi\nmin = bin\ngubâr = toz; ince, toz gibi yazı\nmuharrir = yazan, kâtip\nhat = yazı; yanaktaki ayva tüyü\nhâme = kalem\nkara su = (göze inen) kara su, görmeyi bozan hastalık\nârız = yanak\nnem-nâk = nemli, ıslak\nmüjgân = kirpikler\nzâyi' = boşa giden\ntemennâ = dileme, umma\nhâr = diken\ngam güni = dert günü\ndirîğ etmek = esirgemek\nhayr = iyilik, hayır\nkaranu = karanlık\nbîmâr = hasta",
+   "metin": "Saçma ey göz eşkden gönlümdeki odlara su\nKim bu denlü dutuşan odlara kılmaz çâre su\n\nÂb-gûndur günbed-i devvâr rengi bilmezem\nYâ muhît olmuş gözümden günbed-i devvâre su\n\nZevk-i tîğundan aceb yoh olsa göğsüm çâk çâk\nKim mürûr ilen bırakur rahneler dîvâre su\n\nVehm ilen söyler dil-i mecrûh peykânun sözin\nİhtiyât ilen içer her kimde olsa yâre su\n\nSuya versün bâğbân gülzârı zahmet çekmesün\nBir gül açılmaz yüzün tek verse min gülzâre su\n\nOhşadabilmez gubârını muharrir hattuna\nHâme tek bahmakdan inse gözlerine kara su\n\nÂrızun yâdıyla nem-nâk olsa müjgânum n'ola\nZâyi' olmaz gül temennâsıyla vermek hâre su\n\nGam güni itme dil-i bîmârdan tîğun dirîğ\nHayrdur vermek karanu gicede bîmâre su",
+   "_yazar_olum": 1556
+  },
+  {
+   "ad": "Geçen Bir Kadına (À une passante)",
+   "sair": "Charles Baudelaire",
+   "yil": "1860 (Les Fleurs du mal, 2. basım, 1861)",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Fransızca aslından)",
+   "kaynak": "Charles Baudelaire, “À une passante” (“La rue assourdissante autour de moi hurlait” dizesiyle başlar). Şiir 1860'ta L'Artiste dergisinde yayımlandı, ardından Les Fleurs du mal'ın (Kötülük Çiçekleri) 1861 tarihli ikinci basımına, “Tableaux parisiens” (Paris Tabloları) bölümüne alındı. On dört dizelik bir sonedir. Çeviri Fransızca aslından yapılmış, bent ve dize düzeni korunmuş, ölçü ve uyak korunmamıştır. Baudelaire 1867'de öldüğü için metin telifsizdir. Sitede şairin Albatros, Düşman, Karşılıklar, Sarhoş Olun ve Yabancı şiirleri de vardır.",
+   "ipucu": "Şiir bir anı değil, bir şimşektir: Kalabalık bir Paris sokağında yas giysili bir kadın geçer, bakışları bir an kesişir ve kadın kaybolur. İlk dizedeki gürültüyü sesinle büyütme; tersine, sokağın uğultusunu duyar gibi söyle ve ikinci dizede kadın belirince sesi incelt. İlk iki bent tek bir uzun görüntüdür, nefesini bölmeden kadının yürüyüşünü izle. İkinci bentteki “ben ise” dönüşünde anlatıcının bedeni kasılır; hız artsın. Üçüncü bentteki “Bir şimşek… sonra gece!” şiirin kırılma noktasıdır: Üç noktada gerçek bir sessizlik bırak. Son bent ünlemlerle hızlanır ama son dize yavaş ve açık olmalı; “ey bunu bilen sen” sözü bir suçlama değil, paylaşılmış bir sırrın itirafıdır.",
+   "sozluk": "fisto = giysi kenarına yapılan dalgalı süsleme\nkasılmış = (burada) gerilmiş, kaskatı kesilmiş",
+   "metin": "Sağır edici sokak çevremde uluyordu.\nUzun, ince, kapkara yaslar içinde, görkemli bir acı,\nBir kadın geçti; gösterişli bir eliyle\nEteğinin fistosunu, kıvrımını kaldırıp sallayarak;\n\nÇevik ve soylu, bir heykelin bacağıyla.\nBen ise bir çılgın gibi kasılmış, içiyordum\nGözünden, kasırganın filizlendiği o solgun gökten,\nBüyüleyen tatlılığı ve öldüren hazzı.\n\nBir şimşek… sonra gece! Ey kaçıp giden güzellik,\nBakışın birden yeniden doğurdu beni;\nSeni bir daha ancak sonsuzlukta mı göreceğim?\n\nBaşka bir yerde, buradan çok uzakta! Çok geç! Belki hiçbir zaman!\nÇünkü ben bilmiyorum nereye kaçtığını, sen bilmiyorsun nereye gittiğimi,\nEy sevebileceğim sen, ey bunu bilen sen!",
+   "_yazar_olum": 1867
+  },
+  {
+   "ad": "Endülüs'te Raks",
+   "sair": "Yahya Kemal Beyatlı",
+   "yil": "Kendi Gök Kubbemiz (1961)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "İnsan ve hayat",
+   "ton": "Coşkulu",
+   "sure": "Kısa",
+   "bicim": "Aruz ölçüsü",
+   "sinav": "Konservatuvar sınavı, Diksiyon çalışması, Okul gösterisi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Yahya Kemal Beyatlı, “Endülüs'te Raks”. Şair hayattayken şiirlerini kitap olarak yayımlamamış, şiirler dergi ve gazetelerde çıkmıştır; ölümünden sonra Yahya Kemal Enstitüsü'nün yayımladığı Kendi Gök Kubbemiz (1961) kitabına alınmıştır. Şiir, kitabın aşk şiirlerini topladığı “Vuslat” bölümünde yer alır; kitaptaki öteki şiirlerin çoğu gibi aruzla yazılmıştır (künye bilgileri: turkedebiyati.org, Kendi Gök Kubbemiz sayfası). Şiir, Endülüs'te (İspanya'nın güneyinde) bir dans gösterisini, dansçı kadının hareketlerini ve seyircinin coşkusunu anlatır. Yahya Kemal 1958'de öldüğü için şiir 2028'in başına kadar telif koruması altındadır; metinden alıntı yapılmamıştır. Sitede şairin Akıncı, Açık Deniz, Mehlika Sultan, Rindlerin Ölümü, Sessiz Gemi ve Süleymaniye'de Bayram Sabahı şiirleri de vardır.",
+   "ipucu": "Endülüs'te Raks bir dans şiiridir; ritim anlamın kendisidir. Okumadan önce şiiri birkaç kez yalnız ritmine bakarak, parmaklarınla tempo tutarak söyle: Zil, topuk ve el çırpışının sesini dizelerin içinde duy. Sonra tempoyu biraz yavaşlat ve imgelere yer aç; renkler, çiçekler, şal ve göz alıcı hareketler birer fotoğraf gibi parlasın. Şiirin coşkusu bir bağırış değildir; sesin yüksekliğini değil, hızını ve canlılığını artır. Bentler arasında kısa ama net esler ver ki her bent yeni bir figür gibi başlasın. Son bölümde dansın doruğa çıktığı ânı, nefesini önceden hazırlayarak tek soluk hissiyle taşı.",
+   "sozluk": "",
+   "_yazar_olum": 1958
+  },
+  {
+   "ad": "Mesaj (Le Message)",
+   "sair": "Jacques Prévert",
+   "yil": "Paroles (1946)",
+   "donem": "Dünya şiiri",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Jacques Prévert, “Le Message” (Mesaj). Şairin ilk ve en ünlü şiir kitabı Paroles'da (Sözcükler; Le Point du Jour, Paris, 1946) yer alır. Şiir Joseph Kosma tarafından bestelenmiş, Enoch yayınevinin bastığı 21 Chansons dizisinde “La porte que quelqu'un a ouverte” alt başlığıyla yer almıştır (musicanet.org). Türkçe çevirileri için yayınevlerinin Prévert seçkilerine bak. Prévert 1977'de öldüğü için şiir telif koruması altındadır; metinden alıntı yapılmamıştır. Sitede şairin Barbara, Bir Kuşun Resmini Yapmak İçin, Bu Aşk, Paris Geceleri ve Sabah Kahvaltısı şiirleri de vardır.",
+   "ipucu": "Şiir, birinin bir evin içinden geçip gidişini yalnızca dokunduğu ve geride bıraktığı eşyalar üzerinden anlatır; olay hiç adı konmadan sezdirilir. Bu yüzden okuyuşun gücü sakinlikten gelir. Her dize tek bir eşyayı, tek bir hareketi gösterir; her birini bir film karesi gibi ayrı ayrı göster ve aralarında küçük, eşit esler bırak. Tekrarlanan kalıbı mekanik bir sayma gibi değil, adım adım yaklaşan bir kaygı gibi kur. Sonlara doğru sözcükler aynı sakinlikte kalsın ama içindeki ağırlık artsın; son dizeyi yükseltme, tersine sesini indirerek ve yavaşlatarak bitir. Seyirci olanı senden önce anlamalı.",
+   "sozluk": "",
+   "_yazar_olum": 1977
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "torpil",
+   "h": "tor·pil",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Halk dili ve argo",
+   "kok": "Latince torpedo “uyuşukluk; uyuşturan balık”",
+   "aile": "",
+   "a": "1. Su altında hedefe giden ya da suya bırakılan patlayıcı silah. 2. (mecaz) Bir işi kayırma yoluyla, arka çıkacak birinin desteğiyle yaptırma.",
+   "o": "Fransızca torpille kelimesinden gelir; bu da dokunanı elektrikle uyuşturan bir balığın Latince adı olan torpedo “uyuşukluk” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "torpere “uyuşmak, hissizleşmek”"
+    ],
+    [
+     "Latince",
+     "torpedo “uyuşukluk; elektrik balığı (torpil balığı)”"
+    ],
+    [
+     "Fransızca",
+     "torpille “torpil balığı; su altı patlayıcısı”"
+    ],
+    [
+     "Türkçe",
+     "torpil “su altı silahı; kayırma”"
+    ]
+   ],
+   "hikaye": "<p>Birinin işini “torpille” hallettiğini söylediğimizde aklımıza bir silah gelmez. Oysa kelime bir silahın adıdır ve o silah da adını bir balıktan almıştır.</p><p>Akdeniz'de yaşayan, vatoza benzeyen bir balık, dokunan canlıyı elektrik akımıyla sersemletir. Romalılar bu balığa <em>torpedo</em> dedi; kelime “uyuşmak” anlamındaki <em>torpere</em> fiilinden türemişti ve aslında “uyuşukluk” demekti. Türkçede bu balığa bugün de <strong>torpil balığı</strong> denir.</p><p>Merriam-Webster'a göre kelime 19. yüzyılın başında su altı patlayıcılarına verildi; 1866'da Robert Whitehead'in geliştirdiği kendi kendine ilerleyen su altı silahıyla da bugünkü anlamına kavuştu. Mantık açıktır: Görünmeden yaklaşır, dokunduğu yeri çarpar. Türkçeye Fransızca <em>torpille</em> biçimiyle geçti.</p><p>Asıl şaşırtıcı dönüş Türkçede yaşandı. Halk dilinde torpil, sıradaki herkesi aşıp hedefe doğrudan ulaşan “güçlü bir destek” anlamını kazandı: torpil yaptırmak, torpilli olmak. Sessizce gelip işi bitiren silah, sessizce gelip işi bitiren kayırmaya dönüştü.</p>",
+   "d": "Denizaltı iki torpil ateşledi. Mecaz: İşe torpille girdiği söyleniyor. Türevleri: torpillemek, torpilli.",
+   "akraba": [
+    "torpido",
+    "torpil balığı",
+    "torpillemek"
+   ],
+   "kaynak": "Merriam-Webster, “torpedo” maddesi (Latince torpedo “uyuşukluk; elektrik balığı” < torpere “uyuşmak”; silah anlamı 19. yüzyıl başı, Whitehead 1866); TDK Güncel Türkçe Sözlük, “torpil” maddesi (Fransızca torpille).",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "köşk",
+   "h": "köşk",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Farsça kūşk “kasır, köşk”",
+   "aile": "",
+   "a": "Bahçe içinde, çoğunlukla ahşap, gösterişli ev; eskiden bahçelerde dinlenmek için yapılan açık ya da yarı açık yapı.",
+   "o": "Farsça kūşk “kasır, köşk” kelimesinden gelir; Türkçeden İtalyanca ve Fransızcaya, oradan da İngilizceye kiosk biçimiyle geçmiştir.",
+   "zincir": [
+    [
+     "Farsça",
+     "kūşk “kasır, sundurmalı yapı”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "köşk “bahçe içindeki kasır, yazlık yapı”"
+    ],
+    [
+     "Fransızca / İtalyanca",
+     "kiosque / chiosco “bahçe köşkü”"
+    ],
+    [
+     "İngilizce",
+     "kiosk “açık yazlık köşk” (1625); sonra “gazete büfesi, kulübe”"
+    ]
+   ],
+   "hikaye": "<p>Bir AVM'de ya da havalimanında önüne geçip bilet aldığın küçük ekranlı makineye İngilizcede <em>kiosk</em> denir. Bu kelimenin yolu bir Osmanlı bahçesinden geçer.</p><p>Farsça <em>kūşk</em>, Osmanlıcada <strong>köşk</strong> oldu: Saray ve konak bahçelerinde, manzaraya açılan, çoğu zaman yanları açık, hafif yapılar. Topkapı Sarayı'ndaki Bağdat Köşkü ve Revan Köşkü bu yapıların en ünlüleridir. Avrupalı gezginler bu zarif bahçe yapılarını görüp adını da yanlarında götürdü.</p><p>Merriam-Webster'a göre İngilizcede kelimenin ilk kullanımı 1625'tir ve “açık bir yazlık köşk, çardak” anlamındadır. Zamanla Avrupa şehirlerinde parklara ve meydanlara konan küçük, yanları açık yapılar da bu adı aldı: müzik köşkleri, gazete büfeleri, sonra telefon kulübeleri.</p><p>Bugün bir dokunmatik ekranın adı olan <em>kiosk</em> ile Türkçedeki ahşap köşk, aynı Farsça kelimenin iki ucudur. Biri saray bahçesinde kalmış, öbürü bütün dünyayı dolaşıp bir makineye dönüşmüştür.</p>",
+   "d": "Ada'daki eski köşk restore edildi. Deyim: köşk gibi ev. Türkçede “kiosk” yerine bilgi noktası, satış noktası gibi karşılıklar da kullanılır.",
+   "akraba": [
+    "kiosk (İngilizce)",
+    "kiosque (Fransızca)",
+    "kasır"
+   ],
+   "kaynak": "Merriam-Webster, “kiosk” maddesi (Türkçe köşk < Farsça kūshk; ilk kullanım 1625, “açık yazlık köşk”); TDK Güncel Türkçe Sözlük, “köşk” maddesi (Farsça).",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "sofa",
+   "h": "so·fa",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Arapça ṣuffa “taştan ya da tahtadan oturma sekisi”",
+   "aile": "",
+   "a": "Eski Türk evlerinde odaların açıldığı geniş orta alan, hol; Batı dillerinde ise kanepe.",
+   "o": "Arapça ṣuffa “oturmak için yapılmış taş ya da tahta seki” kelimesinden gelir; Türkçeden Batı dillerine geçerek “kanepe” anlamını kazanmıştır.",
+   "zincir": [
+    [
+     "Arapça",
+     "ṣuffa “oturma sekisi, sedir; gölgelik”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "sofa “seki; evin ortasındaki geniş alan”"
+    ],
+    [
+     "İngilizce / Fransızca",
+     "sofa “minderli, yüksekçe oturma yeri” (17. yüzyıl)"
+    ],
+    [
+     "Batı dilleri (bugün)",
+     "sofa “kanepe”"
+    ]
+   ],
+   "hikaye": "<p>İngilizcede “sofa” deyince bir kanepe anlaşılır; Türkçede ise eski bir evin odaları birbirine bağlayan geniş, ferah ortası. İki anlam da aynı kelimeden doğmuştur.</p><p>Arapça <em>ṣuffa</em>, taştan ya da tahtadan yapılmış, üstüne oturulan yükseltilmiş bir seki demekti. İslam tarihinde bu kelime ünlü bir yerin de adıdır: Medine'de Peygamber Mescidi'nin yanındaki gölgelikli sekide kalan yoksul sahabeye <strong>Ashâb-ı Suffe</strong> denir.</p><p>Osmanlı evinde sofa, odaların kapılarının açıldığı, minderli ve sedirli ortak yaşama alanına dönüştü; “sofalı ev” geleneksel Türk evinin bir tipidir. Avrupalılar ise Osmanlı'da gördükleri, üstü minderle kaplı yüksek sedirleri bu adla tanıdı. Dictionary.com'a göre kelime İngilizceye 17. yüzyılın başında, Türkçe aracılığıyla ve “oturmak için kullanılan seki” anlamıyla girdi.</p><p>Böylece bir mescit avlusundaki taş seki, bir yanda Anadolu evinin kalbi, öbür yanda dünyanın dört bir yanındaki oturma odalarının kanepesi oldu.</p>",
+   "d": "Misafirler sofada kahve içtiler. Mimarlıkta: dış sofalı ev, iç sofalı ev. Batı dillerindeki “sofa” anlamı Türkçede “kanepe” ile karşılanır.",
+   "akraba": [
+    "suffe",
+    "Ashâb-ı Suffe",
+    "sofa (İngilizce, “kanepe”)"
+   ],
+   "kaynak": "Dictionary.com, “sofa” maddesi (Türkçe sofa < Arapça ṣuffah “oturma sekisi”; 1615–25); TDK Güncel Türkçe Sözlük, “sofa” maddesi (Arapça ṣuffa).",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "şal",
+   "h": "şal",
+   "t": "isim",
+   "koken_dil": "Farsça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Farsça şāl “yünden dokunmuş örtü”",
+   "aile": "",
+   "a": "Omuza ya da başa örtülen, genellikle yünden dokunmuş büyük örtü.",
+   "o": "Farsça şāl kelimesinden gelir; aynı kelime Hint dilleri aracılığıyla İngilizceye shawl biçiminde geçmiştir.",
+   "zincir": [
+    [
+     "Farsça",
+     "şāl “yün örtü, şal”"
+    ],
+    [
+     "Türkçe",
+     "şal"
+    ],
+    [
+     "Hintçe / Urduca",
+     "śāl"
+    ],
+    [
+     "İngilizce",
+     "shawl (1662)"
+    ]
+   ],
+   "hikaye": "<p>Omzuna attığın bir şal, aslında dünyanın en çok yolculuk etmiş kelimelerinden birini taşır. Farsça <em>şāl</em>, yünden dokunmuş geniş örtüyü anlatıyordu ve Türkçeye de aynı biçimle geçti.</p><p>Kelimenin batıya yolculuğu ise Hindistan üzerinden oldu. Keşmir'in ince keçi yününden dokunan ünlü şalları, Doğu ile Batı arasındaki ticaretin en değerli mallarından biriydi. Wiktionary'ye göre İngilizce <em>shawl</em>, Farsça <em>şāl</em> kelimesinin Hintçe ve Urduca aracılığıyla İngilizceye ulaşmış biçimidir ve 1662'den beri bu anlamda kullanılır.</p><p>Avrupa'da Keşmir şalları o kadar sevildi ki taklitleri dokunmaya başlandı; Avrupa'da bu şallarla özdeşleşen damla biçimli süsleme, adını taklit şalların dokunduğu İskoç kasabası Paisley'den aldı.</p><p>Türkçede şal, hem bir giysi parçasının adı hem de “şal desen”, “şal örtü” gibi kalıplarla ince bir dokunun simgesidir. Aynı kelime Almancada <em>Schal</em>, Fransızcada <em>châle</em> olarak yaşar; yani bir Farsça hece bütün Avrupa'nın omzuna yerleşmiştir.</p>",
+   "d": "Akşam serinliğinde omzuna bir şal aldı. Türevleri: şal desen, şallı. Doğru yazım “şal”; “şall” yanlıştır.",
+   "akraba": [
+    "shawl (İngilizce)",
+    "Schal (Almanca)",
+    "châle (Fransızca)"
+   ],
+   "kaynak": "Wiktionary, “shawl” maddesi (Farsça shāl, Hintçe-Urduca śāl aracılığıyla; 1662); TDK Güncel Türkçe Sözlük, “şal” maddesi (Farsça).",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "tercüman",
+   "h": "ter·cü·man",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√trcm (çevirmek, açıklamak)",
+   "aile": "√trcm",
+   "a": "Bir dilde söyleneni ya da yazılanı başka bir dile aktaran kimse; çevirmen.",
+   "o": "Arapça tarcumān (turcumān) kelimesinden gelir; kelimenin kökü Akadca targumannu “çevirmen”e kadar uzanır ve Avrupa dillerine dragoman biçimiyle geçmiştir.",
+   "zincir": [
+    [
+     "Akadca",
+     "targumannu “çevirmen”"
+    ],
+    [
+     "Aramice",
+     "targemana"
+    ],
+    [
+     "Arapça",
+     "tarcumān / turcumān “çevirmen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tercümân"
+    ],
+    [
+     "Orta Yunanca → İtalyanca → İngilizce",
+     "dragoumanos → dragomanno → dragoman “Doğu'da resmî tercüman”"
+    ]
+   ],
+   "hikaye": "<p>Tercüman kelimesi en az dört bin yıllık bir mesleğin adıdır. Wikipedia'nın “Dragoman” maddesine göre kelimenin en eski bilinen biçimi Akadca <em>targumannu</em>'dur; Aramiceden Arapçaya <em>tarcumān</em> olarak geçmiş, Türkçede <strong>tercüman</strong> olmuştur.</p><p>Asıl ilginç yolculuk Akdeniz'de yaşandı. Bizans Yunancası kelimeyi <em>dragoumanos</em> diye söyledi; Ortaçağ Latincesinde <em>dragumannus</em>, İngilizcede <em>dragoman</em> oldu. Avrupalılar bu kelimeyi özellikle Osmanlı sarayında görev yapan resmî tercümanlar için kullandı. Divan-ı Hümayun tercümanları, yabancı elçilerle yapılan yazışmaların ve görüşmelerin kilit isimleriydi; aynı kaynağa göre bu görevi uzun süre Fenerli Rum aileler üstlendi.</p><p>1821'den sonra görev Müslüman memurlara geçti ve Babıâli'deki Tercüme Odası, Tanzimat döneminde devlet adamı yetiştiren bir okula dönüştü. Türkiye'nin ilk özel gazetelerinden birinin adının da <em>Tercüman-ı Ahvâl</em>, yani “Durumların Tercümanı” olması tesadüf değildir: Tercüman, yalnız dil değil, dünya da aktaran kişiydi.</p>",
+   "d": "Görüşmede bir tercüman hazır bulundu. Mecaz: duygularımıza tercüman olmak “onları dile getirmek”. Türkçe karşılığı: çevirmen.",
+   "yanlis": "“Tercüman” kelimesinin ikinci hecesi ü ile yazılır; “tercuman” ya da “terciman” yanlıştır.",
+   "akraba": [
+    "tercüme",
+    "mütercim",
+    "dragoman (İngilizce)"
+   ],
+   "kaynak": "Wikipedia, “Dragoman” maddesi (Akadca targumannu, Aramice targemana, Arapça tarjumān, Türkçe tercüman; Orta Yunanca dragoumanos; Osmanlı tercümanlığı); Wiktionary, Arapça “ترجمان” maddesi; TDK Güncel Türkçe Sözlük, “tercüman” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "tercüme",
+   "h": "ter·cü·me",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√trcm (çevirmek, açıklamak)",
+   "aile": "√trcm",
+   "a": "Bir metni ya da sözü başka bir dile aktarma; çeviri.",
+   "o": "Arapça tarcama “çevirme, açıklama; birinin hayatını anlatma” kelimesinden gelir; tercüman ile aynı köktendir.",
+   "zincir": [
+    [
+     "Akadca / Aramice",
+     "targumannu / targemana “çevirmen”"
+    ],
+    [
+     "Arapça",
+     "tarcama “bir dilden ötekine aktarma; hayat hikâyesi”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tercüme “çeviri”"
+    ],
+    [
+     "Türkçe",
+     "tercüme (bugün daha çok “çeviri” ile birlikte kullanılır)"
+    ]
+   ],
+   "hikaye": "<p>Arapçada <em>tarcama</em> yalnızca “bir dilden ötekine aktarmak” demek değildi; “açıklamak, yorumlamak” ve bir kişinin hayatını anlatmak anlamlarını da taşıyordu. Klasik Arap ve Osmanlı kaynaklarında biyografilere <strong>tercüme-i hâl</strong>, yani “hâlin tercümesi” denmesi buradan gelir: Bir insanın hayatını okurun anlayacağı dile aktarmak.</p><p>Kelime, <strong>tercüman</strong> ile aynı köktendir. Bu kök Arapçanın kendi kökü değildir; Aramice yoluyla Akadcaya kadar uzanır. Yani Arapçadaki dört harfli <em>t-r-c-m</em> kökü de aslında bir “çeviri”dir.</p><p>1821'de Babıâli'de kurulan Tercüme Odası, Tanzimat döneminde devlet adamı yetiştiren bir okula dönüştü ve çeviri, devletin yeni yüzünü biçimlendiren bir iş oldu. Cumhuriyet döneminde Türkçede <strong>çeviri</strong> kelimesi yaygınlaştı; 1940'ta kurulan Tercüme Bürosu, Türkçeye dünya klasiklerini kazandıran büyük bir çeviri hareketinin adıdır. Bugün iki kelime yan yana yaşıyor: Resmî belgelerde “yeminli tercüme”, edebiyatta daha çok “çeviri”.</p>",
+   "d": "Bu romanın Türkçe tercümesi yeni çıktı. Türevleri: tercüme etmek, tercüme bürosu. Türkçe karşılığı: çeviri.",
+   "akraba": [
+    "tercüman",
+    "mütercim",
+    "tercüme-i hâl"
+   ],
+   "kaynak": "Wiktionary, Arapça “ترجمة” ve “ترجمان” maddeleri (√trjm, Aramice kökenli); Wikipedia, “Dragoman” maddesi (Akadca targumannu); TDK Güncel Türkçe Sözlük, “tercüme” maddesi.",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "amiral",
+   "h": "a·mi·ral",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Meslek ve iş",
+   "kok": "√ʾmr (buyurmak)",
+   "aile": "√ʾmr",
+   "a": "Deniz kuvvetlerinde en yüksek rütbelerden biri ve bu rütbedeki subay.",
+   "o": "Fransızca amiral kelimesinden gelir; bu unvan Arapça amīr “buyuran, komutan” ile al- tanımlıkının birleşiminden Ortaçağ Akdeniz'inde doğmuştur.",
+   "zincir": [
+    [
+     "Arapça",
+     "amīr “buyruk veren, bey” + al- (amīr al-baḥr “denizin emiri”)"
+    ],
+    [
+     "Ortaçağ Sicilyası ve Cenova",
+     "amiral “donanma komutanı”"
+    ],
+    [
+     "Fransızca",
+     "amiral"
+    ],
+    [
+     "İngilizce",
+     "admiral (14. yüzyıl admyrall)"
+    ],
+    [
+     "Türkçe",
+     "amiral"
+    ]
+   ],
+   "hikaye": "<p>Türk donanmasının en yüksek rütbelerinden biri olan <strong>amiral</strong>, Türkçeye Fransızcadan gelmiştir; ama kelime aslında Doğu'dan çıkmıştır.</p><p>Arapçada <em>amīr</em> “buyuran, bey, komutan” demektir. Wikipedia'nın “Admiral” maddesine göre unvanın kaynağı, Arapça <em>amīr</em> ile <em>al-</em> tanımlıkının birleşimidir. En sık anılan açıklama, <em>amīr al-baḥr</em> “denizin emiri” sözüdür. Bir başka görüş ise kelimeyi Normanlar dönemindeki Sicilya'ya bağlar: Orada Arapça unvanlar kullanılıyor, donanmanın başındaki kişiye “emirlerin emiri” deniyordu.</p><p>Sicilyalılar ve Cenevizliler bu unvanı <em>amiral</em> biçimine soktu; Fransızca bu biçimi korudu, İspanyolca ve Portekizce <em>almirante</em> yaptı. İngilizcede kelime 14. yüzyılda <em>admyrall</em> olarak görülür, 16. yüzyılda bugünkü <em>admiral</em> biçimine ulaşır. Türkçeye ise Fransızca <em>amiral</em> biçimiyle girmiştir.</p><p>Osmanlı donanmasının başındaki kişiye “kaptan-ı derya” deniyordu. Batı usulü rütbeler benimsenince Arapçadan Avrupa'ya giden <em>emir</em>, amiral olarak geri döndü. Bugün tuğamiralden oramirale kadar bütün rütbe adlarında bu yolculuğun izi duruyor.</p>",
+   "d": "Filoya bir amiral komuta ediyor. Rütbeler: tuğamiral, tümamiral, koramiral, oramiral. “Amiral gemisi” mecazen bir grubun en önemli parçası.",
+   "akraba": [
+    "emir",
+    "âmir",
+    "memur",
+    "admiral (İngilizce)",
+    "almirante (İspanyolca)"
+   ],
+   "kaynak": "Wikipedia, “Admiral” maddesi (Arapça amīr + al-, amīr al-baḥr; Norman Sicilyası; amiral, almirante; İngilizce 14. yy admyrall); Wiktionary, Arapça “أمير البحر” maddesi; TDK Güncel Türkçe Sözlük, “amiral” maddesi (Fransızca amiral).",
+   "video": "",
+   "yanlis": ""
+  },
+  {
+   "k": "emir",
+   "h": "e·mir",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "√ʾmr (buyurmak)",
+   "aile": "√ʾmr",
+   "a": "1. Buyruk, komut. 2. Bey, hükümdar; bazı Müslüman ülkelerde yönetici unvanı.",
+   "o": "Türkçede aynı yazılan iki kelimedir: “buyruk” anlamındaki emir Arapça amr, “bey” anlamındaki emir Arapça amīr kelimesinden gelir; ikisi de ʾ-m-r “buyurmak” kökündendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ʾ-m-r “buyurmak”"
+    ],
+    [
+     "Arapça",
+     "amr “buyruk” ve amīr “buyuran, bey”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "emr (emir) “buyruk”; emîr “bey, hükümdar”"
+    ],
+    [
+     "Türkçe",
+     "emir (iki ayrı anlamda)"
+    ]
+   ],
+   "hikaye": "<p>“Emir aldım” ile “Kuveyt emiri” cümlelerindeki emir aynı kelime mi? Yazılışı aynıdır ama Türkçeye iki ayrı kapıdan girmiştir.</p><p>Arapça <em>ʾ-m-r</em> kökü “buyurmak” demektir. Bu kökten <em>amr</em> “buyruk” ve <em>amīr</em> “buyuran kişi” türemiştir. Türkçe, iki ünsüzle biten <em>amr</em> kelimesini araya bir ünlü koyarak <strong>emir</strong> yaptı; bu yüzden ek aldığında ünlü düşer: emir, ama <em>emri</em>, <em>emre</em> itaat. “Bey” anlamındaki emir ise Arapçada uzun bir ünlü taşır ve ek aldığında ünlüsünü korur: Buhara <em>emiri</em>, Kuveyt <em>emirinin</em> sarayı.</p><p>Aynı kök Türkçeye bir aile dolusu kelime bıraktı: buyruğu verilen kişi <strong>memur</strong>, buyuran kişi âmir, denizlerin beyinden doğan <strong>amiral</strong>. “Emrivaki” (olmuş bitmiş iş) ve “emrinize amadeyim” de bu ailenin üyeleridir. Diksiyonda da dikkat: İki anlamın vurgusu ve okunuşu aynıdır; hangisinin kastedildiğini yalnızca cümle gösterir.</p>",
+   "d": "Komutan emri verdi. Emrine girmek, emre itaat etmek. Bey anlamında: Buhara emiri. Ek alınca: emir → emri, emre (buyruk anlamında).",
+   "yanlis": "Buyruk anlamındaki emir ek alınca ünlüsünü yitirir: “emiri yerine getirdi” değil, “emri yerine getirdi”.",
+   "akraba": [
+    "âmir",
+    "memur",
+    "amiral",
+    "emrivaki",
+    "evamir"
+   ],
+   "kaynak": "Wiktionary, Arapça “أمر” (amr) ve “أمير” (amīr) maddeleri (√ʾmr); TDK Güncel Türkçe Sözlük, “emir” maddeleri (Arapça amr ve amīr); TDK Yazım Kılavuzu (ünlü düşmesi: emir → emri).",
+   "video": ""
+  },
+  {
+   "k": "memur",
+   "h": "me·mur",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "√ʾmr (buyurmak)",
+   "aile": "√ʾmr",
+   "a": "Devlet ya da kurumlarda belli bir görevi yerine getirmekle görevlendirilen kimse.",
+   "o": "Arapça maʾmūr “kendisine buyruk verilmiş, görevlendirilmiş” kelimesinden gelir; emir ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "ʾ-m-r “buyurmak”"
+    ],
+    [
+     "Arapça",
+     "maʾmūr “buyruk verilmiş kişi, görevli”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "meʾmûr “görevli”"
+    ],
+    [
+     "Türkçe",
+     "memur “kamu görevlisi”"
+    ]
+   ],
+   "hikaye": "<p>Her gün kapısından geçtiğimiz bir dairedeki <strong>memur</strong>, kelimenin kendisine göre “kendisine emir verilmiş kişi”dir. Arapça <em>maʾmūr</em>, <em>ʾ-m-r</em> “buyurmak” kökünün edilgen ortacıdır; tıpkı <em>maktūl</em> “öldürülmüş”, <em>mektup</em> “yazılmış” gibi.</p><p>Bu, Arapça kökenli kelimelerdeki <em>me-…-u-</em> kalıbının güzel bir örneğidir: <em>katip</em> yazan, <em>mektup</em> yazılan; <em>âmir</em> buyuran, <em>memur</em> buyruğu alan. Aynı kökten gelen iki kelime, bir kurumdaki iki ucu birden anlatır.</p><p>Osmanlıcada <em>meʾmûr</em> diye yazılan kelimede ortadaki hemze, bir duraklama sesiydi. Türkçe bu sesi bıraktı ve kelime iki heceye indi: me·mur. Tanzimat'la birlikte devletin yeniden örgütlenmesiyle memur, “devlet hizmetinde görevli” anlamında bugünkü yerini aldı. Bugün yasalarda “devlet memuru” sözü hâlâ bu Arapça ortacın izini taşır. Kelimeyi her duyduğunda, arkasında bir buyruk ile o buyruğu yerine getiren bir insan olduğunu hatırlayabilirsin.</p>",
+   "d": "Nüfus müdürlüğündeki memur evrakı inceledi. Türevleri: memuriyet, memure (eski, kadın memur). İlgili: devlet memuru, gümrük memuru.",
+   "yanlis": "Kelime iki hecelidir: me·mur. “Me-e-mur” diye uzatmak ya da “mamur” (bayındır) ile karıştırmak yanlıştır; mamur başka bir köktendir.",
+   "akraba": [
+    "emir",
+    "âmir",
+    "amiral",
+    "memuriyet"
+   ],
+   "kaynak": "Wiktionary, “memur” maddesi (Osmanlı Türkçesi meʼmur < Arapça maʔmūr, √ʾmr); TDK Güncel Türkçe Sözlük, “memur” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "mahzen",
+   "h": "mah·zen",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "√χzn (saklamak, depolamak)",
+   "aile": "√χzn",
+   "a": "Bir yapının altında, yiyecek, eşya ya da şarap saklamaya yarayan, serin ve çoğunlukla karanlık bölüm.",
+   "o": "Arapça maχzan “saklama yeri, ambar” kelimesinden gelir; mağaza, magazin ve hazine ile aynı köktendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "χ-z-n “saklamak, depolamak”"
+    ],
+    [
+     "Arapça",
+     "maχzan “depo, ambar” (çoğulu maχāzin)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "maḫzen “yeraltı deposu”"
+    ],
+    [
+     "Türkçe",
+     "mahzen"
+    ]
+   ],
+   "hikaye": "<p>Eski bir evin <strong>mahzeni</strong>, bir gazete bayisindeki <strong>magazin</strong> dergisi ve çarşıdaki <strong>mağaza</strong> akrabadır. Üçü de Arapçada “saklamak, depolamak” anlamına gelen <em>χ-z-n</em> kökünden doğar.</p><p>Arapça <em>maχzan</em> “depo, ambar” demektir; <em>ma-</em> öneki burada “yer” anlamı katar, tıpkı mektep “yazılan yer” gibi. Türkçe bu kelimeyi aynen aldı ve çoğunlukla yerin altındaki serin depoya verdi. Kelimenin çoğulu <em>maχāzin</em> ise İtalyancada <em>magazzino</em>, Fransızcada <em>magasin</em> “depo, dükkân” oldu; Türkçedeki mağaza da bu yoldan gelmiştir.</p><p>Hikâyenin en şaşırtıcı dönemeci İngilizcede yaşandı: <em>magazine</em> önce “cephane deposu” demekti, sonra okurlar için bilgi “depolayan” süreli yayınların adı oldu. Silahın şarjörüne bugün hâlâ İngilizcede magazine denir. Aynı kökten gelen <strong>hazine</strong> de bir “saklanan şeyler yeri”dir. Mahzen, bu ailenin yerin altına inmiş üyesidir. Telaffuzda h sesini yutma: “ma-zen” değil, h'si duyulan <em>mah·zen</em>.</p>",
+   "d": "Şaraplar mahzende saklanıyor. Mecaz: mahzen gibi (karanlık, rutubetli) oda.",
+   "yanlis": "Doğru yazım “mahzen”dir; “mazhen” ya da “mahsen” yanlıştır. “Mahzun” (üzgün) ile karıştırılmamalı; o başka bir köktendir.",
+   "akraba": [
+    "mağaza",
+    "magazin",
+    "hazine",
+    "hazne"
+   ],
+   "kaynak": "Wiktionary, Arapça “مخزن” (maχzan) maddesi (√χzn); TDK Güncel Türkçe Sözlük, “mahzen” maddesi (Arapça); English magazine için Wiktionary ve Etymonline'daki köken bilgisi (Arapça makhāzin, İtalyanca magazzino, Fransızca magasin).",
+   "video": ""
+  },
+  {
+   "k": "tersane",
+   "h": "ter·sa·ne",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "√ṣnʿ (yapmak, ustalıkla üretmek)",
+   "aile": "√ṣnʿ",
+   "a": "Gemi yapılan, onarılan yer.",
+   "o": "Arapça dār aṣ-ṣināʿa “yapım evi, sanayi yeri” sözünden gelir; Türkçeye büyük olasılıkla İtalyanca aracılığıyla geçmiştir ve arsenal kelimesiyle aynı kaynaktandır.",
+   "zincir": [
+    [
+     "Arapça",
+     "dār aṣ-ṣināʿa (dârü's-sınâa) “yapım evi, gemi yapım yeri”"
+    ],
+    [
+     "İtalyanca / Venedikçe",
+     "darsena, arzanà, arsenale “tersane”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tersâne “gemi yapım yeri”"
+    ],
+    [
+     "Türkçe",
+     "tersane"
+    ]
+   ],
+   "hikaye": "<p>Tersane kelimesini ilk duyan, onu Farsça bir “-hane” bileşiği sanabilir: ters ev? Oysa kelimenin hikâyesi bambaşkadır ve Akdeniz'in iki kıyısını birbirine bağlar.</p><p>TDV İslâm Ansiklopedisi'nin tersane maddesine göre kelime, Arapça <em>dârü's-sınâa</em> “yapım evi, sanayi yeri” sözünden gelir. Erken İslam döneminde bu yerlerin başlıca işi gemi yapmak olduğu için ad gemi yapım yerine yerleşti. <em>Sınâa</em>, Türkçedeki <strong>sanat</strong>, sanayi ve zanaat ile aynı köktendir: Arapça <em>ṣ-n-ʿ</em> “ustalıkla yapmak”.</p><p>Aynı söz Akdeniz ticaretiyle İtalyan şehirlerine geçti ve <em>darsena</em>, <em>arsenale</em>, Venedik ağzında <em>arzanà</em> gibi biçimler aldı. Ünlü Venedik Arsenali bu adı taşır. İngilizce ve Fransızcadaki <em>arsenal</em> “cephanelik” de aynı kökten gelir. Ansiklopediye göre Türkçedeki <strong>tersane</strong> de büyük olasılıkla İtalyanca aracılığıyla gelmiştir.</p><p>Yani Haliç'teki Tersâne-i Âmire ile Venedik Arsenali aynı kelimenin iki kıyıdaki yankısıdır.</p>",
+   "d": "Gemi tersaneden denize indirildi. Tarih: Tersâne-i Âmire (Osmanlı'nın Haliç'teki büyük tersanesi). İlgili: tersaneci.",
+   "yanlis": "Kelime “ters” ile “-hane” birleşiminden oluşmaz; bu yaygın bir yanlış çözümlemedir.",
+   "akraba": [
+    "sanat",
+    "sanayi",
+    "zanaat",
+    "arsenal"
+   ],
+   "kaynak": "TDV İslâm Ansiklopedisi, “Tersane” maddesi (Arapça dârü sınâati'l-bahr / dârü's-sınâa; Türkçeye muhtemelen İtalyanca yoluyla; arsenal, arsenale, darsena aynı kökten); Wiktionary, “tersane” maddesi.",
+   "video": ""
+  },
+  {
+   "k": "sabun",
+   "h": "sa·bun",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "Germence *saipǭ “sabun; reçine”",
+   "aile": "",
+   "a": "Yağ ile alkali maddelerin birleşmesiyle elde edilen, temizlemeye yarayan madde.",
+   "o": "Arapça ṣābūn kelimesinden gelir; bu kelime Aramice ve Yunanca aracılığıyla Latince sapo'ya, o da Germen dillerindeki bir kelimeye dayanır.",
+   "zincir": [
+    [
+     "Ön-Germence",
+     "*saipǭ “sabun; damlayan şey, reçine”"
+    ],
+    [
+     "Latince",
+     "sapo (sāpōnem) “sabun”"
+    ],
+    [
+     "Eski Yunanca",
+     "sápōn"
+    ],
+    [
+     "Aramice",
+     "ṣappōn"
+    ],
+    [
+     "Arapça",
+     "ṣābūn"
+    ],
+    [
+     "Türkçe",
+     "sabun"
+    ]
+   ],
+   "hikaye": "<p>Sabun Türkçeye Arapçadan gelir; ama Arapça da onu bulmuş değil, ödünç almıştır. Wiktionary'ye göre Arapça <em>ṣābūn</em>, Aramice <em>ṣappōn</em> aracılığıyla Eski Yunanca <em>sápōn</em>'a, o da Latince <em>sapo</em>'ya dayanır. Latince ise kelimeyi Germen dillerinden almıştır.</p><p>Yani bugün banyoda kullandığımız kelimenin en eski bilinen sahipleri Kuzey Avrupa'daki Germen kavimleridir. Eski İngilizcede <em>sāpe</em> “sabun, merhem” demekti ve kaynaklara göre Germen savaşçıların saçlarını boyamak için kullandığı kırmızımsı bir maddeyi de anlatıyordu. Latincede kelime ilk kez Plinius'ta geçer.</p><p>Kelime Roma'dan Doğu Akdeniz'e, oradan Arapçaya geçti. Ortaçağ'da Halep ve Nablus gibi şehirler zeytinyağlı sabunlarıyla ünlendi; Türkçeye de bu Arapça biçim yerleşti. Batı dillerinde ise kelime Latin yolundan ilerledi: İtalyanca <em>sapone</em>, Fransızca <em>savon</em>, İspanyolca <em>jabón</em>. Böylece İstanbul'daki sabun ile Paris'teki savon, iki ayrı yoldan aynı Germen kelimeye ulaşır.</p>",
+   "d": "Ellerini sabunla yıka. Türevleri: sabunlamak, sabunluk, sabunlu. Deyim: sabun köpüğü gibi (kısa ömürlü).",
+   "akraba": [
+    "soap (İngilizce)",
+    "savon (Fransızca)",
+    "sapone (İtalyanca)",
+    "sabunlamak"
+   ],
+   "kaynak": "Wiktionary, Arapça “صابون” maddesi (Aramice ṣappōn < Yunanca sápōn < Latince sapo < Ön-Germence *saipǭ); Etymonline ve Wiktionary'deki “soap” bilgisi (Eski İngilizce sāpe; Latince sapo ilk kez Plinius'ta); TDK Güncel Türkçe Sözlük, “sabun” maddesi (Arapça).",
+   "video": "",
+   "yanlis": ""
+  }
+ ]
+}
