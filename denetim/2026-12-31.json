@@ -1,0 +1,215 @@
+{
+ "tarih": "2026-12-31",
+ "incelenen": [
+  "torpil",
+  "köşk",
+  "sofa",
+  "şal",
+  "tercüman",
+  "tercüme",
+  "amiral",
+  "emir",
+  "memur",
+  "mahzen",
+  "tersane",
+  "sabun",
+  "muşamba",
+  "şamdan",
+  "kaos",
+  "gaz",
+  "hipodrom",
+  "hipopotam",
+  "dinozor",
+  "demokrasi",
+  "pandemi",
+  "akademi",
+  "lise",
+  "jimnastik",
+  "cep",
+  "mahmur",
+  "hamur",
+  "kıyamet",
+  "makam",
+  "istikamet",
+  "mukavemet",
+  "kavim",
+  "ocak",
+  "ekim",
+  "kasım",
+  "temmuz",
+  "nisan",
+  "şubat",
+  "ağustos",
+  "satranç",
+  "şah mat",
+  "çek",
+  "banka",
+  "iflas",
+  "müflis",
+  "sigorta",
+  "mevsim",
+  "cebir",
+  "algoritma",
+  "kiremit"
+ ],
+ "bulgular": [
+  {
+   "kelime": "iflas",
+   "adres": "iflas",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "Hikâye ve zincir fels'i Arapçanın kendi kelimesi gibi başlatıyor. Oysa Arapça fals (çoğulu fulūs), Roma ve Bizans'ın bakır sikkesi follis'ten alınmıştır; Latincede follis önce “deri torba, körük” demekti. Yani “bozukluğa kalmak” anlamındaki iflas, sonunda bir Roma para kesesine uzanır. Aynı ayrıntı müflis için de geçerlidir.",
+   "oneri": "Zincirin başına Latince follis ve Bizans follis adımlarını ekle; hikâyeye “fels de aslında Bizans'ın bakır parası follis'in Arapçadaki adıdır” cümlesini koy.",
+   "kaynaklar": [
+    "Wikipedia, “Fils (currency)” (fals/fils < Bizans Yunancası follis, Roma ve Bizans bakır sikkesi)",
+    "Wikipedia, “Follis” (Latince follis “torba, kese”; Bizans bakır sikkesi)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Latince",
+      "follis “deri torba, körük; (geç dönemde) bakır sikke”"
+     ],
+     [
+      "Bizans Yunancası",
+      "follis / phóllis “bakır sikke”"
+     ],
+     [
+      "Arapça",
+      "fels (fals) “bakır para, mangır”"
+     ],
+     [
+      "Arapça",
+      "iflās “bozuk paraya kalmak, varlığı tükenmek”"
+     ],
+     [
+      "Osmanlı Türkçesi",
+      "iflâs “borcunu ödeyememe”"
+     ],
+     [
+      "Türkçe",
+      "iflas"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "ekim",
+   "adres": "ekim",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâyenin son cümlesi yiyecek olan ekmeğin ek- fiiliyle “ilişkisi kesin değildir” diyor; bu, ilişki olabilirmiş gibi okunuyor. Nişanyan Sözlük ekmeği ayrı bir maddede Eski Türkçe etmek/ötmek biçimine bağlar; ek- “tohum serpmek” fiili ayrı maddedir. Ayrıca zincir Akadca Tašrītu ile başlıyor; bu, ekim kelimesinin Babil ay adından türediği izlenimini veriyor. Oysa Tašrītu yalnız 1945'te yerine konan eski adın (teşrinievvel) kökenidir; o bilgi hikâyede kalmalı.",
+   "oneri": "Son cümleyi düzelt; zinciri yalnız ek- fiilinden giden gerçek köken çizgisiyle kur.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “ekmek” maddesi (Eski Türkçe etmek/ötmek; ek- “tohum serpmek” ayrı madde)",
+    "Hamza Zülfikar, “Ekmek”, Türk Dili (TDK) (Divanü Lugâti't-Türk'te etmek biçimi)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Ekim, adını takvimden değil tarladan alır. Osmanlı döneminde bu aya <em>teşrinievvel</em>, yani “birinci teşrin” denirdi; ardından gelen ay da <em>teşrinisani</em> idi. Teşrin adı Arapçaya Aramice yoluyla Babil takviminden geçmişti: Babil'de güz başındaki aya Akadca <em>Tašrītu</em> deniyordu.</p><p>1945'te 4696 sayılı kanunla dört ayın adı değiştirilirken teşrinievvel için tarım takviminden bir ad seçildi: <em>ekim</em>. Kelime, “tohumu toprağa atmak” anlamındaki <em>ek-</em> fiiline <em>-im</em> eki getirilerek yapılmıştır ve “ekme işi” demektir. Anadolu'da buğdayın, arpanın güzün ekildiği düşünülünce seçim kendiliğinden anlaşılır.</p><p>Bu yüzden “ekim ayında ekim yapılır” cümlesi bir söz oyunu gibi durur ama tamamen doğrudur. Aynı fiil <em>ekin</em>, <em>ekici</em> ve günlük konuşmadaki “ekmek” (birini ekmek, sözüne gelmemek) gibi kullanımlarda da karşımıza çıkar. Yiyecek olan <em>ekmek</em> ise bu fiilden gelmez: Nişanyan Sözlük'e göre Eski Türkçe <em>etmek</em> (ötmek) biçiminden evrilmiştir ve <em>etmek</em> biçimi 17-18. yüzyıla kadar yaygındı.</p>",
+    "zincir": [
+     [
+      "Eski Türkçe",
+      "ek- “tohum serpmek, ekmek”"
+     ],
+     [
+      "Türkiye Türkçesi",
+      "ekim “tohum ekme işi” (ek- + -im)"
+     ],
+     [
+      "Türkiye Türkçesi (1945)",
+      "ekim “yılın onuncu ayı” (teşrinievvel yerine)"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "ocak",
+   "adres": "ocak",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincir Eski Türkçe ocak'tan sonra Arapça/Aramice kānūn ve Osmanlıca kânunusani adımlarını sayıyor; bu, Türkçe ocak kelimesinin kânun'dan geçtiği izlenimini veriyor. Kelimenin kendisi Eski Türkçedir (Clauson ōčak); kânunusani yalnız 1945'te yerine konan ay adıdır. Bu bilgi o alanında ve hikâyede zaten doğru anlatılıyor; zincirde köken adımı gibi durmamalı.",
+   "oneri": "Zinciri yalnız Türkçe ocak'ın kendi çizgisiyle kur; kânunusani bilgisini hikâyede bırak.",
+   "kaynaklar": [
+    "Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), “ōčak”",
+    "Nişanyan Sözlük, “ocak” maddesi"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Eski Türkçe",
+      "ōčak “ateş yakılan yer, ocak”"
+     ],
+     [
+      "Osmanlı Türkçesi",
+      "ocak “ateş yakılan yer; soy, yuva; askerî birlik”"
+     ],
+     [
+      "Türkiye Türkçesi (1945)",
+      "ocak “yılın birinci ayı” (kânunusani yerine)"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "şah mat",
+   "adres": "sah-mat",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâye “aynı šāh kelimesi, aşağıda göreceğin gibi, … çek kelimesinin de uzak atasıdır” diyor. Sitede her kelimenin kendi sayfası olduğu için “aşağıda” diye bir şey yok; ifade paket içi sıradan kalmış.",
+   "oneri": "“aşağıda göreceğin gibi” sözünü çıkar.",
+   "kaynaklar": [
+    "LSA Sözlük kayıt yapısı (her kelime ayrı sayfa: sah-mat, cek)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Satranç oyununda rakibine <strong>şah mat</strong> dediğinde, bin yılı aşkın bir sözü tekrarlıyorsun. Farsça <em>šāh</em> “kral” demektir ve satrancın en önemli taşının adıdır. TDV İslâm Ansiklopedisi deyimi <em>şâh mâte</em> “şah öldü” diye açıklar.</p><p>Ancak burada ilginç bir ayrıntı var: Satrançta şah hiçbir zaman tahtadan alınmaz, yani aslında “ölmez”. Bu yüzden bazı etimologlar Farsçadaki <em>māt</em> sözünün “şaşkın, çaresiz, ne yapacağını bilmez” anlamına dikkat çeker ve deyimi “şah çaresiz kaldı” diye okur. İki yorum da aynı sahneyi anlatır: Kralın kıpırdayacak yeri kalmamıştır.</p><p>Deyim oyunla birlikte Avrupa'ya da gitti. İngilizcedeki <em>checkmate</em> da İslâm Ansiklopedisi'nin belirttiği gibi bu sözden gelir. Üstelik aynı <em>šāh</em> kelimesi bankada kullandığımız <em>çek</em> kelimesinin de uzak atasıdır.</p><p>Türkçede deyim satranç tahtasının dışına da taşmıştır: Bir tartışmada karşı tarafı susturan kesin bir kanıt için de “şah mat etti” denir.</p>"
+   }
+  },
+  {
+   "kelime": "memur",
+   "adres": "memur",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "yanlis alanı kelimeyi “me-e-mur” diye uzatmanın yanlış olduğunu söylüyor. Osmanlıca meʾmûr'daki hemze Türkçede düşerken önündeki ünlüyü uzatır; Wiktionary Türkçe memur için /meːmuɾ/ (uzun e) söylenişini verir. Uzun e'yi yanlış gibi göstermek bir diksiyon sözlüğünde yanıltıcıdır; kaynak bulunamayan bu uyarı çıkarılmalı. Mamur uyarısı doğrudur ve kalabilir.",
+   "oneri": "Uzatma uyarısını çıkar; mamur uyarısını ve ek alma biçimini bırak.",
+   "kaynaklar": [
+    "Wiktionary / kaikki.org, Türkçe “memur” (IPA /meːmuɾ/; Osm. meʼmur < Ar. maʔmūr)",
+    "Kubbealtı Lugatı, “me'mûr”"
+   ],
+   "alanlar": {
+    "yanlis": "“Memur” kelimesini ek alınca “memuru” biçiminde yaz. “Mamur” (bayındır) ile karıştırma; o başka bir köktendir (Ar. maʿmūr, ʿ-m-r)."
+   }
+  },
+  {
+   "kelime": "demagoji",
+   "adres": "demagoji",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "Dün dêmos ailesi açıldı (demokrasi, pandemi) ve demokrasi hikâyesi “sitede bulunan demagoji” diye bu kelimeye gönderme yapıyor. Ama sitedeki demagoji kaydının (2026-12-18-2 paketi) aile alanı boş; kökü dêmos “halk” olduğu hâlde aileye bağlanmamış.",
+   "oneri": "demagoji kaydının aile alanını “dêmos” yap.",
+   "kaynaklar": [
+    "Etymonline, “demagogue” (Yun. dēmagōgós < dêmos “halk” + agōgós “önder”)",
+    "mevcut.json → aileler → dêmos"
+   ],
+   "alanlar": {
+    "aile": "dêmos"
+   }
+  },
+  {
+   "kelime": "gazoz",
+   "adres": "gazoz",
+   "tur": "aile",
+   "onem": "orta",
+   "aciklama": "Dün kháos ailesi açıldı (kaos, gaz) ve gaz kaydı akraba olarak gazoz'u veriyor. Sitedeki gazoz kaydının (2026-12-13-2 paketi) kendi zinciri de kháos > gas > gazeuse diye ilerlediği hâlde aile alanı boş.",
+   "oneri": "gazoz kaydının aile alanını “kháos” yap.",
+   "kaynaklar": [
+    "Nişanyan Sözlük, “gazoz” (Fr. gazeuse < gaz)",
+    "Etymonline, “gas” (van Helmont, Yun. khaos)",
+    "mevcut.json → aileler → kháos"
+   ],
+   "alanlar": {
+    "aile": "kháos"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2026-12-31.json"
+}
