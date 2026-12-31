@@ -1072,6 +1072,7 @@
   "Yaşlı Kadının Ziyareti | Claire Zachanassian | Friedrich Dürrenmatt",
   "Yedi Kocalı Hürmüz (Hürmüz) | Hürmüz | Sadık Şendil",
   "Yerma | Yerma | Federico García Lorca",
+  "Yuvaya Dönüş (Lenny) | Lenny | Harold Pinter",
   "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
   "Ölçüye Ölçü (Claudio) | Claudio | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
@@ -1359,6 +1360,7 @@
   "ayna",
   "ayrıca",
   "ayyuk",
+  "ağustos",
   "aşüfte",
   "baharat",
   "bakkal",
@@ -1455,6 +1457,7 @@
   "egale",
   "egosantrik",
   "egzoz",
+  "ekim",
   "ekmek",
   "ekoloji",
   "ekonomi",
@@ -1639,6 +1642,7 @@
   "karton",
   "karın",
   "kaside",
+  "kasım",
   "katalog",
   "katil",
   "kavat",
@@ -1868,6 +1872,7 @@
   "nefis",
   "nezdinde",
   "nikotin",
+  "nisan",
   "nokta",
   "nostalji",
   "nutuk",
@@ -1876,6 +1881,7 @@
   "nüfus",
   "nükte",
   "nüktedan",
+  "ocak",
   "opera",
   "orkestra",
   "orkide",
@@ -2037,6 +2043,7 @@
   "telefon",
   "tellak",
   "tembel",
+  "temmuz",
   "temsil",
   "teneffüs",
   "tenor",
@@ -2183,6 +2190,7 @@
   "şoför",
   "şok",
   "şovenizm",
+  "şubat",
   "şıllık"
  ],
  "tirat_adresleri": [
@@ -2456,6 +2464,7 @@
   "yasli-kadinin-ziyareti-claire-zachanassian",
   "yedi-kocali-hurmuz-hurmuz",
   "yerma",
+  "yuvaya-donus-lenny",
   "zincire-vurulmus-prometheus"
  ],
  "not": "tirat_adresleri sitedeki tüm tiratların adresidir (tirat-<adres>.html); tiratlar listesi bunların bir kısmının künyesidir. Telifli eserler (yazarı 70 yıldan kısa süre önce ölmüş) sitede yalnız künye ve bağlam olarak durur; yenilerinde metin girilmez.",
@@ -4159,7 +4168,8 @@
    "kok": "√qsm (bölmek, paylaştırmak)",
    "kelimeler": [
     "kısmet",
-    "taksim"
+    "taksim",
+    "kasım"
    ]
   },
   "bāzār": {
