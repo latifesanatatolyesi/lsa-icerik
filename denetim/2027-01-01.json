@@ -1,0 +1,227 @@
+{
+ "tarih": "2027-01-01",
+ "incelenen": [
+  "cambaz",
+  "hokkabaz",
+  "düzenbaz",
+  "persona",
+  "amfi",
+  "kabare",
+  "suare",
+  "jargon",
+  "lehçe",
+  "şive",
+  "harf",
+  "harfiyen",
+  "seyir",
+  "seyyar",
+  "seyyah",
+  "maskara",
+  "tuhaf",
+  "tuhafiye",
+  "fuzuli",
+  "fodul",
+  "fazilet",
+  "fazla",
+  "kalp",
+  "kalpazan",
+  "fesleğen",
+  "enginar",
+  "teferruat",
+  "tornistan",
+  "vira",
+  "laçka",
+  "anahtar",
+  "kilit",
+  "temel",
+  "fırın",
+  "fasulye",
+  "kestane",
+  "ıstakoz",
+  "uskumru",
+  "palamut",
+  "lakerda",
+  "papaz",
+  "manastır",
+  "monoton",
+  "angarya",
+  "metafor",
+  "fosfor",
+  "amfora",
+  "ironi",
+  "epik",
+  "lirik"
+ ],
+ "bulgular": [
+  {
+   "kelime": "anahtar",
+   "adres": "anahtar",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "Köken cümlesi ve zincir Rumca ara biçimi “anoihtári” diye veriyor; kaydın kendi gösterdiği kaynak (Wiktionary) ise Türkçe anahtarı Yunanca ανοιχτήρι (anoihtíri) biçimine, onu da Orta Yunanca ἀνοικτήριον (anoiktḗrion) biçimine bağlıyor. Hikâyenin ikinci paragrafı da doğru biçim olan anoihtíri'yi kullandığı için kayıt kendi içinde çelişiyor. “anoihtári” biçimi gösterilen kaynaklarda yok.",
+   "oneri": "Ara biçimi her yerde “anoihtíri” yap; ikinci paragraftaki “bu kelime bugün hâlâ yaşıyor” anlatımı zaten buna uyuyor.",
+   "kaynaklar": [
+    "Wiktionary (İngilizce), Türkçe “anahtar” maddesi (< Osm. anahtar < Yun. ανοιχτήρι anoichtíri)",
+    "Wiktionary, Osmanlıca “آناختار” maddesi (< Yun. ανοιχτήρι < Orta Yun. ἀνοικτήριον)"
+   ],
+   "alanlar": {
+    "o": "Rumca “açacak” anlamındaki anoihtíri kelimesinden gelir; bu da Orta Yunanca anoiktḗrion biçimine ve Yunanca anoígō “açmak” fiiline dayanır.",
+    "zincir": [
+     [
+      "Eski Yunanca",
+      "anoígō “açmak”"
+     ],
+     [
+      "Orta Yunanca",
+      "anoiktḗrion “açmaya yarayan şey”"
+     ],
+     [
+      "Rumca (Yeni Yunanca)",
+      "anoihtíri “açacak”"
+     ],
+     [
+      "Osmanlı Türkçesi",
+      "anahtar"
+     ],
+     [
+      "Türkçe",
+      "anahtar “kilidi açan araç; çözüm yolu”"
+     ]
+    ],
+    "hikaye": "<p>Cebindeki anahtarın adı aslında “açacak” demektir. Kelime Rumca <em>anoihtíri</em> biçiminden gelir; bu kelime Bizans Yunancasındaki <em>anoiktḗrion</em> “açmaya yarayan şey” kelimesinin devamıdır ve kökünde <em>anoígō</em> “açmak” fiili vardır.</p><p>İşin tuhaf yanı, Yunancada bu kelimenin bugün hâlâ yaşaması ama bambaşka bir eşyaya ad olmasıdır: Yeni Yunancada <em>anoihtíri</em> konserve ya da şişe açacağı demektir. Yani Türkçe kapıyı açan aletin adını alırken Yunanca aynı kelimeyi mutfak çekmecesine yerleştirmiştir.</p><p>Hikâyenin ikinci yarısı da en az bu kadar şaşırtıcıdır. Anahtarın açtığı <strong>kilit</strong> de Yunancadan gelir ama o kelimenin kökü Yunanca <em>kleís</em> “anahtar” kelimesidir. Türkçede “açacak” anahtar, “anahtar” da kilit olmuştur; iki kelime adeta yer değiştirmiştir.</p><p>Türkçe kelimeyi sonra mecaz yollarına da taşıdı: “başarının anahtarı”, “anahtar kelime”, “anahtar teslim” gibi deyişlerde anahtar artık bir kapıyı değil, bir sorunu açar.</p>"
+   }
+  },
+  {
+   "kelime": "angarya",
+   "adres": "angarya",
+   "tur": "hata",
+   "onem": "orta",
+   "aciklama": "Zincirin ilk adımındaki “Eski Farsça (?) hangāra- ‘ücret’” biçimi ve anlamı doğrulanamadı. Wiktionary'nin ἄγγαρος maddesi kaynağın belirsiz olduğunu söylüyor, Akadca agru “ücretli adam” bağlantısını açıkça reddediyor ve adaylar olarak Eski Farsça *angarā “mektup, haber” (Aramice yoluyla Akadca egirtu “yazılı tablet”ten) ya da *hankara “ulak” biçimlerini veriyor. Yani hem “ücret” anlamı hem Akadca “ücret” kelimesinden geldiği bilgisi sorunlu; belirsizlik açıkça yazılmalı.",
+   "oneri": "İlk zincir adımını yıldızlı ve belirsiz olarak yaz; hikâyedeki “Nişanyan … Akadca ‘ücret’” cümlesini Nişanyan maddesinden yeniden kontrol et, doğrulanmazsa kelimenin kökeninin kesin bilinmediğini söyleyen bir cümleyle değiştir. (Aşağıdaki derinlik bulgusuyla aynı hikâye metni verilmiştir; iki bulgu birlikte uygulanır.)",
+   "kaynaklar": [
+    "Wiktionary (İngilizce), Eski Yunanca “ἄγγαρος” maddesi (köken belirsiz; Akadca agru değil; belki Eski Fa. *angarā “mektup” < Aramice < Akadca egirtu, ya da Eski Fa. *hankara “ulak”)",
+    "Wiktionary, Türkçe “angarya” maddesi (< Osm. < Yun. αγγαρεία)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Eski Farsça (?)",
+      "*angarā “mektup, haber” ya da *hankara “ulak” (kökeni kesin değil)"
+     ],
+     [
+      "Eski Yunanca",
+      "ángaros “Pers kralının ulağı”, angareía “ulak hizmeti, zorunlu kamu hizmeti”"
+     ],
+     [
+      "Latince",
+      "angaria “zorunlu hizmet yükümlülüğü”"
+     ],
+     [
+      "Yunanca",
+      "angaría"
+     ],
+     [
+      "Osmanlı Türkçesi",
+      "angarya (1665)"
+     ],
+     [
+      "Türkçe",
+      "angarya “karşılıksız zorla yaptırılan iş”"
+     ]
+    ],
+    "hikaye": "<p>Angarya kelimesinin arkasında Pers İmparatorluğu'nun ünlü posta teşkilatı vardır. Herodotos, Pers kralının ulaklarına <em>ángaros</em> denildiğini anlatır. Yol boyunca kurulan istasyonlarda atlar hazır tutulur, ulaklar gece gündüz at değiştirerek haberi bir sonrakine yetiştirirdi.</p><p>Devletin atları yetmediğinde halkın atlarına ve arabalarına el konurdu. Böylece Yunanca <em>angareía</em> “ulak hizmeti” anlamından “zorla yaptırılan kamu hizmeti” anlamına geçti. Roma hukuku kelimeyi <em>angaria</em> olarak benimsedi; halkın sırtına yüklenen bu yükümlülükten muaf tutma yetkisi imparatora aitti.</p><p>Eski Yunan yazarları kelimeyi Farsça sayar. Kelimenin Farsçadaki aslı ise kesin bilinmiyor: “mektup, haber” ya da “ulak” anlamında bir Eski Farsça kelimeden geldiği düşünülüyor. Kesin olan, kelimenin Türkçede en az 17. yüzyıldan beri bulunduğudur: Ali Ufki Bey'in 1665 tarihli Kitab-ı Mukaddes çevirisinde geçer.</p><p>Kelime İncil'de de geçer: “Biri seni bir mil angaryaya zorlarsa onunla iki mil git” (Matta 5:41); Kireneli Simun da çarmıhı taşımaya bu fiille “zorlanır” (Matta 27:32). Türkçedeki ilk tanıklığın bir Kitab-ı Mukaddes çevirisi olması bu yüzden şaşırtıcı değildir.</p><p>Bugün kimse at istasyonu işletmiyor ama ofislerde “bu iş de bana angarya oldu” diye yakınmak sürüyor. Bir posta teşkilatının adı, istenmeyen işlerin ortak adı olmuştur.</p>"
+   }
+  },
+  {
+   "kelime": "angarya",
+   "adres": "angarya",
+   "tur": "derinlik",
+   "onem": "düşük",
+   "aciklama": "Yunanca fiil angareúō “zorla hizmete koşmak” İncil'de iki ünlü yerde geçer: Matta 5:41'deki “Biri seni bir mil angaryaya zorlarsa onunla iki mil git” sözü ve Kireneli Simun'un İsa'nın çarmıhını taşımaya zorlandığı sahne (Matta 27:32, Markos 15:21). Kaydın verdiği ilk Türkçe tanıklık da bir Kitab-ı Mukaddes çevirisi (Ali Ufkî, 1665) olduğundan bu ayrıntı hikâyeyle doğal biçimde birleşir.",
+   "oneri": "Hikâyeye bir cümle ekle: “Kelime İncil'de de geçer: ‘Biri seni bir mil angaryaya zorlarsa…’ (Matta 5:41); Türkçedeki ilk tanıklığın bir Kitab-ı Mukaddes çevirisi olması bu yüzden şaşırtıcı değildir.”",
+   "kaynaklar": [
+    "Yeni Ahit, Matta 5:41 ve 27:32, Markos 15:21 (Yunanca metinde angareúō fiili)",
+    "Smith, Dictionary of Greek and Roman Antiquities, “Angaria”"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Angarya kelimesinin arkasında Pers İmparatorluğu'nun ünlü posta teşkilatı vardır. Herodotos, Pers kralının ulaklarına <em>ángaros</em> denildiğini anlatır. Yol boyunca kurulan istasyonlarda atlar hazır tutulur, ulaklar gece gündüz at değiştirerek haberi bir sonrakine yetiştirirdi.</p><p>Devletin atları yetmediğinde halkın atlarına ve arabalarına el konurdu. Böylece Yunanca <em>angareía</em> “ulak hizmeti” anlamından “zorla yaptırılan kamu hizmeti” anlamına geçti. Roma hukuku kelimeyi <em>angaria</em> olarak benimsedi; halkın sırtına yüklenen bu yükümlülükten muaf tutma yetkisi imparatora aitti.</p><p>Eski Yunan yazarları kelimeyi Farsça sayar. Kelimenin Farsçadaki aslı ise kesin bilinmiyor: “mektup, haber” ya da “ulak” anlamında bir Eski Farsça kelimeden geldiği düşünülüyor. Kesin olan, kelimenin Türkçede en az 17. yüzyıldan beri bulunduğudur: Ali Ufki Bey'in 1665 tarihli Kitab-ı Mukaddes çevirisinde geçer.</p><p>Kelime İncil'de de geçer: “Biri seni bir mil angaryaya zorlarsa onunla iki mil git” (Matta 5:41); Kireneli Simun da çarmıhı taşımaya bu fiille “zorlanır” (Matta 27:32). Türkçedeki ilk tanıklığın bir Kitab-ı Mukaddes çevirisi olması bu yüzden şaşırtıcı değildir.</p><p>Bugün kimse at istasyonu işletmiyor ama ofislerde “bu iş de bana angarya oldu” diye yakınmak sürüyor. Bir posta teşkilatının adı, istenmeyen işlerin ortak adı olmuştur.</p>"
+   }
+  },
+  {
+   "kelime": "ironi",
+   "adres": "ironi",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâye “İroni kelimesi tiyatro sahnesinden çıkmıştır” diye başlıyor. Kaydın kendi kaynağı Etymonline kelimeyi yalnızca eírōn “numara yapan, bilmezden gelen” sözüne bağlıyor (belki eírein “söylemek” ile ilgili) ve tiyatrodan söz etmiyor. Eiron'un komedide bir kalıp karakter olarak tanımlanması kelimenin kökeni değil, sonraki bir sınıflandırmadır; kelime tiyatrodan doğmuş gibi sunulmamalı.",
+   "oneri": "Açılışı “İroni kelimesinin en bilinen yüzlerinden biri tiyatro sahnesidir” gibi yumuşat; eiron–alazon karşıtlığını kelimenin kaynağı değil, bir kullanım alanı olarak anlat.",
+   "kaynaklar": [
+    "Etymonline, “irony” maddesi (eironeia “numara yapma, bilmezden gelme” < eiron; belki eirein “söylemek”; tiyatroya atıf yok)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Eski Yunanca <em>eírōn</em>, “bilmezden gelen, numara yapan kişi” demekti. Bu tip, Yunan komedisinde de tanıdık bir karakter olarak karşımıza çıkar. Bu karakter kendini olduğundan daha az bilgili, daha güçsüz gösterir; karşısındaki övüngen ve kendini beğenmiş <em>alazṓn</em> ise her şeyi bildiğini sanırdı. Oyunun sonunda alçakgönüllü görünen eiron, palavracıyı tuzağa düşürür ve seyirci güler.</p><p>Aynı yöntemin en ünlü ustası Sokrates'tir. Sokrates konuştuğu kişilerin karşısında bilmezden gelir, sorular sorar ve onların bildiklerini sandıkları şeylerin aslında temelsiz olduğunu ortaya koyardı. Bu yüzden “Sokratik ironi” deyimi doğdu.</p><p>Kelime Latince <em>ironia</em> ve Fransızca <em>ironie</em> yoluyla Türkçeye geçti. Bugün ironi, söylenenle kastedilen arasındaki farkı anlatır: Yağmurda sırılsıklam gelen birine “Ne güzel hava!” demek gibi.</p><p>Sahnede ironiyi taşıyan şey sestir. Aynı cümle, tonlamaya göre ya içten bir övgü ya da keskin bir iğnelemedir.</p>"
+   }
+  },
+  {
+   "kelime": "hokkabaz",
+   "adres": "hokkabaz",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâye “Hokkabaz kelimesinin içinde bir mürekkep hokkası saklıdır” diye açılıyor, ama hemen ardından (doğru olarak) buradaki ḥuqqa'nın el çabukluğu oyununda kullanılan küçük ters kaplar olduğunu anlatıyor. Kelimenin kuruluşundaki hokka mürekkep hokkası değil, küçük kutu/kaptır; açılış cümlesi okuru yanlış bir imgeye yönlendiriyor.",
+   "oneri": "Açılışı “Hokkabaz kelimesinin içinde küçük bir kap saklıdır; bugün mürekkep hokkası dediğimiz kelimenin ta kendisi” biçiminde değiştir.",
+   "kaynaklar": [
+    "Wiktionary, Azerbaycanca “hoqqabaz” maddesi (< Fa. ḥuqqa-bāz “kupa oyuncusu” < Ar. ḥuqqa “kutu”)",
+    "Wiktionary, Osmanlıca “حقه” maddesi (Ar. ḥuqqa “kutu”)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Hokkabaz kelimesinin içinde küçük bir kap saklıdır; bugün mürekkep hokkası dediğimiz kelimenin ta kendisi. İlk parça <em>hokka</em>, Arapça <em>ḥuqqa</em> “küçük kutu, kap” kelimesidir; Osmanlıcada hem küçük toprak ya da cam kap hem de mürekkep hokkası anlamına geliyordu. İkinci parça Farsça <em>-bāz</em> “oynayan”dır. Hokkabaz, kelimesi kelimesine “küçük kaplarla oynayan” demektir.</p><p>Bu “kaplar” bir gösterinin malzemesidir. Farsçada <em>ḥuqqa-bāz</em>, ters çevrilmiş küçük kapların altında bir topu kaybedip bulduran, “kupa oyunu” ustasına verilen addı. Seyirci topun hangi kabın altında olduğunu bildiğinden emindir; el çabukluğu ise onu her seferinde yanıltır.</p><p>Şaşırtıcı olan, kelimenin daha Farsçada iki yüzlü olmasıdır: aynı söz hem “el çabukluğu gösterisi yapan” hem “yankesici, dolandırıcı” anlamı taşıyordu. Türkçede de iki anlam yan yana yaşar. Sahnedeki hokkabaz alkış alır; hayatın içindeki hokkabaz ise bize “hokkabazlık yapma!” dedirtir.</p><p>Gösteri dünyasının bu kelimesi, aynı <em>-baz</em> ekini taşıyan <em>cambaz</em> ve <em>düzenbaz</em> ile bir aile oluşturur.</p>"
+   }
+  },
+  {
+   "kelime": "persona",
+   "adres": "persona",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Zincire “Eski Fransızca persone ‘kişi’” adımı konmuş. Bu adım İngilizce person kelimesinin yoludur; Jung'un persona terimi ve Türkçedeki persona doğrudan Latince persona biçimini taşır, Fransızcadan geçmemiştir. Adım, Türkçe kelimenin aktarım yolunu yanlış gösteriyor.",
+   "oneri": "“Eski Fransızca persone” adımını zincirden çıkar; hikâyedeki person, personel, personaj bağlantısı akraba bilgisi olarak kalabilir.",
+   "kaynaklar": [
+    "Etymonline, “persona” ve “person” maddeleri (person < Eski Fr. persone < Lat. persona; psikoloji terimi persona doğrudan Latinceden, Jung 1917)"
+   ],
+   "alanlar": {
+    "zincir": [
+     [
+      "Etrüskçe (olası)",
+      "phersu “maske, maskeli kişi”"
+     ],
+     [
+      "Latince",
+      "persona “tiyatro maskesi; oyundaki kişi, rol; kişi”"
+     ],
+     [
+      "Modern psikoloji (Jung, 1917)",
+      "persona “toplumsal kişilik”"
+     ],
+     [
+      "Türkçe",
+      "persona “dışa gösterilen kimlik”"
+     ]
+    ]
+   }
+  },
+  {
+   "kelime": "uskumru",
+   "adres": "uskumru",
+   "tur": "hata",
+   "onem": "düşük",
+   "aciklama": "Hikâye, Türkçenin sk-, st-, sp- başlangıçlarının önüne ünlü eklediğini anlatırken örnek olarak ıstakozu da veriyor. Oysa sözlüğün kendi ıstakoz kaydına göre kelimenin kaynağı Yunanca astakós zaten ünlüyle başlar; orada ünlü eklenmemiş, a sesi ı'ya dönmüştür. Örnek yanlış; iki kayıt birbiriyle çelişiyor.",
+   "oneri": "Örnek listesinden ıstakozu çıkar (iskele, istasyon yeterli) ya da yerine aynı kuralın gerçek bir örneğini koy.",
+   "kaynaklar": [
+    "LSA Sözlük, “ıstakoz” kaydı (< Bizans Yun. astakós)",
+    "Wiktionary, Türkçe “ıstakoz” maddesi (< Osm. ıstakos < Yun. astakós)"
+   ],
+   "alanlar": {
+    "hikaye": "<p>Uskumru dolmasının ve İstanbul'un sonbahar balıkçılığının yıldızı olan bu balığın adı Rumca <em>skumbrí</em>’den gelir. Kelime Eski Yunanca <em>skómbros</em> “uskumru”nun küçültme biçimi <em>skombrís</em>’e dayanır; yani kelimenin aslında “küçük uskumru” gibi sevimli bir tınısı vardır.</p><p>Peki başındaki <em>u</em> nereden çıktı? Türkçe, kelime başında iki ünsüzü yan yana söylemeyi sevmez. <em>Sk-</em>, <em>st-</em>, <em>sp-</em> gibi başlangıçların önüne bir ünlü ekleyerek kelimeyi kendi ağzına uydurur: iskele, istasyon gibi. Rumca <em>skumbrí</em> de bu yolla <em>uskumru</em> oldu; eklenen ünlü, kelimedeki yuvarlak <em>u</em> sesine uydu.</p><p>Aynı Yunanca kök bugün biyolojide de yaşar: Uskumru ve orkinos gibi balıkların bulunduğu familyanın bilimsel adı <em>Scombridae</em>’dir. Yani balıkçı tezgâhındaki tabelayla biyoloji kitabındaki terim aynı Yunanca kelimeden gelir.</p><p>Kelimenin Ermeniceye de geçtiği ve 15. yüzyıldan beri Orta Ermenicede belgelendiği bilinir; kelime bütün Doğu Akdeniz'in ortak balıkçı dilinin bir parçasıdır.</p>"
+   }
+  }
+ ],
+ "duzeltme_promptu": "LSA Sözlük düzeltmesi: GitHub'daki latifesanatatolyesi/lsa-icerik deposunu yazma erişimiyle ekle, DUZELTME.md talimatını uygula. Rapor: denetim/2027-01-01.json"
+}
