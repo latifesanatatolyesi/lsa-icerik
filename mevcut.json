@@ -860,6 +860,10 @@
   {
    "slug": "oyunculukta-konsantrasyon-dikkat-cemberleri",
    "baslik": "Oyunculukta Konsantrasyon: Dikkat Çemberleri ve 7 Egzersiz"
+  },
+  {
+   "slug": "konservatuvar-hazirlik-kursu-nasil-secilir",
+   "baslik": "Konservatuvar Hazırlık Kursu Nasıl Seçilir? 8 Soru"
   }
  ],
  "tiratlar": [
@@ -878,12 +882,14 @@
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
   "Ayaktakımı Arasında (Satin) | Satin | Maksim Gorki",
   "Ayı (Popova) | Yelena İvanovna Popova | Anton Çehov",
+  "Aşkın Emeği Boşuna (Berowne) | Berowne | William Shakespeare",
   "Bayan Warren'ın Mesleği (Bayan Warren) | Bayan Kitty Warren | George Bernard Shaw",
   "Bağdat Hatun | Bağdat Hatun | Güngör Dilmen",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
   "Ben Anadolu (Anna Komnena) | Anna Komnena | Güngör Dilmen",
   "Ben Anadolu (Kybele) | Kybele (Kübele) | Güngör Dilmen",
+  "Berenike (Bérénice) | Berenike (Bérénice) | Jean Racine",
   "Bernarda Alba'nın Evi (Adela) | Adela | Federico García Lorca",
   "Bir Adam Yaratmak (Hüsrev) | Hüsrev | Necip Fazıl Kısakürek",
   "Bir Evlenme Teklifi | Anton Çehov",
@@ -932,6 +938,7 @@
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
+  "Güneşte Bir Kuru Üzüm (Lena) | Lena Younger (Mama) | Lorraine Hansberry",
   "Güçlü Olan (Bayan X) | Bayan X | August Strindberg",
   "Halk Düşmanı | Doktor Stockmann | Henrik İbsen",
   "Hamlet (Hayalet) | Hamlet'in babasının hayaleti | William Shakespeare",
@@ -1212,7 +1219,10 @@
   "Karşılıklar (Correspondances) | Charles Baudelaire",
   "Kerem Gibi | Nâzım Hikmet Ran",
   "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
+  "Kitap Gibi Firkateyn Yoktur (There is no Frigate like a Book) | Emily Dickinson",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
+  "Kuvâyi Milliye Destanı (“Onlar” bölümü) | Nâzım Hikmet Ran",
+  "Köpeğin Şarkısı (Песнь о собаке) | Sergey Yesenin",
   "Kız Çocuğu | Nâzım Hikmet Ran",
   "Kızılağaç Kralı (Erlkönig) | Johann Wolfgang von Goethe",
   "Kış Akşamı (Зимний вечер) | Aleksandr Puşkin",
@@ -1289,6 +1299,7 @@
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
   "Vasiyet | Nâzım Hikmet Ran",
+  "Yaban Kazları (Wild Geese) | Mary Oliver",
   "Yabancı (L'Étranger) | Charles Baudelaire",
   "Yalnızlık Şiiri | Orhan Veli Kanık",
   "Yarın, Şafakta | Victor Hugo",
@@ -1503,6 +1514,7 @@
   "enayi",
   "endaze",
   "enfes",
+  "enginar",
   "epik",
   "epilog",
   "erkete",
@@ -1520,10 +1532,13 @@
   "fantezi",
   "fasulye",
   "fatura",
+  "fazilet",
+  "fazla",
   "felek",
   "fener",
   "fenomen",
   "feraset",
+  "fesleğen",
   "feyiz",
   "figüran",
   "filinta",
@@ -1532,12 +1547,14 @@
   "fitil",
   "fiyasko",
   "fişteklemek",
+  "fodul",
   "folklor",
   "fonetik",
   "fora",
   "fosfor",
   "foya",
   "fuaye",
+  "fuzuli",
   "füniküler",
   "füze",
   "fıkra",
@@ -1657,6 +1674,8 @@
   "kalem",
   "kalfa",
   "kalorifer",
+  "kalp",
+  "kalpazan",
   "kamara",
   "kamera",
   "kamp",
@@ -1781,6 +1800,7 @@
   "latife",
   "lavabo",
   "lavuk",
+  "laçka",
   "lağvetmek",
   "lehçe",
   "liman",
@@ -2098,6 +2118,7 @@
   "tazyik",
   "taşra",
   "tebliğ",
+  "teferruat",
   "telaffuz",
   "telefon",
   "tellak",
@@ -2127,6 +2148,7 @@
   "tiyatro",
   "toksik",
   "tornavida",
+  "tornistan",
   "torpil",
   "torun",
   "trajedi",
@@ -2135,6 +2157,8 @@
   "trompet",
   "trup",
   "tsunami",
+  "tuhaf",
+  "tuhafiye",
   "tuluat",
   "tulumba",
   "tur",
@@ -2165,6 +2189,7 @@
   "velvele",
   "vernik",
   "vezin",
+  "vira",
   "virüs",
   "yakamoz",
   "yalan",
@@ -2270,6 +2295,7 @@
   "antonius-ve-kleopatra",
   "antonius-ve-kleopatra-enobarbus-enobarbus-domitius-enobarbus",
   "arzu-tramvayi-blanche",
+  "askin-emegi-bosuna-berowne",
   "atinali-timon",
   "ayak-bacak-fabrikasi-vatandas-1-vatandas",
   "ayaktakimi-arasinda-satin",
@@ -2281,6 +2307,7 @@
   "ben-anadolu-andromakhe",
   "ben-anadolu-anna-komnena",
   "ben-anadolu-kybele-kybele-kubele",
+  "berenike-berenice",
   "bernarda-alba-nin-evi-adela",
   "bir-adam-yaratmak-husrev",
   "bir-evlenme-teklifi-lomov",
@@ -2341,6 +2368,7 @@
   "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
   "guclu-olan-bayan-x",
   "gulduru-ustune-aldatma-ya-da-tam-tersi-dalgaci",
+  "guneste-bir-kuru-uzum-lena-lena-younger-mama",
   "halk-dusmani-doktor-stockmann",
   "hamlet",
   "hamlet-hayalet-hamlet-in-babasinin-hayaleti",
@@ -3238,7 +3266,9 @@
    "kok": "√qlb (çevirmek, ters döndürmek)",
    "kelimeler": [
     "inkılap",
-    "maklube"
+    "maklube",
+    "kalp",
+    "kalpazan"
    ]
   },
   "√ḥkm": {
@@ -4471,6 +4501,28 @@
     "harf",
     "harfiyen"
    ]
+  },
+  "√tḥf": {
+   "kok": "tuḥfa (armağan, nadide şey); çoğulu tuḥaf",
+   "kelimeler": [
+    "tuhaf",
+    "tuhafiye"
+   ]
+  },
+  "√fḍl": {
+   "kok": "fuḍūl (fazlalık, aşırılık) + -ī; kök √fḍl (artmak)",
+   "kelimeler": [
+    "fuzuli",
+    "fodul",
+    "fazilet",
+    "fazla"
+   ]
+  },
+  "√frʿ": {
+   "kok": "tafarruʿ (dallanma), çoğulu tafarruʿāt; kök √frʿ (dal)",
+   "kelimeler": [
+    "teferruat"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4507,6 +4559,7 @@
   "kelimeleri yutarak konuşmak",
   "kendini tanıtma",
   "komik tiratlar",
+  "konservatuvar hazırlık kursu",
   "konservatuvar sınavına ne giyilir",
   "konservatuvar sınavında sorulan sorular",
   "konuşma metni nasıl yazılır",
