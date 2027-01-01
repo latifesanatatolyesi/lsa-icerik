@@ -852,6 +852,14 @@
   {
    "slug": "dugun-konusmasi-nasil-yapilir",
    "baslik": "Düğün Konuşması Nasıl Yapılır? 3 Dakikada 7 Adım"
+  },
+  {
+   "slug": "olmak-ya-da-olmamak-tiradi",
+   "baslik": "Olmak ya da Olmamak Tiradı: Anlamı ve Nasıl Çalışılır?"
+  },
+  {
+   "slug": "oyunculukta-konsantrasyon-dikkat-cemberleri",
+   "baslik": "Oyunculukta Konsantrasyon: Dikkat Çemberleri ve 7 Egzersiz"
   }
  ],
  "tiratlar": [
@@ -870,6 +878,7 @@
   "Ayak Bacak Fabrikası (Vatandaş) | 1. Vatandaş | Sermet Çağan",
   "Ayaktakımı Arasında (Satin) | Satin | Maksim Gorki",
   "Ayı (Popova) | Yelena İvanovna Popova | Anton Çehov",
+  "Bayan Warren'ın Mesleği (Bayan Warren) | Bayan Kitty Warren | George Bernard Shaw",
   "Bağdat Hatun | Bağdat Hatun | Güngör Dilmen",
   "Bebek Evi | Nora | Henrik İbsen",
   "Ben Anadolu (Andromakhe) | Andromakhe | Güngör Dilmen",
@@ -1057,6 +1066,7 @@
   "Troyalı Kadınlar (Andromakhe) | Andromakhe | Euripides",
   "Tut Elimden Rovni | Rovni | Aziz Nesin",
   "Tütünün Zararları Üzerine (Nyuhin) | İvan İvanoviç Nyuhin | Anton Çehov",
+  "Tüylü Maymun (Yank) | Yank (Robert Smith) | Eugene O'Neill",
   "V. Henry (Hostes Quickly) | Hostes Quickly | William Shakespeare",
   "V. Henry (Koro) | Koro (Chorus) | William Shakespeare",
   "V. Henry | Kral Henry | William Shakespeare",
@@ -1154,6 +1164,7 @@
   "Dalgacı Mahmut | Orhan Veli Kanık",
   "Davet | Nâzım Hikmet Ran",
   "Dertli Dolap (Dolap Niçin İnilersin) | Yunus Emre",
+  "Desem ki | Cahit Sıtkı Tarancı",
   "Duyum | Arthur Rimbaud",
   "Dünyanın En Tuhaf Mahluku | Nâzım Hikmet Ran",
   "Düşman (L'Ennemi) | Charles Baudelaire",
@@ -1217,6 +1228,7 @@
   "Mendilimde Kan Sesleri | Edip Cansever",
   "Merdiven | Ahmet Haşim",
   "Mesaj (Le Message) | Jacques Prévert",
+  "Mirabeau Köprüsü (Le Pont Mirabeau) | Guillaume Apollinaire",
   "Mona Roza | Sezai Karakoç",
   "Mutlu Aşk Yoktur | Louis Aragon",
   "Nasıl mı Seviyorum Seni? (Sonnets from the Portuguese 43) | Elizabeth Barrett Browning",
@@ -1246,6 +1258,7 @@
   "Sarhoş Olun | Charles Baudelaire",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sevgi Duvarı | Can Yücel",
+  "Sevgilerde | Behçet Necatigil",
   "Seviyorum Seni | Nâzım Hikmet Ran",
   "Seçilmemiş Yol (The Road Not Taken) | Robert Frost",
   "Sisler Bulvarı | Attilâ İlhan",
@@ -1272,6 +1285,7 @@
   "Sığlığı Aşarken (Crossing the Bar) | Alfred Tennyson",
   "Terketmedi Sevdan Beni | Ahmed Arif",
   "Umut, Tüyleri Olan Şeydir | Emily Dickinson",
+  "Unutamadığım | Ahmed Arif",
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
   "Vasiyet | Nâzım Hikmet Ran",
@@ -1359,6 +1373,7 @@
   "alto",
   "alâmet",
   "amatör",
+  "amfi",
   "amfora",
   "amiral",
   "anahtar",
@@ -1418,6 +1433,7 @@
   "börek",
   "börtü böcek",
   "bülten",
+  "cambaz",
   "cami",
   "cebir",
   "cehennem",
@@ -1466,6 +1482,7 @@
   "dümen",
   "dürzü",
   "düstur",
+  "düzenbaz",
   "düş",
   "düşünmek",
   "efendi",
@@ -1561,6 +1578,8 @@
   "hamile",
   "hamle",
   "hamur",
+  "harf",
+  "harfiyen",
   "harita",
   "hasbihâl",
   "hasım",
@@ -1587,6 +1606,7 @@
   "hissikablelvuku",
   "hitabet",
   "hitap",
+  "hokkabaz",
   "hoparlör",
   "hostes",
   "hoşaf",
@@ -1614,12 +1634,14 @@
   "itibarıyla",
   "jakuzi",
   "jandarma",
+  "jargon",
   "jenerik",
   "jest",
   "jilet",
   "jimnastik",
   "jübile",
   "jüri",
+  "kabare",
   "kabza",
   "kabzımal",
   "kader",
@@ -1760,6 +1782,7 @@
   "lavabo",
   "lavuk",
   "lağvetmek",
+  "lehçe",
   "liman",
   "limuzin",
   "linç",
@@ -1803,6 +1826,7 @@
   "marifet",
   "marmelat",
   "masal",
+  "maskara",
   "maskot",
   "masraf",
   "matine",
@@ -1948,6 +1972,7 @@
   "pehlivan",
   "pembe",
   "perde",
+  "persona",
   "perva",
   "peydah",
   "peyderpey",
@@ -2024,7 +2049,10 @@
   "sevda",
   "sevecen",
   "seyahat",
+  "seyir",
   "seyran",
+  "seyyah",
+  "seyyar",
   "sigorta",
   "silüet",
   "simit",
@@ -2039,6 +2067,7 @@
   "standart",
   "stat",
   "su küçüğün söz büyüğün",
+  "suare",
   "sufle",
   "suflör",
   "sunî",
@@ -2220,6 +2249,7 @@
   "şemsiye",
   "şerbet",
   "şifre",
+  "şive",
   "şoför",
   "şok",
   "şovenizm",
@@ -2246,6 +2276,7 @@
   "ayi-popova-yelena-ivanovna-popova",
   "ayi-smirnov",
   "bagdat-hatun",
+  "bayan-warren-in-meslegi-bayan-warren-bayan-kitty-warren",
   "bebek-evi-nora",
   "ben-anadolu-andromakhe",
   "ben-anadolu-anna-komnena",
@@ -2466,6 +2497,7 @@
   "troyali-kadinlar-andromakhe",
   "tut-elimden-rovni",
   "tutunun-zararlari-uzerine-nyuhin-ivan-ivanovic-nyuhin",
+  "tuylu-maymun-yank-yank-robert-smith",
   "uc-kiz-kardes-andrey-andrey-sergeyevic-prozorov",
   "uc-kiz-kardes-irina",
   "uc-kiz-kardes-masa",
@@ -2643,7 +2675,8 @@
    "kok": "theáomai (seyretmek)",
    "kelimeler": [
     "tiyatro",
-    "teori"
+    "teori",
+    "amfi"
    ]
   },
   "trahere": {
@@ -3105,7 +3138,9 @@
   "√syr": {
    "kok": "√syr (yürümek, yol almak)",
    "kelimeler": [
-    "seyran"
+    "seyran",
+    "seyir",
+    "seyyar"
    ]
   },
   "√şcr": {
@@ -3683,7 +3718,8 @@
    "kok": "kamára / camera (kubbeli oda)",
    "kelimeler": [
     "kamera",
-    "kamara"
+    "kamara",
+    "kabare"
    ]
   },
   "phaínō": {
@@ -4083,7 +4119,8 @@
   "√syḥ": {
    "kok": "√syḥ (dolaşmak; suyun yeryüzünde akması)",
    "kelimeler": [
-    "seyahat"
+    "seyahat",
+    "seyyah"
    ]
   },
   "canere": {
@@ -4419,6 +4456,21 @@
     "fosfor",
     "amfora"
    ]
+  },
+  "bāxtan": {
+   "kok": "cān (can) + bāz (oynayan; bāxtan “oynamak”)",
+   "kelimeler": [
+    "cambaz",
+    "hokkabaz",
+    "düzenbaz"
+   ]
+  },
+  "√ḥrf": {
+   "kok": "√ḥrf (kenar, uç)",
+   "kelimeler": [
+    "harf",
+    "harfiyen"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4468,8 +4520,10 @@
   "mizansen nedir",
   "monoton konuşma",
   "münazara nasıl yapılır",
+  "olmak ya da olmamak tiradı",
   "oyuncular nasıl ağlar",
   "oyunculuk egzersizleri",
+  "oyunculukta konsantrasyon",
   "pandomim nedir",
   "psikolojik jest",
   "sayılar nasıl okunur",
