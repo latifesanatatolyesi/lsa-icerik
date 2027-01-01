@@ -1,0 +1,974 @@
+{
+ "tarih": "2027-01-02",
+ "ozet": "2 Ocak 2027 ilk paketi (2 yazı, 4 tirat, 4 şiir, 20 kelime). Yazılar: 'R Harfi Nasıl Söylenir? Net Bir R İçin 7 Egzersiz' (diksiyon ve telaffuz; anahtar 'r harfi nasıl söylenir'; üst sıralar çocuklara yönelik konuşma terapisi sayfaları ya da İngilizce r telaffuzu içerikleri, Türkçe r'yi diksiyon açısından ele alan kapsamlı sayfa yok; dış kaynak TDK'nin yayımladığı Zeynep Korkmaz ses bilgisi notları ve TDK Güncel Türkçe Sözlük; klinik durumlar için dil ve konuşma terapistine yönlendirme notu var) ve 'Oyunculukta Statü Nedir? Johnstone'dan 7 Egzersiz' (oyunculuk teknikleri; anahtar 'oyunculukta statü'; Türkçede uygulamalı kaynak yok denecek kadar az; kaynaklar Johnstone, Impro (1979) ve Kadir Çevik, Tiyatro Araştırmaları Dergisi 25, 2008). Tiratlar: Salome (Oscar Wilde, son konuşma) ve Goethe'nin Faust'undan Gretchen'in çıkrık sahnesi Fransızca ve Almanca asıllarından LSA çevirisiyle tam metin; metinler Project Gutenberg basımlarıyla (no. 1339, 42704, 2229) cümle cümle ve kıta kıta karşılaştırıldı. Cevat Fehmi Başkut'un Koca Bebek'inden Ahmet Bey tiradı (II. Perde 16. Meclis) Nesrin Tağızade Karaca'nın Türk Bilig (2004/7) makalesine, Beckett'in Godot'yu Beklerken'inden Pozzo'nun alacakaranlık konuşması oyun metnine dayanılarak yalnız künye olarak eklendi. Martı (Nina) sitede zaten bulunduğu, Cadı Kazanı (Elizabeth) ve Denize Giden Atlılar (Maurya) konuşmaları başka karakterlerce bölündüğü, Paydos, Genç Osman, Asiye Nasıl Kurtulur ve Vatan yahut Silistre adaylarında tiradın yeri ya da metni doğrulanamadığı için bu adaylar çıkarıldı. Şiirler: Lorca 'Despedida' (Canciones, 1927) ve Verlaine 'Le ciel est, par-dessus le toit…' (Sagesse, 1881) özgün dillerinden LSA çevirisiyle tam metin; özgün metinler ikişer kaynakla (poets.org ve HJCK; LiederNet'teki iki kayıt) dize dize karşılaştırıldı. Sezai Karakoç 'Masal' (yazılışı 1969, Gün Doğmadan, Diriliş Yayınları; DergiPark'taki iki makaleyle doğrulandı) ve Neruda 'Tu risa' (Los versos del capitán, Napoli 1952) yalnız künye. Bu pakette telifsiz Türk şiiri yok: 1 Ocak 2027'de telifsiz olan Cahit Sıtkı Tarancı'nın henüz sitede olmayan şiirlerinin tam metni bu çalışmada iki güvenilir kaynakla karşılaştırılamadı. Kelimeler: Yeni √rwḥ ailesi (ruh, rahat, reyhan) ve mevcut √qwm, √ḥml, √ẓrf, √mṯl, √ḥqq ailelerine eklenen kıvam, takvim, kıymet, hamal, tahammül, zarf, zarif, mesela, emsal, hukuk, muhakkak; ayrıca maestro (magister), tiraj, tirbuşon, kakofoni, megafon (phōnḗ) ve Yunanca 'ağaç ayak'tan gelen kalıp (yeni kalópous ailesi). Kökenler Wiktionary (Nişanyan, Redhouse, Devellioğlu atıflarıyla), Etymonline ve Glossarium Graeco-Arabicum üzerinden doğrulandı; bu çalışmada Nişanyan ve TDK sitelerine doğrudan erişilemedi, bugünkü anlamlar TDK maddelerine göre yazıldı ama yeniden açılamadı (emsal'in imar anlamı, hukuk'un 'eski bir hukuk' kullanımı ve kalıp'ın 'beden' anlamı denetimde teyit edilebilir). instagram.txt'te kalan kelimelerin (şamar, yosma, zibidi, sünepe, kallavi, daniska, püsküllü bela vb.) kökeni güvenilir kaynakta doğrulanamadığı için yine eklenmedi; kapara mevcut kapora kaydının varyantı. Not: tiraj ve tirbuşon Fransızca tirer 'çekmek' fiilinden gelir; tirer'in Latince trahere'den geldiği kesin olmadığı (kökeni belirsiz sayılır) için bu iki kelime trahere ailesine bağlanmadı; sitedeki tirat maddesinin trahere ailesine bağlanması panelden gözden geçirilebilir. Ayrıca: Orhan Veli 1950'de öldüğü için şiirleri telifsizdir; sitedeki Orhan Veli kayıtlarının telif etiketleri panelden kontrol edilebilir. Sitede 'Ben Sana Mecburum | Attila İlhan' kaydı 'Attilâ İlhan' yazımıyla diğer kayıtlardan ayrışıyor; yazım birliği için panelden düzeltilebilir.",
+ "bildirimler": [],
+ "yazilar": [
+  {
+   "slug": "r-harfi-nasil-soylenir",
+   "title": "R Harfi Nasıl Söylenir? Net Bir R İçin 7 Egzersiz",
+   "anahtar": "r harfi nasıl söylenir",
+   "excerpt": "R harfi nasıl söylenir? Dil ucunun yerini, r'yi yutma ve abartma hatalarını ve her gün 10 dakikada uygulayabileceğin 7 diksiyon egzersizini öğren.",
+   "body": "<p>R harfi nasıl söylenir sorusunun kısa cevabı şu: Türkçede r, dil ucunun üst ön dişlerin hemen arkasındaki diş etine hafifçe değip çekilmesiyle çıkar; çoğu zaman tek bir hızlı vuruş yeterlidir, uzun uzun titretmek gerekmez. Diksiyon açısından asıl mesele r'yi çıkarabilmekten çok, onu kelimenin başında, ortasında ve sonunda yutmadan, abartmadan ve netçe söyleyebilmektir. Bu yazıda r'nin ağızdaki yerini, en sık yapılan r hatalarını ve her gün 10 dakikada yapabileceğin adım adım egzersizleri bulacaksın.</p>\n\n<p>Bir not baştan: Bu yazı bir <strong>diksiyon çalışması</strong>dır, tedavi yöntemi değildir. R sesini hiç çıkaramıyorsan, r yerine sürekli başka bir ses (ğ, y, l gibi) geliyorsa ya da bu durum bir çocukta görülüyorsa doğru adres bir dil ve konuşma terapistidir. Diksiyon çalışması, sesi çıkarabilen ama onu özensiz, silik ya da abartılı kullanan kişiler için uygundur.</p>\n\n<h2>R sesi ağzın neresinde oluşur?</h2>\n\n<p>R, Türkçenin akıcı ünsüzlerinden biridir. Ses yolu açıkken ve ses telleri titreşirken oluşur; yani tonlu bir sestir. Türkiye Türkçesinin ses yapısını inceleyen Zeynep Korkmaz da <a href=\"https://www.tdk.gov.tr/wp-content/uploads/2021/02/Zeynep-Korkmaz-_-TR-T%C3%9CRK%C3%87ES%C4%B0N%C4%B0N-SES-B%C4%B0LG%C4%B0S%C4%B0-%C3%9CZER%C4%B0NE-NOTLAR-2-13.pdf\">TDK'nin yayımladığı ses bilgisi notlarında</a> r'yi \"sürekli, tonlu\" bir ünsüz olarak sınıflandırır.</p>\n\n<p>Pratikte şunu hisset: \"ada\" kelimesini hızlıca söylediğinde dil ucun d için diş etine dokunur. R de aşağı yukarı aynı bölgede oluşur; fark, dilin oraya bastırıp durmaması, bir kamçı gibi değip hemen çekilmesidir. Dilin geri kalanı gevşek, çene rahat, dudaklar serbest olmalı. R'yi zorlaştıran şey çoğunlukla dilin kendisi değil, boyunda, çenede ve dil kökünde biriken gerginliktir.</p>\n\n<h3>Tek vuruş mu, titreşim mi?</h3>\n\n<p>Türkçede iki ünlü arasındaki r (ara, kürek, sarı) genellikle tek vuruşla söylenir. Kelime başında (resim, rahat) vuruş biraz daha belirgin olabilir. Gerçek, birkaç vuruşlu titreşim ise daha çok iki r'nin yan yana geldiği kelimelerde duyulur: <em>berrak</em>, <em>hürriyet</em>, <em>sırrı</em>. Günlük konuşmada her r'yi titretmek sesi yapay ve tiyatral yapar.</p>\n\n<h2>Kelimedeki yerine göre r nasıl söylenir?</h2>\n\n<p>R, kelimenin neresinde olduğuna göre biraz farklı davranır. Aşağıdaki tablo, çalışırken nereye dikkat edeceğini özetler:</p>\n\n<table>\n<tr><th>Konum</th><th>Örnek kelimeler</th><th>Dikkat edilecek nokta</th></tr>\n<tr><td>Kelime başı</td><td>rahat, resim, rüzgâr</td><td>Net bir vuruşla başla; öncesine ünlü ekleme (\"ırahat\" değil).</td></tr>\n<tr><td>İki ünlü arası</td><td>ara, kürek, sarı</td><td>Tek, hafif vuruş; d ya da l'ye kaymasın.</td></tr>\n<tr><td>Ünsüz yanında</td><td>kardeş, toprak, sorgu</td><td>Hızlı konuşmada kaybolmaya en yatkın yer; r'yi duyulur kıl.</td></tr>\n<tr><td>Kelime sonu</td><td>bir, var, kar</td><td>Yutma, ama ş'ye dönüştürecek kadar da hışırtı katma.</td></tr>\n<tr><td>Çift r</td><td>berrak, hürriyet, sırrı</td><td>Burada r biraz uzar ve titreşir.</td></tr>\n</table>\n\n<h3>Kelime sonundaki r</h3>\n\n<p>Kelime sonundaki r, birçok konuşurun ağzında hafifçe sertleşir ve nefesli, hışırtılı bir nitelik kazanır. Bu doğal bir söyleyiştir ve düzeltilmesi gereken bir şey değildir. Sorun iki uçta başlar: r'yi tamamen düşürmek (\"va mı?\") ya da sondaki hışırtıyı ş'ye yaklaşacak kadar abartmak. Hedef, sondaki r'nin hafif ama duyulur olmasıdır.</p>\n\n<h2>En sık yapılan r hataları</h2>\n\n<p>Derslerde en sık karşılaştığımız r sorunları, sesin çıkmamasından çok alışkanlıktan kaynaklanır. Kendini şu listede ara:</p>\n\n<ol>\n<li><strong>R'yi yutmak:</strong> \"bir\" yerine \"bi\", \"geliyor\" yerine \"geliyo\", \"yapıyorum\" yerine \"yapıyom\". Samimi sohbette bu söyleyişler yaygındır; ama sunumda, sahnede, iş görüşmesinde ya da kayıtta özensizlik izlenimi bırakır. Bu konunun genel hâlini <a href=\"yazi-kelimeleri-yutarak-konusmak.html\">kelimeleri yutarak konuşma alışkanlığı üzerine yazımızda</a> ayrıntılı ele aldık.</li>\n<li><strong>Ünsüz yanındaki r'yi silmek:</strong> \"kardeş\" kelimesinin \"kadeş\", \"toprak\" kelimesinin \"topak\" gibi duyulması. Hızlı konuşan kişilerde sık görülür.</li>\n<li><strong>R'yi aşırı titretmek:</strong> Özellikle şiir okurken ya da sahnede \"etkili olsun\" diye her r'yi uzun uzun yuvarlamak. Dinleyicinin dikkati anlamdan sese kayar.</li>\n<li><strong>Sondaki r'yi ş gibi söylemek:</strong> \"var\" kelimesinin \"vaş\"a yaklaşması. Genellikle gergin bir dil ve fazla nefesle olur.</li>\n<li><strong>R'yi l ya da y'ye kaydırmak:</strong> \"sarı\" yerine \"salı\" gibi duyulan bir söyleyiş. Bu bir alışkanlıksa diksiyon çalışmasıyla ele alınabilir; ses hiç oluşmuyorsa uzman görüşü gerekir.</li>\n</ol>\n\n<h2>R harfi için adım adım diksiyon egzersizleri</h2>\n\n<p>Aşağıdaki egzersizleri sırayla ve yavaş tempoyla yap. Başlamadan önce birkaç dakika <a href=\"yazi-ses-isitma-egzersizleri.html\">ses ısıtma egzersizleri</a> ile çeneni ve dilini gevşetmen işini kolaylaştırır. Ayna karşısında çalış; dil ucunun nereye değdiğini gör.</p>\n\n<h3>1. Dil ucunu yerine yerleştir</h3>\n\n<p>Dil ucunla üst ön dişlerinin arkasındaki diş etini bul. \"da-da-da\" diyerek bu noktaya birkaç kez dokun. Sonra aynı hareketi hızlandır ve baskıyı azalt: \"dada\" giderek \"dara\"ya yaklaşır. Dilin oraya yapışmadan, sadece değip geçtiğini hissetmeye çalış.</p>\n\n<h3>2. Hece merdiveni</h3>\n\n<p>Sekiz ünlüyle r'yi her konumda dene. Her satırı önce yavaş, sonra normal hızda oku:</p>\n\n<ul>\n<li>Başta: ra · re · rı · ri · ro · rö · ru · rü</li>\n<li>Sonda: ar · er · ır · ir · or · ör · ur · ür</li>\n<li>Arada: ara · ere · ırı · iri · oro · örö · uru · ürü</li>\n<li>Ünsüzle: tra · dra · pra · bra · kra · gra</li>\n</ul>\n\n<p>\"Tra\" ve \"dra\" hecelerinde t ve d, dil ucunu zaten doğru bölgeye götürür; r oradan kolayca çıkar. Zorlandığın satıra daha çok zaman ayır.</p>\n\n<h3>3. Kelime çiftleri</h3>\n\n<p>Tek sesle ayrılan kelime çiftleri, r'nin net olup olmadığını kulağınla denetlemenin en iyi yoludur. Her çifti üç kez, anlam farkını düşünerek söyle:</p>\n\n<ul>\n<li>kar · kal</li>\n<li>yara · yala</li>\n<li>sarı · salı</li>\n<li>kor · kol</li>\n<li>ter · tel</li>\n</ul>\n\n<h3>4. Ünsüz kümeleri</h3>\n\n<p>R'nin en çok kaybolduğu yer, başka bir ünsüzle yan yana geldiği yerlerdir. Bu kelimeleri önce hecelere ayırarak, sonra bütün olarak söyle: <em>kar·deş, top·rak, sor·gu, Türk·çe, der·hâl, ver·gi, par·mak, kork·mak</em>. Her birinde r'nin duyulduğundan emin ol, ama onu ayrıca vurgulama.</p>\n\n<h3>5. -yor ekini kurtar</h3>\n\n<p>Konuşmada en çok düşen r, şimdiki zaman ekindeki r'dir. Şu cümleleri önce tam, sonra doğal hızda söyle; r hiçbir aşamada kaybolmasın:</p>\n\n<ul>\n<li>Bugün eve erken dönüyorum.</li>\n<li>Toplantı birazdan başlıyor, hazır mısın?</li>\n<li>Ne demek istediğini şimdi daha iyi anlıyorum.</li>\n</ul>\n\n<p>Burada amaç yapay bir söyleyiş değil. \"Dönüyorum\" derken r'yi bastırmak gerekmez; yalnız orada olduğunu duyurman yeterli.</p>\n\n<h3>6. R yoğun cümleler</h3>\n\n<p>Şimdi r'yi akış içinde çalış. Aşağıdaki cümleler LSA için yazıldı; yavaş başla, tempoyu ancak her r net çıktığında artır:</p>\n\n<blockquote>Rüzgâr, kırlardaki sarı otları yorgun bir ırmak gibi tararken Barış, karlı tepelerin ardındaki köyüne varmak için son otobüsü bekliyordu.</blockquote>\n\n<blockquote>Bir kere söz verdin mi, sözünü tutarsın; çünkü verilen söz, birinin sana duyduğu güvendir.</blockquote>\n\n<p>R'li zor diziler seviyorsan <a href=\"yazi-tekerlemelerle-artikulasyon-calismasi.html\">tekerlemelerle artikülasyon çalışması</a> yazımızdaki yöntemi de bu egzersize ekleyebilirsin.</p>\n\n<h3>7. Kaydet, dinle, karşılaştır</h3>\n\n<p>Aynı metni bir kez \"dikkatle\", bir kez \"her zamanki gibi\" okuyup kaydet. İki kaydı dinlediğinde r'nin hangi kelimelerde kaybolduğunu kolayca fark edersin. Sitemizdeki <a href=\"konusma-analizi.html\">konuşma analizi aracı</a> ile kaydını inceleyebilir, hızına ve akışına dair geri bildirim alabilirsin.</p>\n\n<h2>Günlük çalışma planı: 10 dakikada r</h2>\n\n<p>R üzerindeki alışkanlıklar bir günde değişmez; kısa ama düzenli çalışma, uzun ve seyrek çalışmadan daha etkilidir. Şöyle bir düzen önerebiliriz:</p>\n\n<ol>\n<li><strong>2 dakika:</strong> Çene ve dil gevşetme, \"da-da-dara\" geçişleri.</li>\n<li><strong>3 dakika:</strong> Hece merdiveni ve ünsüz kümeleri.</li>\n<li><strong>2 dakika:</strong> Kelime çiftleri ve -yor cümleleri.</li>\n<li><strong>3 dakika:</strong> Bir paragraf sesli okuma ve kısa bir kayıt.</li>\n</ol>\n\n<p>Gün içinde de küçük bir temas kur: telefonda konuşurken, toplantıda söz aldığında ya da bir metni sesli okurken yalnızca r'lere dikkat et. Bu tek odak, birkaç hafta içinde alışkanlığın kulağında belirginleşmesini sağlar.</p>\n\n<h2>R'yi doğru söylemek neden bu kadar önemli?</h2>\n\n<p>R, Türkçede çok sık geçen bir sestir: \"bir\", \"var\", \"-yor\", \"-ler/-lar\" gibi her cümlede karşına çıkan yapılarda yer alır. Bu yüzden r'yi yutmak tek bir kelimeyi değil, konuşmanın bütün dokusunu etkiler. Dinleyici çoğu zaman neyin eksik olduğunu adlandıramaz, ama konuşmanın \"dağınık\" ya da \"aceleci\" olduğunu hisseder.</p>\n\n<p>Öte yandan amaç kusursuz bir r üretmek değildir. Diksiyon, duygunu ve düşünceni karşındakine en açık biçimde ulaştırmanın yoludur; r de bu bütünün küçük ama görünür bir parçasıdır. Latife Sanat Atölyesi'nde herkese aynı reçeteyi vermeyiz: Kimi öğrencide sorun hızdır, kimisinde dil kökündeki gerginlik, kimisinde yalnızca farkındalık eksikliği. Sana özel bir yol haritası istiyorsan <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimimizi</a> inceleyebilir ya da doğrudan <a href=\"kayit.html\">ön kayıt formunu</a> doldurabilirsin. Kelimelerin doğru yazılışı ve kökeni için <a href=\"https://sozluk.gov.tr\">TDK Güncel Türkçe Sözlük</a> ve sitemizdeki <a href=\"sozluk.html\">LSA Sözlük</a> de çalışırken elinin altında olsun.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>R harfini söyleyemiyorum, ne yapmalıyım?</h3>\n<p>Önce sorunun türünü ayırt et. R sesini çıkarabiliyor ama bazı kelimelerde yutuyor ya da abartıyorsan bu bir diksiyon konusudur ve yukarıdaki egzersizlerle çalışılabilir. R sesi hiç oluşmuyorsa ya da hep başka bir sese dönüşüyorsa bir dil ve konuşma terapistine danışman gerekir.</p>\n\n<h3>R harfi dilin neresinden çıkar?</h3>\n<p>Türkçedeki r, dil ucunun üst ön dişlerin arkasındaki diş etine hızla değip çekilmesiyle oluşur. Dilin geri kalanı gevşek kalmalıdır; dil kökünü ya da boğazı sıkmak r'yi zorlaştırır.</p>\n\n<h3>\"Geliyo\" demek yanlış mı?</h3>\n<p>Samimi günlük konuşmada \"geliyo\" gibi söyleyişler yaygındır. Ancak sunum, sahne, seslendirme ya da resmî konuşmada -yor ekindeki r'nin duyulması beklenir. Yazımda ise her zaman \"geliyor\" yazılır.</p>\n\n<h3>Kelime sonundaki r nasıl söylenir?</h3>\n<p>Kelime sonundaki r hafif ve biraz nefesli söylenebilir; bu doğaldır. Dikkat etmen gereken, r'yi tamamen düşürmemek ve sondaki hışırtıyı ş sesine yaklaşacak kadar abartmamaktır.</p>\n\n<h3>R harfini titretmek gerekir mi?</h3>\n<p>Günlük konuşmada çoğu r tek vuruşla söylenir. Belirgin titreşim daha çok \"berrak\", \"hürriyet\" gibi çift r içeren kelimelerde duyulur. Her r'yi uzun uzun titretmek konuşmayı yapay gösterir.</p>\n\n<h3>Yetişkinler r söyleyişini geliştirebilir mi?</h3>\n<p>Yutma, silme ya da abartma gibi alışkanlıklar yetişkinlikte de düzenli çalışmayla fark edilir biçimde değişebilir; süre kişiden kişiye farklıdır. Ses hiç oluşmuyorsa diksiyon çalışmasından önce bir uzmanın değerlendirmesi gerekir.</p>\n",
+   "kapak": "gorsel/r-harfi-nasil-soylenir.jpg"
+  },
+  {
+   "slug": "oyunculukta-statu-nedir-statu-egzersizleri",
+   "title": "Oyunculukta Statü Nedir? Johnstone'dan 7 Egzersiz",
+   "anahtar": "oyunculukta statü",
+   "excerpt": "Oyunculukta statü nedir, yüksek ve düşük statü nasıl oynanır? Keith Johnstone'un yaklaşımını ve sahnede hemen deneyebileceğin 7 egzersizi öğren.",
+   "body": "<p><strong>Oyunculukta statü</strong>, sahnedeki iki kişi arasında o anda kimin üstte, kimin altta olduğunu belirleyen ve davranışla oynanan güç dengesidir. Kavramı doğaçlama öğretmeni Keith Johnstone, 1979'da yayımlanan <em>Impro</em> kitabında sistemli hâle getirdi: Ona göre statü sahip olunan bir unvan değil, her bakışla, her duraklamayla ve her adımla <em>yapılan</em> bir şeydir. Statüyü fark etmeyi ve bilinçli olarak değiştirmeyi öğrenen oyuncu, en sıradan sahneyi bile canlı bir ilişkiye dönüştürür.</p>\n\n<p>Bu yazıda statünün ne olduğunu, yüksek ve düşük statünün bedende ve seste nasıl göründüğünü, \"tahterevalli\" fikrini ve tek başına ya da bir partnerle yapabileceğin yedi statü egzersizini adım adım anlatıyoruz. Sonunda da bu bilgiyi tirat çalışmasına ve sınavdaki doğaçlamaya nasıl taşıyacağını göreceksin.</p>\n\n<h2>Statü nedir? Sosyal statü ile oynanan statü</h2>\n\n<p>Johnstone iki tür statüyü birbirinden ayırır. <strong>Sosyal statü</strong>, kişinin toplumdaki yeridir: kral, müdür, öğretmen, garson. <strong>Oynanan statü</strong> ise o karşılaşmada kişinin davranışıyla kurduğu üstünlük ya da altta kalma hâlidir. İkisi çoğu zaman örtüşmez; tiyatronun en eğlenceli ve en gerilimli anları da tam bu çatlaktan doğar.</p>\n\n<p>Bir asansörde müdürünü sakin bakışlarla süzen, konuşmayı yöneten ve ilk inen kişi olan bir temizlik görevlisi düşün. Sosyal statüde aşağıda, oynanan statüde yukarıdadır. Klasik komedilerdeki kurnaz uşaklar da böyledir: Efendinin unvanı yüksektir ama sahneyi uşak yönetir.</p>\n\n<p>Johnstone'a göre sahnede \"nötr\" statü yoktur. İki kişi arasında her zaman küçük de olsa bir fark vardır ve iyi oyuncu bu farkın her an nerede durduğunu bilir. Bu yüzden statü, <a href=\"yazi-alt-metin-nedir-oyunculuk.html\">alt metin çalışmasının</a> en somut araçlarından biridir: Karakterin söylemediği şey, çoğu zaman kendini karşısındakine göre nereye yerleştirdiğidir.</p>\n\n<h3>Keith Johnstone kimdir?</h3>\n\n<p>Keith Johnstone (1933–2023), İngiltere'de doğmuş, hayatının büyük kısmını Kanada'da geçirmiş bir tiyatro eğitmeni ve yazardır. Londra'daki Royal Court Tiyatrosu'nda oyun okuru, yönetmen ve drama öğretmeni olarak çalıştı; 1970'lerin ortasında Calgary Üniversitesine geçti ve 1977'de Calgary'de Loose Moose Theatre'ın kurucuları arasında yer aldı. Bugün dünyanın birçok yerinde oynanan Theatresports biçimi de onun geliştirdiği doğaçlama sistemine dayanır. Türkçede doğaçlama tiyatro ve Johnstone'un statü oyunları üzerine akademik bir değerlendirme için Kadir Çevik'in Ankara Üniversitesi <em>Tiyatro Araştırmaları Dergisi</em>'nde yayımlanan <a href=\"https://dergipark.org.tr/en/download/article-file/118213\">\"Tiyatroda Yeni Eğilimler: Doğaçlama Tiyatro\"</a> makalesine bakabilirsin.</p>\n\n<h2>Yüksek statü ve düşük statü: bedende ve seste işaretler</h2>\n\n<p>Statü, seyircinin çoğu zaman farkına bile varmadan okuduğu küçük işaretlerle kurulur. Aşağıdaki tablo, Johnstone'un gözlemlerinden ve derslerde en sık çalıştığımız ayrıntılardan bir özet sunuyor. Bunlar kalıp değil, deneme noktalarıdır.</p>\n\n<table>\n<tr><th>Alan</th><th>Yüksek statü</th><th>Düşük statü</th></tr>\n<tr><td>Baş</td><td>Konuşurken sabit kalır</td><td>Sık sık oynar, sallanır, eğilir</td></tr>\n<tr><td>Göz</td><td>Bakışı tutar, acele etmeden çeker</td><td>Bakışı kaçırır, sonra kaçamak geri döner</td></tr>\n<tr><td>Hareket</td><td>Az, yumuşak, amaçlı</td><td>Kesik, gergin, gereksiz küçük hareketler</td></tr>\n<tr><td>Alan</td><td>Yer kaplar; sahnenin ortasını rahatça kullanır</td><td>Kendini küçültür; kenara, kapıya yakın durur</td></tr>\n<tr><td>Eller</td><td>Yüzden uzak, rahat</td><td>Yüze, saça, boyna sık dokunur</td></tr>\n<tr><td>Ses</td><td>Rahat, acelesiz; duraklamaktan korkmaz</td><td>Alçak ya da tiz, hızlı, tereddütlü</td></tr>\n<tr><td>Dokunma</td><td>Karşısındakine izin almadan dokunabilir</td><td>Dokunmaktan kaçınır, istemediği teması kabullenir</td></tr>\n</table>\n\n<p>Önemli bir ayrıntı: Yüksek statü kabalık ya da kibir demek değildir. Nazik, diplomatik ve yumuşak konuşan biri de güçlü bir yüksek statü oynayabilir. Benzer biçimde düşük statü de silik olmak değildir; seyircinin en çok sevdiği karakterlerin birçoğu düşük statüyle oynanır.</p>\n\n<h2>Statü tahterevallisi: her replik bir alışveriştir</h2>\n\n<p>Johnstone statüyü bir tahterevalliye benzetir. Bir karakter kendini yükseltmek için iki yol kullanabilir: kendini övmek ya da karşısındakini aşağı çekmek. Alçalmak için de tersini yapar: kendini küçümser ya da karşısındakini yüceltir.</p>\n\n<ul>\n<li><strong>Kendini yükseltmek:</strong> \"Bu işi benden iyi bilen yoktur.\"</li>\n<li><strong>Karşısındakini alçaltmak:</strong> \"Sen bunu yine anlamamışsın, değil mi?\"</li>\n<li><strong>Kendini alçaltmak:</strong> \"Ben zaten hiçbir şeyi beceremem.\"</li>\n<li><strong>Karşısındakini yükseltmek:</strong> \"Sizin gibi biriyle konuşmak büyük onur.\"</li>\n</ul>\n\n<p>Johnstone, statü farkını çok büyük değil, <strong>biraz</strong> tutmanın sahneyi daha inandırıcı yaptığını gözlemler: Partnerinin hemen biraz üstünde ya da biraz altında oynamak. Ayrıca statünün tek hamlede değil, küçük adımlarla değişmesi seyirciyi çok daha fazla içine çeker. İyi bir sahnede tahterevalli sürekli hareket eder.</p>\n\n<h2>Adım adım 7 statü egzersizi</h2>\n\n<p>Aşağıdaki egzersizlerin çoğu Johnstone'un <em>Impro</em> kitabındaki çalışmalardan uyarlanmıştır. İlk üçünü tek başına, aynanın ya da telefon kamerasının karşısında yapabilirsin; diğerleri için bir partner gerekir. Daha fazla ısınma ve temel çalışma için <a href=\"yazi-oyunculuk-egzersizleri.html\">oyunculuk egzersizleri</a> yazımıza da göz atabilirsin.</p>\n\n<h3>1. Sabit baş</h3>\n<ol>\n<li>Kendini tanıttığın kısa bir metni (30 saniye kadar) her zamanki gibi söyleyerek kaydet.</li>\n<li>Aynı metni başını hiç oynatmadan tekrar söyle.</li>\n<li>İki kaydı yan yana izle: İkinci kayıtta nasıl biri gibi göründüğünü not et.</li>\n</ol>\n<p>Çoğu kişi ikinci kayıtta kendini \"daha ciddi, daha güvenilir\" bulur. Bu, statünün ne kadar küçük bir ayrıntıyla değişebildiğini gösteren en hızlı deneydir.</p>\n\n<h3>2. Göz teması yürüyüşü</h3>\n<p>Bir grup içinde odada serbestçe yürü. Karşılaştığın herkese \"Merhaba\" de. İlk turda bakışı birkaç saniye tut; ikinci turda bakışı hemen kaçır ve sonra kısa bir an geri bak. Her turdan sonra ne hissettiğini konuşun. Bakışı tutan kişinin daha baskın, kaçırıp geri bakanın daha çekingen göründüğünü göreceksin.</p>\n\n<h3>3. Tek replik, dört statü</h3>\n<p>\"Çok mu bekledin?\" gibi kısa bir cümle seç. Önce çok yüksek, sonra hafif yüksek, hafif düşük ve çok düşük statüyle söyle. Sözcükleri değiştirme; yalnız tempo, duraklama, bakış ve bedenle oyna. Bu egzersiz, aynı cümlenin tonlamayla nasıl bambaşka anlamlar kazandığını da gösterir.</p>\n\n<h3>4. Tahterevalli sahnesi</h3>\n<p>Partnerinle iki dakikalık bir sahne oynayın (örneğin iki komşunun apartman girişinde karşılaşması). Kural şu: Her replikte ya kendini yükselt ya da karşındakini alçalt. Sonra aynı sahneyi ikiniz de düşük statü için yarışarak oynayın. Dört seçeneği de deneyin: ikiniz yüksek, ikiniz düşük, biriniz yüksek biriniz düşük ve sahnenin ortasında statü değişimi.</p>\n\n<h3>5. Efendi ile uşak</h3>\n<p>Johnstone'a göre efendi-uşak sahnesinde iki taraf da bütün alan efendiye aitmiş gibi davranır. Uşak, efendinin alanının kenarında ve kapıya yakın durur; efendinin bakış çizgisine girmemeye özen gösterir. Bir sandalye ve bir masayla basit bir sahne kur: Efendi bir şey ister, uşak getirir. Sonra rolleri değiştirin ve hangi alanda, hangi mesafede kendinizi nasıl hissettiğinizi not edin.</p>\n\n<h3>6. Yanlış oda</h3>\n<p>Bir odaya yüksek statüyle, sanki orası senin ofisinmiş gibi gir. Partnerin masada oturuyor. Birkaç replik sonra aslında yanlış odaya girdiğini ve karşındakinin beklediğin kişiden çok daha önemli biri olduğunu anla. Statünü tek hamlede değil, adım adım düşür. Bu egzersiz, fark etme anını ve geçişi oynamayı öğretir.</p>\n\n<h3>7. Nesneye ve mekâna statü oynamak</h3>\n<p>Statü yalnız insanlar arasında oynanmaz. Bir banka, bir kediye, boş bir salona karşı statü oyna: Pahalı bir otel lobisine girdiğini ya da çocukluğunun geçtiği eve döndüğünü düşün. Mekâna karşı takındığın tavır, seyirciye karakterin o yerle ilişkisini tek kelime etmeden anlatır. Bu çalışma özellikle tek kişilik sahnelerde çok işe yarar.</p>\n\n<h2>Statüyü tirat ve sahne çalışmasına taşımak</h2>\n\n<p>Tirat tek kişilik bir konuşma gibi görünse de neredeyse her zaman birine söylenir: karşıdaki bir karaktere, bir tanrıya, bir kalabalığa ya da karakterin kendisine. Statü sorusu burada çok işe yarar: \"Bu cümleyi söylerken kendimi karşımdakine göre nereye koyuyorum?\"</p>\n\n<ul>\n<li><strong>Tiradı bölümlere ayır</strong> ve her bölümün başında statünün yukarıda mı aşağıda mı olduğunu kenara yaz.</li>\n<li><strong>Değişim anlarını bul:</strong> Karakterin yalvarmaktan suçlamaya, tehditten itirafa geçtiği cümleler genellikle statünün döndüğü yerlerdir.</li>\n<li><strong>Sosyal statü ile oynanan statüyü karşılaştır:</strong> Örneğin <em>Kral Lear</em>'ın ilk sahnesinde Lear'ın sosyal statüsü en yüksektir; ama kızlarından sevgi gösterisi beklemesi, onu bir anlığına onların cevabına muhtaç kılar.</li>\n<li><strong>Bedeni de dâhil et:</strong> Aynı tiradı bir kez sabit başla ve az hareketle, bir kez huzursuz bir bedenle dene. Hangisinin metne uyduğuna karar ver.</li>\n</ul>\n\n<p>Bu okuma, <a href=\"yazi-karakter-analizi-nasil-yapilir.html\">karakter analizi</a> yaparken sorduğun \"Ne istiyor?\" sorusuna güçlü bir ek getirir: \"İstediğini almak için kendini yükseltiyor mu, alçaltıyor mu?\" Sınava uygun metin arıyorsan <a href=\"tiratlar.html\">LSA tirat arşivinde</a> karakterlere ve tonlara göre süzme yapabilirsin.</p>\n\n<h2>Statü ve ses: diksiyonla buluştuğu yer</h2>\n\n<p>Statünün en güçlü taşıyıcılarından biri sestir. Johnstone, cümlenin başına eklenen kısa bir \"ııı\"nın konuşmayı daha davetkâr ve yumuşak yaptığını, cümle ortasındaki uzun bir duraklamanın ise konuşana otorite kazandırabildiğini gözlemler. Yani aynı duraklama yerine göre statüyü düşürür ya da yükseltir.</p>\n\n<ul>\n<li><strong>Tempo:</strong> Aceleyle konuşmak çoğunlukla statüyü düşürür; acelesiz konuşmak yükseltir.</li>\n<li><strong>Cümle sonu:</strong> Cümleyi soru gibi yukarı kaldırarak bitirmek onay arayan bir düşük statü izlenimi verir.</li>\n<li><strong>Dolgu sesler:</strong> Kontrolsüz \"eee\"ler karakterin değil, oyuncunun kararsızlığını gösterir. Bunları bilinçli bir seçime çevirmeyi <a href=\"yazi-dolgu-kelimeleri-eee-demeyi-birakmak.html\">dolgu kelimeleri</a> yazımızda anlattık.</li>\n</ul>\n\n<p>Sesini statüye göre ayarlayabilmek nefes, artikülasyon ve vurgu üzerinde kontrol ister. Bu altyapıyı <a href=\"diksiyon.html\">Diksiyon ve Konuşma eğitimi</a> derslerimizde oyunculuk çalışmasıyla birlikte ele alıyoruz.</p>\n\n<h2>Statü çalışırken sık yapılan hatalar</h2>\n\n<ul>\n<li><strong>Yüksek statüyü bağırmakla karıştırmak:</strong> Gerçek yüksek statü çoğu zaman sessizdir. Sesini yükselten karakter, kontrolü kaybetmeye başlamış olabilir.</li>\n<li><strong>Düşük statüyü enerjisizlikle karıştırmak:</strong> Düşük statüdeki karakterin de güçlü bir isteği vardır; yalnız onu başka yollarla elde etmeye çalışır.</li>\n<li><strong>Hep aynı statüde kalmak:</strong> Johnstone, oyuncuların çoğunlukla ya yüksek ya da düşük statüde \"uzmanlaştığını\" ve iyi bir eğitimin her ikisini de öğretmesi gerektiğini söyler. Sana rahat gelmeyen statüyü çalış.</li>\n<li><strong>Statüyü yalnız replikle oynamak:</strong> Metin yüksek statülü olsa bile beden kaçıyorsa seyirci bedene inanır.</li>\n<li><strong>Partneri dinlememek:</strong> Statü bir alışveriştir; karşındakinin hamlesini görmeden cevap veremezsin. Bu konuda <a href=\"yazi-partnerle-calismak-dinlemek.html\">partnerle çalışmak ve dinlemek</a> yazımız yol gösterir.</li>\n</ul>\n\n<h2>Konservatuvar sınavında ve seçmelerde statü</h2>\n\n<p>Birçok konservatuvarın yetenek sınavında ve oyunculuk seçmelerinde doğaçlama ya da verilen bir durumla çalışma istenebilir; hangi aşamaların yapıldığını öğrenmek için başvurduğun okulun güncel kılavuzuna bak. Kısa bir doğaçlamada jüriye ilişki kurabildiğini göstermenin en hızlı yolu, partnerinle ya da hayalî karşı karakterle net bir statü farkı kurmak ve bunu sahne içinde en az bir kez değiştirmektir. Doğaçlamaya genel hazırlık için <a href=\"yazi-dogaclama-sinavina-hazirlik.html\">doğaçlama sınavına hazırlık</a> yazımızı da okuyabilirsin.</p>\n\n<p>Statü çalışmasını bir eğitmen eşliğinde ve bir grupla yapmak, kendi davranışının başkalarına nasıl göründüğünü görmenin en kısa yoludur; çünkü çoğumuz kendi statü alışkanlığımızı dışarıdan olduğundan farklı algılarız. <a href=\"oyunculuk.html\">Oyunculuk eğitimlerimizde</a> ve <a href=\"konservatuvar.html\">Konservatuvara Hazırlık</a> programımızda bu egzersizleri sahne ve tirat çalışmasıyla birleştiriyoruz. Bilgi almak ya da deneme dersi için <a href=\"kayit.html\">kayıt sayfamızdan</a> bize ulaşabilirsin.</p>\n\n<h2>Sık sorulan sorular</h2>\n\n<h3>Oyunculukta statü ne demek?</h3>\n<p>Statü, sahnedeki iki kişi arasında o anda kimin üstte kimin altta olduğunu gösteren güç dengesidir. Keith Johnstone'un tanımıyla statü sahip olunan bir unvan değil, bakış, duruş, hareket ve sesle oynanan bir davranıştır.</p>\n\n<h3>Yüksek statü ile düşük statü arasındaki fark nedir?</h3>\n<p>Yüksek statü genellikle sabit bir baş, tutulan bakış, az ve amaçlı hareket, acelesiz konuşma ve rahat alan kullanımıyla görünür. Düşük statüde ise bakış kaçar, hareketler kesikleşir, beden küçülür ve konuşma hızlanır ya da tereddütlü hâle gelir.</p>\n\n<h3>Statü kavramını kim ortaya koydu?</h3>\n<p>Kavramı oyunculuk eğitimine kazandıran isim, İngiliz asıllı tiyatro eğitmeni Keith Johnstone'dur. Statü çalışmalarını 1979'da yayımlanan <em>Impro: Improvisation and the Theatre</em> kitabında ayrıntılı biçimde anlatmıştır.</p>\n\n<h3>Statü egzersizleri yalnız doğaçlama için mi?</h3>\n<p>Hayır. Statü doğaçlamada doğmuş bir araç olsa da yazılı metinlerde, tirat çalışmasında, kamera önünde ve hatta gündelik iletişimde de kullanılır. Bir sahnenin ilişkisini çözmek için \"Burada kim üstte?\" sorusu her türde işe yarar.</p>\n\n<h3>Statü çalışması konservatuvar sınavında işe yarar mı?</h3>\n<p>Evet, özellikle doğaçlama ve sahne çalışmasında ilişkiyi net göstermeni sağlar. Ancak sınav aşamaları okuldan okula değiştiği için hangi bölümlerin olduğunu başvurduğun okulun güncel kılavuzundan öğrenmelisin.</p>\n",
+   "kapak": "gorsel/oyunculukta-statu-nedir-statu-egzersizleri.jpg"
+  }
+ ],
+ "tiratlar": [
+  {
+   "ad": "Salome",
+   "karakter": "Salome",
+   "yazar": "Oscar Wilde",
+   "donem": "Modern",
+   "cinsiyet": "Kadın",
+   "ton": "Trajik",
+   "sure": "Uzun",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Fransızca aslından)",
+   "kaynak": "Oscar Wilde, Salomé, tek perdelik tragedya. Wilde oyunu 1891'de Fransızca yazdı; metin 1893'te Paris'te Fransızca olarak yayımlandı (İngilizce çevirisi 1894, Lord Alfred Douglas). Londra'daki provalar Lord Chamberlain sansürüyle durdurulunca ilk temsil 1896'da Paris'te, Lugné-Poe'nun Théâtre de l'Œuvre topluluğuyla yapıldı. Tirat oyunun son bölümündedir: Yokanaan'ın kesik başı gümüş bir kalkan üstünde getirildikten sonra Salome'nin “Ah! tu n'as pas voulu me laisser baiser ta bouche, Iokanaan.” diye başlayıp “Il ne faut regarder que l'amour.” cümlesiyle biten kesintisiz konuşması; ardından Hérode “Elle est monstrueuse, ta fille…” diye söze girer. Fransızca metin Project Gutenberg'in Fransızca basımıyla (e-kitap no. 1339) cümle cümle karşılaştırılmış, konuşmanın kesintisiz olduğu Gutenberg'deki Douglas çevirisinden (no. 42704) de denetlenmiştir. Çeviri Fransızca aslından yapılmıştır; oyunun sonundaki, Hérode'un sözünden sonra gelen kısa “Ah! j'ai baisé ta bouche” konuşması buraya alınmamıştır. Wilde 1900'de öldüğü için metin telifsizdir.",
+   "baglam": "Kral Hérode'un sarayında, onun üvey kızı Prenses Salome, sarnıca kapatılmış peygamber Yokanaan'a (Vaftizci Yahya) tutulmuş, ama Yokanaan ona bakmayı bile reddedip onu lanetlemiştir; Salome'nin ağzını öpme isteğini de geri çevirmiştir. Hérode, Salome kendisi için dans ederse ona ne isterse vereceğine yemin eder. Salome yedi peçenin dansını yapar ve karşılığında Yokanaan'ın başını gümüş bir kalkan üstünde ister. Cellat başı getirdiğinde Salome, sarayın dehşet içindeki sessizliğinde konuşmaya başlar.",
+   "ipucu": "Bu tirat bir zafer konuşması gibi başlar ama bir yas ve itiraf olarak biter; asıl iş, bu dönüşümü adım adım kurmaktır. İlk bölümde Salome hâlâ inatçı bir çocuk gibi kazandığını ilan eder: “Söylemiştim sana” tekrarlarını neredeyse oyun oynar gibi söyle. “Ama neden bana bakmıyorsun?” sorusuyla ilk çatlak açılır; ölü bir yüze konuştuğunu o anda fark ediyormuş gibi dur. İkinci bölümde öfke ve kibir yükselir, “Herodias'ın kızı, Yahudiye Prensesi” unvanlarını tek tek taçlandır. Üçüncü bölüm, Yokanaan'ın güzelliğini anlatan imgeler zinciridir (fildişi sütun, bahçe, gümüş kule, beyaz, kara, kızıl): Her imgeyi ayrı bir resim gibi gör, acele etme; Wilde'ın dili müziğe yakındır, tekrarların ritmini koru. “Beni hiç görmedin” cümlesi konuşmanın kalbidir; sesini burada alçalt. Son bölümde açlık ve susuzluk imgeleri bedeninde yaşansın, son cümleyi ise fısıltıya yakın, bir bilgelik gibi söyle. Metin uzundur; sınav süresine göre üçüncü bölümü kısaltmak yerine ilk bölümü sıkıştırmayı dene. Kesik baş sahnede yoksa ellerinin arasındaki boşluğa tek bir noktaya bak; görüntüyü seyirci senin gözlerinde görsün.",
+   "metin": "<p>Ah! Ağzını öpmeme izin vermedin, Yokanaan. Peki! Şimdi öpeceğim onu. Olgun bir meyveyi ısırır gibi dişlerimle ısıracağım. Evet, ağzını öpeceğim, Yokanaan. Sana söylemiştim, değil mi? Söylemiştim sana. Peki! Şimdi öpeceğim onu… Ama neden bana bakmıyorsun, Yokanaan? O kadar korkunç olan, öyle öfke ve küçümsemeyle dolu olan gözlerin şimdi kapalı. Neden kapalılar? Aç gözlerini! Kaldır göz kapaklarını, Yokanaan. Neden bana bakmıyorsun? Benden korkuyor musun, Yokanaan, bana bakmak istemiyorsun? Ya zehir saçan kızıl bir yılan gibi olan dilin… Artık kımıldamıyor, artık hiçbir şey söylemiyor, Yokanaan, zehrini üstüme kusan o kızıl engerek. Tuhaf, değil mi? Nasıl oluyor da kızıl engerek artık kımıldamıyor?…</p><p>Beni istemedin, Yokanaan. Beni geri çevirdin. Bana alçakça sözler söyledin. Bana bir yosmaya, bir fahişeye davranır gibi davrandın; bana, Herodias'ın kızı, Yahudiye Prensesi Salome'ye! Peki, Yokanaan, ben hâlâ yaşıyorum, ama sen öldün ve başın benim. Onunla dilediğimi yapabilirim. Onu köpeklere, göğün kuşlarına atabilirim. Köpeklerin bıraktığını göğün kuşları yer…</p><p>Ah! Yokanaan, Yokanaan, sevdiğim tek erkek sendin. Bütün öteki erkekler bende tiksinti uyandırıyor. Ama sen, sen güzeldin. Bedenin gümüş bir kaide üstünde fildişi bir sütundu. Güvercinlerle ve gümüş zambaklarla dolu bir bahçeydi. Fildişi kalkanlarla süslü gümüş bir kuleydi. Dünyada bedenin kadar beyaz hiçbir şey yoktu. Dünyada saçların kadar kara hiçbir şey yoktu. Bütün dünyada ağzın kadar kızıl hiçbir şey yoktu. Sesin tuhaf kokular saçan bir buhurdandı ve sana baktığımda tuhaf bir müzik duyuyordum! Ah! Neden bana bakmadın, Yokanaan? Ellerinin ve lanetlerinin ardına sakladın yüzünü. Gözlerine, Tanrı'sını görmek isteyenin bağını sardın. Peki, gördün onu, Tanrı'nı gördün, Yokanaan; ama beni, beni… beni hiç görmedin. Beni görseydin, beni severdin. Ben seni gördüm, Yokanaan, ve seni sevdim. Ah! Seni nasıl da sevdim! Seni hâlâ seviyorum, Yokanaan. Yalnız seni seviyorum…</p><p>Güzelliğine susadım. Bedenine açım. Ne şarap ne meyveler dindirebilir arzumu. Şimdi ne yapacağım, Yokanaan? Ne ırmaklar ne büyük sular söndürebilir bu tutkuyu. Bir prensestim, beni hor gördün. Bir bakireydim, beni kirlettin. İffetliydim, damarlarımı ateşle doldurdun… Ah! Ah! Neden bana bakmadın, Yokanaan? Bana baksaydın, beni severdin. Biliyorum, beni severdin; ve aşkın sırrı, ölümün sırrından büyüktür. İnsan yalnız aşka bakmalı.</p>",
+   "_yazar_olum": 1900
+  },
+  {
+   "ad": "Faust (Gretchen)",
+   "karakter": "Gretchen (Margarete)",
+   "yazar": "Johann Wolfgang von Goethe",
+   "donem": "Klasik",
+   "cinsiyet": "Kadın",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Almanca aslından)",
+   "kaynak": "Johann Wolfgang von Goethe, Faust. Eine Tragödie (Faust'un birinci bölümü; ilk basım 1808). “Gretchens Stube” (Gretchen'in Odası) sahnesi; sahne yönergesi “Gretchen (am Spinnrad, allein)”: Gretchen çıkrığının başında yalnızdır ve sahnede başka kimse konuşmaz. Sahne “Wald und Höhle” (Orman ve Mağara) ile “Marthens Garten” (Marthe'nin Bahçesi) arasındadır. Konuşma “Meine Ruh ist hin, / Mein Herz ist schwer” dizeleriyle başlar, “An seinen Küssen / Vergehen sollt!” dizeleriyle biter; dörder dizelik on kıtadan oluşur ve ilk kıta nakarat olarak üç kez geçer. Almanca metin Project Gutenberg'in Faust I basımıyla (e-kitap no. 2229) kıta kıta karşılaştırılmıştır; basımlar arasında yalnız yazım ve noktalama farkları vardır (“Sein edle / Sein' edle”, “Meiner armer Sinn / Mein armer Sinn”). Bu sahne Franz Schubert'in “Gretchen am Spinnrade” (1814) şarkısıyla da ünlüdür. Çeviri Almanca aslından, ölçü ve uyak birebir korunmadan yapılmıştır. Goethe 1832'de öldüğü için metin telifsizdir.",
+   "baglam": "Bilgin Faust, Mefistofeles'le yaptığı anlaşmayla gençliğine kavuşmuş ve genç, saf bir kız olan Gretchen'i (Margarete) baştan çıkarmıştır. Gretchen de ona bütün kalbiyle bağlanmıştır. Bir önceki sahnede Faust, kızı yıkıma sürükleyeceğini bilerek ormana kaçmış, ama Mefistofeles onu yeniden Gretchen'e yöneltmiştir. Bu sahnede Gretchen odasında, çıkrığının başında yalnızdır; Faust yanında değildir ve onun yokluğu kızın bütün dengesini bozmuştur.",
+   "ipucu": "Bu konuşma bir şarkı ya da dua gibi değil, çıkrığın ritmine tutunmuş bir zihnin iç sesi gibi çalışılmalıdır. Çıkrığın dönüşü, kısa dizelerin düzenli vuruşunu belirler: Bu ritmi bedeninde (elinin, ayağının küçük ve sürekli hareketinde) kur ve duygu yükseldikçe ritmin bozulmasına izin ver. Nakarat üç kez gelir ama üçü aynı değildir: İlkinde bir tespit, ikincisinde bir yakınma, üçüncüsünde bir çaresizlik olsun. Faust'u anlatan kıtalarda (yürüyüşü, duruşu, gülüşü, gözleri, sözü, eli) her özelliği ayrı ayrı gözünün önüne getir; liste “Ve ah! O öpüşü!” ile doruğa çıkar, çıkrık tam orada durabilir. Son iki kıtada utanç ile arzu çatışır: “Eriyip gitsem” dileğini bağırma, içinden kaçmış bir itiraf gibi söyle. Dizeler kısa olduğu için nefesi her dizede değil, her kıtada al; böylece cümleler bölünmeden akar.",
+   "metin": "<p>Huzurum gitti,<br>Yüreğim ağır;<br>Bulamam onu bir daha,<br>Asla, hiçbir zaman.</p><p>Onun olmadığı yer<br>Mezardır bana,<br>Bütün dünya<br>Zehir olmuş bana.</p><p>Zavallı başım<br>Altüst olmuş,<br>Zavallı aklım<br>Paramparça.</p><p>Huzurum gitti,<br>Yüreğim ağır;<br>Bulamam onu bir daha,<br>Asla, hiçbir zaman.</p><p>Yalnız onu görmek için<br>Bakarım pencereden,<br>Yalnız onun için<br>Çıkarım evden.</p><p>O mağrur yürüyüşü,<br>O soylu duruşu,<br>Dudağındaki gülüş,<br>Gözlerinin gücü,</p><p>Ve sözlerinin<br>Büyülü akışı,<br>Elinin sıkışı,<br>Ve ah! O öpüşü!</p><p>Huzurum gitti,<br>Yüreğim ağır;<br>Bulamam onu bir daha,<br>Asla, hiçbir zaman.</p><p>Göğsüm ona doğru<br>Atılıyor.<br>Ah, bir tutabilsem,<br>Bir sarabilsem onu,</p><p>Ve öpebilsem onu<br>İstediğim gibi,<br>Onun öpücüklerinde<br>Eriyip gitsem!</p>",
+   "_yazar_olum": 1832
+  },
+  {
+   "ad": "Koca Bebek (Ahmet Bey)",
+   "karakter": "Ahmet Bey",
+   "yazar": "Cevat Fehmi Başkut",
+   "donem": "Türk tiyatrosu",
+   "cinsiyet": "Erkek",
+   "ton": "Dramatik",
+   "sure": "Kısa",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Cevat Fehmi Başkut, Koca Bebek; ilk oynanışı 1946–47 sezonu. Tirat II. Perde 16. Meclis'tedir: Ahmet Bey'in, yeni zamanın getirdiklerini “memnun oldum” diyerek tek tek sayıp ardından yitirilen eski değerleri sorduğu ve konuşmasını atalardan kalan emanetlerin ne yapıldığını sorarak bitirdiği kesintisiz konuşma. Perde ve meclis bilgisi ile oyunun konusu, Nesrin Tağızade Karaca'nın “Cevat Fehmi Başkut ve Oyunları” makalesine (Türk Bilig, 2004/7, s. 74–86) dayanır; makale bu tiradı tek blok olarak alıntılar ve Başkut'un bütün oyunlarının ana temasını taşıdığını belirtir. Basımlar: Cevat Fehmi Başkut, Bütün Eserleri, İnkılap ve Aka Yayınevi, 1972; Koca Bebek – Makine, İnkılap Kitabevi, 2008. Güncel baskı için yayınevi kataloğuna bak; metni kendi baskından çalış. Başkut 1971'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır.",
+   "baglam": "Ahmet Bey, eski zamanın terbiyesiyle yetişmiş bir İstanbul efendisidir. Akıl hastanesinde geçirdiği 25 yılın ardından evine, ailesinin yanına döner. Ama bıraktığı dünya yerinde değildir: Aile de çevre de, alışveriş de, insan ilişkileri de kökten değişmiştir. İkinci perdede Ahmet Bey, gördüğü yenilikleri bir bir sayar, her birine görünüşte sevinir, sonra onların yerine neyin kaybolduğunu sorgular. Bu yeni düzene uyamayan Ahmet Bey, oyunun sonunda kendi isteğiyle yeniden tımarhaneye döner.",
+   "ipucu": "Konuşmanın ustalığı, tekrarlanan bir kalıba dayanmasındadır: Her yeniliği önce “memnun oldum” diye alkışlarsın, sonra bir “fakat” ile yitirilen değeri sorarsın. Bu kalıbı mekanikleştirme; her “memnun oldum”un içine ayrı bir ton koy: Kimi gerçekten şaşkın, kimi kibar bir alay, kimi kırgın. Sorular ilerledikçe ironi yerini içten bir acıya bıraksın. Ahmet Bey'i bunak ya da komik bir ihtiyar gibi oynama; o, oyunun en aklı başında insanıdır ve asıl gülünç olanın etrafındaki dünya olduğunu seyirciye hissettirir. Eski İstanbul efendisinin nezaketini beden diline yansıt: Dik ama yorgun bir duruş, ölçülü el hareketleri, acele etmeyen bir konuşma. Son soruyu bağırarak değil, cevabını bildiği hâlde sormak zorunda kalan birinin ağırlığıyla söyle.",
+   "metin": "",
+   "_yazar_olum": 1971
+  },
+  {
+   "ad": "Godot'yu Beklerken (Pozzo)",
+   "karakter": "Pozzo",
+   "yazar": "Samuel Beckett",
+   "donem": "Modern",
+   "cinsiyet": "Erkek",
+   "ton": "Komik",
+   "sure": "Kısa",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "Kabalcı Yayınevi (çevirmen adı baskıya göre değişir; bkz. kaynak)",
+   "kaynak": "Samuel Beckett, En attendant Godot (Godot'yu Beklerken), iki perdelik trajikomedi; Fransızca yazıldı, 1952'de Éditions de Minuit'de yayımlandı, ilk kez 1953'te Paris'te Théâtre de Babylone'da Roger Blin'in yönetiminde sahnelendi; İngilizcesi (Waiting for Godot) Beckett'in kendi çevirisidir. Tirat I. Perde'dedir: Pozzo'nun tavuğunu yiyip piposunu aradığı bölümden sonra, tabureye oturup “Ah yes! The night.” (İngilizce metinde) diye söze girdiği, herkese gökyüzüne baktırıp alacakaranlığı bir kürsüden ders verir gibi anlattığı ve gecenin birdenbire üstümüze çökeceğini söyleyerek “bu kahrolası dünyada işler böyledir” anlamındaki cümleyle bitirdiği konuşma. Konuşma boyunca Vladimir ile Estragon söz almaz, yalnız sahne yönergeleri ve duraklar vardır; ardından uzun bir sessizlik ve Estragon'un kısa cevabı gelir. Pozzo hemen sonra onlara konuşmasını nasıl bulduklarını sorar; Lucky'nin dansı ve “düşünme” konuşması bundan sonradır. Türkçesi Kabalcı Yayınevi tarafından birden çok kez basılmıştır; çevirmen bilgisini elindeki basımın künyesinden kontrol et. Beckett 1989'da öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede aynı oyundan Vladimir'in ve Lucky'nin konuşmaları da vardır.",
+   "baglam": "Issız bir yolda, tek bir ağacın yanında Vladimir ile Estragon, Godot adında birini beklemektedir. Yanlarına boynundan ipe bağlı uşağı Lucky'yi yük taşıtarak süren zengin ve kendini beğenmiş Pozzo gelir. Pozzo yemeğini yer, piposunu içer, gitmeye hazırlanır ama bir türlü gidemez. Gece yaklaşırken, iki yabancıyı etkilemek için tabureye oturur, herkese gökyüzüne baktırır ve alacakaranlığın ne olduğunu bir gösteri gibi anlatmaya koyulur.",
+   "ipucu": "Pozzo'nun bu konuşması bir gösteridir ve Pozzo bunun farkındadır: Seyircisi Vladimir ile Estragon'dur, asıl derdi de onlardan alkış almaktır (konuşmanın hemen ardından “Nasıldım?” diye sorması bunu kanıtlar). Beckett metne “lirik” ve “düz” (prosaic) gibi ton değişimleri yazmıştır; bu geçişleri keskin yap: Bir an şair gibi göğe uzanıp bir sonraki an sıradan bir adam gibi bozul. Komiklik bu ani iniş çıkışlardan doğar. Ellerini kullanır: Gecenin çöküşünü bir el hareketiyle ve parmak şıklatmasıyla göster, ama hareketi bir kez yaparsan etkisi artar. Konuşmanın sonundaki karamsar cümleyi ciddiyetle, hatta kasvetle söyle; Pozzo'nun büyüklenmesinin altındaki korkuyu ilk kez burada hissettir. Tabureye oturuşun, bedenindeki ağırlık ve kendinden hoşnutluk, konuşmadan önce karakteri kurar.",
+   "metin": "",
+   "_yazar_olum": 1989
+  }
+ ],
+ "siirler": [
+  {
+   "ad": "Veda (Despedida)",
+   "sair": "Federico García Lorca",
+   "yil": "1927 (Canciones 1921-1924)",
+   "donem": "Dünya şiiri",
+   "tema": "Ölüm ve hüzün",
+   "ton": "Lirik",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (İspanyolca aslından)",
+   "kaynak": "Federico García Lorca, “Despedida”. Şiir, Canciones (1921-1924) kitabının “Trasmundo” bölümünde yer alır (LiederNet). Kitap ilk kez 1927'de Málaga'da Litoral dergisinin birinci eki olarak Imprenta Sur'da basılmış, 1929'da Madrid'de Revista de Occidente ikinci baskısını yapmıştır (Universo Lorca). İspanyolca metin Academy of American Poets (poets.org) ve HJCK/Blu Radio yayınlarıyla dize dize karşılaştırılmıştır; iki kaynak birebir örtüşür. Çeviri İspanyolca aslından yapılmış, ayraçların ve noktalamanın yeri korunmuştur. Lorca 1936'da öldüğü için şiir telifsizdir. Sitede şairin “Atlının Şarkısı”, “Gitar” ve “Ay Romansı, Ay” şiirleri de vardır.",
+   "ipucu": "On dizelik bu şiir bir vasiyet gibi açılır ve aynı ricayla kapanır; arada yalnızca iki küçük görüntü vardır. Sırrı sadeliğindedir: Ölümden söz ediyor diye sesini karartma, ağlamaklı bir ton da kullanma. İlk iki dizeyi sakin, neredeyse gündelik bir rica gibi söyle; “ölürsem” sözcüğünden sonra kısa bir es ver. Ortadaki iki kıta hayatın kendisidir: portakal yiyen çocukta bir gülümseme, buğday biçen orakçıda ağır ve düzenli bir ritim duyulsun. Ayraç içindeki dizeler kendi kendine konuşmadır; sesini bir ton alçalt, seyirciye değil içine söyle, “görüyorum” ile “duyuyorum” arasındaki farkı (göz ve kulak) hissettir. Son kıta ilk kıtanın tekrarıdır ama artık ünlemle biter: Aynı sözleri bu kez daha kararlı, daha açık bir sesle ve biraz daha yavaş söyle, “açık” sözcüğünü uzatmadan ama ağırlık vererek bitir. Ardından birkaç saniye sessiz kal; balkon açık kalsın.",
+   "sozluk": "orakçı = ekini orakla biçen kimse",
+   "metin": "Ölürsem,\nbalkonu açık bırakın.\n\nÇocuk portakal yiyor.\n(Balkonumdan görüyorum onu).\n\nOrakçı buğday biçiyor.\n(Balkonumdan duyuyorum onu).\n\nÖlürsem,\nbalkonu açık bırakın!",
+   "_yazar_olum": 1936
+  },
+  {
+   "ad": "Gökyüzü Çatının Üstünde (Le ciel est, par-dessus le toit…)",
+   "sair": "Paul Verlaine",
+   "yil": "1881 (Sagesse)",
+   "donem": "Dünya şiiri",
+   "tema": "İnsan ve hayat",
+   "ton": "Hüzünlü",
+   "sure": "Kısa",
+   "bicim": "Çeviri",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Tam metin (telifsiz)",
+   "ceviri": "LSA çevirisi (Fransızca aslından)",
+   "kaynak": "Paul Verlaine, başlıksız şiir (“Le ciel est, par-dessus le toit…”), Sagesse, üçüncü bölüm, 6. şiir; Paris, Société générale de Librairie catholique, 1881 (LiederNet künyesi). Fransızca metin LiederNet'teki iki ayrı kayıtla dize dize karşılaştırılmıştır (dört dörtlük, 16 dize). SchoolMouv'un kitap tanıtımına göre Sagesse 1873–1880 arasında yazılmış, bir kısmı Verlaine'in Mons hapishanesinde kaldığı dönemde kaleme alınmıştır. Çeviri Fransızca aslından yapılmış; uyak ve ölçü korunmamış, dize düzeni ve tekrarlar gözetilmiştir. Verlaine 1896'da öldüğü için şiir telifsizdir. Sitede şairin “Sonbahar Şarkısı” ve “Yüreğimde Ağlıyor” şiirleri de vardır.",
+   "ipucu": "Şiir iki parçadan kurulur: İlk üç dörtlükte pencereden görülen sakin bir dünya, son dörtlükte birdenbire kendine dönen sert bir soru. Bütün okumanın gücü bu dönüşten gelir. İlk dörtlükte “öyle mavi, öyle durgun” sözlerini hayranlıkla ve yavaş söyle; tekrar eden “çatının üstünde” sözleri bir bakışın yukarı kalkışı gibi olsun. İkinci dörtlükte çan ve kuş seslerini dinler gibi oku: tempo yavaşlar, ünsüzleri yumuşat. Üçüncü dörtlükteki “Tanrım, Tanrım” bir yakarış değil, şaşkın bir fark edişle söylenir; hayat oradadır ama sen içeridesin. Son dörtlükten önce uzun bir es ver. “Ne yaptın” sorusunu önce kendine, alçak sesle sor; ikinci kez sorarken sesin biraz daha yükselsin ve kırılsın. “Gençliğine?” sözcüğünü cevap beklemeyen bir soru gibi havada bırak. Kısa olduğu için ısınma ve tonlama çalışmasında da işe yarar: Her dörtlüğü ayrı bir renkle okumayı dene.",
+   "sozluk": "uğultu = uzaktan gelen, birbirine karışmış hafif sesler\nağıt = acıyı dile getiren yanık söz ya da ezgi",
+   "metin": "Gökyüzü, çatının üstünde,\nÖyle mavi, öyle durgun!\nBir ağaç, çatının üstünde,\nSallar yapraklı dalını.\n\nÇan, şu görünen gökte,\nUsul usul çalar.\nBir kuş, şu görünen ağaçta,\nAğıtını söyler.\n\nTanrım, Tanrım, hayat orada\nSade ve sakin.\nŞu huzurlu uğultu\nŞehirden geliyor.\n\nNe yaptın, ey sen, şuradaki,\nDurmadan ağlayan,\nSöyle, ne yaptın, sen, şuradaki,\nGençliğine?",
+   "_yazar_olum": 1896
+  },
+  {
+   "ad": "Masal",
+   "sair": "Sezai Karakoç",
+   "yil": "1969 (yazılış)",
+   "donem": "Cumhuriyet dönemi",
+   "tema": "Vatan ve toplum",
+   "ton": "Epik",
+   "sure": "Uzun",
+   "bicim": "Serbest",
+   "sinav": "Konservatuvar sınavı, Oyunculuk seçmesi, Diksiyon çalışması",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Sezai Karakoç, “Masal”. Şairin toplu şiirlerini bir araya getiren Gün Doğmadan (İstanbul: Diriliş Yayınları; 2004 ve 2020 basımlarında s. 409–413) kitabında yer alır. Şiirin 1969'da yazıldığı Çiçek ve Aslan'ın DergiPark'ta yayımlanan makalesinde belirtilir; Ferhat Özmen'in Yeni Türk Edebiyatı Araştırmaları'ndaki (2021) makalesine göre şiir sekiz bölüm ve 122 dizeden oluşur. İlk dergi ya da kitap yayımını bu çalışmada doğrulayamadık. Karakoç 2021'de öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin “Mona Roza” şiiri de vardır.",
+   "ipucu": "Şiir, bir masal anlatıcısının ağzından kurulur: Doğuda yaşayan bir babanın yedi oğlu sırayla Batı'ya gider; altısı orada zevke, şöhrete, servete ve başka cazibelere kapılıp kaybolur, en küçüğü ise direnir ve bir ışık sütununa dönüşür. Her bölüm bir oğula ayrıldığı için okumanı bölüm bölüm kur. Açılışı gerçek bir masal tekerlemesi gibi, sıcak ve yavaş söyle; dinleyeni hikâyenin içine çek. Her oğlun gidişini benzer bir başlangıçla anlat ama her düşüşü farklı bir renkle ver: birinde hayal kırıklığı, birinde acı bir alay, birinde sessiz bir yas. Babanın doğadaki işaretlerden oğullarının başına geleni anladığı yerlerde tempo düşsün, ses alçalsın. En küçük oğlun bölümü şiirin doruğudur: Burada acele etme, dizeleri geniş nefeslerle, kararlı ve sakin söyle; dönüşüm anını bağırmadan, inançla ver. Şiir uzun olduğu için sınavda genellikle açılış ve son oğlun bölümü gibi seçilmiş parçalar okunur; süre sınırını ve hangi kesimi seçeceğini okulun güncel kılavuzuna göre belirle. Metni güvenilir bir basımdan (Diriliş Yayınları) edin.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 2021
+  },
+  {
+   "ad": "Gülüşün (Tu risa)",
+   "sair": "Pablo Neruda",
+   "yil": "1952 (Los versos del capitán)",
+   "donem": "Dünya şiiri",
+   "tema": "Aşk",
+   "ton": "Coşkulu",
+   "sure": "Orta",
+   "bicim": "Çeviri",
+   "sinav": "Oyunculuk seçmesi, Diksiyon çalışması, Okul gösterisi",
+   "telif": "Yalnız künye (telifli)",
+   "ceviri": "",
+   "kaynak": "Pablo Neruda, “Tu risa”. Şair, Matilde Urrutia'ya yazdığı aşk şiirlerini topladığı Los versos del capitán kitabını önce adını vermeden yayımlamıştır: İlk baskı 1952'de Napoli'de L'Arte Tipografica'da, satışa sunulmayan 44 nüsha olarak basılmıştır (El Mercurio/Emol Neruda dosyası); Neruda'nın adını taşıyan ilk baskı 1963'te Şili'de, şairin anonimliği açıklayan notuyla çıkmıştır (Wikipedia, Los versos del capitán maddesi). “Tu risa” kitabın kısa şiirler bölümlerinde, “Tus manos” ile “El inconstante” arasında yer alır. Türkçe çevirisinin künyesini bu çalışmada doğrulayamadık; çalışmadan önce güvenilir bir basılı çeviri ya da İspanyolca aslını bul. Neruda 1973'te öldüğü için metin telif koruması altındadır; buraya alıntı konmamıştır. Sitede şairin “15. Şiir”, “Bu Gece En Hüzünlü Dizeleri Yazabilirim” ve “Sone XVII” şiirleri de vardır.",
+   "ipucu": "Şiir tek bir büyük karşıtlık üzerine kurulur: Konuşan, sevdiğinden hayatın en temel şeylerini (ekmeği, havayı, ışığı) alabileceğini ama gülüşünü asla bırakmayacağını söyler. Bu yüzden şiirin omurgası bir yemin ve bir ricadır; okurken bu kararlılığı kaybetme. Açılıştaki vazgeçişleri sakin, neredeyse cömert bir tonla söyle; asıl vurgu her seferinde gülüşe düşsün. Ortadaki bölümlerde gülüş her seferinde başka bir imgeyle geri döner; her imgeye yeni bir canlılık ver, tekrarları aynı tonda okuma. Zor anların, yorgunluğun anıldığı yerlerde sesini koyulaştır, ardından gülüşe geçerken yüzünü ve sesini aç: Bu geçişler oyunculuk için çok iyi bir çalışmadır. Sona doğru ricayı yeniden, bu kez daha yalın ve içten söyle; son sözü bağırarak değil, gülümseyerek bitir. Nefesini uzun cümlelere göre önceden planla; virgüllerde nefes alma, anlam birimlerinin sonunda al.",
+   "sozluk": "",
+   "metin": "",
+   "_yazar_olum": 1973
+  }
+ ],
+ "kelimeler": [
+  {
+   "k": "ruh",
+   "h": "ruh",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "√rwḥ (esmek; nefes, rüzgâr)",
+   "aile": "√rwḥ",
+   "video": "",
+   "a": "1. Canlılara hayat veren, bedenden ayrı düşünülen varlık; can. 2. Bir kişinin iç dünyası, duygu ve düşünce bütünü. 3. Bir şeyin özü, temel niteliği. 4. (Kimyada) Bir maddenin damıtılarak elde edilen uçucu özü.",
+   "o": "Arapça rūḥ “ruh, can; nefes” kelimesinden gelir; kelime aynı kökten rīḥ “rüzgâr” ile akrabadır.",
+   "zincir": [
+    [
+     "Eski Batı Semitik",
+     "*rūḥ- “nefes, esinti; can”"
+    ],
+    [
+     "Arapça",
+     "rūḥ “ruh, can; nefes, hava akımı” (√rwḥ); akrabası rīḥ “rüzgâr”"
+    ],
+    [
+     "Eski Anadolu Türkçesi",
+     "rūḥ"
+    ],
+    [
+     "Türkçe",
+     "ruh “can; iç dünya; öz”"
+    ]
+   ],
+   "hikaye": "<p><strong>Ruh</strong> kelimesinin içinde bir nefes saklı. Arapça <em>rūḥ</em>, “can” anlamının yanında “nefes, hava akımı” anlamını da taşır ve aynı kökten gelen <em>rīḥ</em> “rüzgâr” kelimesiyle akrabadır. İbranicedeki karşılığı <em>rúakh</em> da hem “rüzgâr” hem “ruh” demektir.</p><p>Eski insanlar hayatla nefes arasında doğrudan bir bağ kurdu: Nefes alan yaşıyordu, nefesi kesilen ölüyordu. Bu yüzden pek çok dilde “ruh” sözü bir hava hareketinden doğdu. Latincede de <em>spiritus</em> hem “nefes” hem “ruh” demekti; sözlüğümüzdeki <em>espri</em> o kökten gelir. Türkçede de aynı düşünce yaşar: Sözlüğümüzdeki <em>dinlemek</em>, <em>dinlenmek</em> ve <em>dinç</em>, “nefes almak” anlamındaki eski <em>tın-</em> fiiline dayanır.</p><p>Kelimenin bir de kimya laboratuvarında yaşayan anlamı var: <em>amber ruhu</em>, <em>katran ruhu</em>, <em>odun ruhu</em> gibi adlarda “ruh”, bir maddenin damıtılınca havaya karışan uçucu özüdür. Yine bir “nefes”, bir buhar.</p><p>Diksiyon derslerinde “sözün ruhu nefeste” deriz. Kelimenin tarihi de bunu söylüyor.</p>",
+   "d": "Bu oyunun ruhunu ilk sahnede yakalamak gerekir. Şarkıyı ruhunu katarak söyledi. Yasanın ruhuna aykırı bir karar.",
+   "yanlis": "",
+   "akraba": [
+    "rahat",
+    "reyhan",
+    "istirahat",
+    "ervah",
+    "espri"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “ruh” ve “روح” maddeleri (Osm. ruh < EAT rūḥ < Ar. rūḥ; √r-w-ḥ; Ar. rīḥ “rüzgâr” ile akraba; İbr. rúakh; Proto-Batı Semitik *rūḥ-); TDK Güncel Türkçe Sözlük, “ruh” maddesi."
+  },
+  {
+   "k": "rahat",
+   "h": "ra·hat",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "rāḥa (dinlenme, ferahlık); √rwḥ",
+   "aile": "√rwḥ",
+   "video": "",
+   "a": "1. Sıkıntısız, huzurlu, kaygısız. 2. Kullanışlı, insanı sıkmayan (rahat ayakkabı). 3. (zarf) Kolaylıkla, zorlanmadan. 4. (isim) Huzur, dinginlik; “rahat!” komutu.",
+   "o": "Arapça rāḥa “dinlenme, huzur, ferahlık” kelimesinden gelir; ruh ve rüzgâr sözleriyle aynı √rwḥ kökündendir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√rwḥ “esmek; ferahlamak”; rāḥa “dinlenme, huzur, ferahlık”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "râhat “huzur, dinlenme; sıkıntısız”"
+    ],
+    [
+     "Türkçe",
+     "rahat “huzurlu, sıkıntısız; kolaylıkla”"
+    ]
+   ],
+   "hikaye": "<p>Bir işi bitirip “Oh, rahatladım!” dediğinde derin bir nefes alırsın. Kelime de tam olarak bunu anlatır. <strong>Rahat</strong>, Arapça <em>rāḥa</em> “dinlenme, huzur, ferahlık” sözünden gelir ve <em>rūḥ</em> “ruh, nefes” ile <em>rīḥ</em> “rüzgâr” kelimelerini veren √rwḥ köküne dayanır.</p><p>Aynı aileden Türkçede sık kullandığımız bir kelime daha var: <em>istirahat</em>. Arapçadaki <em>istirāḥa</em>, kökün “dinlenmeye çekilmek” anlamındaki türevidir. Hastane kapısındaki “istirahat raporu” ile askerdeki “Rahat!” komutu, aynı rüzgârın iki ayrı esintisi.</p><p>Kelimenin tatlı bir akrabası da sözlüğümüzde: <em>lokum</em>. Osmanlıcada lokumun eski adı <em>rahatü'l-hulkum</em>, yani “boğaz rahatlığı” idi. Zamanla halk ağzında kısaldı, sonunda bugünkü <em>lokum</em> biçimine vardı. İngilizcedeki <em>rahat lokum</em> adı da bu eski adın izini taşır.</p><p>Sahneye çıkmadan önce “rahat ol” diyen herkes aslında şunu söylüyor: Nefesini serbest bırak, omuzlarını gevşet ve sesinin akmasına izin ver.</p>",
+   "d": "Yeni evimizde çok rahatız. Bu sınavı rahat geçersin. Rahat bir ayakkabı giy, yol uzun.",
+   "yanlis": "",
+   "akraba": [
+    "istirahat",
+    "rahatlamak",
+    "ruh",
+    "reyhan",
+    "lokum"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “rahat” maddesi (Osm. راحت < Ar. rāḥa; “Arapça ر و ح kökünden türeyen Türkçe terimler” kategorisi; Nişanyan Sözlük ve TDK'ye atıf) ve “rahat lokum” maddesi (Osm. râhatü'l-hulkûm < Ar. rāḥat al-ḥulqūm); TDK Güncel Türkçe Sözlük, “rahat”, “istirahat” maddeleri."
+  },
+  {
+   "k": "reyhan",
+   "h": "rey·han",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Yeme içme",
+   "kok": "rayḥān < rīḥ (koku; rüzgâr) + -ān; √rwḥ",
+   "aile": "√rwḥ",
+   "video": "",
+   "a": "Fesleğen; ballıbabagillerden, güzel kokulu yapraklarıyla yemeklerde ve süs bitkisi olarak kullanılan bitki (Ocimum basilicum).",
+   "o": "Arapça rīḥ “koku; rüzgâr” kelimesinden türemiş rayḥān “güzel kokulu bitki; fesleğen” sözünden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "rīḥ “rüzgâr; koku” (√rwḥ)"
+    ],
+    [
+     "Arapça",
+     "rayḥān “güzel kokulu bitki; fesleğen”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "reyhân “fesleğen”"
+    ],
+    [
+     "Türkçe",
+     "reyhan “fesleğen”"
+    ]
+   ],
+   "hikaye": "<p>Pencere önündeki <strong>reyhan</strong> saksısının adında rüzgâr esiyor. Arapçada <em>rīḥ</em> hem “rüzgâr” hem “koku” demektir; koku da sonuçta havanın taşıdığı bir şeydir. Bu kelimeye <em>-ān</em> eki getirilerek <em>rayḥān</em> kuruldu: “güzel kokan bitki”. Zamanla bu genel ad, kokusuyla öne çıkan fesleğenin adı oldu.</p><p>Yani reyhan, <em>ruh</em> ve <em>rahat</em> kelimeleriyle aynı √rwḥ kökünden gelir. Nefes, rüzgâr, koku ve ferahlık: Bu kökün bütün anlamları havanın hareketi çevresinde döner. Bazı araştırmacılar Arapça <em>rayḥān</em> kelimesinin doğrudan Aramiceden alınmış olabileceğini de düşünür; iki dilde de kelime aynı “koku” anlamına dayanır.</p><p>Türkçede bu bitkinin iki adı var. Sözlüğümüzdeki <em>fesleğen</em>, Yunancadan gelen adıdır; <em>reyhan</em> ise Arapçadan gelen adı. Kelime bir kız adı olarak da yaşar.</p><p>Bir dahaki sefere reyhan yaprağını ezip kokladığında, kelimenin de tam bu an için doğduğunu hatırla.</p>",
+   "d": "Domates salatasına birkaç yaprak reyhan kat. Balkonda reyhan yetiştiriyoruz. Reyhanın kokusu bütün mutfağı sardı.",
+   "yanlis": "",
+   "akraba": [
+    "ruh",
+    "rahat",
+    "fesleğen"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “reyhan” ve “ريحان” maddeleri (Osm. ریحان < Ar. rayḥān “fesleğen”; Ar. rīḥ “koku” + -ān; Hicaz Arapçası kaydında kök ر و ح; Löw ve Nöldeke'nin Aramice rēḥā ile ilgili görüşü); TDK Güncel Türkçe Sözlük, “reyhan” maddesi."
+  },
+  {
+   "k": "kıvam",
+   "h": "kı·vam",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Yeme içme",
+   "kok": "qiwām (ayakta tutan şey, dayanak; sağlamlık); √qwm",
+   "aile": "√qwm",
+   "video": "",
+   "a": "1. Bir sıvının ya da hamurun koyuluk derecesi, yoğunluğu. 2. Bir şeyin en uygun, olgun durumu (kıvamında, kıvamına gelmek).",
+   "o": "Arapça √qwm “ayakta durmak” kökünden gelen qiwām “ayakta tutan şey, dayanak; sağlamlık” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√qwm “kalkmak, ayakta durmak”"
+    ],
+    [
+     "Arapça",
+     "qiwām “bir şeyi ayakta tutan, dayanağı olan şey; sağlamlık” (masdar)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kıvâm “sağlamlık, tutarlılık; koyuluk”"
+    ],
+    [
+     "Türkçe",
+     "kıvam “koyuluk derecesi; en uygun durum”"
+    ]
+   ],
+   "hikaye": "<p>Mutfakta “Reçel kıvamını buldu mu?” diye sorarken aslında “Ayakta durabiliyor mu?” diye soruyorsun. <strong>Kıvam</strong>, Arapça <em>qiwām</em> kelimesinden gelir. Bu kelime, “kalkmak, ayakta durmak” anlamındaki √qwm kökünün masdarıdır ve “bir şeyi ayakta tutan, onun dayanağı olan şey; sağlamlık” anlamını taşır.</p><p>Sulu bir karışım kaşıktan akıp gider; kıvamını bulmuş bir muhallebi ise kendi ayakları üstünde durur. Kelimenin “koyuluk” anlamı bu “tutarlılık, sağlamlık” fikrinden doğdu. Sonra bir adım daha atıp mecaza geçti: Bir işin ya da bir sohbetin “kıvamında” olması, tam olgunlaştığı an demektir.</p><p>Aynı kökün sözlüğümüzde kalabalık bir ailesi var: “ayağa kalkış” anlamındaki <em>kıyamet</em>, “ayakta duran yer” olan <em>makam</em>, “dik durma” anlamındaki <em>mukavemet</em> ve “doğru yön” anlamındaki <em>istikamet</em>. Bugün eklediğimiz <em>takvim</em> ve <em>kıymet</em> de bu aileden.</p><p>Sesin de bir kıvamı vardır: Nefesle desteklenen ses dik durur, desteksiz ses dağılır.</p>",
+   "d": "Şerbeti kıvamına gelene kadar kaynat. Tartışma tam kıvamındaydı ki zil çaldı. Hamurun kıvamı kulak memesi yumuşaklığında olmalı.",
+   "yanlis": "",
+   "akraba": [
+    "kıyam",
+    "kıyamet",
+    "makam",
+    "mukavemet",
+    "istikamet",
+    "takvim",
+    "kıymet",
+    "kavim"
+   ],
+   "kaynak": "Glossarium Graeco-Arabicum (BBAW), qiwām maddesi (kök q-w-m, masdar; Aristoteles Fizik çevirisinde Yun. synístēmi “bir arada tutmak, oluşturmak” karşılığı); TDK Güncel Türkçe Sözlük, “kıvam” maddesi."
+  },
+  {
+   "k": "takvim",
+   "h": "tak·vim",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "taqwīm (doğrultma, düzene koyma; değer biçme); √qwm",
+   "aile": "√qwm",
+   "video": "",
+   "a": "1. Zamanı gün, ay ve yıl olarak bölen düzen. 2. Günlerin sırayla gösterildiği çizelge ya da yaprak yaprak koparılan defter. 3. Bir işin yapılacağı günlerin planı (seçim takvimi).",
+   "o": "Arapça qawwama “doğrultmak, düzene koymak” fiilinin masdarı olan taqwīm “doğrultma, düzenleme; takvim” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√qwm “ayakta durmak”; qawwama “dikeltmek, doğrultmak, düzene koymak; değer biçmek”"
+    ],
+    [
+     "Arapça",
+     "taqwīm “doğrultma, düzenleme; gök cisimlerinin konum çizelgesi, takvim”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "takvîm “düzeltme, düzene koyma; yıllık, almanak”"
+    ],
+    [
+     "Türkçe",
+     "takvim “zamanı düzenleme sistemi; günleri gösteren çizelge”"
+    ]
+   ],
+   "hikaye": "<p>Duvardaki <strong>takvim</strong>, <em>kıyamet</em> ile aynı kökten geliyor. İkisi de Arapçada “kalkmak, ayakta durmak” anlamındaki √qwm köküne dayanır. Bu kökten türeyen <em>qawwama</em> fiili “dikeltmek, doğrultmak, düzene koymak” demektir; masdarı <em>taqwīm</em> de “doğrultma, düzenleme”.</p><p>Peki doğrultmaktan takvime nasıl varıldı? Kelime zamanla günleri, ayları ve gök cisimlerinin konumlarını düzenli biçimde gösteren çizelgelerin, yani almanakların adı oldu. Redhouse'un 1890 tarihli sözlüğü de Osmanlıcadaki kelimeyi önce “doğrultma, düzgün hâle koyma”, oradan da “almanak, takvim” diye açıklar.</p><p>Aynı fiil “bir şeye değer biçmek” anlamına da geliyordu; bugün eklediğimiz <em>kıymet</em> kelimesi bu yüzden takvimin yakın akrabasıdır. Osmanlı Devleti'nin 1831'de yayımlamaya başladığı ilk resmî gazetenin adı da <em>Takvim-i Vekayi</em> idi: “olayların takvimi”.</p><p>Yani yeni yılın ilk gününde duvardaki takvimi değiştirirken, kelimenin ilk anlamına sadık kalıp zamanı bir kez daha düzene koyuyorsun.</p>",
+   "d": "Yeni yılın takvimini mutfağa astım. Prova takvimi yarın açıklanacak. Hicri takvim ay yılına dayanır.",
+   "yanlis": "",
+   "akraba": [
+    "kıyamet",
+    "kıvam",
+    "kıymet",
+    "makam",
+    "istikamet",
+    "mukavemet"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “takvim” maddesi (Osm. takvim “düzeltme, düzene koyma; almanak, takvim” < Ar. taqwīm, qawwama fiilinin masdarı; Redhouse 1890, s. 579 ve Nişanyan Sözlük “takvim” maddesine atıfla); Wikipedia, “Takvim-i Vekayi” maddesi; TDK Güncel Türkçe Sözlük, “takvim” maddesi."
+  },
+  {
+   "k": "kıymet",
+   "h": "kıy·met",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "qīma (değer, bedel); √qwm",
+   "aile": "√qwm",
+   "video": "",
+   "a": "1. Bir şeyin değeri, önemi. 2. Değerli olma durumu (kıymet bilmek). 3. (halk ağzında) Değer, bedel, fiyat.",
+   "o": "Arapça √qwm kökünden gelen qīma “değer, bedel” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√qwm “ayakta durmak”; qawwama “değer biçmek”"
+    ],
+    [
+     "Arapça",
+     "qīma “değer, bedel”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kıymet, kımet “değer”"
+    ],
+    [
+     "Türkçe",
+     "kıymet “değer, önem”"
+    ]
+   ],
+   "hikaye": "<p>“Kıymetini bil!” diyen biri, farkında olmadan seni bir ailenin kalabalık sofrasına oturtur. <strong>Kıymet</strong>, Arapça <em>qīma</em> “değer, bedel” kelimesinden gelir ve <em>kıyamet</em>, <em>makam</em>, <em>kıvam</em> ile aynı √qwm “ayakta durmak” kökünden türemiştir.</p><p>Bu kökten gelen <em>qawwama</em> fiili hem “doğrultmak” hem de “bir şeye değer biçmek” anlamına gelir. Bugün eklediğimiz <em>takvim</em> kelimesi de bu fiilin masdarıdır. <em>Qīma</em> da bu değer biçmenin sonucu olan bedeldir.</p><p>Osmanlıcada kelimenin halk ağzında <em>kımet</em> diye söylenen bir biçimi de vardı. Bugün Türkçede “kıymet” ile “değer” çoğu yerde birbirinin yerine kullanılır; ama “kıymetli evrak”, “kıymet takdiri” gibi hukuk ve ticaret dilindeki kalıplarda eski kelime hâlâ güçlü. Aynı kökten gelen <em>kıymetli</em>, <em>kıymetsiz</em>, <em>kıymetşinas</em> (kıymet bilen) de yaygındır.</p><p>Bir cümlede hangi kelimeye vurgu yaptığın da o kelimenin kıymetini belirler. Diksiyonda vurgu, anlamın değer biçme aracıdır.</p>",
+   "d": "Sağlığın kıymetini hasta olunca anlarız. Bu eski fotoğrafların benim için büyük kıymeti var. Kıymet bilen dost az bulunur.",
+   "yanlis": "",
+   "akraba": [
+    "kıymetli",
+    "kıymetşinas",
+    "takvim",
+    "kıvam",
+    "kıyamet",
+    "makam"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “kıymet” maddesi (Osm. قیمت kıymet, kımet < Ar. qīma “değer”); Wiktionary (İngilizce), “takvim” maddesi (qawwama fiili); TDK Güncel Türkçe Sözlük, “kıymet” maddesi."
+  },
+  {
+   "k": "hamal",
+   "h": "ha·mal",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Meslek ve iş",
+   "kok": "ḥammāl (yük taşıyan; meslek adı); √ḥml",
+   "aile": "√ḥml",
+   "video": "",
+   "a": "1. Parayla yük taşıyan kimse. 2. (mecaz) Başkasının ağır ve zahmetli işlerini üstlenen kimse.",
+   "o": "Arapça √ḥml “taşımak” kökünden meslek adı kalıbıyla (faʿʿāl) türetilmiş ḥammāl “yük taşıyan” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ḥml: ḥamala “taşıdı, yüklendi”"
+    ],
+    [
+     "Arapça",
+     "ḥammāl “hamal, yük taşıyıcı” (faʿʿāl meslek kalıbı)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hammâl, hamal"
+    ],
+    [
+     "Türkçe",
+     "hamal “yük taşıyan kimse”"
+    ]
+   ],
+   "hikaye": "<p><strong>Hamal</strong> ile <em>hamile</em> arasında ne ortak olabilir? İkisi de bir şey taşır. İki kelime de Arapçada “taşımak” anlamındaki √ḥml kökünden gelir. Sözlüğümüzdeki <em>hamle</em> ve <em>ihtimal</em> de aynı ailedendir.</p><p>Arapçada bir işi sürekli ve meslek olarak yapanı anlatmak için kökün harfleri <em>faʿʿāl</em> kalıbına dökülür: ortadaki ünsüz ikizleşir, arkasından uzun bir “a” gelir. “Taşımak” kökünden <em>ḥammāl</em> “taşıyıcı” böyle doğdu. Aynı kalıbın Türkçedeki başka örneklerini tanırsın: sebze satan <em>bakkal</em> (<em>baqqāl</em>), et kesen <em>kasap</em> (<em>qaṣṣāb</em>). Osmanlıcada kelime önce bu ikiz ünsüzle <em>hammâl</em> diye yazılıp söylendi; Türkçede ikizlik eridi ve bugünkü <em>hamal</em> kaldı.</p><p>Eski İstanbul'un iskelelerinde ve çarşılarında hamallar, sırtlarındaki <em>semer</em> denen yastıklı eğerle inanılmaz ağırlıklar taşırdı. Kelimenin mecaz anlamı da buradan gelir: “Bütün işi bana yıktılar, hamal mıyım ben?”</p><p>Sahnede de iyi bir oyuncu sözün yükünü taşır; ama sırtıyla değil, nefesiyle.</p>",
+   "d": "Taşınırken iki hamal tuttuk. Bütün dosyaları ben taşıdım, hamal gibi çalıştım.",
+   "yanlis": "",
+   "akraba": [
+    "hamallık",
+    "hamile",
+    "hamle",
+    "ihtimal",
+    "tahammül",
+    "hamil"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “حمال” maddesi (Ar. ḥammāl, ḥ-m-l kökünden meslek adı) ve “hamile” maddesi; TDK Güncel Türkçe Sözlük, “hamal” maddesi."
+  },
+  {
+   "k": "tahammül",
+   "h": "ta·ham·mül",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "taḥammul (üstüne yük almak, katlanmak); √ḥml",
+   "aile": "√ḥml",
+   "video": "",
+   "a": "Sıkıntıya, zora ya da bir kimsenin davranışına katlanma, dayanma gücü (tahammül etmek, tahammülü kalmamak).",
+   "o": "Arapça taḥammala “yükü üstüne almak, katlanmak” fiilinin masdarı olan taḥammul kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ḥml: ḥamala “taşıdı”"
+    ],
+    [
+     "Arapça",
+     "taḥammala “yükü kendi üstüne aldı, katlandı”; masdarı taḥammul"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tahammül “yüklenme; katlanma, dayanma”"
+    ],
+    [
+     "Türkçe",
+     "tahammül “katlanma gücü, sabır”"
+    ]
+   ],
+   "hikaye": "<p>“Artık tahammülüm kalmadı!” diyen biri aslında “Sırtım bu yükü daha fazla taşımıyor” der. <strong>Tahammül</strong>, Arapça <em>taḥammul</em> kelimesinden gelir; bu kelime “yükü kendi üstüne almak, katlanmak” anlamındaki <em>taḥammala</em> fiilinin masdarıdır. Kökü, <em>hamal</em> ve <em>hamile</em> kelimelerini de veren √ḥml “taşımak” köküdür.</p><p>Arapçada <em>ta-</em> ile başlayıp ortadaki ünsüzü ikizleşen bu fiil kalıbı, çoğu zaman eylemin öznenin kendisine döndüğünü anlatır. Tahammül de tam olarak budur: yükü kendi sırtına almak. Osmanlıca sözlükler de kelimeyi önce “yüklenme”, sonra “dayanma, katlanma” diye açıklar.</p><p>Kelimeyle kurulmuş güzel bir bileşik de var: <em>tahammülfersa</em>. Farsça <em>-fersā</em> “aşındıran, yıpratan” demektir; tahammülfersa bir şey, katlanma gücünü aşındıran, yani dayanılmaz olandır.</p><p>Sahne tozunu yutmuş oyuncular provanın uzun saatlerine tahammülü öğrenir. Ama diksiyonda asıl tahammül, aynı cümleyi doğru söyleyene kadar sabırla tekrar etmektir.</p>",
+   "d": "Gürültüye tahammül edemiyorum. Bu haksızlığa daha fazla tahammülüm yok. Tahammülfersa bir sıcak vardı.",
+   "yanlis": "Sık yapılan yazım hatası: “tahamül”. Doğrusu çift m ile “tahammül”dür.",
+   "akraba": [
+    "tahammülfersa",
+    "hamal",
+    "hamile",
+    "hamle",
+    "ihtimal",
+    "muhtemel"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “tahammül” maddesi (Osm. tahammül “yüklenme; dayanma” < Ar. taḥammul, taḥammala “katlanmak, yük almak” fiilinin masdarı; Devellioğlu 1962, s. 1215, Nişanyan Sözlük ve Redhouse 2013'e atıfla); TDK Güncel Türkçe Sözlük, “tahammül”, “tahammülfersa” maddeleri."
+  },
+  {
+   "k": "zarf",
+   "h": "zarf",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "ẓarf (kap); √ẓrf",
+   "aile": "√ẓrf",
+   "video": "",
+   "a": "1. Mektup, belge gibi kâğıtların konduğu, kapatılabilen kâğıt kılıf. 2. (dil bilgisi) Fiilin, sıfatın ya da başka bir zarfın anlamını zaman, yer, durum, miktar yönünden belirten kelime; belirteç. 3. Kahve fincanının konduğu metal kap.",
+   "o": "Arapça ẓarf “kap, içine bir şey konan şey” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ẓrf: ẓarf “kap; içine bir şey konan şey”; dil bilgisinde ẓarf al-zamān “zaman zarfı”, ẓarf al-makān “yer zarfı”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "zarf “kap, kılıf; mektup zarfı; fincan zarfı; dil bilgisinde zarf”"
+    ],
+    [
+     "Türkçe",
+     "zarf “mektup kılıfı; belirteç”"
+    ]
+   ],
+   "hikaye": "<p>Dil bilgisi dersindeki <strong>zarf</strong> ile postadaki zarf aynı kelime mi? Evet! Arapça <em>ẓarf</em> “kap, içine bir şey konan şey” demektir. Mektup zarfı bir kâğıt kaptır; kahve fincanının oturduğu süslü metal tutacağa da eskiden <em>zarf</em> denirdi. Bu sonuncusu o kadar ünlüdür ki İngilizceye de büyük olasılıkla Osmanlıcadan <em>zarf</em> olarak geçmiştir.</p><p>Dil bilgisindeki anlam ise Arap dilcilerinden gelir. Onlar “dün”, “sabah”, “önünde” gibi zaman ve yer bildiren sözlere <em>ẓarf al-zamān</em> “zaman kabı” ve <em>ẓarf al-makān</em> “yer kabı” dediler. Düşünce şuydu: Eylem bir zamanın ve bir yerin içinde gerçekleşir; o zamanı ve yeri bildiren söz de eylemi içine alan bir kaptır. Türk dil bilgisi bu terimi devraldı; bugün “belirteç” de denir.</p><p>Aynı kökten gelen <em>zarif</em> ve sözlüğümüzdeki <em>zürefa</em> ise “incelik, kibarlık” anlamını taşır. Bir kap ile bir incelik nasıl aynı kökte buluştu, kaynaklar bu konuda kesin bir şey söylemez; ama iki anlam da Arapçada bu kökte yan yana yaşar.</p><p>Cümleye “yavaşça”, “bugün”, “burada” gibi bir zarf eklediğinde, eylemi güzel bir kaba koymuş olursun.</p>",
+   "d": "Mektubu zarfa koyup pulunu yapıştırdım. “Hızlı koştu” cümlesinde “hızlı” bir zarftır. Kahveyi gümüş zarflı fincanlarda ikram etti.",
+   "yanlis": "",
+   "akraba": [
+    "zarif",
+    "zarafet",
+    "zürefa",
+    "zarf-fiil"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “zarf” maddesi (Tr. zarf < Osm. ظرف < Ar. ẓarf “kap”; İng. zarf < Osm. zarf) ve “ظريف” maddesi (kök ẓ-r-f); TDK Güncel Türkçe Sözlük, “zarf” maddesi."
+  },
+  {
+   "k": "zarif",
+   "h": "za·rif",
+   "t": "sıfat",
+   "koken_dil": "Arapça",
+   "tema": "Duygu ve karakter",
+   "kok": "ẓarīf (ince, kibar; nükteli); √ẓrf",
+   "aile": "√ẓrf",
+   "video": "",
+   "a": "1. İnce, kibar, davranışlarında ve giyiminde özenli. 2. Biçimi ince ve hoş olan (zarif bir vazo). 3. Hoş sohbet, nükteli.",
+   "o": "Arapça ẓarīf “ince, kibar, hoş; nükteli” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ẓrf: ẓarīf “ince, kibar; nükteli”; çoğulu ẓurafāʾ; ẓarāfa “incelik”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "zarîf “ince, kibar, nükteli”; zarâfet “incelik”"
+    ],
+    [
+     "Türkçe",
+     "zarif “ince, kibar, hoş”"
+    ]
+   ],
+   "hikaye": "<p>Birine “Ne kadar <strong>zarif</strong>sin!” dediğinde onu yalnız görünüşüyle değil, tavrıyla da övüyorsun. Arapça <em>ẓarīf</em> kelimesi “ince, kibar” anlamının yanında “hoş sohbet, nükteli, zekâsı ince” anlamını da taşırdı. Yani zariflik bir zamanlar giyimden çok konuşmaya aitti.</p><p>Kelimenin çoğulu <em>ẓurafāʾ</em>, sözlüğümüzde <em>zürefa</em> olarak yer alır: “zarifler, kibar takımı”. Kışın en soğuk günlerinde gösteriş için ince giyinen kişiye <em>zemheri zürefası</em> denmesi de bu kelimedendir. Aynı kökten gelen <em>zarafet</em> ise “incelik, kibarlık” demektir.</p><p>Şaşırtıcı ayrıntı şu: Aynı √ẓrf kökünden, bugün eklediğimiz <em>zarf</em> da gelir. Arapçada bu kök hem “kap” hem “incelik” anlamını taşır. İki anlamın birbirine nasıl bağlandığı kaynaklarda açık değildir; ama mektup zarfıyla zarif bir jest, aynı kökten iki kardeştir.</p><p>Diksiyonda zarif konuşmak, gösterişli kelimeler seçmek değil; sözü ölçülü, açık ve karşındakine saygıyla söylemektir. Tıpkı kelimenin ilk anlamındaki gibi: ince ve nükteli.</p>",
+   "d": "Zarif bir teşekkür notu bıraktı. Salonda zarif bir piyano duruyordu. Eleştirisini öyle zarif yaptı ki kimse alınmadı.",
+   "yanlis": "",
+   "akraba": [
+    "zarafet",
+    "zürefa",
+    "zarf"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “zarif” maddesi (Rum. zarif < Osm. ظريف < Ar. ẓarīf; TDK ve Nişanyan Sözlük “zarif” maddelerine atıfla) ve “ظريف” maddesi (kök ẓ-r-f; çoğul ẓurafāʾ); TDK Güncel Türkçe Sözlük, “zarif”, “zarafet” maddeleri."
+  },
+  {
+   "k": "mesela",
+   "h": "me·se·la",
+   "t": "zarf",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "maṯalan (örnek olarak) < maṯal (örnek, benzer); √mṯl",
+   "aile": "√mṯl",
+   "video": "",
+   "a": "Örneğin, söz gelişi.",
+   "o": "Arapça maṯal “örnek, benzer” kelimesinin zarf biçimi olan maṯalan “örnek olarak” sözünden, sondaki -n düşerek gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√mṯl: maṯal “benzer, örnek; mesel”"
+    ],
+    [
+     "Arapça",
+     "maṯalan “örnek olarak, söz gelişi” (-an zarf eki)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "meselâ"
+    ],
+    [
+     "Türkçe",
+     "mesela “örneğin”"
+    ]
+   ],
+   "hikaye": "<p>Günde belki on kez söylediğin <strong>mesela</strong>, aslında tam bir Arapça zarftır. Arapçada <em>maṯal</em> “örnek, benzer” demektir. Sonuna zarf yapan <em>-an</em> eki getirilince <em>maṯalan</em> “örnek olarak” olur.</p><p>Peki Türkçede neden “meselen” değil de “mesela” diyoruz? Arapçada bu ek, cümle sonunda durulduğunda <em>-n</em> olmadan, uzun bir <em>-ā</em> gibi söylenir. Türkçe kelimeyi bu söyleyişle aldı; böylece -n düştü ve “mesela” kaldı. Aynı yoldan gelen başka kelimeleri de tanırsın: <em>evvela</em> “önce” ve <em>mutlaka</em> “kesinlikle”. Öte yandan <em>hakikaten</em>, <em>tamamen</em>, <em>aslen</em> gibi kelimelerde -n korunmuştur.</p><p>Kelime sözlüğümüzde kalabalık bir aileye katılıyor: “benzetme” anlamındaki <em>temsil</em>, “örnek” anlamındaki <em>misal</em>, simge demek olan <em>timsal</em>, hatta <em>masal</em> da aynı √mṯl “benzemek” kökünden gelir. Bugün eklediğimiz <em>emsal</em> de bu ailedendir.</p><p>Sunumda “mesela” deyip ardından somut bir örnek vermek, dinleyicinin dikkatini toplamanın en eski yollarından biridir. Kelimenin kendisi de zaten “şimdi bir örnek geliyor” demektir.</p>",
+   "d": "Bu şehirde görülecek çok yer var; mesela Kız Kulesi. Mesela ben olsam önce nefes çalışırdım.",
+   "yanlis": "",
+   "akraba": [
+    "evvela",
+    "mutlaka",
+    "misal",
+    "emsal",
+    "temsil",
+    "mesel",
+    "masal"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “mesela” maddesi (Osm. mesela < Ar. maṯalan “örneğin”, maṯal'ın zarf belirtme hâli; sondaki tenvinin düşmesi; evvela ve mutlaka ile koşut; Nişanyan Sözlük ve Redhouse 1890, s. 1742'ye atıfla); TDK Güncel Türkçe Sözlük, “mesela” maddesi."
+  },
+  {
+   "k": "emsal",
+   "h": "em·sal",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "amṯāl (benzerler), maṯal / miṯl çoğulu; √mṯl",
+   "aile": "√mṯl",
+   "video": "",
+   "a": "1. Benzerler, eşler, örnekler (emsali görülmemiş). 2. (hukuk) Örnek alınan önceki karar (emsal karar). 3. (matematik) Katsayı. 4. (imar) Bir parselde yapılabilecek toplam inşaat alanının parsel alanına oranı.",
+   "o": "Arapça maṯal / miṯl “benzer, örnek” kelimesinin çoğulu olan amṯāl “benzerler, örnekler” sözünden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√mṯl: maṯal, miṯl “benzer, örnek”"
+    ],
+    [
+     "Arapça",
+     "amṯāl “benzerler, örnekler” (çoğul)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "emsâl “benzerler; örnekler”"
+    ],
+    [
+     "Türkçe",
+     "emsal “benzer, örnek; emsal karar; katsayı”"
+    ]
+   ],
+   "hikaye": "<p><strong>Emsal</strong> kelimesi Arapçada bir çoğuldur: <em>maṯal</em> ya da <em>miṯl</em> “benzer, örnek” sözünün çoğulu <em>amṯāl</em>, yani “benzerler, örnekler”. Türkçe bu çoğulu çoğu zaman tekil gibi kullanır: “Bu kararın emsali var mı?”</p><p>Kelime günlük dilde “eşi benzeri” anlamında yaşar: <em>emsalsiz</em> bir güzellik, eşi olmayan bir güzelliktir. Ama asıl ilginç yolculuğunu uzmanlık dillerinde yaptı. Hukukta <em>emsal karar</em>, benzer bir davada daha önce verilmiş ve örnek alınan karardır. Matematikte emsal, “katsayı” anlamına gelir.</p><p>Bugün kelimeyi en çok duyduğun yer ise belki de emlak ilanlarıdır. İmar dilinde “emsal”, bir arsaya yapılabilecek toplam inşaat alanının arsa alanına oranıdır. Burada da “katsayı” anlamı sürer. Bir arsanın “emsali yüksek” demek, üzerine daha çok kat çıkılabilir demektir. Bu tür oranlar imar planına göre değişir; her parsel için belediyenin güncel kaydına bakmak gerekir.</p><p>Kelime, <em>mesela</em>, <em>misal</em>, <em>temsil</em> ve <em>masal</em> ile aynı √mṯl “benzemek” kökünden gelir.</p>",
+   "d": "Bu kararın emsali yok. Emsalsiz bir ses güzelliği. Mahkeme, Yargıtayın emsal kararına dayandı.",
+   "yanlis": "",
+   "akraba": [
+    "emsalsiz",
+    "misal",
+    "mesela",
+    "temsil",
+    "mesel",
+    "masal",
+    "timsal"
+   ],
+   "kaynak": "Wiktionary (İngilizce) ve kaikki.org, “emsal” maddesi (Osm. امثال emsal, mesel'in çoğulu < Ar. maṯal; anlamlar: benzerler, emsal, matematikte katsayı); TDK Güncel Türkçe Sözlük, “emsal” maddesi; Planlı Alanlar İmar Yönetmeliği, “emsal” tanımı."
+  },
+  {
+   "k": "hukuk",
+   "h": "hu·kuk",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Toplum ve hukuk",
+   "kok": "ḥuqūq (haklar), ḥaqq çoğulu; √ḥqq",
+   "aile": "√ḥqq",
+   "video": "",
+   "a": "1. Toplum hayatını düzenleyen ve devlet gücüyle desteklenen kuralların bütünü. 2. Bu kuralları inceleyen bilim dalı. 3. Kişiler arasındaki yakınlık, eskiye dayanan dostluk (aramızda eski bir hukuk var).",
+   "o": "Arapça ḥaqq “hak, gerçek, doğru” kelimesinin çoğulu olan ḥuqūq “haklar” sözünden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ḥqq: ḥaqq “gerçek, doğru; hak”"
+    ],
+    [
+     "Arapça",
+     "ḥuqūq “haklar” (çoğul)"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "hukûk “haklar; hukuk ilmi”"
+    ],
+    [
+     "Türkçe",
+     "hukuk “hukuk düzeni ve bilimi; ahbaplık”"
+    ]
+   ],
+   "hikaye": "<p>“Hukuk fakültesi” dediğinde aslında “haklar fakültesi” demiş oluyorsun. <strong>Hukuk</strong>, Arapça <em>ḥaqq</em> “hak, gerçek, doğru” kelimesinin çoğulu olan <em>ḥuqūq</em> sözünden gelir. Yani kelimenin ilk anlamı “haklar”dır.</p><p>Osmanlıcada kelime bu çoğul anlamıyla da kullanılırdı; bugünkü <em>haklar</em> yerine <em>hukuk</em> demek olağandı. Zamanla Türkçede tek bir kavramın, hakları düzenleyen kurallar bütününün ve bunları inceleyen bilimin adı oldu. Bugün “hukuklar” demiyoruz; kelime artık kendi başına bir tekil.</p><p>Şaşırtıcı ikinci anlamı da gündelik dilde yaşar: “Aramızda eski bir hukuk var” diyen biri, kişiler arasındaki yıllanmış dostluğu, karşılıklı hakları olan bir yakınlığı anlatır. Bu kullanım kelimenin “haklar” anlamına çok yakındır.</p><p>Aynı kökten sözlüğümüzde <em>hakikaten</em> var; bugün <em>muhakkak</em> da bu aileye katılıyor. <em>Hakikat</em>, <em>hakiki</em>, <em>tahkik</em>, <em>tahakkuk</em> de aynı √ḥqq “gerçek olmak, doğru olmak” kökündendir.</p>",
+   "d": "Ablam hukuk okuyor. Herkes hukuk önünde eşittir. Onunla yirmi yıllık hukukumuz var.",
+   "yanlis": "",
+   "akraba": [
+    "hak",
+    "hakikat",
+    "hakikaten",
+    "muhakkak",
+    "tahkik",
+    "tahakkuk",
+    "hukukçu",
+    "hukuki"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “حقوق” maddesi (Ar. ḥuqūq; Osm. hukûk ve Tr. hukuk soyundan; Farsça ḥoquq-e bašar “insan hakları”) ve “hak” maddesi (çoğulu “haklar ya da (eskimiş) hukuk”); TDK Güncel Türkçe Sözlük, “hukuk” maddesi."
+  },
+  {
+   "k": "muhakkak",
+   "h": "mu·hak·kak",
+   "t": "zarf",
+   "koken_dil": "Arapça",
+   "tema": "Sahne, ses ve söz",
+   "kok": "muḥaqqaq (gerçeklenmiş, doğrulanmış); √ḥqq",
+   "aile": "√ḥqq",
+   "video": "",
+   "a": "1. (zarf) Kesinlikle, mutlaka, ne olursa olsun. 2. (sıfat) Kesin, şüphesiz (muhakkak olan bir şey).",
+   "o": "Arapça ḥaqqaqa “gerçeklemek, doğrulamak” fiilinin edilgen ortacı olan muḥaqqaq “doğrulanmış, kesinleşmiş” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Arapça",
+     "√ḥqq: ḥaqq “gerçek, doğru”"
+    ],
+    [
+     "Arapça",
+     "ḥaqqaqa “gerçeklemek, doğrulamak”; edilgen ortacı muḥaqqaq “doğrulanmış, kesin”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "muhakkak “kesin; kesinlikle”"
+    ],
+    [
+     "Türkçe",
+     "muhakkak “mutlaka, kesinlikle”"
+    ]
+   ],
+   "hikaye": "<p>“Muhakkak gel!” dediğinde karşındakine bir araştırma raporu kadar kesin bir söz vermiş olursun. <strong>Muhakkak</strong>, Arapça <em>muḥaqqaq</em> kelimesinden gelir. Bu kelime, “gerçeklemek, doğruluğunu araştırıp ortaya koymak” anlamındaki <em>ḥaqqaqa</em> fiilinin edilgen ortacıdır: “doğrulanmış, kesinleşmiş olan”.</p><p>Aynı fiilin ailesi Türkçede oldukça kalabalık. Masdarı <em>tahkik</em>, “doğruluğunu araştırma” demektir; <em>tahkikat</em> da soruşturmadır. Etken ortacı <em>muhakkik</em>, “araştırmacı, doğrulayan” anlamına gelir. Yani muhakkik araştırır, sonuç da muhakkak olur. Vergi dilindeki <em>tahakkuk</em> ise aynı kökten “gerçekleşme, kesinleşme” anlamında bir başka kelimedir.</p><p>Hepsinin kaynağı <em>ḥaqq</em> “gerçek, doğru; hak” kelimesidir. Sözlüğümüzdeki <em>hakikaten</em> ve bugün eklediğimiz <em>hukuk</em> da bu kökten gelir.</p><p>Konuşmada kelimenin ortasındaki çift <em>k</em> sesini belirgin söylemek, vurguyu da güçlendirir: mu-hak-kak. Diksiyon çalışmasında ikiz ünsüzleri tek ünsüz gibi geçiştirmemek, sözü netleştirmenin en kolay yollarından biridir. Aynı şey <em>tahammül</em>, <em>hukuk</em> ya da <em>dikkat</em> gibi kelimeler için de geçerlidir.</p>",
+   "d": "Akşam muhakkak beni ara. Bu işin sonunda bir çözüm bulunacağı muhakkak.",
+   "yanlis": "Tek k ile “muhakak” yazımı yanlıştır; doğrusu çift k ile “muhakkak”tır.",
+   "akraba": [
+    "hak",
+    "hakikat",
+    "hakikaten",
+    "hukuk",
+    "tahkik",
+    "tahkikat",
+    "muhakkik",
+    "tahakkuk"
+   ],
+   "kaynak": "kaikki.org / Wiktionary (İngilizce), “muhakkak” maddesi (Osm. محقق < Ar. muḥaqqaq, ḥaqqaqa fiilinin edilgen ortacı; kök ḥ-q-q); TDK Güncel Türkçe Sözlük, “muhakkak”, “tahkik”, “muhakkik” maddeleri."
+  },
+  {
+   "k": "maestro",
+   "h": "ma·es·tro",
+   "t": "isim",
+   "koken_dil": "İtalyanca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "magister (yönetici, usta, öğretmen) < magis (daha çok)",
+   "aile": "magister",
+   "video": "",
+   "a": "1. Orkestra ya da koro şefi. 2. Büyük besteci, müzik öğretmeni. 3. (mecaz) Bir alanda ustalaşmış kişi.",
+   "o": "İtalyanca maestro “usta, öğretmen” kelimesinden gelir; o da Latince magister “yönetici, usta, öğretmen” kelimesine dayanır.",
+   "zincir": [
+    [
+     "Latince",
+     "magis “daha çok” → magister “daha büyük olan; yönetici, usta, öğretmen”"
+    ],
+    [
+     "İtalyanca",
+     "maestro “usta, öğretmen”; maestro di cappella “kilise korosu ve çalgıcılarının şefi”"
+    ],
+    [
+     "Batı dilleri, 18. yüzyıl",
+     "maestro “büyük müzisyen, orkestra şefi”"
+    ],
+    [
+     "Türkçe",
+     "maestro “orkestra şefi; usta”"
+    ]
+   ],
+   "hikaye": "<p>Sahnede elindeki bagetle orkestrayı yöneten <strong>maestro</strong>, adını Latince bir karşılaştırmadan alır. Latince <em>magister</em>, <em>magis</em> “daha çok” sözünden kurulmuştu ve kelimenin ilk anlamı “daha büyük olan”dı. Bu yüzden yöneticiye, ustaya ve öğretmene <em>magister</em> dendi. Latincede bunun tam karşıtı da vardı: <em>minus</em> “daha az” sözünden, <em>magister</em> örneğine göre kurulan <em>minister</em> “daha aşağıda olan, hizmet eden”.</p><p><em>Magister</em>, İtalyancada ses değişimleriyle <em>maestro</em> oldu: “usta, öğretmen”. Müzikteki anlamı, kilise korosunu ve çalgıcılarını yöneten kişinin unvanı olan <em>maestro di cappella</em> sözünün kısalmasıyla doğdu; Almancadaki <em>Kapellmeister</em> da aynı unvandır. Etymonline, İngilizcede “büyük müzisyen” anlamında <em>maestro</em>'yu 1797'den kaydeder.</p><p>Aynı Latince kelime Fransızcada <em>maître</em> oldu; sözlüğümüzdeki <em>metres</em> onun dişilinden, lokantadaki <em>metrdotel</em> de <em>maître d'hôtel</em> sözünden gelir. İngilizcede ise <em>master</em> biçimini aldı. Yani bir orkestra şefi, bir metrdotel ve yüksek lisans anlamındaki “master” aynı “daha büyük olan” sözünün torunlarıdır.</p><p>Bir maestronun en güçlü aracı bagetinden çok nefesidir: Orkestra, şefin ilk nefesiyle birlikte girer.</p>",
+   "d": "Maestro bagetini kaldırınca salon sustu. O, mutfağın gerçek maestrosu.",
+   "yanlis": "",
+   "akraba": [
+    "metres",
+    "metrdotel",
+    "master",
+    "minister"
+   ],
+   "kaynak": "Etymonline, “maestro” maddesi (1797; İt. maestro < Lat. magister; maestro di cappella 1724, krş. Alm. Kapellmeister) ve “master” maddesi (Lat. magister “daha büyük olan”, magis “daha çok” sözünden); Etymonline, “minister” maddesi (Lat. minister < minus “daha az”, magister örneğine göre); TDK Güncel Türkçe Sözlük, “maestro” maddesi."
+  },
+  {
+   "k": "tiraj",
+   "h": "ti·raj",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Meslek ve iş",
+   "kok": "tirage (çekme; baskı) < tirer (çekmek)",
+   "aile": "",
+   "video": "",
+   "a": "Bir gazete, dergi ya da kitabın bir baskıda basılan veya satılan adet sayısı.",
+   "o": "Fransızca tirer “çekmek” fiilinden türeyen tirage “çekme; baskı, baskı adedi” kelimesinden gelir.",
+   "zincir": [
+    [
+     "Fransızca",
+     "tirer “çekmek”"
+    ],
+    [
+     "Fransızca",
+     "tirage (tirer + -age) “çekme; baskı çekme; baskı adedi; kura çekme”"
+    ],
+    [
+     "Türkçe",
+     "tiraj “baskı ve satış adedi”"
+    ]
+   ],
+   "hikaye": "<p>Gazetenin <strong>tiraj</strong>ı ile sahnedeki <em>tirat</em> kardeştir. İkisi de Fransızca <em>tirer</em> “çekmek” fiilinden gelir. Tirat, oyuncunun uzun uzun “çektiği” bir konuşmadır; tiraj ise matbaada “çekilen” nüsha sayısı.</p><p>Fransızca <em>tirage</em>, <em>tirer</em> fiiline <em>-age</em> eki getirilerek kurulmuştur ve birçok “çekme” işinin adıdır: matbaada baskı çekmek, piyangoda kura çekmek, hatta bir bacanın havayı çekmesi. Türkçe kelimeyi yalnız matbaa anlamıyla aldı; bugün gazetelerin, dergilerin ve kitapların başarısı konuşulurken en çok başvurulan ölçülerden biri tirajdır. Türkçede de aynı mecaz yaşar: Fotokopi “çekeriz”, baskı “çekeriz”.</p><p>Aynı fiilden bugün <em>tirbuşon</em> da sözlüğümüze katılıyor. Sözlüğümüzdeki <em>tirat</em> ile birlikte bu kelimeler, aynı “çekme” hareketinin sahnedeki, matbaadaki ve sofradaki hâlleridir.</p><p>Dikkat: “tirajı komik” diye yazılan söz aslında <em>trajikomik</em>tir. Hem acıklı hem gülünç anlamındaki bu kelime <em>trajedi</em> ile <em>komedi</em>den gelir; tirajla ilgisi yoktur.</p>",
+   "d": "Gazetenin tirajı son yıllarda düştü. Romanın ilk baskısı üç bin tirajla çıktı.",
+   "yanlis": "“Trajikomik” kelimesinin “tirajı komik” ya da “tirajikomik” diye yazılması yanlıştır; tiraj ile bir ilgisi yoktur.",
+   "akraba": [
+    "tirat",
+    "tirbuşon",
+    "trajikomik"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “tiraj” maddesi (Tr. tiraj < Fr. tirage “baskı adedi”); kaikki.org / Wiktionary, Fransızca “tirage” maddesi (tirer + -age; anlamlar: baskı, baskı adedi, kura çekme, baca çekişi); TDK Güncel Türkçe Sözlük, “tiraj”, “trajikomik” maddeleri."
+  },
+  {
+   "k": "tirbuşon",
+   "h": "tir·bu·şon",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "tire-bouchon (tıpa çeken) < tirer (çekmek) + bouchon (tıpa)",
+   "aile": "",
+   "video": "",
+   "a": "Şişelerin mantar tıpasını çekip çıkarmaya yarayan, ucu burgulu araç.",
+   "o": "Fransızca tirer “çekmek” ile bouchon “tıpa” kelimelerinden oluşan tire-bouchon “tıpa çeken” sözünden gelir.",
+   "zincir": [
+    [
+     "Fransızca",
+     "tirer “çekmek” + bouchon “tıpa, mantar”"
+    ],
+    [
+     "Fransızca",
+     "tire-bouchon “tıpa çeken; burgu”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "tirbuşon"
+    ],
+    [
+     "Türkçe",
+     "tirbuşon “şişe açmaya yarayan burgu”"
+    ]
+   ],
+   "hikaye": "<p><strong>Tirbuşon</strong> kelimesi, aletin ne iş yaptığını tek nefeste söyler. Fransızca <em>tire-bouchon</em>, <em>tirer</em> “çekmek” fiili ile <em>bouchon</em> “tıpa, mantar” kelimesinin birleşmesidir: “tıpa çeken”. Türkçe bu birleşik sözü ses yapısına uydurarak tek kelime hâlinde, Osmanlıca döneminde aldı.</p><p>Fransızcada bu tür “fiil + nesne” birleşikleri çok yaygındır: Fiil komut gibi başa gelir, ardından işin yapıldığı şey gelir. Türkçede de benzer bir kuruluşu “tıpa çeken” ya da “şişe açacağı” gibi sözlerle yaparız. Fransızlar bu aletin kıvrımlı biçiminden yola çıkıp <em>en tire-bouchon</em> “tirbuşon gibi” sözünü burgu gibi kıvrılmış şeyler için de kullanır.</p><p>Kelimenin ilk yarısı sözlüğümüzde tanıdık: Sahnedeki <em>tirat</em> ve gazetedeki <em>tiraj</em> de aynı <em>tirer</em> “çekmek” fiilinden gelir. Bir oyuncu tiradını çeker, matbaa baskıyı çeker, tirbuşon da tıpayı.</p><p>Türkçede bu aletin öz Türkçe bir adı da var: <em>burgu</em>. İkisi de doğru; biri aletin işini, öteki biçimini anlatır.</p>",
+   "d": "Tirbuşonu bulamayınca şişeyi açamadık. Kamp çantasına çakı ve tirbuşon koy.",
+   "yanlis": "",
+   "akraba": [
+    "tirat",
+    "tiraj",
+    "burgu"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “tirbuşon” maddesi (Osm. تیربوشون tirbuşon < Fr. tire-bouchon) ve Fransızca “tire-bouchon” maddesi (tirer + bouchon); TDK Güncel Türkçe Sözlük, “tirbuşon” maddesi."
+  },
+  {
+   "k": "kalıp",
+   "h": "ka·lıp",
+   "t": "isim",
+   "koken_dil": "Arapça",
+   "tema": "Ev ve gündelik hayat",
+   "kok": "kalópous (Yun. ağaç ayak, ayakkabı kalıbı) < kâlon (odun) + poús (ayak)",
+   "aile": "kalópous",
+   "video": "",
+   "a": "1. Bir maddeye biçim vermek için kullanılan, içi oyuk ya da biçimli araç. 2. Kalıpta biçimlenmiş şey (bir kalıp sabun). 3. Biçim, model; belirli ve değişmeyen söz ya da davranış biçimi (kalıp söz). 4. Boy bos, beden.",
+   "o": "Arapça qālib / qālab kelimesinden gelir; bu kelime Süryanice yoluyla Yunanca kalopódion “ayakkabıcı kalıbı” sözüne dayanır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "kâlon “odun” + poús “ayak” → kalópous “ağaç ayak”; küçültmesi kalopódion “ayakkabıcı kalıbı”"
+    ],
+    [
+     "Süryanice",
+     "qālobīḏ “ayakkabıcı kalıbı”"
+    ],
+    [
+     "Arapça",
+     "qālib / qālab “kalıp”"
+    ],
+    [
+     "Osmanlı Türkçesi",
+     "kalıb, kalub “kalıp”; kalıblamak “biçim vermek”"
+    ],
+    [
+     "Türkçe",
+     "kalıp “biçim verme aracı; model; beden”"
+    ]
+   ],
+   "hikaye": "<p>Sabun <strong>kalıbı</strong>, pasta kalıbı, “kalıp söz”… Bu kelimenin ilk hâli bir ayakkabıcı dükkânındaydı. Eski Yunancada <em>kâlon</em> “odun” ile <em>poús</em> “ayak” birleşip <em>kalópous</em> “ağaç ayak” sözünü oluşturdu. Ayakkabıcının, deriyi üzerine gerip biçim verdiği tahta ayağın adıydı bu. Küçültme biçimi <em>kalopódion</em> da aynı anlamı taşıyordu.</p><p>Kelime Süryaniceye, oradan Arapçaya geçti ve <em>qālib</em> biçimini aldı; anlamı da genişleyip “her türlü kalıp” oldu. Türkçe ve Farsça kelimeyi Arapçadan aldı. Bugün Rusçadan Uygurcaya, İspanyolcadan Malta diline kadar pek çok dilde bu tahta ayağın torunları yaşar.</p><p>Arapçadaki biçimi, sözlüğümüzdeki <em>kalp</em> ve <em>kalpazan</em> kelimelerine (√qlb “çevirmek”) benzese de Wiktionary'nin aktardığı köken, onu bu Arapça kökten değil Yunanca “ağaç ayak”tan getirir.</p><p>Türkçede kelime “beden, boy bos” anlamını da kazandı: “Kalıbını basarım!” diyen, kendini bir bakıma kefil gösterir. Dilde de kalıplar vardır: “Başınız sağ olsun”, “Geçmiş olsun” gibi kalıp sözler, topluca paylaştığımız hazır biçimlerdir. İyi bir konuşmacı kalıp sözü bile içten söyler.</p>",
+   "d": "Keki yağlanmış kalıba dök. Bir kalıp sabun aldım. Bu kalıp sözlerle kimseyi ikna edemezsin.",
+   "yanlis": "",
+   "akraba": [
+    "kalıplamak",
+    "kalıplaşmak",
+    "kalıpçı"
+   ],
+   "kaynak": "Wiktionary (İngilizce), “قالب” maddesi (Ar. qālab/qālib < Süryanice qālobīḏ “kalıp” < Yun. kalopódion, kalópous “ağaç ayak” (kâlon + poús) küçültmesi; Osm. kalıb, kalub; Rusça, İspanyolca gálibo, Malta dili qaleb, Uygurca vb. soyları); TDK Güncel Türkçe Sözlük, “kalıp” maddesi."
+  },
+  {
+   "k": "kakofoni",
+   "h": "ka·ko·fo·ni",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "kakós (kötü) + phōnḗ (ses)",
+   "aile": "phōnḗ",
+   "video": "",
+   "a": "1. Kulağı tırmalayan, uyumsuz sesler bütünü. 2. (dil) Bir söz ya da cümlede seslerin art arda gelerek kulağa kötü gelmesi, ses uyumsuzluğu.",
+   "o": "Fransızca cacophonie kelimesinden gelir; o da Yunanca kakós “kötü” ile phōnḗ “ses” kelimelerinden kurulmuş kakophōnía “kötü ses” sözüne dayanır.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "kakós “kötü” + phōnḗ “ses” → kakóphōnos “sesi kötü, kulak tırmalayan”; kakophōnía"
+    ],
+    [
+     "Fransızca, 16. yüzyıl",
+     "cacophonie “ses uyumsuzluğu”"
+    ],
+    [
+     "Türkçe",
+     "kakofoni “uyumsuz ses; ses uyumsuzluğu”"
+    ]
+   ],
+   "hikaye": "<p>Akort edilmemiş bir orkestra, aynı anda çalan üç alarm, kulağını tırmalayan bir cümle… Hepsinin ortak adı <strong>kakofoni</strong>. Kelime Yunanca <em>kakós</em> “kötü” ile <em>phōnḗ</em> “ses” kelimelerinden kurulmuştur: “kötü ses”. Fransızcaya 16. yüzyılda <em>cacophonie</em> olarak girdi, Türkçeye de Fransızcadan geçti.</p><p>Aynı <em>phōnḗ</em> “ses” kelimesinden sözlüğümüzde <em>telefon</em>, <em>mikrofon</em>, <em>fonetik</em>, <em>senfoni</em> ve <em>saksafon</em> var. Senfoni “birlikte ses”, kakofoni “kötü ses”: İkisi de bir orkestradan çıkabilir, fark kulakta.</p><p>Kelimenin dil için de bir anlamı vardır. Aynı sesler ya da zor ünsüz kümeleri art arda dizildiğinde cümle kulağa takılır; buna da kakofoni denir. Diksiyon derslerinde tekerlemeleri bu yüzden çalışırız: Kakofoniyi bilerek kurar, sonra dilimizi ona alıştırırız. Bir konuşma metni yazarken de yüksek sesle okumak, gözden kaçan kakofoniyi yakalamanın en iyi yoludur.</p><p>Kelimenin karşıtı <em>ahenk</em>tir; konuşmada amaç, anlamın yanında sesin de ahenkli olmasıdır.</p>",
+   "d": "Kornaların kakofonisi içinde kendi sesimi duyamadım. Metni yüksek sesle okuyunca ikinci cümledeki kakofoniyi fark ettim.",
+   "yanlis": "",
+   "akraba": [
+    "senfoni",
+    "telefon",
+    "mikrofon",
+    "fonetik",
+    "megafon"
+   ],
+   "kaynak": "Etymonline, “cacophony” maddesi (Fr. cacophonie, 16. yy. < Yun. kakophōnía, kakóphōnos “sesi kötü” < kakós “kötü” + phōnḗ “ses”; müzikteki anlamı 1789); TDK Güncel Türkçe Sözlük, “kakofoni” maddesi."
+  },
+  {
+   "k": "megafon",
+   "h": "me·ga·fon",
+   "t": "isim",
+   "koken_dil": "Fransızca",
+   "tema": "Sahne, ses ve söz",
+   "kok": "mégas (büyük) + phōnḗ (ses)",
+   "aile": "phōnḗ",
+   "video": "",
+   "a": "Sesi yükseltip uzağa iletmeye yarayan, huni biçimli, çoğu zaman elektrikli araç.",
+   "o": "Fransızca mégaphone kelimesinden gelir; kelime 1878'de İngilizcede megaphone olarak Yunanca mégas “büyük” ve phōnḗ “ses” sözlerinden türetilmiştir.",
+   "zincir": [
+    [
+     "Eski Yunanca",
+     "mégas “büyük” + phōnḗ “ses”"
+    ],
+    [
+     "İngilizce, 1878",
+     "megaphone “sesi büyüten alet”"
+    ],
+    [
+     "Fransızca",
+     "mégaphone"
+    ],
+    [
+     "Türkçe",
+     "megafon"
+    ]
+   ],
+   "hikaye": "<p>Sahilde cankurtaranın, mitingde konuşmacının elindeki <strong>megafon</strong>un adı tam olarak “büyük ses” demektir. Kelime Yunanca <em>mégas</em> “büyük” ile <em>phōnḗ</em> “ses” sözlerinden kurulmuştur. Ama bu bir Antik Yunanca kelime değil; 1878'de İngilizcede türetildi.</p><p>Etymonline'a göre kelime, aleti icat ettiği kabul edilen Thomas Edison tarafından türetilmiş olabilir; kaynak bu konuda temkinlidir. O yıllar ses teknolojisinin patladığı yıllardı: <em>telefon</em> ve <em>fonograf</em> gibi pek çok “-fon” adı, eski Yunanca parçalardan yeni icatlar için kuruldu. Yani megafon, eski bir dilin parçalarıyla yeni bir icada verilmiş bir addır.</p><p>Yunancada benzer sözler gerçekten vardı: <em>megalophōnía</em> “tumturaklı söz” ve <em>megalóphōnos</em> “gür sesli”. Ama megafon onların devamı değil, yeni bir türetmedir.</p><p>Diksiyon derslerinde sık söylediğimiz bir şey var: İyi bir konuşmacının megafona değil, doğru nefese ihtiyacı vardır. Sesini bağırarak değil, nefesle destekleyerek büyüten kişi kalabalığa da ulaşır.</p>",
+   "d": "Rehber megafonla grubu topladı. Sahil güvenlik ekibi megafonla uyarı yaptı.",
+   "yanlis": "",
+   "akraba": [
+    "telefon",
+    "mikrofon",
+    "kakofoni",
+    "fonetik",
+    "senfoni"
+   ],
+   "kaynak": "Etymonline, “megaphone” maddesi (1878, belki Edison'un türetmesi; Yun. mégas “büyük” + phōnḗ “ses”; krş. megalophōnía, megalóphōnos); TDK Güncel Türkçe Sözlük, “megafon” maddesi."
+  }
+ ]
+}

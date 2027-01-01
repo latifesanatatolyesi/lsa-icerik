@@ -864,6 +864,14 @@
   {
    "slug": "konservatuvar-hazirlik-kursu-nasil-secilir",
    "baslik": "Konservatuvar Hazırlık Kursu Nasıl Seçilir? 8 Soru"
+  },
+  {
+   "slug": "r-harfi-nasil-soylenir",
+   "baslik": "R Harfi Nasıl Söylenir? Net Bir R İçin 7 Egzersiz"
+  },
+  {
+   "slug": "oyunculukta-statu-nedir-statu-egzersizleri",
+   "baslik": "Oyunculukta Statü Nedir? Johnstone'dan 7 Egzersiz"
   }
  ],
  "tiratlar": [
@@ -919,6 +927,7 @@
   "Evlenme | Agafya Tihonovna | Nikolay Gogol",
   "Eşeğin Gölgesi (Mansur) | Mansur | Haldun Taner",
   "Fadik Kız (Fadik) | Fadik | Orhan Asena",
+  "Faust (Gretchen) | Gretchen (Margarete) | Johann Wolfgang von Goethe",
   "Faust | Faust | Johann Wolfgang von Goethe",
   "Fehim Paşa Konağı | Turgut Özakman",
   "Ferhad ile Şirin (Ferhad) | Ferhad | Nâzım Hikmet",
@@ -936,6 +945,7 @@
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
   "Gizli Oturum (Inès) | Inès Serrano | Jean-Paul Sartre",
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
+  "Godot'yu Beklerken (Pozzo) | Pozzo | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
   "Gözlerimi Kaparım Vazifemi Yaparım | Haldun Taner",
   "Güneşte Bir Kuru Üzüm (Lena) | Lena Younger (Mama) | Lorraine Hansberry",
@@ -986,6 +996,7 @@
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (George) | George | Edward Albee",
   "Kim Korkar Virginia Woolf'tan? (Martha) | Martha | Edward Albee",
+  "Koca Bebek (Ahmet Bey) | Ahmet Bey | Cevat Fehmi Başkut",
   "Kral John (Faulconbridge) | Philip Faulconbridge (Piç) | William Shakespeare",
   "Kral John | Constance | William Shakespeare",
   "Kral Lear (Edgar) | Edgar | William Shakespeare",
@@ -1051,6 +1062,7 @@
   "Romeo ve Juliet (Kraliçe Mab) | Mercutio | William Shakespeare",
   "Romeo ve Juliet (İksir) | Juliet | William Shakespeare",
   "Romeo ve Juliet | W. Shakespeare",
+  "Salome | Salome | Oscar Wilde",
   "Satıcının Ölümü (Linda) | Linda | Arthur Miller",
   "Satıcının Ölümü (Willy) | Willy Loman | Arthur Miller",
   "Scapin'in Dolapları (Scapin) | Scapin | Molière",
@@ -1193,7 +1205,9 @@
   "Gidelim Serv-i Revânım Yürü Sa'dâbâd'a | Nedîm",
   "Gitar | Federico García Lorca",
   "Göklerin Örtülerini Diler (He Wishes for the Cloths of Heaven) | W. B. Yeats",
+  "Gökyüzü Çatının Üstünde (Le ciel est, par-dessus le toit…) | Paul Verlaine",
   "Göğe Bakma Durağı | Turgut Uyar",
+  "Gülüşün (Tu risa) | Pablo Neruda",
   "Gün Eksilmesin Penceremden | Cahit Sıtkı Tarancı",
   "Gün Olur | Orhan Veli Kanık",
   "Güzel Havalar | Orhan Veli Kanık",
@@ -1232,6 +1246,7 @@
   "Lavinia | Özdemir Asaf",
   "Liliçka! (Лиличка!) | Vladimir Mayakovski",
   "Masa da Masaymış Ha | Edip Cansever",
+  "Masal | Sezai Karakoç",
   "Masalların Masalı | Nâzım Hikmet Ran",
   "Mavi Gözlü Dev, Minnacık Kadın ve Hanımelleri | Nâzım Hikmet Ran",
   "Mavi Kuş (The Bluebird) | Charles Bukowski",
@@ -1301,6 +1316,7 @@
   "Uzun İnce Bir Yoldayım | Âşık Veysel Şatıroğlu",
   "Vadide Uyuyan | Arthur Rimbaud",
   "Vasiyet | Nâzım Hikmet Ran",
+  "Veda (Despedida) | Federico García Lorca",
   "Yaban Kazları (Wild Geese) | Mary Oliver",
   "Yabancı (L'Étranger) | Charles Baudelaire",
   "Yalnızlık Şiiri | Orhan Veli Kanık",
@@ -1513,6 +1529,7 @@
   "emir",
   "emoji",
   "empati",
+  "emsal",
   "enayi",
   "endaze",
   "enfes",
@@ -1594,6 +1611,7 @@
   "halat",
   "halife",
   "halis",
+  "hamal",
   "hamile",
   "hamle",
   "hamur",
@@ -1630,6 +1648,7 @@
   "hostes",
   "hoşaf",
   "hoşbeş",
+  "hukuk",
   "huni",
   "husumet",
   "husus",
@@ -1670,6 +1689,7 @@
   "kahkaha",
   "kahvaltı",
   "kahve",
+  "kakofoni",
   "kalabalık",
   "kalamar",
   "kaldırım",
@@ -1678,6 +1698,7 @@
   "kalorifer",
   "kalp",
   "kalpazan",
+  "kalıp",
   "kamara",
   "kamera",
   "kamp",
@@ -1790,8 +1811,10 @@
   "kütüphane",
   "kırmızı",
   "kısmet",
+  "kıvam",
   "kıyafet",
   "kıyamet",
+  "kıymet",
   "lacivert",
   "laf",
   "lafız",
@@ -1824,6 +1847,7 @@
   "maaş",
   "macera",
   "madrabaz",
+  "maestro",
   "magazin",
   "mahal",
   "mahalle",
@@ -1864,6 +1888,7 @@
   "meddah",
   "medeni",
   "medrese",
+  "megafon",
   "mektep",
   "mektup",
   "melankoli",
@@ -1873,6 +1898,7 @@
   "mendirek",
   "meret",
   "merhaba",
+  "mesela",
   "mest",
   "metafor",
   "methiye",
@@ -1899,6 +1925,7 @@
   "muhabbet",
   "muhabere",
   "muhakeme",
+  "muhakkak",
   "muharebe",
   "muhasebe",
   "muhatap",
@@ -2019,6 +2046,7 @@
   "pırasa",
   "pırlanta",
   "rage bait",
+  "rahat",
   "rapsodi",
   "redif",
   "referans",
@@ -2029,9 +2057,11 @@
   "repertuvar",
   "replik",
   "restoran",
+  "reyhan",
   "robot",
   "rol",
   "rota",
+  "ruh",
   "rulo",
   "rutin",
   "rüya",
@@ -2102,9 +2132,11 @@
   "tabla",
   "tablo",
   "tabu",
+  "tahammül",
   "tahin",
   "takdir",
   "taksim",
+  "takvim",
   "talaz",
   "talih",
   "talimat",
@@ -2146,7 +2178,9 @@
   "tezkere",
   "teşekkür",
   "timsal",
+  "tiraj",
   "tirat",
+  "tirbuşon",
   "tiyatro",
   "toksik",
   "tornavida",
@@ -2210,6 +2244,8 @@
   "yılankavi",
   "zafer",
   "zanaat",
+  "zarf",
+  "zarif",
   "zede",
   "zembil",
   "zencefil",
@@ -2345,6 +2381,7 @@
   "evlenme-agafya-tihonovna",
   "fadik-kiz-fadik",
   "faust",
+  "faust-gretchen-gretchen-margarete",
   "fehim-pasa-konagi-rasim-baba",
   "ferhad-ile-sirin-ferhad",
   "ferhad-ile-sirin-mehmene-banu",
@@ -2365,6 +2402,7 @@
   "gizli-oturum-garcin",
   "gizli-oturum-ines-ines-serrano",
   "godot-yu-beklerken-lucky",
+  "godot-yu-beklerken-pozzo",
   "godot-yu-beklerken-vladimir",
   "gozlerimi-kaparim-vazifemi-yaparim-nilufer",
   "gozlerimi-kaparim-vazifemi-yaparim-vicdani",
@@ -2435,6 +2473,7 @@
   "kizgin-damdaki-kedi-big-daddy-big-daddy-pollitt",
   "kizgin-damdaki-kedi-brick-brick-pollitt",
   "kizgin-damdaki-kedi-maggie",
+  "koca-bebek-ahmet-bey",
   "kokler-beatie-beatie-bryant",
   "kopruden-gorunus-alfieri",
   "kopruden-gorunus-beatrice-beatrice-carbone",
@@ -2505,6 +2544,7 @@
   "romeo-ve-juliet-dadi",
   "romeo-ve-juliet-iksir",
   "romeo-ve-juliet-kralice-mab-mercutio",
+  "salome",
   "saticinin-olumu-biff",
   "saticinin-olumu-linda",
   "saticinin-olumu-willy-willy-loman",
@@ -2959,7 +2999,9 @@
     "mikrofon",
     "senfoni",
     "saksafon",
-    "gramofon"
+    "gramofon",
+    "kakofoni",
+    "megafon"
    ]
   },
   "bas-": {
@@ -3135,7 +3177,10 @@
     "makam",
     "istikamet",
     "mukavemet",
-    "kavim"
+    "kavim",
+    "kıvam",
+    "takvim",
+    "kıymet"
    ]
   },
   "√ḍrr": {
@@ -3374,7 +3419,8 @@
   "magister": {
    "kok": "magister (yönetici, usta, öğretmen)",
    "kelimeler": [
-    "metres"
+    "metres",
+    "maestro"
    ]
   },
   "fulān": {
@@ -3463,7 +3509,9 @@
   "√ḥqq": {
    "kok": "√ḥqq (gerçek olmak, doğru olmak; hak)",
    "kelimeler": [
-    "hakikaten"
+    "hakikaten",
+    "hukuk",
+    "muhakkak"
    ]
   },
   "√ṭḥn": {
@@ -3524,7 +3572,9 @@
   "√ẓrf": {
    "kok": "√ẓrf (zarif olmak, incelik)",
    "kelimeler": [
-    "zürefa"
+    "zürefa",
+    "zarf",
+    "zarif"
    ]
   },
   "√ṭmʿ": {
@@ -4147,7 +4197,9 @@
     "temsil",
     "misal",
     "timsal",
-    "masal"
+    "masal",
+    "mesela",
+    "emsal"
    ]
   },
   "√syḥ": {
@@ -4193,7 +4245,9 @@
    "kelimeler": [
     "hamile",
     "hamle",
-    "ihtimal"
+    "ihtimal",
+    "hamal",
+    "tahammül"
    ]
   },
   "√ṭlʿ": {
@@ -4527,6 +4581,20 @@
    "kelimeler": [
     "teferruat"
    ]
+  },
+  "√rwḥ": {
+   "kok": "√rwḥ (esmek; nefes, rüzgâr)",
+   "kelimeler": [
+    "ruh",
+    "rahat",
+    "reyhan"
+   ]
+  },
+  "kalópous": {
+   "kok": "kalópous (Yun. ağaç ayak, ayakkabı kalıbı) < kâlon (odun) + poús (ayak)",
+   "kelimeler": [
+    "kalıp"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4581,8 +4649,10 @@
   "oyuncular nasıl ağlar",
   "oyunculuk egzersizleri",
   "oyunculukta konsantrasyon",
+  "oyunculukta statü",
   "pandomim nedir",
   "psikolojik jest",
+  "r harfi nasıl söylenir",
   "sayılar nasıl okunur",
   "serbest şiir nasıl okunur",
   "ses projeksiyonu",
