@@ -872,6 +872,14 @@
   {
    "slug": "oyunculukta-statu-nedir-statu-egzersizleri",
    "baslik": "Oyunculukta Statü Nedir? Johnstone'dan 7 Egzersiz"
+  },
+  {
+   "slug": "unsuz-yumusamasi-nedir",
+   "baslik": "Ünsüz Yumuşaması Nedir? Kitabı mı, Kitapı mı?"
+  },
+  {
+   "slug": "geri-bildirim-nasil-verilir",
+   "baslik": "Geri Bildirim Nasıl Verilir? Kırmadan Söylemenin 7 Adımı"
   }
  ],
  "tiratlar": [
@@ -966,6 +974,7 @@
   "Hürrem Sultan | Hürrem | Orhan Asena",
   "Hırçın Kız (Petruchio) | Petruchio | William Shakespeare",
   "Hırçın Kız | Katherina | William Shakespeare",
+  "II. Henry VI (Kraliçe Margaret) | Kraliçe Margaret (Anjou'lu Margaret) | William Shakespeare",
   "II. Richard (John of Gaunt) | John of Gaunt | William Shakespeare",
   "II. Richard | Kral Richard | William Shakespeare",
   "III. Henry VI (Kral Henry) | Kral Henry (VI. Henry) | William Shakespeare",
@@ -992,6 +1001,7 @@
   "Kafkas Tebeşir Dairesi (Gruşe) | Gruşe Vaşnadze | Bertolt Brecht",
   "Kahvede Şenlik Var (Garson) | Garson | Sabahattin Kudret Aksal",
   "Kanlı Düğün (Ana) | Ana (La Madre) | Federico García Lorca",
+  "Kapıcı (Aston) | Aston | Harold Pinter",
   "Keşanlı Ali Destanı (Ali) | Ali | Haldun Taner",
   "Keşanlı Ali Destanı (İzmarit Nuri) | İzmarit Nuri | Haldun Taner",
   "Kim Korkar Virginia Woolf'tan? (George) | George | Edward Albee",
@@ -1048,6 +1058,7 @@
   "On İkinci Gece (Orsino) | Orsino, İllirya Dükü | William Shakespeare",
   "On İkinci Gece | Viola | William Shakespeare",
   "Orléans Bakiresi (Johanna) | Johanna (Jeanne d'Arc) | Friedrich Schiller",
+  "Orpheus Descending (Lady Torrance) | Lady Torrance | Tennessee Williams",
   "Othello (Desdemona) | Desdemona | William Shakespeare",
   "Othello (Emilia) | Emilia | William Shakespeare",
   "Othello | Othello | William Shakespeare",
@@ -1116,6 +1127,7 @@
   "Yuvaya Dönüş (Lenny) | Lenny | Harold Pinter",
   "Ölçüye Ölçü (Angelo) | Angelo | William Shakespeare",
   "Ölçüye Ölçü (Claudio) | Claudio | William Shakespeare",
+  "Ölçüye Ölçü (Dük) | Dük Vincentio (Keşiş kılığında) | William Shakespeare",
   "Ölçüye Ölçü | Isabella | William Shakespeare",
   "Üç Kuruşluk Opera (Peachum) | Jonathan Jeremiah Peachum | Bertolt Brecht",
   "Üç Kız Kardeş (Andrey) | Andrey Sergeyeviç Prozorov | Anton Çehov",
@@ -1237,6 +1249,7 @@
   "Kimlik Kartı (بطاقة هوية) | Mahmud Derviş",
   "Kitap Gibi Firkateyn Yoktur (There is no Frigate like a Book) | Emily Dickinson",
   "Kitâbe-i Seng-i Mezar (Süleyman Efendi) | Orhan Veli Kanık",
+  "Koca Mustâpaşa | Yahya Kemal Beyatlı",
   "Kuvâyi Milliye Destanı (“Onlar” bölümü) | Nâzım Hikmet Ran",
   "Köpeğin Şarkısı (Песнь о собаке) | Sergey Yesenin",
   "Kız Çocuğu | Nâzım Hikmet Ran",
@@ -1283,6 +1296,7 @@
   "Salkımsöğüt | Nâzım Hikmet Ran",
   "Saman Sarısı | Nâzım Hikmet Ran",
   "Sarhoş Olun | Charles Baudelaire",
+  "Sen Bir Çiçek Gibisin (Du bist wie eine Blume) | Heinrich Heine",
   "Sessiz Gemi | Yahya Kemal Beyatlı",
   "Sevgi Duvarı | Can Yücel",
   "Sevgilerde | Behçet Necatigil",
@@ -1308,6 +1322,7 @@
   "Sonra Doğanlara (An die Nachgeborenen) | Bertolt Brecht",
   "Su Kasidesi (seçme beyitler) | Fuzûlî",
   "Söz Ola Kese Savaşı | Yunus Emre",
+  "Söğüt Bahçelerinin Orada (Down by the Salley Gardens) | W. B. Yeats",
   "Süleymaniye'de Bayram Sabahı | Yahya Kemal Beyatlı",
   "Sığlığı Aşarken (Crossing the Bar) | Alfred Tennyson",
   "Terketmedi Sevdan Beni | Ahmed Arif",
@@ -1321,6 +1336,7 @@
   "Yabancı (L'Étranger) | Charles Baudelaire",
   "Yalnızlık Şiiri | Orhan Veli Kanık",
   "Yarın, Şafakta | Victor Hugo",
+  "Yaz Günü (The Summer Day) | Mary Oliver",
   "Yaşadıklarımdan Öğrendiğim Bir Şey Var | Ataol Behramoğlu",
   "Yaşamaya Dair | Nâzım Hikmet Ran",
   "Yaşlandığında (When You Are Old) | W. B. Yeats",
@@ -1387,10 +1403,13 @@
   "ajitasyon",
   "ak",
   "akademi",
+  "akide",
+  "akit",
   "akordeon",
   "akort",
   "akrobat",
   "aksan",
+  "aktris",
   "aktör",
   "alabanda",
   "alarm",
@@ -1420,6 +1439,8 @@
   "ayna",
   "ayrıca",
   "ayyuk",
+  "azamet",
+  "azami",
   "ağustos",
   "aşüfte",
   "baharat",
@@ -1534,6 +1555,7 @@
   "endaze",
   "enfes",
   "enginar",
+  "enteresan",
   "epik",
   "epilog",
   "erkete",
@@ -1622,6 +1644,8 @@
   "hasım",
   "hatip",
   "hayal",
+  "hayat",
+  "hayvan",
   "hayâ",
   "hazine",
   "haziran",
@@ -1646,6 +1670,7 @@
   "hokkabaz",
   "hoparlör",
   "hostes",
+  "hoş",
   "hoşaf",
   "hoşbeş",
   "hukuk",
@@ -1653,6 +1678,7 @@
   "husumet",
   "husus",
   "hususi",
+  "hâkim",
   "hükûmet",
   "hülya",
   "hısım",
@@ -1660,7 +1686,9 @@
   "iflas",
   "ihtimal",
   "ihtiyar",
+  "ihya",
   "iktidar",
+  "ilim",
   "inkılap",
   "insanoğlu çiğ süt emmiş",
   "internet",
@@ -1731,6 +1759,7 @@
   "katalog",
   "katil",
   "kavat",
+  "kavil",
   "kavim",
   "kavuk",
   "kaygı",
@@ -1859,6 +1888,7 @@
   "mahsus",
   "mahzen",
   "mahzun",
+  "makale",
   "makam",
   "maklube",
   "makyaj",
@@ -1922,6 +1952,7 @@
   "moruk",
   "mozaik",
   "muallim",
+  "muazzam",
   "muhabbet",
   "muhabere",
   "muhakeme",
@@ -1930,6 +1961,7 @@
   "muhasebe",
   "muhatap",
   "muhtar",
+  "mukavele",
   "mukavemet",
   "mumya",
   "murdar",
@@ -1976,6 +2008,7 @@
   "nisan",
   "nokta",
   "nostalji",
+  "nota",
   "nutuk",
   "nâkil",
   "nüans",
@@ -2058,6 +2091,7 @@
   "replik",
   "restoran",
   "reyhan",
+  "ritim",
   "robot",
   "rol",
   "rota",
@@ -2112,6 +2146,7 @@
   "skeç",
   "sofa",
   "sohbet",
+  "solo",
   "soprano",
   "sos",
   "sosis",
@@ -2159,6 +2194,7 @@
   "tembel",
   "temel",
   "temmuz",
+  "tempo",
   "temsil",
   "teneffüs",
   "tenor",
@@ -2428,6 +2464,7 @@
   "hortlaklar-bayan-alving-helene-alving",
   "hurrem-sultan",
   "icerdekiler-tutuklu",
+  "ii-henry-vi-kralice-margaret-kralice-margaret-anjou-lu-margaret",
   "ii-richard-john-of-gaunt",
   "ii-richard-kral-richard",
   "iii-henry-vi-kral-henry-kral-henry-vi-henry",
@@ -2460,6 +2497,7 @@
   "kahvede-senlik-var-garson",
   "kanli-dugun-ana-ana-la-madre",
   "kanli-dugun-gelin",
+  "kapici-aston",
   "kesanli-ali-destani-ali",
   "kesanli-ali-destani-izmarit-nuri",
   "kesanli-ali-destani-zilha",
@@ -2523,12 +2561,14 @@
   "ofke-jimmy",
   "olcuye-olcu-angelo",
   "olcuye-olcu-claudio",
+  "olcuye-olcu-duk-duk-vincentio-kesis-kiliginda",
   "olcuye-olcu-isabella",
   "olum-ve-kiz-paulina",
   "on-ikinci-gece-malvolio",
   "on-ikinci-gece-orsino-orsino-illirya-duku",
   "on-ikinci-gece-viola",
   "orleans-bakiresi-johanna-johanna-jeanne-d-arc",
+  "orpheus-descending-lady-torrance",
   "othello",
   "othello-desdemona",
   "othello-emilia",
@@ -2620,7 +2660,8 @@
    "kok": "agere (yapmak, eylemek)",
    "kelimeler": [
     "aktör",
-    "ajitasyon"
+    "ajitasyon",
+    "aktris"
    ]
   },
   "alka-": {
@@ -2888,7 +2929,9 @@
   "√ʿqd": {
    "kok": "√ʿqd (düğümlemek)",
    "kelimeler": [
-    "ukde"
+    "ukde",
+    "akit",
+    "akide"
    ]
   },
   "√χyl": {
@@ -3017,7 +3060,8 @@
     "eşek hoşaftan ne anlar",
     "sarhoş",
     "mayhoş",
-    "hoşbeş"
+    "hoşbeş",
+    "hoş"
    ]
   },
   "šabbāt": {
@@ -3142,7 +3186,8 @@
     "allame",
     "ulema",
     "âlim",
-    "talimat"
+    "talimat",
+    "ilim"
    ]
   },
   "√qtl": {
@@ -3329,7 +3374,8 @@
     "mahkeme",
     "hükûmet",
     "hikmet",
-    "muhakeme"
+    "muhakeme",
+    "hâkim"
    ]
   },
   "bastan": {
@@ -4595,6 +4641,30 @@
    "kelimeler": [
     "kalıp"
    ]
+  },
+  "√ḥyy": {
+   "kok": "√ḥyy (yaşamak, diri olmak)",
+   "kelimeler": [
+    "hayat",
+    "hayvan",
+    "ihya"
+   ]
+  },
+  "√ʿẓm": {
+   "kok": "√ʿẓm (büyük olmak)",
+   "kelimeler": [
+    "azami",
+    "azamet",
+    "muazzam"
+   ]
+  },
+  "√qwl": {
+   "kok": "√qwl (söylemek)",
+   "kelimeler": [
+    "makale",
+    "mukavele",
+    "kavil"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4619,6 +4689,7 @@
   "epik tiyatro nedir",
   "erkek tiratları",
   "genizden konuşma",
+  "geri bildirim nasıl verilir",
   "hazırlıksız konuşma",
   "hece ölçüsü nasıl okunur",
   "hitabet nedir",
@@ -4678,6 +4749,7 @@
   "yoksul tiyatro nedir",
   "ünlü daralması",
   "ünlü düşmesi",
+  "ünsüz yumuşaması",
   "İnce L nasıl okunur",
   "İstiklal Marşı nasıl okunur",
   "İtalyanca kökenli kelimeler",
