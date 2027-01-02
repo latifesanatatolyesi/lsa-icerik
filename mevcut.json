@@ -880,6 +880,10 @@
   {
    "slug": "geri-bildirim-nasil-verilir",
    "baslik": "Geri Bildirim Nasıl Verilir? Kırmadan Söylemenin 7 Adımı"
+  },
+  {
+   "slug": "sone-nedir",
+   "baslik": "Sone Nedir? Yapısı, Türleri ve Okumak İçin 7 Adım"
   }
  ],
  "tiratlar": [
@@ -944,6 +948,7 @@
   "Fizikçiler (Mathilde von Zahnd) | Doktor Mathilde von Zahnd | Friedrich Dürrenmatt",
   "Fizikçiler | F. Dürrenmatt",
   "Fırtına (Caliban) | Caliban | William Shakespeare",
+  "Fırtına (Miranda) | Miranda | William Shakespeare",
   "Fırtına (Prospero) | Prospero | William Shakespeare",
   "Galileo'nun Yaşamı (Galileo) | Galileo Galilei | Bertolt Brecht",
   "Gergedanlar (Bérenger) | Bérenger | Eugène Ionesco",
@@ -952,6 +957,7 @@
   "Gizli Oturum (Estelle) | Estelle Rigault | Jean-Paul Sartre",
   "Gizli Oturum (Garcin) | Garcin | Jean-Paul Sartre",
   "Gizli Oturum (Inès) | Inès Serrano | Jean-Paul Sartre",
+  "Glengarry Glen Ross (Roma) | Richard (Ricky) Roma | David Mamet",
   "Godot'yu Beklerken (Lucky) | Lucky | Samuel Beckett",
   "Godot'yu Beklerken (Pozzo) | Pozzo | Samuel Beckett",
   "Gözlerimi Kaparım Vazifemi Yaparım (Nilüfer) | Nilüfer | Haldun Taner",
@@ -1313,6 +1319,7 @@
   "Sone 130 (Sevgilimin gözleri hiç de güneşe benzemez) | William Shakespeare",
   "Sone 18 (Seni bir yaz gününe mi benzeteyim?) | William Shakespeare",
   "Sone 29 (Talihin ve insanların gözünden düştüğümde) | William Shakespeare",
+  "Sone 30 (Tatlı, sessiz düşüncenin oturumlarına) | William Shakespeare",
   "Sone 55 (Ne mermer ne de prenslerin yaldızlı anıtları) | William Shakespeare",
   "Sone 60 (Dalgalar çakıllı kıyıya koştukça) | William Shakespeare",
   "Sone 66 (Bütün bunlardan yoruldum) | William Shakespeare",
@@ -1392,6 +1399,7 @@
   "Yemen",
   "abajur",
   "abur cubur",
+  "acaba",
   "acayip",
   "acemi",
   "afakî",
@@ -1420,6 +1428,7 @@
   "altmış",
   "alto",
   "alâmet",
+  "ama",
   "amatör",
   "amfi",
   "amfora",
@@ -1458,6 +1467,7 @@
   "bayram",
   "başın sağ olsun",
   "belagat",
+  "belki",
   "bendeniz",
   "benzin",
   "berbat",
@@ -1491,6 +1501,7 @@
   "cimcime",
   "cuma",
   "cürüm",
+  "daha",
   "dakik",
   "dakika",
   "daktilo",
@@ -1568,6 +1579,7 @@
   "fahiş",
   "faiz",
   "fak",
+  "fakat",
   "falan",
   "falso",
   "fantezi",
@@ -1626,6 +1638,7 @@
   "gümrük",
   "günah keçisi",
   "günaydın",
+  "güya",
   "gıdı",
   "hakem",
   "hakikaten",
@@ -1643,6 +1656,7 @@
   "hasbihâl",
   "hasım",
   "hatip",
+  "hatta",
   "hayal",
   "hayat",
   "hayvan",
@@ -1651,6 +1665,7 @@
   "haziran",
   "hece",
   "hekim",
+  "henüz",
   "hergele",
   "herkes",
   "hesap",
@@ -1875,6 +1890,7 @@
   "maarif",
   "maaş",
   "macera",
+  "madem",
   "madrabaz",
   "maestro",
   "magazin",
@@ -2424,6 +2440,7 @@
   "ferhat-ile-sirin-mehmene-banu",
   "figaro-nun-dugunu-figaro",
   "firtina-caliban",
+  "firtina-miranda",
   "firtina-ostrovski-katerina",
   "firtina-prospero",
   "firtina-shakespeare-ariel",
@@ -2437,6 +2454,7 @@
   "gizli-oturum-estelle-estelle-rigault",
   "gizli-oturum-garcin",
   "gizli-oturum-ines-ines-serrano",
+  "glengarry-glen-ross-roma-richard-ricky-roma",
   "godot-yu-beklerken-lucky",
   "godot-yu-beklerken-pozzo",
   "godot-yu-beklerken-vladimir",
@@ -3479,7 +3497,8 @@
    "kok": "√ʿcb (şaşmak, hayret etmek)",
    "kelimeler": [
     "ucube",
-    "acayip"
+    "acayip",
+    "acaba"
    ]
   },
   "yuh": {
@@ -4665,6 +4684,12 @@
     "mukavele",
     "kavil"
    ]
+  },
+  "taqı": {
+   "kok": "taqı (ve, yine, daha)",
+   "kelimeler": [
+    "daha"
+   ]
   }
  },
  "yazi_anahtarlari": [
@@ -4730,6 +4755,7 @@
   "ses titremesi",
   "ses ısıtma egzersizleri",
   "seslendirme nasıl yapılır",
+  "sone nedir",
   "spiker gibi konuşmak",
   "sunuculuk nasıl yapılır",
   "sunum nasıl bitirilir",
