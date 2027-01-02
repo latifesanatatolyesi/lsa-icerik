@@ -1246,6 +1246,7 @@
   "K*** (Anımsıyorum O Büyülü Anı) | Aleksandr Puşkin",
   "Kaldırımlar | Necip Fazıl Kısakürek",
   "Kaplan | William Blake",
+  "Kar | Ahmet Muhip Dıranas",
   "Karadut | Bedri Rahmi Eyüboğlu",
   "Karanfil | Ahmet Haşim",
   "Karlı Bir Akşam Ormanın Kıyısında Dururken (Stopping by Woods on a Snowy Evening) | Robert Frost",
@@ -1830,6 +1831,7 @@
   "krupiye",
   "kuaför",
   "kudret",
+  "kukla",
   "kulağına küpe olsun",
   "kulis",
   "kumar",
@@ -4689,6 +4691,12 @@
    "kok": "taqı (ve, yine, daha)",
    "kelimeler": [
     "daha"
+   ]
+  },
+  "cucullus": {
+   "kok": "cucullus / cuculla (Latince: başlık, kukuleta)",
+   "kelimeler": [
+    "kukla"
    ]
   }
  },

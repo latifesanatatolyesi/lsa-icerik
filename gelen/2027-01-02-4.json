@@ -1,0 +1,52 @@
+{
+  "tarih": "2027-01-02",
+  "ozet": "2 Ocak 2027 dördüncü paketi (0 yazı, 0 tirat, 1 şiir, 1 kelime); bu paketle bugünkü tüm hedefler tamamlanıyor. Şiir: Ahmet Muhip Dıranas 'Kar' (yalnız künye; şair 1980'de öldüğü için telifli). Önceki pakette eksik kalan telifli Türk şiiri dengesini kapatmak için seçildi. Künye İş Bankası Kültür Yayınları'nın 1974 tarihli 'Şiirler' toplamına (turkedebiyati.org, NTV) ve Şahin ile Karaosmanoğlu'nun Söylem dergisindeki 2024 makalesine (şiirin izlenimci doğa şiirleri arasında anılması) dayanıyor; şiirin ilk yayımlandığı dergi ve yıl doğrulanamadığı için yazılmadı. Kelime: kukla (Kaikki/Wiktionary: Osm. قوقله < Yun. κούκλα; Latince cuculla maddesindeki torun listesi; Küre Ansiklopedi, Nişanyan Sözlük'e atıfla). Yeni 'cucullus' ailesi açıldı; kukuleta sitede olmadığı için yalnız akraba olarak yazıldı. Nişanyan sayfası bu ortamdan açılamadı. Ümit Yaşar Oğuzcan ve Özdemir Asaf şiirleri de araştırıldı, ama kitap künyeleri kaynaklar arasında çeliştiği için eklenmedi.",
+  "bildirimler": [],
+  "yazilar": [],
+  "tiratlar": [],
+  "siirler": [
+    {
+      "ad": "Kar",
+      "sair": "Ahmet Muhip Dıranas",
+      "yil": "1974 (Şiirler)",
+      "donem": "Cumhuriyet dönemi",
+      "tema": "Doğa",
+      "ton": "Lirik",
+      "sure": "Kısa",
+      "bicim": "Hece ölçüsü",
+      "sinav": "Konservatuvar sınavı, Diksiyon çalışması",
+      "telif": "Yalnız künye (telifli)",
+      "ceviri": "",
+      "kaynak": "Ahmet Muhip Dıranas, “Kar”. Şairin dergilerde yayımlanmış şiirlerini bir araya getiren Şiirler kitabında yer alır (İstanbul: Türkiye İş Bankası Kültür Yayınları, 1974; sonraki basım Yapı Kredi Yayınları, 2006). Eleştirmen Ahmet Oktay'ın “Kar”ı şairin en çok kabul gören şiirleri arasında saydığı, Y. Şahin ve D. Karaosmanoğlu'nun “Ahmet Muhip Dıranas'ın Şiirlerinde Fenomenolojik Nesne İncelemesi” (Söylem, Ekim 2024) makalesinde aktarılır. Şair 1980'de öldüğü için şiir 1 Ocak 2051'e kadar telif kapsamındadır; metin alıntılanmaz.",
+      "ipucu": "Dıranas, şiirde ses ve biçime en çok özen gösteren şairlerimizdendir; “Kar” da anlamı kadar sesiyle okunması gereken bir şiirdir. Şair doğayı izlenimci bir gözle, insanın iç dünyasıyla iç içe anlatır: karı yalnız bir manzara olarak değil, bir ruh hâli olarak kur. Tempoyu yavaşlat; kar yağarken dünyanın sessizleşmesi gibi, dizeler arasında kısa ve sakin esler ver, nefesini dize sonlarında değil anlam birimlerinin sonunda al. Sesini yükseltmeden, yumuşak bir tonla başla; yükselmeyi bağırarak değil, vurguyu belirginleştirerek yap. Kafiyeli dize sonlarını tekdüze bir şarkıya çevirmemeye dikkat et, ölçüyü sezdir ama konuşur gibi oku. Sınavda, lirik ve sakin bir şiirin yanında dramatik bir tiratla zıtlık kurmak jüriye ses aralığını göstermen için iyi bir fırsattır.",
+      "sozluk": "",
+      "metin": "",
+      "_yazar_olum": 1980
+    }
+  ],
+  "kelimeler": [
+    {
+      "k": "kukla",
+      "h": "kuk·la",
+      "t": "isim",
+      "koken_dil": "Yunanca",
+      "tema": "Sahne, ses ve söz",
+      "kok": "cucullus / cuculla (Latince: başlık, kukuleta)",
+      "aile": "cucullus",
+      "video": "",
+      "a": "1. İpler, çubuklar ya da el yardımıyla oynatılan oyuncak bebek; bu bebeklerle oynanan gösteri. 2. Mecaz: başkasının isteğine göre davranan, kendi iradesi olmayan kimse (“Onun elinde kukla oldu.”).",
+      "o": "Osmanlı Türkçesine Yunanca koúkla “bebek, kukla” kelimesinden geçmiştir; Yunanca kelime de Latince cuculla “başlık, kukuleta” sözüne dayanır.",
+      "zincir": [
+        ["Latince", "cucullus, cuculla “başlık, kukuleta”"],
+        ["Yunanca", "koukoúla “kukuleta”; koúkla “bebek, kukla”"],
+        ["Osmanlı Türkçesi", "ḳuḳla “oynatılan bebek”"],
+        ["Türkçe", "kukla “oynatılan bebek; başkasının güdümündeki kişi”"]
+      ],
+      "hikaye": "<p>Sahnede ipleriyle dans eden <strong>kukla</strong>nın adı, aslında bir başlıktan gelir. Kelimenin kökünde Latince <em>cucullus</em> ya da <em>cuculla</em> vardır: başı örten sivri başlık, keşişlerin giydiği türden kukuleta.</p><p>Latince kelime Yunancaya iki ayrı biçimde geçti. <em>Koukoúla</em> “kukuleta” anlamını korudu; <em>koúkla</em> ise “bebek, kukla” anlamını kazandı. Nişanyan Sözlük'e dayanan kaynaklar bu geçişi “külahlı figür” anlamıyla açıklar: başlıklı küçük oyma figürler zamanla bütün oyuncak bebeklerin adı oldu. Türkçeye kelime Osmanlı döneminde Yunancadan geçti. Aynı Latince kelimenin torunları bugün Bulgarcadan Rusçaya, Lehçeden Arnavutçaya pek çok dilde “bebek” ya da “kukla” anlamıyla yaşar.</p><p>Şaşırtıcı bir akrabalık daha var: yağmurluklardaki <em>kukuleta</em> da aynı Latince köke dayanır, ama Türkçeye ayrı bir yoldan, İtalyancadan gelmiştir. Yani kuklacının elindeki bebek ile montundaki başlık, aynı kelimenin iki uzak kuzenidir.</p><p>Kelimenin mecaz anlamı tiyatrodan doğar: kendi iradesiyle değil, birinin ipleriyle hareket eden kişiye “kukla” deriz. Oyuncu için de güzel bir hatırlatmadır bu: sahnede bedenin, görünmeyen ipleri kendin tutuyormuşsun gibi canlı olmalı.</p>",
+      "d": "Çocuklar için el kuklalarıyla bir oyun hazırladık. Kukla tiyatrosu, Karagöz'le birlikte geleneksel gösteri sanatlarımızdandır. Kimsenin kuklası olmak istemiyorum.",
+      "yanlis": "Kelime “kukla” diye yazılır ve söylenir; “kupla” ya da “kuğla” yanlıştır. Oynatan kişi için “kuklacı” kullanılır.",
+      "akraba": ["kukuleta", "Yunanca koukoúla", "Bulgarca kukla"],
+      "kaynak": "Kaikki.org (Wiktionary verisi), Türkçe “kukla” maddesi (< Osm. قوقله < Yun. κούκλα “bebek, kukla”) ve Latince “cuculla” maddesi (torunları: Yun. κούκλα, κουκούλα; Tr. kukla); Küre Ansiklopedi, “kukla” (Nişanyan Sözlük'e atıfla: Yun. kukûla “kukuleta, külah; külahlı figür” < Lat. cuculla) ve “kukuleta” (< İt. cocoletta)."
+    }
+  ]
+}
